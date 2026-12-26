@@ -1,0 +1,56 @@
+{
+  "120-adelaide-street-west": {
+    "bearing": -7,
+    "pitch": 54,
+    "manifest": "e00c27d599f47331867bb41b9c53382d2ee0488e28b20fda731538eae691090a",
+    "mesh": "48cf754dcba83532c03b7f97b25118ce40f03b745174dae764fd81853d9ac011"
+  },
+  "elgin-and-winter-garden-theatre": {
+    "bearing": 69,
+    "pitch": 39,
+    "manifest": "9df9d9dba5c6d8b03b5be59b072cd3a9f66f884faf2ec3d224c29fbfd46caba9",
+    "mesh": "63f27b91351017c55f55f6be7b018ae2353cbfdf280678088aed387f5f610bc3"
+  },
+  "image-centre": {
+    "bearing": 136,
+    "pitch": 57,
+    "manifest": "aa6750f4011e4aec8770c3cbf3fc5a83f8b27b94416cf175c1f739559abe2356",
+    "mesh": "ec6cd17278dee1edf35dc2f1537097203394c17bf2eebe11f756d28d3192f978"
+  },
+  "l-tower": {
+    "bearing": 93,
+    "pitch": 52,
+    "manifest": "63b3621ef0fc0fb1c6addb5a8b73ed674697327f2d218810bd2471b1260d6c04",
+    "mesh": "67ac4ac9167da19bc282eb5dd435c70f6da7f79cb39bdd1e10e090a62e214f26"
+  },
+  "telus-house": {
+    "bearing": -49,
+    "pitch": 54,
+    "manifest": "1cc82145e6d7eb13af52660aab9c14b1e119048ba8c9ee95643163fcccbd822b",
+    "mesh": "266e67d523f6e9186280b2da27b770d2b3886459f832b27ba45ad17190df976e"
+  },
+  "toronto-brookfield-place-bay-wellington-tower": {
+    "bearing": 164,
+    "pitch": 52,
+    "manifest": "3cac1fd5ceea5b7d55e5dfef15a8e55d7096e3c2fdb2530f63233088fdecf6dc",
+    "mesh": "38fcd310223d1639d691662c7a4da980bd6a866f857c91f54589be5d910bcc09"
+  },
+  "toronto-four-seasons-hotel-toronto-yorkville": {
+    "bearing": 34,
+    "pitch": 52,
+    "manifest": "c4542ef8178b838060461a395f55abc7303708180a1af4c96acd0717b80445c5",
+    "mesh": "925a8d78df1e85fb223f687f117584c6d668cd46b037a09a8c3869aee43ddcac"
+  },
+  "toronto-hockey-hall-of-fame-former-bank-of-montreal": {
+    "bearing": -75,
+    "pitch": 62,
+    "manifest": "0e2f4c33817b577fa16f68d19336ecc183be4cdd5c8865687793d656420ec000",
+    "mesh": "80a3fc79ea6568347cca8fdbafa56b89c07002f3ba220fa43331151a1e50c2c4"
+  },
+  "toronto-toronto-queen-richmond-centre-west": {
+    "bearing": -43,
+    "pitch": 52,
+    "manifest": "d78544eb1f33ac4b4b58b4bc3e9aae6b292ab0384f9ff3b20a0c98aff7441fb1",
+    "mesh": "6c59b3c09194abd2bd72c50c808485af2ccf9c4a257e99b7a839e13cf54c68ac"
+  }
+}

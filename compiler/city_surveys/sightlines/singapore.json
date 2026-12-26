@@ -1,0 +1,20 @@
+{
+  "clifford-pier": {
+    "bearing": 153,
+    "pitch": 54,
+    "manifest": "ebfcbda18210316f7d3e1cfe6762839000c138a7f24e25c3616e7e7469f042ab",
+    "mesh": "7f33b50de01d7064dd32dbdb933db1db0350b0f2d8f7e059ea4e92b4440aa78f"
+  },
+  "tanjong-pagar-railway-station": {
+    "bearing": -102,
+    "pitch": 60,
+    "manifest": "c0f40eca83cfe95eebdad92ff1968fdafbfc1a425fb11fafeb6c50424e97ea7c",
+    "mesh": "1824b6f2b7405b4eb02bc4e6e34745a6f456776ca3853eb2b7a783a7a17d4823"
+  },
+  "the-ritz-carlton-millenia": {
+    "bearing": -115,
+    "pitch": 52,
+    "manifest": "76ec5cf818999e4a922610e6ee411a1b1634f693c7ddb2ce39540151a0cb3cec",
+    "mesh": "177228b294cc9c818ca1bebce7387c0031e69c0dce07021f0f4fcbfada06863f"
+  }
+}

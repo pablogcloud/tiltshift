@@ -1,10 +1,10 @@
+import {broadGround,height,needsBroadGround,scale,write,type Tile} from './broad-ground';
 import {standaloneLot} from './lot';
 import type {Region} from './catalog';
 import type {LngLat,Point} from './types';
 
 export const terrarium='https://s3.amazonaws.com/elevation-tiles-prod/terrarium/';
-const scale=256, resolution=15, shoulder=5, margin=25;
-type Tile={z:number;x:number;y:number};
+const resolution=15, shoulder=5, margin=25;
 type Footing={region:Region;rings:Point[][];bounds:[number,number,number,number]};
 const key=({z,x,y}:Tile)=>z+'/'+x+'/'+y;
 const wrap=(x:number,n:number)=>(x%n+n)%n;
@@ -79,7 +79,11 @@ async function pixels(data:ArrayBuffer){
   }finally{image.close();}
   return {canvas,ctx,image:ctx.getImageData(0,0,scale,scale)};
 }
-const height=(bytes:Uint8ClampedArray,i:number)=>bytes[i]*256+bytes[i+1]+bytes[i+2]/256-32768;
+async function download(tile:Tile,signal?:AbortSignal){
+  const response=await fetch(terrarium+key(tile)+'.png',{signal});
+  if(!response.ok)throw Error('Elevation tile returned '+response.status);
+  return (await pixels(await response.arrayBuffer())).image;
+}
 
 async function sourceHeight([lng,lat]:LngLat,read:(tile:Tile)=>Promise<ImageData>){
   const width=scale*2**resolution,x=east(lng)*width-.5,y=south(lat)*width-.5;
@@ -93,24 +97,28 @@ async function sourceHeight([lng,lat]:LngLat,read:(tile:Tile)=>Promise<ImageData
   const t=x-col,h0=a+(b-a)*t,h1=c+(d-c)*t;return h0+(h1-h0)*(y-row);
 }
 
+/** Settle the public elevations under the world's buildings and each custom lot. */
 export function foundationTerrain(cities:()=>readonly Region[]){
   const lookup=foundationIndex(cities),anchors=new WeakMap<Region,number>();
+  // Several tiles wait for the same broad ground, so none of them can abort it.
+  const soften=broadGround(async tile=>(await download(tile)).data);
   function tile(url:string){
     if(!url.startsWith(terrarium))return;
-    const m=/^(14|15)\/(\d+)\/(\d+)\.png$/.exec(url.slice(terrarium.length));
+    const m=/^(1[2-5])\/(\d+)\/(\d+)\.png$/.exec(url.slice(terrarium.length));
     if(!m)return;
     const t={z:+m[1],x:+m[2],y:+m[3]};
-    if(lookup(t).length)return t;
+    if(needsBroadGround(t)||lookup(t).length)return t;
   }
   async function level(t:Tile,raw:ArrayBuffer,signal:AbortSignal){
     const {canvas,ctx,image}=await pixels(raw),near=lookup(t);
+    let changed=needsBroadGround(t)&&await soften(t,image.data);
     const originals=new Map<string,Promise<ImageData>>([[key(t),Promise.resolve(image)]]);
     const read=(at:Tile)=>{
       const id=key(at);
       if(!originals.has(id))originals.set(id,(async()=>{
-        const response=await fetch(terrarium+id+'.png',{signal});
-        if(!response.ok)throw Error('Elevation tile returned '+response.status);
-        return (await pixels(await response.arrayBuffer())).image;
+        const near=await download(at,signal);
+        if(needsBroadGround(at))await soften(at,near.data);
+        return near;
       })());
       return originals.get(id)!;
     };
@@ -134,13 +142,10 @@ export function foundationTerrain(cities:()=>readonly Region[]){
         }
       }
     }
-    let changed=false;
     for(let at=0;at<total.length;at++){
       if(!weights[at])continue;
       const i=4*at,old=height(image.data,i),value=old+maxWeight[at]*(total[at]/weights[at]-old);
-      const rgb=Math.round((32768+value)*256);
-      if(rgb===Math.round((32768+old)*256))continue;
-      image.data[i]=rgb>>>16;image.data[i+1]=(rgb>>>8)&255;image.data[i+2]=rgb&255;changed=true;
+      changed=write(image.data,i,value)||changed;
     }
     if(!changed)return raw;
     ctx.putImageData(image,0,0);
