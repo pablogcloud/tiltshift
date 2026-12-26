@@ -1,0 +1,127 @@
+{
+  "id": "phoenix",
+  "name": "Phoenix",
+  "origin": [
+    -112.124793,
+    33.604326
+  ],
+  "home": {
+    "center": [
+      -112.0667307,
+      33.44544551
+    ],
+    "zoom": 16.73,
+    "bearing": -148,
+    "pitch": 58,
+    "altitude": 18
+  },
+  "sources": [
+    {
+      "name": "USA Structures",
+      "url": "https://www.arcgis.com/home/item.html?id=0ec8512ad21e4bb987d7e848d14e7e24",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "USA Structures — Oak Ridge National Laboratory (ORNL) and Federal Emergency Management Agency (FEMA) Geospatial Response Office. Adapted for 3D display under CC BY 4.0.",
+      "extractSha256": "d5c1fff74f44e8b2c40d2eef0d9482c99a78e74001df341707b9a2c787ee44a7"
+    },
+    {
+      "name": "TIGERweb incorporated places",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "terms": "Public domain",
+      "termsUrl": "https://www.census.gov/about/policies/open-gov/open-data.html",
+      "credit": "U.S. Census Bureau, TIGERweb. Used to select the survey area.",
+      "geoid": "0455000",
+      "sha256": "d423d14b4fbdc6a37f66d39d33e0776ff5e2c4f2437d90dd515fc79e1c49f8c6"
+    },
+    {
+      "name": "USGS 3DEP AZ_MaricopaPinal_1_2020",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/AZ_MaricopaPinal_1_2020/ept.json",
+      "depth": 10,
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "windows": [
+        [
+          -112.0844943,
+          33.4306234,
+          -112.0489671,
+          33.4602676
+        ]
+      ],
+      "sha256": "f21f3b754a706a7f3bf4d06a52375a64d00d672445a0a0774a2676c5c5d6b6b4",
+      "nodesSha256": "95a22028383f554e3b677f2769fa9741c3c6d3f3fcdfc9ba73850d75ec642405"
+    },
+    {
+      "name": "USGS 3DEP AZ_MaricopaPinal_1_2020",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/AZ_MaricopaPinal_1_2020/ept.json",
+      "depth": 8,
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "sha256": "f21f3b754a706a7f3bf4d06a52375a64d00d672445a0a0774a2676c5c5d6b6b4",
+      "nodesSha256": "d6da86efddbf73dffad002bf826d65acea6561f64e24657f3c605d13146d3edc"
+    }
+  ],
+  "lots": [],
+  "regions": [
+    "phoenix-sports"
+  ],
+  "sha256": "1e3d93deaa50d3c3cb543f49423c3cf50270207626657088f9629c2a924f9ba4",
+  "vegetationRegions": [
+    "phoenix-sports"
+  ],
+  "worldReplacements": [
+    "chase-field"
+  ],
+  "retainedWings": {
+    "5568979": "chase-field"
+  },
+  "wingSections": {
+    "5568979": [
+      {
+        "name": "south",
+        "ring": [
+          [
+            -112.06740559,
+            33.44324633
+          ],
+          [
+            -112.06740559,
+            33.44408692
+          ],
+          [
+            -112.06855966,
+            33.44408692
+          ],
+          [
+            -112.06855966,
+            33.44324633
+          ]
+        ],
+        "height": 18.1
+      },
+      {
+        "name": "west",
+        "ring": [
+          [
+            -112.06788016,
+            33.44465931
+          ],
+          [
+            -112.06788016,
+            33.4449023
+          ],
+          [
+            -112.06849495,
+            33.4449023
+          ],
+          [
+            -112.06849495,
+            33.44465931
+          ]
+        ],
+        "height": 5.3
+      }
+    ]
+  }
+}
