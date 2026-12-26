@@ -3466,5 +3466,9 @@
   "century-park-los-angeles/century-park-los-angeles": {
     "tiles": "https://tiles.tiltshiftmaps.com/examples/5979efda/",
     "images": "3dcca119735edb1d"
+  },
+  "avenue-of-the-stars-2000/avenue-of-the-stars-2000": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/5431263a/",
+    "images": "6208a981b8b05f3e"
   }
 }
