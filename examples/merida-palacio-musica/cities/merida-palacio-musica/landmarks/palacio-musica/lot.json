@@ -1,0 +1,84 @@
+{
+  "id": "merida-palacio-musica",
+  "name": "Mérida",
+  "origin": [
+    -89.62179608,
+    20.9686839
+  ],
+  "scale": [
+    103992.0721961558,
+    110716.62071799715
+  ],
+  "attribution": [
+    {
+      "name": "Wikidata contributors (CC0) · Palacio de la Música position",
+      "href": "https://www.wikidata.org/wiki/Special:EntityData/Q109312490.json?revision=2550715656"
+    }
+  ],
+  "place": {
+    "id": "palacio-musica",
+    "name": "Palacio de la Música",
+    "center": [
+      -89.62179327,
+      20.96875085
+    ],
+    "zoom": 19.48,
+    "pitch": 47,
+    "bearing": -136,
+    "altitude": 7.45
+  },
+  "ground": [
+    [
+      -26.278,
+      -14.507
+    ],
+    [
+      16.64,
+      -22.075
+    ],
+    [
+      26.015,
+      31.095
+    ],
+    [
+      -16.903,
+      38.663
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -25.175,
+        -13.778
+      ],
+      [
+        15.901,
+        -21.021
+      ],
+      [
+        24.948,
+        30.288
+      ],
+      [
+        -16.128,
+        37.531
+      ],
+      [
+        -20.391,
+        13.354
+      ],
+      [
+        -14.04,
+        11.422
+      ],
+      [
+        -17.126,
+        -6.078
+      ],
+      [
+        -23.975,
+        -6.973
+      ]
+    ]
+  ]
+}

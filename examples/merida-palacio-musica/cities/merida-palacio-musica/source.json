@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "city": "merida-palacio-musica",
+  "checked": "2026-12-26",
+  "scope": "Palacio de la Música and its interactive museum at Calle 58 and Calle 59, Mérida, Yucatán, Mexico. The adjoining church and public passage are outside the lot.",
+  "datasets": {
+    "site-position": {
+      "name": "Wikidata contributors, Palacio de la Música (Q109312490)",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q109312490.json?revision=2550715656",
+      "terms": "CC0-1.0",
+      "termsUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "use": "Single Earth P625 position for the cultural center. Normal rank. The history shows a direct edit on 29 October 2023, with no reference or import marker. Its stored precision of 1e-8 degree exceeds known site accuracy. This is a site identifier, not a parcel survey.",
+      "sha256": {
+        "Q109312490.json": "ab6a51e910be4f4cd5ebef78d53a7478c4cbbecab2eb0c2cb7b9ac743a24006d"
+      }
+    }
+  }
+}
