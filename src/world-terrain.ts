@@ -1,4 +1,5 @@
 import {standaloneLot} from './lot';
+import {outsideSurvey} from './broad-ground';
 import {terrarium} from './foundation-terrain';
 import type {Map as Host} from 'maplibre-gl';
 import {local,type Region} from './catalog';
@@ -11,10 +12,7 @@ const credit='Terrain <a href="https://github.com/tilezen/joerd/blob/master/docs
 export function hasTerrain(lng:number,lat:number,zoom:number,regions:Region[],scope:WorldTerrain){
   if(zoom<9)return false;
   const x=((lng+180)%360+360)%360-180;
-  const mainland=x>=-125&&x<=-66.8&&lat>=24.3&&lat<=49.4;
-  const alaska=(x<=-129.9||x>=172)&&lat>=51&&lat<=71.6;
-  const hawaii=x>=-161&&x<=-154.7&&lat>=18.8&&lat<=22.4;
-  if(scope==='us'&&!mainland&&!alaska&&!hawaii)return false;
+  if(scope==='us'&&outsideSurvey([x,lat])>0)return false;
   // Survey packs have a local vertical frame. Standalone lots use sea level.
   return !regions.some(r=>{
     if(standaloneLot(r))return false;
