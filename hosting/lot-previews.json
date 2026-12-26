@@ -3450,5 +3450,9 @@
   "lexington-battle-green/lexington-battle-green": {
     "tiles": "https://tiles.tiltshiftmaps.com/examples/665a4f43/",
     "images": "bc259f8e3c3b33f3"
+  },
+  "constellation-place/constellation-place": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/32b9c32d/",
+    "images": "8ed6fd993e4c0a86"
   }
 }
