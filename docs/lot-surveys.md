@@ -21,3 +21,7 @@ Contains Ordnance Survey data © Crown copyright and database right 2026. [Open 
 ## Mumbai, Singapore and Ho Chi Minh City
 
 [Google Research Open Buildings v3](https://sites.research.google/gr/open-buildings/) provides machine-inferred building polygons. Use the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) option. Google Research provides the data without warranty. Cite the S2 tile, full plus code, centroid and confidence. Specify the changes made to derive a position or approximate dimensions. Avoid low-confidence polygons, uncertain roof displacement and merged or missing footprints. Inspect independent references before accepting any match. Only the dataset is covered here. No imagery is included.
+
+## Monterrey
+
+Use the pinned INEGI Nuevo León datasets (`inegi-mg-19-2025`, `inegi-denue-19-2026-11`, 1.5 m MDS/MDT sheets, 5 m LiDAR sheets, and 1:50,000 topographic vectors) together with the optional June 2023 [Google Research Open Buildings 2.5D Temporal v1](https://sites.research.google/gr/open-buildings/temporal/) tiles under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for post-survey construction. Verify each archive SHA-256 before use, preserve the INEGI and Google Research attribution in every lot and copy, and see [Monterrey standalone lot measurements](data/monterrey.md) for sheet dates, projections, and limits.
