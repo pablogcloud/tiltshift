@@ -58,5 +58,8 @@
     "downtown-miami"
   ],
   "packId": "miami-city",
+  "worldReplacements": [
+    "miamicentral-station"
+  ],
   "sha256": "4c0d8a3d2844332dd6c06115987e7e43785c038ef2f35bc3fe2f87ec9ab3a4be"
 }

@@ -6,6 +6,10 @@ Use the City of Miami boundary. The nearby Miami Beach survey is separate. The o
 
 The [shared city workflow](city-surveys.md) records which 512 m cells contain roofs before adding the display margin. This ensures actual island buildings on the western Venetian Islands and near PortMiami outrank the faded Miami Beach margin. Checks against both Florida catalogs in either order included every source center and all 113 landmark views.
 
+## MiamiCentral
+
+The station lot covers the entrance hall and the open tracks. The host map continues the same roof over the garage beneath the towers to the north. The survey supplies the station’s building mask through `worldReplacements` so the renderer can separate the two ends along the original lot boundary. The garage stays in the basemap. The mask uses the same catalog support as the open-air sites in Mérida and Ann Arbor.
+
 ## Reproduce the extract
 
 Use the existing compiler environment from the repository root. Save the two source receipts and their corresponding extracts together. Service revisions may change the fingerprints. Inspect changed rows, terms and credits before repinning.
