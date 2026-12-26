@@ -1,4 +1,10 @@
 {
+  "constellation-place": {
+    "bearing": 168,
+    "pitch": 52,
+    "manifest": "d138558834ab122f856d0ab521a4c585695baee9e0d2fdd2a1b0e46a5bb7bfbc",
+    "mesh": "6007a064f1763baa1dc29e4b1f04cb87b7135dedd2a113a3ba6603cb77153dbf"
+  },
   "crypto-com-arena": {
     "bearing": -122,
     "pitch": 52,
