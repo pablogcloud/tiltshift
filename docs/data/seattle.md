@@ -18,6 +18,8 @@ PYTHONPATH=compiler python -m unittest discover -s tests/data
 
 The reviewed extract has 217,815 height estimates for 222,349 unique outlines. Depth 8 gives 32,422 more estimates than depth 7. A replay of 693 records across neighborhood and tower samples matched the reviewed file. The source dates and sampling method limit accuracy even when the results are repeatable.
 
+The survey keeps the existing trees from the Seattle Center, stadium and University of Washington regions at both detail levels. Trees too close to a surveyed building or an authored tree are omitted. [Tree import and source details](us-city-surveys.md#preserve-campus-and-venue-trees).
+
 ## Data and method
 
 [City of Seattle, Enterprise Data, Building Outlines 2023](https://www.arcgis.com/home/item.html?id=1ea2f226716e417e8a554476f4337c51) provides the 222,349 polygons traced by Eagleview from King County imagery. Keep only geometry and the integer feature identifier. The [City’s GeoData portal](https://data-seattlecitygis.opendata.arcgis.com/) permits use and sharing under the [Seattle Open Data terms](https://data.seattle.gov/stories/s/Data-Policy/6ukr-wvup/). The commercial-use restriction on lists of people does not describe these polygon records. Seattle disclaims accuracy. No parcel identifiers or names are imported.

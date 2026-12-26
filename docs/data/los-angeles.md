@@ -28,4 +28,6 @@ Three height readings were rejected after checking implied grade against neighbo
 
 The adjacent JSON receipt records raw boundaries, ID-list and sorted feature-page digests. ArcGIS can reorder raw ID lists. The compiler checks the normalized gzip digest in [los-angeles.json](../../compiler/city_surveys/los-angeles.json). To inspect a small unpinned sample, pass `--bbox -118.27 34.039 -118.235 34.068` to the extractor.
 
+The survey keeps the existing trees from the downtown, Coliseum, Dodger Stadium, USC and UCLA regions at both detail levels. Trees too close to a surveyed building or an authored tree are omitted. [Tree import and source details](us-city-surveys.md#preserve-campus-and-venue-trees).
+
 See the [shared workflow](city-surveys.md) for renderer behavior and audit files. The reviewed extract has 1,105,218 distinct footprint IDs. After minimum-size checks, polygon repair and matching against 118 custom landmarks, 1,095,267 full-detail survey sections remain.
