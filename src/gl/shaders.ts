@@ -809,6 +809,8 @@ vec4 surfaceColor(vec3 v) {
   if (k==3||k==4||k==5||k==87) shadeColor=vec3(.135,.381,.502);
   if (road || k==20 || k==22 || k==24 || k==25 || k==26) shadeColor=vec3(.28,.328,.433);
   vec3 dark=(base*shadeColor+vec3(.012,.022,.064))*(.772+lit*.325+max(0.,n.z)*.109)*ao;
+  if((k>=96 || (k>=32 && k<40)) && abs(n.z)<.5)
+    dark=.92*(dark+base*lit*vec3(.014,.020,.031));
   dark+=glaze*spec*vec3(.23,.411,.717);
   if(road)dark*=1.-.29*smoothstep(.31,2.93,mpp);
   vec3 c=mix(day,dark,smoothstep(.0,.958,nightMix));
@@ -858,7 +860,7 @@ void main(){
   vec2 edge=min(P.xy-bounds.xy,bounds.zw-P.xy);
   float dissolve=1.-smoothstep(0.,min(1200.,max(84.,mpp*68.)),min(edge.x,edge.y));
   vec3 fog=farEnd>0.?skyColor(-v,horizon,sun,night):horizon;
-  color=vec4(mix(surface.rgb,fog,max(mist,dissolve)),surface.a);
+  color=vec4(mix(surface.rgb,fog,max(mist*.5,dissolve)),surface.a);
 }`;
 
 /** The same city for full day or full night, without distant sky or replaced
