@@ -3470,5 +3470,9 @@
   "avenue-of-the-stars-2000/avenue-of-the-stars-2000": {
     "tiles": "https://tiles.tiltshiftmaps.com/examples/5431263a/",
     "images": "6208a981b8b05f3e"
+  },
+  "century-plaza-towers/century-plaza-towers": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/15b9598b/",
+    "images": "50b5bc2bcb54d68c"
   }
 }
