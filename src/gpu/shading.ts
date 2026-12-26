@@ -533,6 +533,13 @@ fn facade(family:i32,compact:bool,n:vec3f,v:vec3f,metres:f32,widths:vec3f,uvWidt
   (*ambient)=mix((*ambient),.976,blend);
   if(night > .23){
     var scatter:vec3f=rooms(block,M.y,office,fine,pane,coverage,true);
+    if(office){
+      var groupSize:vec2f=vec2f(7.,4.);
+      var group:vec2f=floor(block / groupSize);
+      var occupancy:f32=hash(group + vec2f(M.y,83.));
+      var visible:f32=1. - smoothstep(.12,.65,max(delta.x / groupSize.x,delta.y / groupSize.y));
+      scatter*=mix(1.,.38 + 1.24 * occupancy,visible);
+    }
     (*emissive)=mix((*emissive),scatter * (select(1.09,.91,office)),blend);
   }
 }
@@ -1077,6 +1084,9 @@ fn surfaceColor(v_in:vec3f)->vec4f{
     shadeColor=vec3f(.28,.328,.433);
   }
   var dark:vec3f=(base * shadeColor + vec3f(.012,.022,.064)) * (.772 + lit * .325 + max(0.,n.z) * .109) * ao;
+  if((k >= 96 || (k >= 32 && k < 40)) && abs(n.z) < .5){
+    dark=.92 * (dark + base * lit * vec3f(.014,.020,.031));
+  }
   dark+=glaze * spec * vec3f(.23,.411,.717);
   if(road){
     dark*=1. - .29 * smoothstep(.31,2.93,mpp);
@@ -1124,7 +1134,7 @@ fn fragment_main(){
   var edge:vec2f=min(P.xy - bounds.xy,bounds.zw - P.xy);
   var dissolve:f32=1. - smoothstep(0.,min(1200.,max(84.,mpp * 68.)),min(edge.x,edge.y));
   var fog:vec3f=select(horizon,skyColor( - v,horizon,sun,night),farEnd > 0.);
-  color=vec4f(mix(surface.rgb,fog,max(mist,dissolve)),surface.a);
+  color=vec4f(mix(surface.rgb,fog,max(mist * .5,dissolve)),surface.a);
 }`};
 
 export const sky:Shading={uniforms:{"center":"vec3f","east":"vec3f","north":"vec3f","horizon":"vec3f","sun":"vec3f","night":"f32"},code:`

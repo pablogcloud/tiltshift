@@ -136,6 +136,14 @@ void facade(int family,bool compact,vec3 n,vec3 v,float metres,vec3 widths,vec2 
   ambient=mix(ambient,.976,blend);
   if(night>.23){
     vec3 scatter=rooms(block,M.y,office,fine,pane,coverage,true);
+    // Keep broad groups of occupied offices visible beyond individual panes.
+    if(office){
+      vec2 groupSize=vec2(7.,4.);
+      vec2 group=floor(block/groupSize);
+      float occupancy=hash(group+vec2(M.y,83.));
+      float visible=1.-smoothstep(.12,.65,max(delta.x/groupSize.x,delta.y/groupSize.y));
+      scatter*=mix(1.,.38+1.24*occupancy,visible);
+    }
     emissive=mix(emissive,scatter*(office?.91:1.09),blend);
   }
 }
