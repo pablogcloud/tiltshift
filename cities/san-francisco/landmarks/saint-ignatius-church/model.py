@@ -49,9 +49,11 @@ def build(m):
                 def point(t, v):
                     return (x + t * dx + offset * nx, y + t * dy + offset * ny, v)
                 m.quad(point(start, z), point(end, z), point(end, z + h), point(start, z + h), c)
-            pane(0, 1, hi - 0.69, 0.72, edge, 0.23)
+            if m.detail:
+                pane(0, 1, hi - 0.69, 0.72, edge, 0.23)
             if not lo and height > 5 and (length > 6):
-                pane(0.05, 0.95, 0.55, 3.3, lobby)
+                if m.detail:
+                    pane(0.05, 0.95, 0.55, 3.3, lobby)
                 if length > 22:
                     pane(0.38, 0.62, 3.92, 0.47, lit('ffda99'), 0.37)
             if length < 3 or height < 5:
