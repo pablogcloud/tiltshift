@@ -93,8 +93,10 @@ async function stageVersion(folder,{pr,base,head,tree,commit,review,images,model
   const output=resolve('.cache/worker-version.jsonl')
   await writeFile(output,'')
   const env={...process.env,WRANGLER_OUTPUT_FILE_PATH:output}
-  execFileSync('npx',['wrangler@4.176.0','versions','upload','--message',(tree?'Site':'Model')+' PR #'+pr.number,
-    '--config','hosting/wrangler.jsonc'],{stdio:'inherit',env})
+  const wranglerArgs=['versions','upload','--message',(tree?'Site':'Model')+' PR #'+pr.number,'--config','hosting/wrangler.jsonc']
+  const wranglerBin=process.env.WRANGLER_BIN&&existsSync(process.env.WRANGLER_BIN)?process.env.WRANGLER_BIN:null
+  if(wranglerBin)execFileSync(wranglerBin,wranglerArgs,{stdio:'inherit',env})
+  else execFileSync('npx',['wrangler@4.176.0',...wranglerArgs],{stdio:'inherit',env})
   const reports=(await readFile(output,'utf8')).trim().split('\n').map(line=>JSON.parse(line))
   const version=reports.find(r=>r.type==='version-upload')?.version_id
   if(!/^[a-f0-9-]{36}$/.test(version||''))throw Error('Wrangler did not report an uploaded version')

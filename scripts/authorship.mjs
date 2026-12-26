@@ -30,6 +30,8 @@ export function pullIndex(){
 
 export function contributions(since,until,pulls){
   const result=new Map()
+  let pullMap=typeof pulls==='function'?null:pulls
+  const getPulls=()=>pullMap??=pulls()
   const order=new Map(git('rev-list','--first-parent',until).split('\n').map((id,i)=>[id,i]))
   for(const id of Object.values(since))if(!order.has(id))throw Error('Missing deployment ancestor. Use a full main checkout.')
   const log=git('log','--first-parent','--diff-merges=first-parent','--reverse',
@@ -46,10 +48,11 @@ export function contributions(since,until,pulls){
     const key=match[1].replace('/landmarks/','/')
     if(since[key]&&order.get(commit)>=order.get(since[key]))continue
     if(!credits){
-      let hits=pulls.has(commit)?[commit]:[]
+      const resolved=getPulls()
+      let hits=resolved.has(commit)?[commit]:[]
       if(!hits.length&&parents.length===2)
-        hits=git('rev-list',parents[1],'^'+parents[0]).split('\n').filter(c=>pulls.has(c))
-      credits=hits.map(c=>({...pulls.get(c),commit:c}))
+        hits=git('rev-list',parents[1],'^'+parents[0]).split('\n').filter(c=>resolved.has(c))
+      credits=hits.map(c=>({...resolved.get(c),commit:c}))
       if(!credits.length){
         const user=run('gh','api',repo+'/commits/'+commit,'--jq','.author.id // empty')
         credits=[{identity:user?'github:'+user:null,pr:null,commit,evidence:'commit'}]
@@ -69,7 +72,7 @@ export function fingerprint(entry,hashes,lot){
 }
 
 // Keep one request in flight per worker and preserve the registry order.
-export async function inventory(credits,{load=json,request=download}={}){
+export async function inventory(credits,{load=json,request=download,concurrency=12}={}){
   const models=[]
   async function entries(city,read,lot){
     const result=[]
@@ -84,10 +87,12 @@ export async function inventory(credits,{load=json,request=download}={}){
     }
     return result
   }
-  for(const {id} of (await load('tiles/catalog.json')).cities){
+  const {cities}=await load('tiles/catalog.json')
+  const cityModels=await Promise.all(cities.map(async({id})=>{
     const root='tiles/'+id+'/'
-    models.push(...await entries(await load(root+'city.json'),p=>readFile(root+p)))
-  }
+    return entries(await load(root+'city.json'),p=>readFile(root+p))
+  }))
+  for(const list of cityModels)models.push(...list)
   const lots=await load('site/ui/lots.json')
   const results=new Array(lots.length),pending=lots.entries()
   let failure
@@ -104,7 +109,7 @@ export async function inventory(credits,{load=json,request=download}={}){
       }catch(error){failure??=error;return}
     }
   }
-  await Promise.all(Array.from({length:Math.min(12,lots.length)},worker))
+  await Promise.all(Array.from({length:Math.min(concurrency,lots.length)},worker))
   if(failure)throw failure
   models.push(...results)
   if(!models.length||new Set(models.map(m=>m.model)).size!==models.length)throw Error('Check model inventory')
@@ -115,13 +120,16 @@ export async function prepareLedger(previous,options={}){
   // A staged site uses the exact merge commit without checking out its code.
   const revision=options.revision??git('rev-parse','HEAD')
   if(previous.id&&!/^[a-f0-9]{40}$/.test(previous.revision))throw Error('Invalid ledger head')
-  const pulls=pullIndex()
-  if(options.pr)pulls.set(revision,{pr:options.pr.number,identity:'github:'+options.pr.user.id,evidence:'pull'})
-  for(const {commit,pr} of options.members??[])
-    pulls.set(commit,{pr:pr.number,identity:'github:'+pr.user.id,evidence:'pull'})
-  const credits=contributions(previous.since??{},revision,pulls)
+  const getPulls=()=>{
+    const pulls=pullIndex()
+    if(options.pr)pulls.set(revision,{pr:options.pr.number,identity:'github:'+options.pr.user.id,evidence:'pull'})
+    for(const {commit,pr} of options.members??[])
+      pulls.set(commit,{pr:pr.number,identity:'github:'+pr.user.id,evidence:'pull'})
+    return pulls
+  }
+  const credits=contributions(previous.since??{},revision,getPulls)
   const started=Date.now()
-  const {models,lots}=await inventory(credits)
+  const {models,lots}=await inventory(credits,{concurrency:32})
   console.log('Verified '+models.length+' models including '+lots.length+' standalone lots in '+(Date.now()-started)+' ms')
   const {id:tiles}=await json('tiles.json')
   const id=randomUUID(),bearer=options.bearer?options.bearer(id):'Bearer '+randomUUID()+randomUUID()
