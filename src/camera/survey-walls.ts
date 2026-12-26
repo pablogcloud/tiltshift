@@ -5,6 +5,8 @@ import type {CityManifest,Point} from '../types';
 export interface RetainedWall {
   id:number;
   rings:Point[][];
+  /** Visible vector tile bounds in the same local metres as rings. */
+  clip?:[number,number,number,number];
   base:number;
   height:number;
 }
@@ -14,7 +16,7 @@ export interface RetainedWall {
  * from this mesh, or a retained tower could hide itself on the next frame. */
 export function wallMesh(walls:readonly RetainedWall[]){
   const mesh=new Mesh();
-  for(const {id,rings,base,height} of walls){
+  for(const {id,rings,base,height,clip} of walls){
     const rise=height-base;
     if(!Number.isFinite(base)||!Number.isFinite(height)||base<0||rise<3||height>1200)continue;
     const floors=Math.min(255,Math.max(1,Math.round(rise/3.35))),step=rise/floors;
@@ -31,11 +33,28 @@ export function wallMesh(walls:readonly RetainedWall[]){
       for(let i=0,j=ring.length-1;i<ring.length;j=i++){
         const [x,y]=ring[j],[u,v]=ring[i],w=Math.hypot(x-u,y-v);
         if(w<.03||w>4095)continue;
-        const normal=norm((v-y)*order,(x-u)*order,0);
-        const first=mesh.vertex(x,y,base,normal,material,0,0,w,step);
-        mesh.vertex(u,v,base,normal,material,w,0,w,step);
-        mesh.vertex(u,v,height,normal,material,w,rise,w,step);
-        mesh.vertex(x,y,height,normal,material,0,rise,w,step);
+        // Intersect individual edges, not closed polygons. A polygon
+        // clip would fabricate a new wall through the middle of a tower.
+        let from=0,to=1;
+        const dx=u-x,dy=v-y;
+        if(clip){
+          const [west,south,east,north]=clip;
+          if(dx){
+            const a=(west-x)/dx,b=(east-x)/dx;
+            from=Math.max(from,Math.min(a,b));to=Math.min(to,Math.max(a,b));
+          }else if(x<=west||x>=east)continue;
+          if(dy){
+            const a=(south-y)/dy,b=(north-y)/dy;
+            from=Math.max(from,Math.min(a,b));to=Math.min(to,Math.max(a,b));
+          }else if(y<=south||y>=north)continue;
+          if(!((to-from)*w>=.03))continue;
+        }
+        const normal=norm(dy*order,-dx*order,0);
+        const x0=x+dx*from,y0=y+dy*from,x1=x+dx*to,y1=y+dy*to;
+        const first=mesh.vertex(x0,y0,base,normal,material,w*from,0,w,step);
+        mesh.vertex(x1,y1,base,normal,material,w*to,0,w,step);
+        mesh.vertex(x1,y1,height,normal,material,w*to,rise,w,step);
+        mesh.vertex(x0,y0,height,normal,material,w*from,rise,w,step);
         mesh.quad(first);
       }
     }

@@ -49,3 +49,19 @@ test('only the latest mesh uploads on a matching frame and it releases exactly o
   assert.equal(uploads,2);assert.equal(disposals,2);
   assert.equal(scene.bytes,0);
 });
+
+test('tile buffers clip actual edges without closing the cut or restarting windows',()=>{
+  const block={...wall,rings:[square]};
+  const mesh=wallMesh([{...block,clip:[5,-5,15,20]}]);
+  const v=new Float32Array(mesh.vertices);
+  assert.equal(mesh.indices.length,2*6);
+  assert.deepEqual([v[0],v[1],v[8],v[9]],[5,0,15,0]);
+  assert.deepEqual([v[5],v[13]],[5,15]);
+  assert.deepEqual([v[32],v[33],v[40],v[41]],[15,14,5,14]);
+  assert.equal(wallMesh([{...block,clip:[-10,-10,0,20]}]),undefined);
+  assert.equal(wallMesh([{...block,clip:[8,2,12,10]}]),undefined);
+  const diagonal=wallMesh([{...block,rings:[[[0,0],[20,20],[0,20]]],clip:[5,8,15,18]}]);
+  const d=new Float32Array(diagonal.vertices);
+  assert.equal(diagonal.indices.length,6);
+  assert.deepEqual([d[0],d[1],d[8],d[9]],[8,8,15,15]);
+});
