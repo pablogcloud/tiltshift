@@ -22,14 +22,52 @@ const mercator=([lng,lat]:LngLat):Point=>
   [(lng+180)/360,.5-Math.log(Math.tan(Math.PI/4+lat*Math.PI/360))/(2*Math.PI)];
 const geographic=(x:number,y:number):LngLat=>[x*360-180,Math.atan(Math.sinh(Math.PI*(1-2*y)))*180/Math.PI];
 
-/** Lots with a building in this tile or in the margin around it. */
+// Use the same buffer as the lot splitter. An edge landmark can occupy
+// two source tiles. Never apply these changes to an ordinary city.
+const margin=.1,span=2**detail;
+const empty:readonly Point[]=[];
+const masks=new WeakMap<LngLat[][],ReturnType<typeof bounds>>();
+const nearby=new WeakMap<Region,Map<number,Point[]>>();
+function centers(city:Region,x:number,y:number):readonly Point[]{
+  if(!city.surveyContext)return empty;
+  let grid=nearby.get(city);
+  if(!grid){
+    grid=new Map();
+    for(const place of city.places){
+      const [u,v]=mercator(place.center).map(q=>q*span);
+      if(!(u>=0&&u<=span&&v>=0&&v<=span))continue;
+      for(let i=Math.max(0,Math.floor(u-margin));i<span&&i<=u+margin;i++){
+        for(let j=Math.max(0,Math.floor(v-margin));j<span&&j<=v+margin;j++){
+          const key=i*span+j;
+          if(!grid.has(key))grid.set(key,[]);
+          grid.get(key)!.push([u-i,v-j]);
+        }
+      }
+    }
+    nearby.set(city,grid);
+  }
+  return grid.get(x*span+y)??empty;
+}
+
+/** Lots and surveyed landmarks in this tile or its buffer. */
 function within(cities:readonly Region[],x:number,y:number) {
-  const n=2**detail;
-  return cities.filter(({replace})=>{
+  return cities.filter(city=>{
+    if(centers(city,x,y).length)return true;
+    const {replace}=city;
     if(!replace?.length)return false;
-    const p=replace.flat().map(mercator),u=p.map(q=>q[0]*n-x),v=p.map(q=>q[1]*n-y);
-    return Math.max(...u)>-.1&&Math.min(...u)<1.1&&Math.max(...v)>-.1&&Math.min(...v)<1.1;
+    // Survey footprints repeat for every tile request and overzoom level.
+    let box=masks.get(replace);
+    if(!box){
+      box=bounds(replace.flat().map(mercator));
+      if(city.surveyContext)masks.set(replace,box);
+    }
+    return box.e*span>x-margin&&box.w*span<x+1+margin&&box.n*span>y-margin&&box.s*span<y+1+margin;
   });
+}
+
+function sameBytes(a:Uint8Array,b:Uint8Array){
+  for(let i=0;i<a.length;i++)if(a[i]!==b[i])return false;
+  return true;
 }
 
 /** Keep the last few results of split(). Close up, the host asks for the same
@@ -39,7 +77,7 @@ export function memo(run:typeof split,size=4):typeof split {
   return (tile,x,y,lots)=>{
     const now=new Uint8Array(tile);
     const at=kept.findIndex(k=>k.x===x&&k.y===y&&k.tile.length===now.length&&
-      k.lots.length===lots.length&&k.lots.every((lot,i)=>lot===lots[i])&&k.tile.every((b,i)=>b===now[i]));
+      k.lots.length===lots.length&&k.lots.every((lot,i)=>lot===lots[i])&&sameBytes(k.tile,now));
     const own=at<0?{x,y,tile:now,lots,result:run(tile,x,y,lots)}:kept.splice(at,1)[0];
     kept.unshift(own);
     kept.length=Math.min(kept.length,size);
@@ -48,7 +86,7 @@ export function memo(run:typeof split,size=4):typeof split {
   };
 }
 
-/** Prepare world buildings and terrain only on tiles containing a standalone lot. */
+/** Prepare world buildings near landmarks and terrain under standalone lots. */
 export function plots(cities:()=>readonly Region[],inner?:RequestTransformFunction|null,levelTerrain=false) {
   // Each map has its own catalog.
   const scheme='tiltshift-plots-'+maps++,apart=memo(split);
@@ -166,17 +204,51 @@ function encode(shapes:Ring[][]) {
   return bytes(out);
 }
 
-/** The same tile, with the buildings that each lot replaces set apart. */
+function bounds(points:readonly Point[]){
+  let w=Infinity,s=Infinity,e=-Infinity,n=-Infinity;
+  for(const [u,v] of points){w=Math.min(w,u);s=Math.min(s,v);e=Math.max(e,u);n=Math.max(n,v);}
+  return {w,s,e,n};
+}
+
+/** Separate the host roofs that may need independent coverage tests. */
 export function split(tile:ArrayBuffer,x:number,y:number,lots:Region[]):ArrayBuffer {
-  const areas=lots.map(lot=>({lot,id:plotID(lot),footprints:lot.replace!.map(ring=>ring.map(p=>local(lot,p)))}));
+  const sites=lots.flatMap(r=>centers(r,x,y));
+  const areas=lots.filter(r=>r.replace?.length).map(lot=>{
+    const footprints=lot.replace!.map(ring=>ring.map(p=>local(lot,p)));
+    const limits=bounds(lot.replace!.flat().map(point=>{
+      const [u,v]=mercator(point);
+      return [u*span-x,v*span-y];
+    }));
+    return {lot,id:plotID(lot),footprints,limits};
+  });
   const layer=(body:Uint8Array)=>{
     const fields:ReturnType<Reader['field']>[]=[];
     for(const r=new Reader(body);r.more;)fields.push(r.field());
     if(new TextDecoder().decode(fields.find(f=>f.id===1)?.body)!=='building')return;
     const size=(fields.find(f=>f.id===5)?.value??4096)*2**detail;
     const at=size/2**detail;
-    const owner=([ring]:Ring[])=>areas.find(({lot,footprints})=>
-      share(ring.map(([u,v])=>local(lot,geographic((x*at+u)/size,(y*at+v)/size))),footprints)>=replaced)?.id;
+    // At z14 the same feature can include unrelated roofs of equal height.
+    // Give individual polygons by a landmark separate IDs so surveyMatcher
+    // can keep an uncovered neighbor without redrawing the landmark's roof.
+    // MapLibre preserves the ID when it clips the polygon at higher zooms.
+    let number=0;
+    // A small buffer includes setbacks and adjacent parts of the same
+    // complex. This is a prefilter only. The matcher tests the actual roof.
+    const gap=at/64;
+    const owner=(ring:Ring,multiple:boolean)=>{
+      const {w,s,e,n}=bounds(ring);
+      for(const {limits:r,lot,id,footprints} of areas){
+        // Avoid a projection and point-in-polygon tests for unrelated blocks.
+        if(r.w*at>e+1||r.s*at>n+1||r.e*at<w-1||r.n*at<s-1)continue;
+        const outline=ring.map(([u,v])=>local(lot,geographic((x*at+u)/size,(y*at+v)/size)));
+        if(share(outline,footprints)>=replaced)return id;
+      }
+      if(!multiple||!sites.some(([u,v])=>u*at>=w-gap&&u*at<=e+gap&&v*at>=s-gap&&v*at<=n+gap))return;
+      // 28 bits of tile coordinates followed by 23 bits of polygon index.
+      // This is separate from plotID and exact in a double.
+      if(number>=2**23)throw Error('Too many building polygons');
+      return 2**51+(x*span+y)*2**23+number;
+    };
     return join(fields.flatMap(f=>{
       if(f.id!==2)return [f.raw];
       const parts:ReturnType<Reader['field']>[]=[];
@@ -184,8 +256,10 @@ export function split(tile:ArrayBuffer,x:number,y:number,lots:Region[]):ArrayBuf
       const geometry=parts.find(p=>p.id===4);
       if(!geometry||parts.find(p=>p.id===3)?.value!==3)return [f.raw];
       const rest:Ring[][]=[],own=new Map<number,Ring[][]>();
-      for(const shape of polygons(geometry.body)){
-        const id=owner(shape);
+      const shapes=polygons(geometry.body);
+      for(const shape of shapes){
+        const id=owner(shape[0],shapes.length>1);
+        number++;
         if(id===undefined)rest.push(shape);
         else own.set(id,[...own.get(id)??[],shape]);
       }
