@@ -279,6 +279,9 @@ jobs:
             /hosting/
             /package.json
             /tiles.json
+            /site/cities.json
+            /site/home/license/record.js
+            /site/ui/*.js
             /site/ui/lots.json
             /.cache/
             /tiles/
