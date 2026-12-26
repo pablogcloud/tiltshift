@@ -76,3 +76,23 @@ test('place-only links keep the catalog-first path',async t=>{
   assert.deepEqual(await read(),city)
   assert.deepEqual(requests,['/tiles/catalog.json','/tiles/bay/city.json'])
 })
+
+test('a place in a survey without terrain or an overview only starts its manifest',async t=>{
+  const requests=serve(t,()=>assert.fail('unexpected opening pair'))
+  startFiles(undefined,{place:'rail'})
+  assert.deepEqual(await read(),city)
+  assert.deepEqual(requests,['/tiles/catalog.json','/tiles/bay/city.json'])
+})
+
+test('a survey with terrain and an overview still starts both files',async t=>{
+  const requests=[]
+  const supplied={...region,terrain:'terrain.bkh',overview:'overview.bka'}
+  t.mock.method(globalThis,'fetch',async url=>{
+    requests.push(url)
+    if(url==='/tiles/catalog.json')return Response.json({version:1,cities:[supplied]})
+    return Response.json(city)
+  })
+  startFiles(undefined,{place:'rail'})
+  await initialCatalog(loadCatalog)
+  assert.deepEqual(requests,['/tiles/catalog.json','/tiles/bay/city.json','/tiles/bay/terrain.bkh','/tiles/bay/overview.bka'])
+})

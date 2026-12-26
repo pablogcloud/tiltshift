@@ -43,11 +43,13 @@ export function startFiles(city,{view,place,preview,windows,first,world}={}){
     }else offer(path,pending)
     return pending
   }
-  const region=id=>{
+  const region=(id,entry)=>{
     const root='/tiles/'+id+'/'
     start(root+'city.json','auto',redirected?undefined:pair)
-    if(!windows?.[id])start(root+'terrain.bkh')
-    if(!preview)start(root+'overview.bka')
+    // A shared camera or place link has the catalog already. Some surveys
+    // have buildings alone. Keep the early hints for known opening cities.
+    if(!windows?.[id]&&(!entry||entry.terrain))start(root+'terrain.bkh')
+    if(!preview&&(!entry||entry.overview))start(root+'overview.bka')
     const home=first?.[id]
     if(home&&!view&&(!place||home.id===place)&&innerWidth>=360&&innerHeight>=600){
       start(windows[id][0].core)
@@ -76,7 +78,7 @@ export function startFiles(city,{view,place,preview,windows,first,world}={}){
       const {cities}=await response.clone().json()
       if(redirected)return
       const found=view?regionAt(cities,view):cities.find(c=>c.places.some(p=>p.id===place))
-      if(found&&/^[a-z0-9-]+$/.test(found.id))region(found.id)
+      if(found&&/^[a-z0-9-]+$/.test(found.id))region(found.id,found)
       else if(view&&!wide)world?.()
     }).catch(()=>undefined)
   }
