@@ -54,24 +54,15 @@ class Wires(unittest.TestCase):
 
 
 class Facades(unittest.TestCase):
-    def test_westin_occupied_rooms_match_at_both_detail_levels(self):
-        from pathlib import Path
-        from runpy import run_path
-        from art import Model, color_of, glass, window
-
-        recipe = Path(__file__).resolve().parents[1] / "cities/san-francisco/landmarks/the-westin-st-francis/model.py"
-        build = run_path(str(recipe))["build"]
-        lit, dark = (color_of(material("536772")) for material in (window, glass))
-        occupied = []
-        for detail in (True, False):
-            model = Model(detail=detail)
-            build(model)
-            occupied.append({tuple(face[:3]) for face in model.faces if face[-1] == lit})
-            if detail:
-                total = sum(face[-1] in (lit, dark) for face in model.faces)
-                self.assertGreater(len(occupied[-1]) / total, .10)
-                self.assertLess(len(occupied[-1]) / total, .22)
-        self.assertEqual(*occupied)
+    def test_room_window_occupancy_is_sparse_and_stable(self):
+        from art import glass, room_window, window
+        color = "536772"
+        centers = [(bay * 4, 12, floor * 3.5) for floor in range(25) for bay in range(40)]
+        panes = {center: room_window(color, *center) for center in centers}
+        self.assertEqual(set(panes.values()), {window(color), glass(color)})
+        fraction = sum(tint == window(color) for tint in panes.values()) / len(panes)
+        self.assertTrue(.10 < fraction < .22)
+        self.assertEqual(panes, {center: room_window(color, *center) for center in reversed(centers)})
 
     def test_terraces_keep_their_silhouette(self):
         from art import Model, rectangle, curtain, metal

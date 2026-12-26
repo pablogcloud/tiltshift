@@ -736,7 +736,7 @@ vec4 surfaceColor(vec3 v) {
       base=mix(base,vec3(.81,.941,.98),.07+.21*sky+.14*shine*shine);
       base*=.853+.11*sky+.056*band+near*(.06*shade+.088*(1.-panel));
       glaze=.27+.11*shine;
-      emissive=rooms(grid,197.,true,near,panel,.89)*(.659+.23*shine);
+      emissive=rooms(grid,197.,true,near,panel,.89,false)*(.659+.23*shine);
     }
     if(k==78 && abs(n.z)<.22) {
       // At a distance the massing is all we stream. Recreate the rhythm
