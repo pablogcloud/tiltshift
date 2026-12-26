@@ -3,7 +3,7 @@ import {isNight} from './ui/theme.js'
 import {surveyLinks} from './ui/survey-links.js'
 import {loadHomes} from './ui/homes.js'
 import {mapHeading,mapTitle} from './ui/title.js'
-import {startFiles,initialCatalog,regionAt} from './ui/startup.js'
+import {startFiles,initialCatalog,fillPlaces,regionAt} from './ui/startup.js'
 import {addLocation} from './ui/location.js'
 import {labelAreas} from './ui/label-areas.js'
 import {worldCities,cityView,cityNear} from './ui/world-cities.js'
@@ -176,7 +176,7 @@ async function start(){
   const early=atFlatiron?undefined:loadHomes()
   const {createMap,loadCatalog,drawStill}=await import('./instant/instant.js')
   const catalog=await initialCatalog(loadCatalog)
-  const cities=catalog.cities.filter(c=>c.places.length)
+  const cities=catalog.cities.filter(c=>c.places.length||c.later)
   links=surveyLinks(cities)
   const destination=links.resolve(preferred,placeId)
   function appendHomes(list){
@@ -192,6 +192,9 @@ async function start(){
   const unavailable='Some buildings could not load. Open search to try again.'
   if(initial)appendHomes(initial)
   else if(early){
+    // The place of the link can be in a list that the opening file left out.
+    if(placeId&&!cities.some(c=>c.places.some(p=>p.id===placeId)))
+      await Promise.allSettled(cities.filter(c=>c.later).map(fillPlaces))
     // Do not substitute a different landmark for an unresolved link.
     if(!requested&&!viewpoint.center&&(
       destination.city&&!cities.some(c=>c.id===destination.city)||
@@ -199,6 +202,11 @@ async function start(){
     ))throw Error('Building directory unavailable')
     notify(unavailable)
   }
+  // A shared link can move to a survey whose list is deferred. Let a new
+  // menu choice win if it arrives while that list is loading.
+  for(let next;(next=cities.find(c=>c.id===(requested||destination.city)))?.later;)await fillPlaces(next)
+  if(!requested&&destination.city!==preferred&&links.resolve(preferred,destination.place).city!==destination.city)
+    throw Error('Building directory unavailable')
   redirect=undefined
   finder.index(cities)
   if(requested)viewpoint=cityView(requested)??{}
@@ -238,7 +246,7 @@ async function start(){
   let main
   function fillCities(id=city.value){
     groups=groupCities(cities)
-    main=groups.filter(g=>placesOf(g).length>=enough).sort((a,b)=>a.name.localeCompare(b.name))
+    main=groups.filter(g=>g.regions.some(c=>c.later)||placesOf(g).length>=enough).sort((a,b)=>a.name.localeCompare(b.name))
     guest=undefined
     city.replaceChildren(world,...main.map(g=>new Option(g.name,g.regions[0].id)))
     setCity(id)
@@ -259,8 +267,11 @@ async function start(){
     for(const button of ['prev','next'])$(button).disabled=choices.length<2
     placeMenu.sync()
   }
+  // The city whose places the visitor is waiting for, if any.
+  let filling
   // The next landmark of a city can be on a lot of its own.
   function follow(){
+    filling=undefined
     const to=place.selectedOptions[0]?.dataset.city
     if(to&&to!==city.value)setCity(to)
     placeMenu.sync()
@@ -275,7 +286,31 @@ async function start(){
   }
   let pendingPlace=false
   place.onchange=()=>{follow();pendingPlace=true}
-  city.onchange=()=>{populate();place.onchange()}
+  // A city can be chosen before its places are here. The last choice wins.
+  const withPlaces=done=>{
+    const next=groupOf(groups,city.value),missing=next?.regions.filter(c=>c.later)??[]
+    filling=missing.length?next:undefined
+    if(!filling){done();return}
+    populate()
+    notify('Opening '+next.name+'…')
+    Promise.all(missing.map(fillPlaces)).then(()=>{
+      if(filling!==next)return
+      filling=undefined
+      notify('')
+      done()
+    },()=>{
+      if(filling!==next)return
+      filling=undefined
+      notify('Could not load '+next.name+'. Choose it again to retry.')
+    })
+  }
+  let filled
+  const fillRest=()=>filled??=Promise.allSettled(cities.filter(c=>c.later).map(async c=>{
+    await fillPlaces(c)
+    // The map can get to a city before the list of its places does.
+    if(!filling&&groupOf(groups,city.value)?.regions.includes(c))populate(place.value||undefined,!place.value)
+  })).then(list=>{if(list.length)finder.index(cities)})
+  city.onchange=()=>withPlaces(()=>{populate();place.onchange()})
   const {altitude,...view}=viewpoint
   // The city can be dragged before the rest of the page is ready.
   let touched=false
@@ -306,6 +341,7 @@ async function start(){
     attributionControl:false,terrainWindows:windows,onFirstView(first){
       styleHost()
       if(!first)return
+      fillRest()
       status.hidden=true
       scene=first
       refreshLabels()
@@ -343,6 +379,7 @@ async function start(){
   // A world view has no preview. Start its stylesheet alongside the host.
   if(!$('map').querySelector('canvas'))styleHost()
   const map=await openingMap
+  fillRest()
   const library=await import('maplibre-gl')
   drag.abort()
   window.map=map
@@ -529,7 +566,10 @@ async function start(){
     finally{choosing=false}
     updateURL()
   }
-  city.onchange=()=>{setCity(city.value);populate();go()}
+  city.onchange=()=>{
+    setCity(city.value)
+    withPlaces(()=>{populate();go()})
+  }
   place.onchange=go
   $('next').onclick=()=>step(1)
   $('prev').onclick=()=>step(-1)
@@ -544,7 +584,7 @@ async function start(){
   map.on('dblclick',()=>clearTimeout(clickTimer))
   layer.addEventListener('region',()=>{
     credit(layer.regions)
-    if(layer.city&&city.value!==layer.city&&cities.some(r=>r.id===layer.city)&&!map.isMoving()){
+    if(!filling&&layer.city&&city.value!==layer.city&&cities.some(r=>r.id===layer.city)&&!map.isMoving()){
       setCity(layer.city);populate(undefined,true);refreshLabels();updateURL()
     }
   })
@@ -562,6 +602,7 @@ async function start(){
   }
   finder.connect(item=>{
     if(!item)return pin.clear()
+    filling=undefined
     clearTimeout(clickTimer)
     const to=item.city??regionAt(cities,[...item.center,17])?.id??'',away=city.value!==to
     setCity(to)

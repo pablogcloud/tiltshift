@@ -45,3 +45,29 @@ test('only IDs in a survey can claim a source name',()=>{
   assert.equal(links.source('new-place','missing'),'new-place')
   assert.equal(links.resolve('nonexistent','missing').city,'nonexistent')
 })
+
+test('a deferred survey speaks for its original lots before the menu arrives',()=>{
+  const deferred={...city('seattle',[],{'sports':['union-station'],'old-tower':['needle']}),later:'/later'}
+  const links=surveyLinks([...cities,deferred])
+  assert.deepEqual(links.resolve('sports'),{city:'seattle',place:'union-station'})
+  assert.equal(links.resolve('sports','union-station').city,'seattle')
+  assert.equal(links.resolve('old-tower','needle').city,'seattle')
+  assert.equal(links.resolve('washington-dc','union-station').city,'washington-dc')
+  deferred.places=[{id:'needle'},{id:'union-station'}]
+  delete deferred.later
+  assert.equal(links.source('seattle','union-station'),'sports')
+  assert.equal(links.source('seattle','needle'),'old-tower')
+  assert.deepEqual(links.resolve('sports'),{city:'seattle',place:'union-station'})
+})
+
+test('the delivered menu must confirm a deferred origin before it can supply credits',()=>{
+  const deferred={...city('midtown',[],{campus:['missing','theatre']}),later:'/later'}
+  const links=surveyLinks([deferred])
+  assert.equal(links.resolve('campus','missing').city,'midtown')
+  assert.equal(links.source('midtown','missing'),'midtown')
+  deferred.places=[{id:'theatre'}]
+  delete deferred.later
+  assert.equal(links.source('midtown','missing'),'midtown')
+  assert.equal(links.resolve('campus','missing').city,'campus')
+  assert.deepEqual(links.resolve('campus'),{city:'midtown',place:'theatre'})
+})
