@@ -44,3 +44,69 @@ test('a low surveyed podium cannot hide a tall world tower',()=>{
   assert.deepEqual(match(city,[{...low,landmark:'tower'}],false,noFetch),[1]);
   assert.deepEqual(match({...city,terrain:'terrain.bin'},[low],true,()=>[building(0,98)]),[1]);
 });
+
+const tile={z:2,x:2,y:1};
+function tower(x=2,id=15,properties={},owner=tile){
+  const feature=building(x,102,id);
+  feature.geometry.coordinates[0].forEach(p=>p[1]+=2);
+  return {...feature,tile:owner,properties:{...feature.properties,...properties}};
+}
+function tracker(){
+  const uploads=[];
+  const match=surveyMatcher((c,w)=>{uploads.push(w)});
+  return {uploads,match};
+}
+function block(h=9){
+  return {field:{x:0,y:0,width:18,height:12,step:1,values:new Uint16Array(216).fill(h*10)}};
+}
+
+test('wall uploads track tile owners and height changes without changing covered IDs',()=>{
+  const {match,uploads}=tracker(),b=block();
+  const features=()=>[tower(2,15,{render_min_height:18}),tower(10,20,{render_height:7})];
+  assert.deepEqual(match(city,[b],true,features),[20]);
+  assert.equal(uploads.length,1);
+  const [p]=uploads[0];
+  assert.equal(uploads[0].length,1);
+  assert.deepEqual([p.id,p.height,p.base],[15,102,18]);
+  assert.deepEqual(p.clip.slice(0,3),[0,0,90]);
+  assert.ok(p.clip[3]>66&&p.clip[3]<67);
+  match(city,[b],false,noFetch);
+  match(city,[b],true,features);
+  assert.equal(uploads.length,1);
+  match(city,[b],true,()=>[tower(2,15,{render_min_height:34})]);
+  assert.equal(uploads[1][0].base,34);
+  assert.deepEqual(match(city,[block(90)],false,noFetch),[15]);
+  assert.deepEqual(uploads[2],[]);
+  match(city,[b],false,noFetch);
+  match(city,[],false,noFetch);
+  assert.deepEqual(uploads.map(a=>a.length),[1,1,0,1,0]);
+});
+
+test('plot filters also suppress the buffered strip of a split custom tower',()=>{
+  const {match,uploads}=tracker(),b=block();
+  const roofs=()=>[tower(2,15),tower(6,16),tower(12,17)];
+  match(city,[b],true,roofs);
+  match(city,[b],false,noFetch,[15]);
+  // 16 overlaps the discarded fragment. 17 only touches a seam.
+  assert.deepEqual(uploads.at(-1).map(x=>x.id),[17]);
+  match(city,[b],false,noFetch,[]);
+  assert.deepEqual(uploads.at(-1).map(x=>x.id),[15,16,17]);
+  match(city,[b],true,()=>[tower(2,15,{}, {...tile,x:1})]);
+  assert.deepEqual(uploads.at(-1),[]);
+});
+
+test('no detail for hidden, unowned, low, terrain, or off-survey shells',()=>{
+  const {match,uploads}=tracker(),b=block();
+  const unknown=tower();delete unknown.tile;
+  match(city,[b],true,()=>[unknown,tower(2,16,{hide_3d:true}),tower(3,17,{render_min_height:101}),
+    tower(4,18,{render_height:23}),tower(20,19),tower(4,20,{render_min_height:-10})]);
+  match({...city,terrain:'ground.bin'},[b],true,()=>[tower()]);
+  match({...city,surveyContext:false},[b],true,()=>[tower()]);
+  assert.deepEqual(uploads,[]);
+});
+
+test('a single visible ID never repaints a covered fragment for another tile',()=>{
+  const {match,uploads}=tracker(),b=block(90);
+  assert.deepEqual(match(city,[b],true,()=>[tower(),tower(12,15,{render_height:230})]),[]);
+  assert.deepEqual(uploads[0].map(p=>p.height),[230]);
+});
