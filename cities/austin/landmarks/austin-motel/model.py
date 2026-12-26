@@ -1,6 +1,6 @@
 """Austin Motel · Austin, Texas."""
 from math import cos, sin, tau
-from art import ceramic, clay, lit, lit_stone, metal, pavers, scale, washed, water, window
+from art import room_window, ceramic, clay, lit, lit_stone, metal, pavers, scale, washed, water
 from details import hip
 from lofts import canvas
 
@@ -47,7 +47,7 @@ def build(m):
     coral=washed("d93935")
     red="cd3732"
     trim=metal("cc805d")
-    shade=window("386665")
+    shade="386665"
     clay=ceramic("bd6643")
     # The two motel wings are at different levels on the uphill parcel.
     for x,y,w,d,z,f in [(-31.86,-10.8,5.66,51.4,3.72,2),(-18.54,-10.61,5.4,51.24,2.62,1),
@@ -58,13 +58,13 @@ def build(m):
         face=m.wall((x+w/2,y-d/2),(x+w/2,y+d/2))
         back=m.wall((x-w/2,y+d/2),(x-w/2,y-d/2))
         for j in range(f):
-            back.row(round(d/4.47),z+1.07+j*3.05,1.01,1.31,shade)
+            back.row(round(d/4.47),z+1.07+j*3.05,1.01,1.31,lambda bay: room_window(shade, *back.pt((bay+.5)*d/round(d/4.47), z+1.07+j*3.05)))
         n=round(d/4.55)
         for i in range(f):
             for j in range(n):
                 s=(j+.5)*d/n
                 face.panel(s-1,z+i*3.05,1.01,2.36,coral,.066)
-                face.panel(s+.72,z+i*3.05+.74,1.59,1.57,shade,.082)
+                face.panel(s+.72,z+i*3.05+.74,1.59,1.57,room_window(shade, *face.pt(s+.72, z+i*3.05+.74)),.082)
                 if m.detail:
                     face.panel(s+.72,z+i*3.05+.71,.08,1.59,plaster,.14)
                     face.box(s+.72,z+i*3.05+2.36,2,.68,.13,red,.33)
@@ -84,7 +84,7 @@ def build(m):
     east.box(23.9,3.39,48.41,1.36,.49,clay,.22)
     for j in range(13):
         u=(j+.5)*3.67
-        east.arch(u,-.36,2.77,3.53,shade,.074,8)
+        east.arch(u,-.36,2.77,3.53,room_window(shade, *east.pt(u, -.36)),.074,8)
         if m.detail:
             east.panel(u,0,.12,2.78,plaster,.117)
             east.panel(u,1.79,2.73,.12,plaster,.142)

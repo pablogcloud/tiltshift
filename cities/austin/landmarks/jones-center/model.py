@@ -1,5 +1,5 @@
 """The Contemporary Austin – Jones Center · Austin, Texas."""
-from art import brass, clear_glass, curtain, lit, lit_stone, metal, pavers, rectangle, window
+from art import room_window, brass, clear_glass, curtain, lit, lit_stone, metal, pavers, rectangle
 from architecture import mechanical
 
 PLACE = {'name': 'The Contemporary Austin – Jones Center',
@@ -27,10 +27,13 @@ def fenestration(m, plan, z, top, floors, pitch, pane, trim, *, arch=False, side
             level=z+(i+.45*(1-height))*rise
             for j in range(n):
                 u=(j+.5)*step
+                tint = room_window(pane, *wall.pt(u, level))
+                if not m.detail and tint.kind != 67:
+                    continue
                 if m.detail and (arch is True or (arch and i in arch)):
-                    wall.arch(u,level,w,rise*height,pane,.078,6)
+                    wall.arch(u,level,w,rise*height,tint,.078,6)
                 else:
-                    wall.panel(u,level,w,rise*height,pane,.078)
+                    wall.panel(u,level,w,rise*height,tint,.078)
                 if m.detail and lintel:
                     wall.panel(u,level-.12,w+.36,.16,trim,.14)
                     wall.panel(u,level+.044,.092,height*rise-.16,trim,.17)
@@ -88,8 +91,8 @@ def build(m):
     for x,y,w,d,h,c in blocks:
         plan=rectangle(x,y,w,d)
         m.prism(plan,-3.54,h,c,cap="b7b3a7")
+        fenestration(m,plan,.37,h-.76,max(1,round(h/4)),4.12,"595654","d8ccaf",cornice=m.detail)
         if m.detail:
-            fenestration(m,plan,.37,h-.76,max(1,round(h/4)),4.12,window("595654"),"d8ccaf")
             m.edge(plan,h,.22,"ede0c5",4)
             mechanical(m,x,y,h,w*.24,d*.35,1.18,"959389",vents=1)
     # Two pale street walls and a deep glazed return on Congress.

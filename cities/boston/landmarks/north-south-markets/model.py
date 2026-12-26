@@ -1,7 +1,7 @@
 """North and South Market Streets. Gabled stores, granite fronts and a
 line of dormers face the glass galleries. Small parts stay local to the block.
 """
-from art import standing_seam, rectangle, glass, warm, window, lit, washed
+from art import room_window, standing_seam, rectangle, glass, warm, lit, washed
 from details import hip, planter, lamp, cafe, bench, pediment
 from math import pi
 PLACE=dict(name="North & South Markets",group="detail",angle=7.74,
@@ -15,7 +15,7 @@ SLATE=standing_seam("879098")
 IRON="5f6d74"
 GL=glass("44505b")
 SHOP=warm("49545b")
-PANE=window("4a5461")
+PANE="4a5461"
 CANOPIES=["d9a751","618f82","b76555","517285","a85450"]
 
 
@@ -32,7 +32,7 @@ def range_of_shops(m,side):
             w.panel(middle,z+.39,1.23,1.7,GL,.3)
             for j in range(4):
                 for k in range(4):
-                    w.panel((j+.5)*d/4,1.17+k*3.47,1.24,2.06,SHOP if k==0 else PANE,.12)
+                    w.panel((j+.5)*d/4,1.17+k*3.47,1.24,2.06,SHOP if k==0 else room_window(PANE, *w.pt((j+.5)*d/4, 1.17+k*3.47)),.12)
             if i==3:
                 w.box(middle,.15,d*.78,7.3,4.08,GL,3.64)
                 m.quad(w.pt(middle-d*.39,7.18,.24),w.pt(middle+d*.39,7.18,.24),w.pt(middle+d*.39,4.22,7.6),w.pt(middle-d*.39,4.22,7.6),glass("90adb6"))
@@ -46,18 +46,26 @@ def range_of_shops(m,side):
             a=(j+.5)*step
             if not m.detail:
                 w.panel(a,.44,step-.66,3.43,SHOP,.087)
-                for k in range(3):w.panel(a,4.89+3.03*k,step-2.21,1.87,PANE,.091)
-                continue
+
             # Two windows on each storey per narrow historic lot.
             for t in [-1,1]:
                 b=a+t*step*.25
                 for k in range(3):
                     low=5.03+k*(z-5.24)/3
                     size=2.29 if inside else 1.46
-                    if not k and inside:w.arch(b,low,size,2.15,PANE,.12,6)
-                    else:w.panel(b,low,size,1.96,PANE,.12)
+                    tint = room_window(PANE, *w.pt(b, low))
+                    if not m.detail:
+                        if tint.kind == 67:
+                            w.panel(b,low,size,1.96,tint,.12)
+                        continue
+                    if not k and inside:w.arch(b,low,size,2.15,tint,.12,6)
+                    else:w.panel(b,low,size,1.96,tint,.12)
                     w.panel(b,low,.085,1.9,"c1b6a9",.19)
+                if not m.detail:
+                    continue
                 w.panel(b,.42,step*.5-.64,3.61,SHOP,.18)
+            if not m.detail:
+                continue
             w.box(a,.31,.76,.88,3.66,STONE,.13)
             w.box(a+step*.5,.24,.64,.66,z-.34,CORNICE if inside else BROWN,.16)
             if inside:
@@ -67,7 +75,7 @@ def range_of_shops(m,side):
                 m.light(*w.xy(a,1.69),3.08,6.63,"ffb27a")
             # Dormers, paired party walls and chimney caps.
             w.box(a,z+.94,1.95,4.1,1.93,STONE,-5.49,top=IRON)
-            w.panel(a,z+1.39,1.39,1.16,PANE,-3.39)
+            w.panel(a,z+1.39,1.39,1.16,room_window(PANE, *w.pt(a, z+1.39)),-3.39)
             m.beam(w.pt(a+step*.5,z+.11),w.pt(a+step*.5,top+.11,-d/2),.163,"c7bab0",4)
             if i==0:
                 w.box(a+step*.5,top-.14,1.28,1.13,1.39,BROWN,-d/2)

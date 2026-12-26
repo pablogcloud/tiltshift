@@ -1,6 +1,6 @@
 """San Francisco Museum of Modern Art. Local measurements in metres. See source.json."""
 from math import hypot
-from art import brick, edges, glass, lit, metal, window, alabaster
+from art import room_window, brick, edges, glass, lit, metal, alabaster
 
 PLACE = {'name': 'San Francisco Museum of Modern Art',
  'at': [-122.4005816, 37.7857974],
@@ -62,14 +62,15 @@ def build(m):
                     z = lo + level * height / 3
                     for s in (0, 1):
                         m.beam((x + dx * s + nx * 0.4, y + dy * s + ny * 0.4, z), (x + dx * (1 - s) + nx * 0.4, y + dy * (1 - s) + ny * 0.4, z + height / 3), 0.53, edge)
-            if not m.detail:
-                continue
             cols = max(1, round(length / 5.6))
             rows = max(1, round((height - 4) / 3.51))
             for row in range(rows):
                 z = lo + 4.5 + row * (height - 4) / rows
                 for col in range(cols):
-                    pane((col + 0.2) / cols, (col + 0.8) / cols, z, (height - 5) / rows * 0.63, window('536772'))
+                    center = (col + 0.5) / cols
+                    tint = room_window("536772", x + center * dx, y + center * dy, z)
+                    if m.detail or tint.kind == 67:
+                        pane((col + 0.2) / cols, (col + 0.8) / cols, z, (height - 5) / rows * 0.63, tint)
     m.column(-11, 19, 27, 15, 16, brick('a16a55'), 32)
     for i in range(8):
         m.column(-11, 19, 43 + i * 1.2, 12, 1.2, trim if i % 2 else metal('47494a'), 32)
