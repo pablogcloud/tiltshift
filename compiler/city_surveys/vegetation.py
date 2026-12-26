@@ -16,6 +16,8 @@ from tile import SIZE, UNIT
 from wire import decode, MAX_BYTES
 
 TYPES = ("tree", "pine", "palm")
+# A region that only lends landmarks brings the trees this many meters around them.
+LENT_REACH = 1000
 
 
 def tree_points(data, level, i, j):
@@ -40,7 +42,7 @@ def regional_trees(read, bounds):
     # The source decides which trees appear at the middle zoom. Decimetre
     # heights in the full-detail layer have already been rounded.
     w, s, e, n = bounds
-    medium = set()
+    medium, rows, exact = set(), [], []
     for level in (2, 3):
         size = SIZE[level]
         for i in range(floor(w / size), ceil(e / size)):
@@ -51,10 +53,25 @@ def regional_trees(read, bounds):
                     if level == 2:
                         medium.add(key)
                     else:
-                        yield x, y, *attrs, key in medium
+                        rows.append((x, y, *attrs))
+                        exact.append(key in medium)
                         medium.discard(key)
+    # The two levels can round one tree to neighboring steps of 12.5 cm. Look
+    # for those only after every exact pair has been taken.
+    for k in range(len(rows)) if medium else ():
+        if exact[k]:
+            continue
+        x, y, *attrs = rows[k]
+        u, v = round(x * UNIT[2]), round(y * UNIT[2])
+        near = [(u + a, v + b, *attrs) for a in (-1, 0, 1) for b in (-1, 0, 1)]
+        found = next((key for key in near if key in medium), None)
+        if found:
+            exact[k] = True
+            medium.discard(found)
     if medium:
         raise ValueError("Regional tree levels disagree")
+    for row, both in zip(rows, exact):
+        yield *row, both
 
 
 def model_trees(city, models):
@@ -136,6 +153,14 @@ def load(city, assets, db, models, stats, window):
         if window:
             keep &= ((ll >= window[:2]) & (ll < window[2:])).all(axis=1)
             stats["trees_outside"] += int((~keep).sum())
+        lent = city.config.get("regionLandmarks", {}).get(region)
+        if lent:
+            near = np.zeros(len(rows), dtype=bool)
+            for model in models:
+                if model["id"] in lent:
+                    near |= np.hypot(*(xy - model["position"][:2]).T) < model["radius"] + LENT_REACH
+            stats["trees_outside"] += int((keep & ~near).sum())
+            keep &= near
         for name, rejected in (("trees_blocked", blocked), ("trees_overlap", conflict)):
             before = keep.sum()
             keep[rejected] = False

@@ -48,6 +48,9 @@
   "regions": [
     "washington-dc"
   ],
+  "vegetationRegions": [
+    "washington-dc"
+  ],
   "sha256": "8e66b1116166fa09215eea684cbf90d5ec41af47352446e81a1d68e04d2aa98c",
   "worldReplacements": [
     "pentagon"

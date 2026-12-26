@@ -1,6 +1,7 @@
 """Exercise the normal SDK wire format using a tiny offline survey."""
 
 from base64 import b64decode
+from collections import Counter
 import gzip
 import json
 from math import pi
@@ -12,11 +13,13 @@ from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 
+import numpy as np
 import shapely as sh
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "compiler"))
 from city_survey import compile_pack, config_for, landmark_masks, replaced, roof_hull, sha
-from city_surveys.vegetation import model_trees, tree_points
+from city_surveys import vegetation
+from city_surveys.vegetation import model_trees, regional_trees, tree_points
 from tile import Tile
 from wire import decode, encode
 from verify_city_survey import audit
@@ -311,6 +314,37 @@ class SurveyTests(unittest.TestCase):
         stats = result["counts"]
         self.assertEqual((stats["trees_input"], stats["trees"], stats["trees_outside"]), (3, 1, 1))
         self.assertEqual(len(result["vegetation"]), 1)
+
+    def test_tree_levels_may_round_to_neighboring_steps(self):
+        a, b, c = (10, 10, 0, 90, 1, 2), (30, 30, 0, 90, 1, 2), (50, 50, 0, 90, 1, 2)
+        for shift, matches in ((0, True), (0.125, True), (-0.125, True), (0.375, False)):
+            rows = {2: [a, b], 3: [(10 + shift, *a[1:]), b, c]}
+
+            def points(data, level, i, j):
+                return rows[level] if (i, j) == (0, 0) else []
+
+            with patch.object(vegetation, "tree_points", points):
+                trees = regional_trees(lambda name: b"", (0, 0, 512, 512))
+                if matches:
+                    self.assertEqual([tree[-1] for tree in trees], [True, True, False])
+                else:
+                    with self.assertRaisesRegex(ValueError, "disagree"):
+                        list(trees)
+
+    def test_a_lending_region_brings_the_trees_around_its_landmark(self):
+        assets = self.stage_trees()
+        self.config["vegetationRegions"] = ["campus"]
+        config = {**self.config, "regionLandmarks": {"campus": ["hall"]}}
+        scale = np.array([111319.49079, 110574.27582])
+        city = SimpleNamespace(config=config, origin=np.zeros(2), scale=scale, out=self.folder)
+        (self.folder / "hall.bkm").write_bytes(gzip.compress(struct.pack("<4sHIIff", b"BM02", 1, 0, 0, 0, 0)))
+        hall = dict(id="hall", position=[100, 100, 0], radius=20, masks=[], file="hall.bkm")
+        db = SimpleNamespace(nearby=lambda bounds, kinds: [])
+        for reach, kept in ((50, 1), (90, 2), (1000, 3)):
+            stats = Counter()
+            with patch.object(vegetation, "LENT_REACH", reach):
+                groups, _ = vegetation.load(city, assets, db, [hall], stats, None)
+            self.assertEqual((sum(map(len, groups.values())), stats["trees_outside"]), (kept, 3 - kept))
 
     def test_reject_missing_changed_and_misaddressed_packets(self):
         assets = self.stage_trees()
