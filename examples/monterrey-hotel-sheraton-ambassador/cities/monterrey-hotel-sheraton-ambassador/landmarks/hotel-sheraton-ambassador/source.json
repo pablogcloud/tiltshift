@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "id": "monterrey-hotel-sheraton-ambassador/hotel-sheraton-ambassador",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Hotel Sheraton Ambassador (inaugurated December 3, 1953 as Hotel Ambassador, Monterrey's tallest building 1953–1959, later Sheraton Ambassador Monterrey and now Wyndham Monterrey Ambassador Centro) at Av. Miguel Hidalgo y Costilla 310 Ote. and Emilio Carranza, Centro, Monterrey. The landmark block combines a three-story rose-granite podium with rhythmic ground-level arched colonnades, a recessed corner porte-cochère and cantilevered seafoam-teal glass corner lounge; a 12-story main guestroom tower (48.8 m measured 1.5 m LiDAR roof, ~53.5 m crown/penthouse) clad in rose-travertine stone end walls, deep vertical stone fins, seafoam-teal reflective curtain wall, a dark charcoal louvered elevator core and a chamfered teal-glass crown; a 27 m dark-bronze western annex wing along Hermenegildo Galeana; and an outdoor rooftop pool deck over the southern ballroom podium. Footprint, wing heights and orientation are surveyed directly from 1.5 m INEGI MDS minus MDT cross-checked against INEGI Marco Geoestadístico 2025 and DENUE 2026. Rooftop pool furnishings, rear annex bay rhythm and night lighting are estimates.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m block 1903900011741005; 19e axes Miguel Hidalgo y Costilla (09601, −17.8° from east) north, Emilio Carranza (11865, +71.4°) east, Melchor Ocampo (06942, −12.0°) south and Hermenegildo Galeana (13108, +75.9°) west.",
+      "use": "Check block 1903900011741005, Centro street bearing (−17.5° from east along Miguel Hidalgo y Costilla) and clearance from Hidalgo (north), Emilio Carranza (east), Melchor Ocampo (south) and Hermenegildo Galeana (west). Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "6365351 Sheraton Ambassador Monterrey, 6716031 Hotel Sheraton Ambasador and 6369841 Sixt Monterrey Wyndham Ambassador at Miguel Hidalgo y Costilla 310, Centro.",
+      "use": "Confirm building identity and address at Av. Miguel Hidalgo y Costilla 310 (6365351 Sheraton Ambassador Monterrey, 6716031 Hotel Sheraton Ambasador, 6369841 Sixt Monterrey Wyndham Ambassador). Establishment points are not surveyed centers.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.313805, 25.666345 WGS84. Above 45 m: 28.2 × 18.4 m main tower at −18.9°, median 48.6 m, p90 48.8 m, max 48.8 m; western wing 27.0 m; eastern and southern podium 12–13 m.",
+      "use": "Surface in the 1.5 m surface-minus-terrain comparison measuring the 28.2 × 18.4 m main hotel tower (-100.313795, 25.666357, −18.9°, median 48.6 m, p90/max 48.8 m), the 27.0 m western annex wing along Galeana, and the 12–13 m eastern and southern podium across block 1903900011741005.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.313805, 25.666345 WGS84.",
+      "use": "Bare-earth grade reference across block 1903900011741005 (536.6–537.4 m elevation).",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://patrimoniomonterrey.com/propiedades/hotel-ambassador",
+      "use": "Patrimonio Monterrey historical record documenting the December 3, 1953 inauguration of Hotel Ambassador at Av. Miguel Hidalgo y Emilio Carranza and its subsequent renovations and branding as Sheraton Ambassador and Wyndham Monterrey Ambassador Centro."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.wyndhamhotels.com/wyndham/monterrey-mexico/wyndham-monterrey-ambassador-centro/overview",
+      "use": "Wyndham Monterrey Ambassador Centro official property overview confirming 12 guestroom floors, outdoor pool deck and historic Centro location."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.wyndhamhotels.com/adobe/dynamicmedia/deliver/dm-aid--9cbc1544-819f-451e-b605-8307472d13db/58663-exterior-day-1.jpg",
+      "use": "Wyndham exterior photograph from the Hidalgo & Emilio Carranza northeast corner confirming the rose-travertine stone podium with ground-floor arched colonnades, cantilevered seafoam-teal reflective corner glass lounge over the recessed porte-cochère, rose-granite tower end wall with projecting dark louvered core, seafoam-teal glass curtain wall with vertical stone fins, chamfered teal-glass crown and dark-bronze western annex wing."
+    }
+  ]
+}

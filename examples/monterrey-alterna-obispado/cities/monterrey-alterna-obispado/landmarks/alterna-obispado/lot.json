@@ -1,0 +1,72 @@
+{
+  "id": "monterrey-alterna-obispado",
+  "name": "Monterrey",
+  "origin": [
+    -100.34141,
+    25.670025
+  ],
+  "scale": [
+    100395.75588382364,
+    110782.96032895155
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C25C4 (2021). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "alterna-obispado",
+    "name": "Alterna Business & Health Center",
+    "center": [
+      -100.34141482,
+      25.67000748
+    ],
+    "zoom": 17.6,
+    "pitch": 58,
+    "bearing": 132,
+    "altitude": 48.0
+  },
+  "ground": [
+    [
+      -22.045,
+      -41.294
+    ],
+    [
+      2.019,
+      -47.293
+    ],
+    [
+      23.985,
+      40.81
+    ],
+    [
+      -0.078,
+      46.809
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -21.802,
+        -40.736
+      ],
+      [
+        1.582,
+        -46.566
+      ],
+      [
+        23.258,
+        40.373
+      ],
+      [
+        -0.126,
+        46.203
+      ]
+    ]
+  ]
+}

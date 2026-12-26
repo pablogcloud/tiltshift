@@ -1,0 +1,72 @@
+{
+  "id": "monterrey-torre-miravalle",
+  "name": "Monterrey",
+  "origin": [
+    -100.363963,
+    25.674113
+  ],
+  "scale": [
+    100392.33160114694,
+    110783.0223888349
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C25C4 (2021). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "torre-miravalle",
+    "name": "Torre Miravalle",
+    "center": [
+      -100.363963,
+      25.67407689
+    ],
+    "zoom": 17.7,
+    "pitch": 54,
+    "bearing": 150.0,
+    "altitude": 44.0
+  },
+  "ground": [
+    [
+      -26.5,
+      -24.5
+    ],
+    [
+      26.5,
+      -24.5
+    ],
+    [
+      26.5,
+      16.0
+    ],
+    [
+      -26.5,
+      16.0
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -23.4,
+        -13.4
+      ],
+      [
+        23.4,
+        -13.4
+      ],
+      [
+        23.4,
+        13.4
+      ],
+      [
+        -23.4,
+        13.4
+      ]
+    ]
+  ]
+}
