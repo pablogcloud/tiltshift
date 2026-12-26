@@ -152,7 +152,7 @@ await writeFile(out+'index.html',`<!doctype html>
 <meta property="og:image:alt" content="The Statue of Liberty on its island, with trees and blue water.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f4f1ed">
-<link rel="icon" href="/mark.svg">
+<link rel="icon" href="/favicon.ico?v=3" sizes="16x16 32x32 48x48">
 <script>
   let saved
   try{saved=localStorage.getItem('bk-theme')}catch{}
