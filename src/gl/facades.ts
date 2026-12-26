@@ -17,7 +17,7 @@ vec3 stone(int k,float tint) {
 }
 // A grouping belongs to an apartment or part of an office floor. Set
 // brightness at that scale, then vary the blinds in the individual panes.
-vec3 rooms(vec2 grid,float seed,bool office,float resolution,float window,float density) {
+vec3 rooms(vec2 grid,float seed,bool office,float resolution,float window,float density,bool ordinary) {
   vec2 id=floor(grid);
   float r=hash(id+vec2(seed,4.));
   float floorId=hash(vec2(id.y,seed));
@@ -33,6 +33,10 @@ vec3 rooms(vec2 grid,float seed,bool office,float resolution,float window,float 
   // Fade past individual rooms to their expected energy. Sampling a
   // new random room once windows are subpixel causes sparkling.
   vec3 far=(office?vec3(.212,.189,.164):vec3(.18,.136,.083))*density*(.78+.44*fract(seed*.109));
+  if(ordinary){
+    close*=step(.72,hash(room+vec2(seed+79.,103.)));
+    far*=.28;
+  }
   return mix(far,close,resolution);
 }
 
@@ -90,7 +94,7 @@ void closeFacade(int family,bool glass,float var,vec3 n,vec3 v,vec2 widths,
     float ledge=1.-smoothstep(.015,.035+aa.y,abs(cell.y-opening.y-.034));
     base+=sill*bay*fine*(glass?.022:.074);
     base*=1.-(glass?.02:.047)*ledge*bay*fine;
-    emissive=rooms(grid,M.y,glass,fine,window,density)*bay*(glass?.57:.65)*(1.-frame);
+    emissive=rooms(grid,M.y,glass,fine,window,density,true)*bay*(glass?.57:.65)*(1.-frame);
     if(shop)emissive+=honey*.136*mask;
 }
 
@@ -131,7 +135,7 @@ void facade(int family,bool compact,vec3 n,vec3 v,float metres,vec3 widths,vec2 
   base=mix(base,shell,blend);
   ambient=mix(ambient,.976,blend);
   if(night>.23){
-    vec3 scatter=rooms(block,M.y,office,fine,pane,coverage);
+    vec3 scatter=rooms(block,M.y,office,fine,pane,coverage,true);
     emissive=mix(emissive,scatter*(office?.91:1.09),blend);
   }
 }
