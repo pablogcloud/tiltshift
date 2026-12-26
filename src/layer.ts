@@ -1,6 +1,7 @@
 import {standaloneLot} from './lot';
 import {usesSurveyInfill} from './survey-context';
 import {sceneFor,selections} from './camera/selection';
+import {SurveyWalls,type RetainedWall} from './camera/survey-walls';
 import {ElevatedRoute} from './camera/elevated';
 import {Ripples} from './gl/ripples';
 import {Ambient} from './camera/ambient';
@@ -30,7 +31,7 @@ import {loadGPU} from './backend';
 import {metresPerPixel} from './camera/anchor';
 import {StreetClearance} from './camera/clearance';
 import type {RouteFollower} from './camera/follower';
-import type {Animation,Landmark,LngLat,LabelOptions,MapOptions,Point,Stats,Theme,View} from './types';
+import type {Animation,CityManifest,Landmark,LngLat,LabelOptions,MapOptions,Point,Stats,Theme,View} from './types';
 
 export interface LayerOptions extends Pick<MapOptions,
   'tiles'|'workerURL'|'quality'|'detailFade'|'sun'|'terrain'|'streetDetail'|'labels'|'labelOptions'|'theme'> {
@@ -112,6 +113,7 @@ export class TiltshiftLayer extends EventTarget implements CustomLayerInterface 
   private landRoot?:string;
   private landRequest?:AbortController;
   private visible:Batch[]=[];
+  private readonly surveyWalls=new SurveyWalls();
   private camera?:Camera;
   private destination?:View;
   private dirty=true;
@@ -205,7 +207,16 @@ export class TiltshiftLayer extends EventTarget implements CustomLayerInterface 
   }
   get infillCity(){return this.surveyInfill?this.stream?.city:undefined;}
   private worldInfill=false;
-  setWorldInfill(active:boolean){this.worldInfill=active;}
+  setWorldInfill(active:boolean){
+    this.worldInfill=active;
+    if(!active)this.surveyWalls.clear();
+  }
+  /** @internal Vertical faces on world buildings kept beside a survey. */
+  setWorldWalls(city:CityManifest,walls:readonly RetainedWall[]){
+    if(!this.worldInfill||city!==this.infillCity)return;
+    this.surveyWalls.set(city,walls);
+    this.invalidate();
+  }
   get covered(){return this.full;}
   /** @internal Space occupied by local names in the stock world style. */
   get captions():Labels['placements']{return this.labels.placements;}
@@ -216,10 +227,11 @@ export class TiltshiftLayer extends EventTarget implements CustomLayerInterface 
       pitch:map.getPitch(),altitude:map.getCenterElevation()};
   }
   getStats():Stats{
-    const s=this.stream;
+    const s=this.stream,stats=traffic(s);
+    stats.residentBytes+=this.surveyWalls.bytes;
     return {city:this.city??'',frames:this.frames,activeTiles:this.visible.length,groundTiles:s?.groundTiles??0,
       overview:s?.overview??false,refining:s?.refining??0,triangles:this.triangles,drawCalls:this.calls,
-      ...traffic(s),pending:s?.pending??+(!!this.request||!!this.data||!this.directory),
+      ...stats,pending:s?.pending??+(!!this.request||!!this.data||!this.directory),
       errors:this.errors,renderScale:this.scale};
   }
   private host(){if(!this.map)throw Error('Add the layer to a map first');return this.map;}
@@ -260,6 +272,7 @@ export class TiltshiftLayer extends EventTarget implements CustomLayerInterface 
     this.ambient.pause();
     this.request?.abort();this.request=undefined;
     this.landRequest?.abort();this.landRequest=undefined;
+    this.surveyWalls.clear();
     for(const route of this.elevated)route.release();
     this.stream?.destroy();this.stream=undefined;
     this.drop();this.sites=[];this.focus=undefined;
@@ -878,7 +891,9 @@ export class TiltshiftLayer extends EventTarget implements CustomLayerInterface 
     }
     const c=this.camera;
     const batches=this.visible=s.draw(this.streets.capture);
-    const scene=this.elevated.size?batches.slice():batches;
+    const walls=!s.groundOnly&&this.surveyWalls.draw(this.renderer!,s.city);
+    const scene=this.elevated.size||walls?batches.slice():batches;
+    if(walls)scene.push(walls);
     for(const route of this.elevated)route.draw(this.renderer!,s.city,scene);
     const wait=!this.full&&!this.alpha&&this.worldGround&&(this.worldGround==='loading'||s.groundOnly||s.refining);
     if(wait||!s.groundTiles&&!s.overview){this.alpha=0;this.labels.clear();return;}
