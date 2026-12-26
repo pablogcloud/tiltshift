@@ -1,5 +1,6 @@
 """Offline tests for IGN Paris selection, eaves and Lambert-93 geometry."""
 
+import json
 from pathlib import Path
 import sys
 from tempfile import TemporaryDirectory
@@ -9,10 +10,18 @@ import numpy as np
 import shapely as sh
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "compiler"))
+from city_survey import config_for
 from city_surveys.paris import extract, project, properties, select
 
 
 class ParisTest(unittest.TestCase):
+    def test_survey_pack_does_not_claim_the_paris_world_view(self):
+        root = Path(__file__).resolve().parents[2]
+        presets = json.loads((root / "site/cities.json").read_text())
+        config = config_for("paris")
+        pack = config.get("packId", config["id"])
+        self.assertNotIn(pack, {view["id"] for view in presets})
+
     def test_eaves_and_floors_are_already_relative_to_grade(self):
         row = properties("BATIMENT1", 6.7, 2.0, np.datetime64("1890-01-01"), "Résidentiel")
         self.assertEqual(row, dict(id="BATIMENT1", height=6.7, levels=2, year=1890, role="residential"))

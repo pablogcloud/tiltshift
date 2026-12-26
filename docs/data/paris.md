@@ -19,6 +19,8 @@ python -m unittest discover -s tests/data -p test_paris.py
 
 Continue with the shared asset staging, build, readback and camera checks in the [city survey guide](city-surveys.md). The reader checks the archive SHA-256 before extraction and verifies the normalized SHA-256 before publishing its output. A changed upstream release requires review.
 
+The survey key is `paris`. Its compiled directory is `paris-city` because [the map already uses `paris`](../../site/cities.json) for the Seine and Eiffel Tower view. Existing links to `?city=paris` keep their camera. To select the model directly with this survey loaded, use `?city=paris-city&place=eiffel-tower`.
+
 ## Coverage and height
 
 The departmental delivery includes a large area outside Paris. The reader keeps each in-service BATIMENT polygon whose centroid in Lambert-93 falls inside or on the COMMUNE polygon for INSEE 75056. It preserves border outlines and interior courtyards. It then transforms the horizontal coordinates from EPSG:2154 to WGS84 longitude and latitude. Each stable ID is IGN's building identifier.

@@ -1,5 +1,6 @@
 {
   "id": "paris",
+  "packId": "paris-city",
   "name": "Paris",
   "origin": [
     2.35,
