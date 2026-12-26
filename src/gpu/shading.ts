@@ -415,7 +415,7 @@ fn stone(k:i32,tint:f32)->vec3f{
   }
   return mix(base,vec3f(.96,.943,.925),.365 + .108 * (1. - detail)) * (.941 + .093 * tint);
 }
-fn rooms(grid:vec2f,seed:f32,office:bool,resolution:f32,window:f32,density:f32)->vec3f{
+fn rooms(grid:vec2f,seed:f32,office:bool,resolution:f32,window:f32,density:f32,ordinary:bool)->vec3f{
   var id:vec2f=floor(grid);
   var r:f32=hash(id + vec2f(seed,4.));
   var floorId:f32=hash(vec2f(id.y,seed));
@@ -429,6 +429,10 @@ fn rooms(grid:vec2f,seed:f32,office:bool,resolution:f32,window:f32,density:f32)-
   var strip:f32=1. - smoothstep(.1,.42,abs(fract(grid.y) - .731));
   var close:vec3f=rgb * lit * window * (.565 + .216 * r + .19 * strip);
   var far:vec3f=(select(vec3f(.18,.136,.083),vec3f(.212,.189,.164),office)) * density * (.78 + .44 * fract(seed * .109));
+  if(ordinary){
+    close*=step(.72,hash(room + vec2f(seed + 79.,103.)));
+    far*=.28;
+  }
   return mix(far,close,resolution);
 }
 fn roof(family:i32,tint:f32,n:vec3f)->vec3f{
@@ -487,7 +491,7 @@ fn closeFacade(family:i32,glass:bool,var_:f32,n:vec3f,v:vec3f,widths:vec2f,base:
   var ledge:f32=1. - smoothstep(.015,.035 + aa.y,abs(cell.y - opening.y - .034));
   (*base)+=sill * bay * fine * (select(.074,.022,glass));
   (*base)*=1. - (select(.047,.02,glass)) * ledge * bay * fine;
-  (*emissive)=rooms(grid,M.y,glass,fine,window,density) * bay * (select(.65,.57,glass)) * (1. - frame);
+  (*emissive)=rooms(grid,M.y,glass,fine,window,density,true) * bay * (select(.65,.57,glass)) * (1. - frame);
   if(shop){
     (*emissive)+=honey * .136 * mask;
   }
@@ -528,7 +532,7 @@ fn facade(family:i32,compact:bool,n:vec3f,v:vec3f,metres:f32,widths:vec3f,uvWidt
   (*base)=mix((*base),shell,blend);
   (*ambient)=mix((*ambient),.976,blend);
   if(night > .23){
-    var scatter:vec3f=rooms(block,M.y,office,fine,pane,coverage);
+    var scatter:vec3f=rooms(block,M.y,office,fine,pane,coverage,true);
     (*emissive)=mix((*emissive),scatter * (select(1.09,.91,office)),blend);
   }
 }
@@ -990,7 +994,7 @@ fn surfaceColor(v_in:vec3f)->vec4f{
       base=mix(base,vec3f(.81,.941,.98),.07 + .21 * sky + .14 * shine * shine);
       base*=.853 + .11 * sky + .056 * band + near * (.06 * shade + .088 * (1. - panel));
       glaze=.27 + .11 * shine;
-      emissive=rooms(grid,197.,true,near,panel,.89) * (.659 + .23 * shine);
+      emissive=rooms(grid,197.,true,near,panel,.89,false) * (.659 + .23 * shine);
     }
     if(k == 78 && abs(n.z) < .22){
       var u:f32=dot(P,normalize(vec3f(n.y, - n.x,.001)));
