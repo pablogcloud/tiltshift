@@ -138,7 +138,7 @@ jobs:
         env: *fetchLimits
         # Git reads this depth as unlimited. Depth 0 would also download every
         # other branch. Old file versions arrive only if a command reads them.
-        with: {ref: main, fetch-depth: 2147483647, filter: 'blob:none', persist-credentials: false}
+        with: &mainHistory {ref: main, fetch-depth: 2147483647, filter: 'blob:none', persist-credentials: false}
       - *node
       - &python
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
@@ -279,11 +279,16 @@ jobs:
             /hosting/
             /package.json
             /tiles.json
+            /site/cities.json
+            /site/home/license/record.js
+            /site/ui/*.js
             /site/ui/lots.json
             /.cache/
             /tiles/
       - if: needs.plan.outputs.kind != 'code'
-        uses: *main
+        uses: *checkout
+        env: *fetchLimits
+        with: *mainHistory
       - *node
       - id: wrangler_cache
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
