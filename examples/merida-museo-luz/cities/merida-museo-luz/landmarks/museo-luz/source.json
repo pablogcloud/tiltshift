@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "merida-museo-luz/museo-luz",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Museo de la Luz, UNAM. The entry court splits two pale volumes above a stone base. A fine lattice frames the doors. The quieter east face has small square lights and a blank dark recess. I used the Quesnel overhead and a June 2024 oblique view to distinguish the stepped roof levels, the projecting park wing, the light well and tank. The older INEGI view predates completion. Building dimensions, orientation, wing junctions, plant and planting are estimates. No graphics, logos, exhibits or adjoining park structures are included. The position is the current Wikidata museum point, unchanged. The wings and a small inner forecourt are estimated around that point. The west elevation is oblique and the entry faces west and south. I excluded the municipal sidewalk and the covered park loop. The lot stops at the building and its recessed court. The initial review flagged a secondary road along the corner, so the model leaves the outer trees and pavement to the map. Placement review remains open. The current map flags a possible overlap with a secondary road. The unmodified site point is not a curb survey. Confirm the south edge independently before publishing.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "site-position",
+      "record": "Q15260374 revision 2542496548, P625 statement AA4869FC-305F-44F1-81D9-7F2FE6FEE918",
+      "use": "One WGS84 point for Museo de la Luz only. All building dimensions and boundaries are estimates.",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q15260374.json?revision=2542496548",
+      "terms": "CC0-1.0",
+      "termsUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.dgdc.unam.mx/museo-de-la-luz/",
+      "terms": "reference-only",
+      "use": "Dirección General de Divulgación de la Ciencia, UNAM. Identity of the science museum in Mérida and relation to La Plancha."
+    },
+    {
+      "kind": "reference",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=2406",
+      "terms": "reference-only",
+      "use": "Secretaría de Cultura, Sistema de Información Cultural. Location on Calle 43 by the rail park."
+    },
+    {
+      "kind": "reference",
+      "url": "https://unamglobal.unam.mx/global_revista/luz-ciencia-y-arte-descubre-el-museo-de-la-luz-de-la-unam-en-merida/",
+      "terms": "reference-only",
+      "use": "UNAM Global, 3 September 2024. The museum opened in 2023 and has over 4,000 square metres of interior and exhibition space. This is not a surveyed footprint."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.museodelaluz.unam.mx/",
+      "terms": "reference-only",
+      "use": "UNAM. The current museum is in Mérida, distinct from the former site in Mexico City."
+    },
+    {
+      "kind": "reference",
+      "url": "https://unamglobal.unam.mx/wp-content/uploads/2024/09/231106-com1-f4-Ciencia-arte-y-color-en-un-espacio.jpg",
+      "terms": "reference-only",
+      "use": "UNAM Global. The 2024 daytime view shows the high blank volume, recessed glazed entrance and the stone-clad edge of its forecourt."
+    },
+    {
+      "kind": "reference",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Fachada_Museo_de_la_Luz%2C_M%C3%A9rida.jpg",
+      "terms": "reference-only",
+      "use": "Wikimedia Commons. A perforated upper screen floats above a deeply recessed entrance, with a narrow luminous soffit."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.bienaldeyucatan.com/img/subidas/2026-12/museo-de-la-luz-rafiki-sanchez.jpg",
+      "terms": "reference-only",
+      "use": "Bienal de Yucatán · Rafiki Sánchez. The tall white return faces a narrower windowed block across an open paved court. The opposite low opening is set back in the stone plinth."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Museo_de_la_luz_entrada_sur.jpg",
+      "terms": "reference-only",
+      "use": "MarsAnts · Wikimedia Commons. The south doorway has a deep rectangular reveal. The upper lattice sits inside the plane of the pale wall."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Museo_de_la_luz_fachada_este.jpg",
+      "terms": "reference-only",
+      "use": "MarsAnts · Wikimedia Commons. The east elevation has a dark central rectangle flanked by two much smaller square openings. The wall is mostly solid. The illustration and lettering are omitted."
+    },
+    {
+      "kind": "reference",
+      "url": "https://quesnel.mx/uploads/content/80_456ad7295ca6dc68a7e55112df9faaa4.jpeg",
+      "terms": "reference-only",
+      "use": "Quesnel Arquitectos. At the west corner by Calle 43, stepped white roofs are set at an angle to one another. A small court faces the park and the street corner is separate from the perimeter walk."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File%3AParque_La_Plancha.jpg",
+      "terms": "reference-only",
+      "use": "ProtoplasmaKid · Wikimedia Commons. The foreground of this June 2024 photograph shows a projecting garden wing, a blue roof tank, vents and stepped parapets over the flat grey membranes."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/ortoimagenes/794551099681_t.zip",
+      "terms": "reference-only",
+      "use": "INEGI. F16C52a1b, 2020-02-25. The INEGI flight predates the museum. Quesnel’s newer overhead shows oblique white volumes set back from the corner with a recessed forecourt. A 2024 aerial confirms stepped roof levels and a blue tank. Utility sizes are estimates. Visual check only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551163061/31_yucatan.zip",
+      "terms": "reference-only",
+      "use": "Fuente: INEGI, Marco Geoestadístico 2025, Yucatán. I compared the estimated ground and replacement outline to block 3105000010332035 after modeling. About 97.53% of the ground and 99.55% of the outline fall inside. This independent diagnostic cannot establish curb clearance. No coordinates or outlines taken from this layer."
+    }
+  ]
+}
