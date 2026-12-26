@@ -3458,5 +3458,9 @@
   "fairmont-century-plaza/fairmont-century-plaza": {
     "tiles": "https://tiles.tiltshiftmaps.com/examples/0608c02f/",
     "images": "e33d72bf5e117684"
+  },
+  "century-city-center/century-city-center": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/d7e63e1e/",
+    "images": "b08c22465b4e1290"
   }
 }
