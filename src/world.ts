@@ -742,8 +742,17 @@ export function bindWorld(map:Host,layer:TiltshiftLayer,source:WorldSource,label
     if(changed){tilesChanged=false;checkAfter=performance.now()+180;}
     return match(city,batches,changed,()=>map.querySourceFeatures(planet,{sourceLayer:'building'}),lots);
   };
+  let movingCity:CityManifest|undefined,filterAfter=0;
   const fit=(lots:readonly Region[])=>{
     const near=map.getZoom()>=14,sites=lots.filter(r=>r.access||r.replace),now=performance.now();
+    // Changing the hidden IDs relays out every building layer. During a
+    // continuous move, collect uploads for a few frames before the next
+    // relayout. New cities, zoom crossings and the final frame run at once.
+    const city=layer.infillCity;
+    if(near&&!sites.length&&source===OPENFREEMAP&&city?.surveyContext&&layer.infillBatches&&map.isMoving()){
+      if(movingCity===city&&now<filterAfter)return;
+      movingCity=city;
+    }else movingCity=undefined;
     // Its own id can hide a building before anybody looks at the tiles.
     for(const r of sites)if(!fits.has(r))fits.set(r,{drives:[],hidden:r.replace?[plotID(r)]:[]});
     const open=near?sites.filter(r=>!fits.get(r)!.done&&map.getBounds().contains(r.origin)):[];
@@ -778,6 +787,7 @@ export function bindWorld(map:Host,layer:TiltshiftLayer,source:WorldSource,label
     const omitted=found.flatMap(f=>f.hidden);
     const hidden=[...new Set([...omitted,...replacements(near,omitted)])].sort((a,b)=>a-b);
     if(hidden.join()===without.join())return;
+    if(movingCity)filterAfter=now+67;
     without=hidden;fresh=true;
     for(const entry of layers)if('source-layer' in entry&&entry['source-layer']==='building'){
       const own=entry.filter as FilterSpecification;

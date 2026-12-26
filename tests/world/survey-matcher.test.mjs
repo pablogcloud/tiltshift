@@ -121,3 +121,44 @@ test('an empty overzoom clip does not restore a tower already covered by a landm
   assert.deepEqual(match(city,field,true,()=>[edge,hotel,building(10,134)]),[]);
   assert.deepEqual(match(city,[],true,()=>[hotel,edge]),[]);
 });
+
+test('coalesce survey roof work only during a continuous move in the same city',async t=>{
+  const {bindWorld,OPENFREEMAP}=await source('src/world.ts');
+  let now=100,moving=true,zoom=16;
+  t.mock.method(performance,'now',()=>now);
+  const writes=[],events=new Map();
+  const map={
+    version:'6.20',getZoom:()=>zoom,isMoving:()=>moving,
+    on:(key,fn)=>events.set(key,fn),getLayer:()=>true,getSource:()=>({}),
+    isSourceLoaded:()=>true,querySourceFeatures:()=>[building(),building(10,8,2)],
+    setPaintProperty(){},setLayoutProperty(){},setGlobalStateProperty(){},
+    setFilter(id,filter){
+      if(id==='bk-shadow')writes.push(filter[0]==='all'?filter.at(-1)[1][2][1]:[]);
+    }
+  };
+  const layer=Object.assign(new EventTarget(),{
+    id:'test',surveyInfill:true,infillCity:city,infillBatches:[roof()],covered:false,regions:[],
+    setWorldInfill(){},setWorldDepth(){},setWorldWalls(){},setWorldGround(){}
+  });
+  const start=bindWorld(map,layer,OPENFREEMAP);
+  const render=events.get('render');
+  const host=globalThis.window;
+  try{globalThis.window={setTimeout:()=>0};start();}
+  finally{if(host===undefined)delete globalThis.window;else globalThis.window=host;}
+  render();
+  assert.deepEqual(writes,[[1]]);
+  layer.infillBatches=[roof(10)];now+=10;render();
+  assert.deepEqual(writes,[[1]]);
+  now+=100;render();
+  assert.deepEqual(writes,[[1],[2]]);
+  layer.infillBatches=[roof()];moving=false;now++;render();
+  assert.deepEqual(writes.at(-1),[1]);
+  moving=true;layer.infillBatches=[roof(10)];render();
+  assert.deepEqual(writes.at(-1),[2]);
+  layer.infillCity={...city};layer.infillBatches=[roof()];now++;render();
+  assert.deepEqual(writes.at(-1),[1]);
+  zoom=13;now++;render();
+  assert.deepEqual(writes.at(-1),[]);
+  zoom=16;now++;render();
+  assert.deepEqual(writes.at(-1),[1]);
+});
