@@ -252,6 +252,41 @@ function meets(a:Point[],b:Point[]){
   return true;
 }
 
+/** The ground position and height of the camera, in metres of the region. */
+function eyeOver(map:Host,r:Region):{at:Point;height:number} {
+  const center=map.getCenter().toArray(),[x,y]=local(r,center);
+  const mpp=40075016.69*Math.cos(center[1]*rad)/512/2**map.getZoom();
+  const distance=mpp*map.getCanvas().clientHeight*.5/Math.tan(map.getVerticalFieldOfView()*rad*.5);
+  const pitch=map.getPitch()*rad,bearing=map.getBearing()*rad,back=distance*Math.sin(pitch);
+  return {at:[x-back*Math.sin(bearing),y-back*Math.cos(bearing)],height:distance*Math.cos(pitch)};
+}
+
+/** Where a building of the lot's height can stand and still be in the view.
+ * Close to a tower, its base drops below the screen while its upper floors
+ * fill it. At a given height, the view covers the same outline on the ground
+ * drawn in towards the camera. */
+function standing(outline:Point[],r:Region,eye:ReturnType<typeof eyeOver>):Point[] {
+  // A lot has no height in the catalog. Its shot aims at the middle of a
+  // tower, and somewhat lower on a building with a spire or a dome.
+  const height=Math.max(0,...r.places.map(p=>p.altitude))*2+30;
+  const k=clamp(height/eye.height,0,1);
+  const points=[...outline,...outline.map((p):Point=>[mix(p[0],eye.at[0],k),mix(p[1],eye.at[1],k)])]
+    .sort((a,b)=>a[0]-b[0]||a[1]-b[1]);
+  const half=(list:Point[])=>{
+    const side:Point[]=[];
+    for(const p of list){
+      for(let n=side.length;n>1;n--){
+        const [a,b]=[side[n-2],side[n-1]];
+        if((b[0]-a[0])*(p[1]-a[1])-(b[1]-a[1])*(p[0]-a[0])>0)break;
+        side.pop();
+      }
+      side.push(p);
+    }
+    return side.slice(0,-1);
+  };
+  return [...half(points),...half(points.reverse())];
+}
+
 function hasRoofs(r:Region,x:number,y:number){
   const bits=distances(r).occupied;
   if(!bits)return false;
@@ -292,7 +327,7 @@ export function survey(map:Host,cities:Region[],inset=0) {
     const outline=[0,2,8,6].map(i=>local(r,probes![i]));
     // The basemap's own buildings also start at this zoom.
     const small=compact(r);
-    const found=small?zoom>=12&&meets(lot(r),outline):max>0;
+    const found=small?zoom>=12&&meets(lot(r),standing(outline,r,eyeOver(map,r))):max>0;
     if(!found)continue;
     const scene={region:r,full:min>=limit&&zoom>=11.7&&solidFootprint(r,outline,limit)};
     // A stadium on the horizon can enter the view before downtown. Keep
@@ -336,12 +371,13 @@ export function lotsNear(map:Host,cities:Region[]) {
   for(const region of cities){
     if(!compact(region))continue;
     const [x0,y0]=local(region,center),outline=corners.map(p=>local(region,p)),[l,b,r,t]=region.bounds;
-    const reach=1.6*Math.max(...outline.map(p=>Math.hypot(p[0]-x0,p[1]-y0)))+Math.hypot(r-l,t-b);
+    const eye=eyeOver(map,region);
+    const reach=1.6*Math.max(...[...outline,eye.at].map(p=>Math.hypot(p[0]-x0,p[1]-y0)))+Math.hypot(r-l,t-b);
     if(Math.hypot(x0,y0)>reach)continue;
     const box=lot(region);
     const [x,y]=[0,1].map(k=>outline.reduce((sum,p)=>sum+p[k]/4,0));
     const wide=outline.map(([a,b]):Point=>[a+.3*(a-x),b+.3*(b-y)]);
-    if(meets(box,wide))found.push({region,seen:meets(box,outline),distance:Math.hypot(x0,y0)});
+    if(meets(box,standing(wide,region,eye)))found.push({region,seen:meets(box,standing(outline,region,eye)),distance:Math.hypot(x0,y0)});
   }
   return found.sort((a,b)=>a.distance-b.distance);
 }

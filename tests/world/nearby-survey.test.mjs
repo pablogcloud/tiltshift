@@ -14,7 +14,7 @@ const building=x=>lotRegion({id:'lot-'+x,origin:point(x),scale,ground,replace:[g
 
 function view(x=0,zoom=16.5){
   const metres=40075016.69/512/2**zoom;
-  return {getRoll:()=>0,getZoom:()=>zoom,getCenter:()=>({toArray:()=>point(x)}),
+  return {getRoll:()=>0,getPitch:()=>0,getBearing:()=>0,getVerticalFieldOfView:()=>35,getZoom:()=>zoom,getCenter:()=>({toArray:()=>point(x)}),
     getCanvas:()=>({clientWidth:400,clientHeight:800}),
     unproject:([u,v])=>({toArray:()=>point(x+(u-200)*metres,(400-v)*metres)})};
 }
