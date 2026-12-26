@@ -42,5 +42,10 @@
     "seattle-sports",
     "washington"
   ],
+  "vegetationRegions": [
+    "seattle-arena",
+    "seattle-sports",
+    "washington"
+  ],
   "sha256": "f612b243cbd1c753c449d8f9d21e8db2fa0335550af9036a0a59122b7303d493"
 }

@@ -57,6 +57,10 @@
     "miami-arena",
     "downtown-miami"
   ],
+  "vegetationRegions": [
+    "miami-arena",
+    "downtown-miami"
+  ],
   "packId": "miami-city",
   "worldReplacements": [
     "miamicentral-station"

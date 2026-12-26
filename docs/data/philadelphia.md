@@ -6,6 +6,8 @@ The central Philadelphia height pass checks the 2015 Delaware Valley lidar snaps
 
 The 115 existing landmarks include the Penn and Philadelphia sports packs. The regular survey compiler keeps their detailed meshes. For merged podiums it can retain an existing, substantially taller world tower when no comparable survey roof or landmark occupies the taller footprint.
 
+The survey keeps the existing trees from the Penn and sports complex regions at both detail levels. Trees too close to a surveyed building or an authored tree are omitted. [Tree import and source details](us-city-surveys.md#preserve-campus-and-venue-trees).
+
 ## Reproduce the extract
 
 Use the existing compiler environment from the repository root. Save the two source receipts and their corresponding extracts together. Service revisions may change the fingerprints. Inspect changed rows, terms and credits before repinning.

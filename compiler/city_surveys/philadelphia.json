@@ -57,6 +57,10 @@
     "penn",
     "philadelphia-sports"
   ],
+  "vegetationRegions": [
+    "penn",
+    "philadelphia-sports"
+  ],
   "sha256": "b32719558382ea8cbc144c49067bc9c24234cd5f32343972127a3cf992fbd6ed",
   "countyFips": "42101",
   "preserveBelowMetres": 10

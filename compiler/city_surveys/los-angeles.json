@@ -46,5 +46,12 @@
     "usc",
     "ucla"
   ],
+  "vegetationRegions": [
+    "los-angeles-arena",
+    "la-coliseum",
+    "la-dodgers",
+    "usc",
+    "ucla"
+  ],
   "sha256": "ce576138f9cd82c1ea7ba569a7c859bddac1c53843a032509f6a5f905d16f957"
 }
