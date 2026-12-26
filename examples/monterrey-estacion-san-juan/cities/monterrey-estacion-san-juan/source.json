@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "city": "monterrey-estacion-san-juan",
+  "checked": "2026-12-26",
+  "scope": "Single standalone lot for Estación de San Juan, Cadereyta Jiménez, Nuevo León, Mexico. Place one surviving depot opposite the operating line. The independent roof centers are within 0.61 m. Use the −42.99° tangent of track 7580405 between points 32 m either side of the nearest projection. Roof about 33 × 12.3 m including the sheltered northwest end. The office projects southwest toward the track. The raised loading dock, shelter floor and service bay form the at-grade outline. The ground ends over 5 m from the generalised track.",
+  "datasets": {
+    "inegi-mg-19-2025": {
+      "name": "INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "19_nuevoleon.zip": "e0543ec80cdf6fb9741ffc23c77e88a84e7a3b2ce258b4c717ce0a9666f71ee9"
+      },
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only."
+    },
+    "inegi-topo-g14c27-2021": {
+      "name": "INEGI, Conjunto de Datos Vectoriales de Información Topográfica G14C27 (San Juan) Escala 1:50 000, 2021",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_50_000/889463855620_s.zip",
+      "credit": "Fuente: INEGI, Conjunto de Datos Vectoriales de Información Topográfica G14C27 (San Juan) Escala 1:50 000, 2021. Adapted by Tiltshift to identify historical rail sites. No endorsement.",
+      "sha256": {
+        "889463855620_s.zip": "128cf81e5f62a404ea129da767d1515b8fa20a7cd278aac4f7df941a5e1968c8"
+      },
+      "use": "Confirm the name and historic railway facility. Check the specific roof separately against numeric elevation data."
+    },
+    "inegi-lidar-mds-g14c27e3": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C27E3, fuente 2008, edición 2011",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825406509_as.zip",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C27E3, fuente 2008, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "702825406509_as.zip": "dd91e90503730225754a7c0a328feb84c5578056148f2795f34399f6abeee9e5"
+      },
+      "use": "Surface for the independent 2008 LiDAR height comparison. Use as coarse historical context only."
+    },
+    "inegi-lidar-mdt-g14c27e3": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C27E3, fuente 2008, edición 2012",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825406523_as.zip",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C27E3, fuente 2008, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "702825406523_as.zip": "344f4dddf8d9248d51647aa66a7b970f1730aed0b89b3e8e2150006357012a6e"
+      },
+      "use": "Bare earth for the independent 2008 LiDAR height comparison. Use as coarse historical context only."
+    },
+    "open-buildings-temporal-86634-2023-san-juan": {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, San Juan, Cadereyta tile 86634, 2023",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/86634_2023_06_30/tile_U0qSIrXxmhA.tif",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 86634, San Juan, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "sha256": {
+        "tile_U0qSIrXxmhA.tif": "e1ce1ea501234e2141f94c83fdfb1cac32c67963eacfe8ec66bea848b0b4dd93"
+      },
+      "use": "Independent estimate of extant roof, alignment, occupied ends and general height. The approximately 4 m resolution does not determine individual posts or openings. No image or basemap used in the fit."
+    }
+  }
+}

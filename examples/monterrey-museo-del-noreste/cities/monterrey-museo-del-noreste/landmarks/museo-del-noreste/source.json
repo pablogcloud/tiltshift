@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "id": "monterrey-museo-del-noreste/museo-del-noreste",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Museo del Noreste, by Salinas Lasheras, on the south bank of the Santa Lucía canal. From the INEGI surfaces I estimate the offset 58 m gallery spine, the wider northeast corner, the lower service roof and the elevated stair tower. The width varies from about 32 to 45 m. Stone courses, light wells, glass doors, roof servicing, terrace details and lighting are estimated. Includes the enclosed landing. The public canal, bridge span and Museo de Historia Mexicana are separate from this lot. No banners or lettering. The portal meets the public level above the lowered canal. Exclude the west service approach from the steps.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19sip FID 13364, 19m 1903900011690041. Compare the south bank with the eastern taper and Juan Ignacio Ramón. No terrace is included in the western service approach.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 8588016, Museo del Noreste, listed on L. Garza Ayala near the north end. Its neighbor ID 8588015 is the north-bank museum. Use the two independent 19sip locations and surface evidence to distinguish them.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.30668615, 25.67080629 WGS84. Inspect returns above 9 m in a 120 m square at the proposed location. The 2017 footprint is wider to the northeast and about 58 m long. The fitted overall axis ranges from minus 6° to minus 9.5° depending on inclusion of the low terrace. Separate 17 m roof plate and 20–22 m high returns.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Estimate the 2007 galleries and lower terraces as a separate building on the south side of the canal. A glazed elevated passage continues beyond the north landing over a public waterway, outside this standalone lot.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.30668615, 25.67080629 WGS84. Inspect returns above 9 m in a 120 m square at the proposed location. The 2017 footprint is wider to the northeast and about 58 m long. The fitted overall axis ranges from minus 6° to minus 9.5° depending on inclusion of the low terrace. Separate 17 m roof plate and 20–22 m high returns.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Estimate the 2007 galleries and lower terraces as a separate building on the south side of the canal. A glazed elevated passage continues beyond the north landing over a public waterway, outside this standalone lot.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.30668615, 25.67080629. Compare the 2007 return using a 95 m radius around the proposed location. The earlier central mass measures roughly 35 × 49 m. Use only for the identity and broad axis. The later survey gives the outer terraces.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.30668615, 25.67080629. Compare the 2007 return using a 95 m radius around the proposed location. The earlier central mass measures roughly 35 × 49 m. Use only for the identity and broad axis. The later survey gives the outer terraces.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.3museos.com/sobre-3-museos/museo-del-noreste/",
+      "use": "3 Museos. 2007 institution, architect names and reference to geological layers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=1183",
+      "use": "Secretaría de Cultura, SIC. Confirm identity and historic context only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cienciauanl.uanl.mx/los-museos-en-el-museo-arquitectonico-de-la-gran-plaza-de-monterrey/",
+      "use": "Ciencia UANL, Armando V. Flores Salazar. Two gallery levels, underground parking, stone joints and raised link across the canal."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.3museos.com/renta-de-espacios/",
+      "use": "3 Museos. Confirm the exterior and access to the auditorium and gallery spaces."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Mty_mune1.JPG",
+      "use": "Mrkstvns, Wikimedia Commons / Wikivoyage. Western wall showing two shadow slots, stone bands and lower glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Macroplaza_de_Monterrey_y_alrededores_-_10.jpg",
+      "use": "ProtoplasmaKid, Wikimedia Commons. 2023 aerial oblique. Three offsets along the west and roof terraces. No tracing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Macroplaza_de_Monterrey_y_alrededores_-_9.jpg",
+      "use": "ProtoplasmaKid, Wikimedia Commons. High side view showing the canal, separated volumes and roof concealing service equipment."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.salinaslasheras.com/project/mune",
+      "use": "Salinas Lasheras. Confirm the authors, opening year and 5,000 m² project area."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.prod.website-files.com/6700478ab1c3c47b922d7dd3/674614417fe9c8d3b59cd517__H2Z6119.jpg",
+      "use": "Salinas Lasheras. Recessed illuminated slot, corner glazing, warm lights along the dark wall and roof stair head."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.prod.website-files.com/6700478ab1c3c47b922d7dd3/67403263b6bf5030501325ca__H2Z5840.jpg",
+      "use": "Salinas Lasheras. Shadow gap between the separate volumes and the alternating courses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.prod.website-files.com/6700478ab1c3c47b922d7dd3/6740325b2fdd7bd9210794bc__H2Z5806.jpg",
+      "use": "Salinas Lasheras. Horizontal layered cladding projects beyond the parapet return."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.prod.website-files.com/6700478ab1c3c47b922d7dd3/67461445cfc8511a73161aef__H2Z6198.jpg",
+      "use": "Salinas Lasheras. Glazed stair head and open-air terraces above the galleries."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.prod.website-files.com/6700478ab1c3c47b922d7dd3/67461441b1b278c9d0d1c25c__H2Z5854.jpg",
+      "use": "Salinas Lasheras. Glazed base, sharp corner, slot lights and a sequence of stepped walls."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.prod.website-files.com/6700478ab1c3c47b922d7dd3/67461442b93641eb4eabebbf__H2Z5909.jpg",
+      "use": "Salinas Lasheras. Tall enclosed glazed lobby, recessed behind the entrance corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Museo_de_Historia_Mexicana_y_MUNE.jpg",
+      "use": "Albertoj, 2011. West corner glass return, uninterrupted south stone wing and the braced gallery link level with the lobby. No image-derived dimensions."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/images/29479",
+      "use": "Confirm three shadowed joints and open plaza entry in the completed museum. Foreground trees obscure the south end."
+    }
+  ]
+}

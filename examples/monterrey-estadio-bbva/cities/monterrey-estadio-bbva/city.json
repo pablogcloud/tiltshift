@@ -1,0 +1,24 @@
+{
+  "id": "monterrey-estadio-bbva",
+  "name": "Guadalupe",
+  "origin": [
+    -100.244445,
+    25.66916
+  ],
+  "center": [
+    -100.244445,
+    25.66916
+  ],
+  "bounds": [
+    -512,
+    -512,
+    512,
+    512
+  ],
+  "sources": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C26A4 (2026). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    }
+  ]
+}

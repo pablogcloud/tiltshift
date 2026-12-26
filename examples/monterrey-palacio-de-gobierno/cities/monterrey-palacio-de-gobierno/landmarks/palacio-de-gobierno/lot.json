@@ -1,0 +1,100 @@
+{
+  "id": "monterrey-palacio-de-gobierno",
+  "name": "Monterrey",
+  "origin": [
+    -100.3092533,
+    25.6725711
+  ],
+  "scale": [
+    100393.6232220971,
+    110782.99898042902
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C26A3 (2026), LiDAR 5 m G14C26A3 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    }
+  ],
+  "place": {
+    "id": "palacio-de-gobierno",
+    "name": "Palacio de Gobierno de Nuevo León",
+    "center": [
+      -100.30925498,
+      25.67253669
+    ],
+    "zoom": 18.77,
+    "pitch": 64,
+    "bearing": -15,
+    "altitude": 3.38
+  },
+  "ground": [
+    [
+      -49.615,
+      -27.824
+    ],
+    [
+      40.305,
+      -40.141
+    ],
+    [
+      49.222,
+      24.951
+    ],
+    [
+      -40.699,
+      37.268
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -47.515,
+        -22.661
+      ],
+      [
+        -43.156,
+        -23.258
+      ],
+      [
+        -42.884,
+        -21.277
+      ],
+      [
+        -18.908,
+        -24.561
+      ],
+      [
+        -19.526,
+        -29.069
+      ],
+      [
+        10.989,
+        -33.249
+      ],
+      [
+        11.607,
+        -28.741
+      ],
+      [
+        35.583,
+        -32.025
+      ],
+      [
+        35.311,
+        -34.007
+      ],
+      [
+        39.671,
+        -34.604
+      ],
+      [
+        47.61,
+        23.355
+      ],
+      [
+        -39.576,
+        35.298
+      ]
+    ]
+  ]
+}

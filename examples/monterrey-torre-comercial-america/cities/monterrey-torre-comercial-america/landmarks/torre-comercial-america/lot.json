@@ -1,0 +1,68 @@
+{
+  "id": "monterrey-torre-comercial-america",
+  "name": "San Pedro Garza García",
+  "origin": [
+    -100.3330386,
+    25.6483874
+  ],
+  "scale": [
+    100413.8719602436,
+    110782.6319677598
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C25C4 (2021), MDS y MDT 1.5 m G14C26A3 (2026). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    }
+  ],
+  "place": {
+    "id": "torre-comercial-america",
+    "name": "Torre Comercial América",
+    "center": [
+      -100.33304657,
+      25.64841965
+    ],
+    "zoom": 18.15,
+    "pitch": 60,
+    "bearing": -2.2,
+    "altitude": 61.24
+  },
+  "ground": [
+    [
+      17.291,
+      -29.716
+    ],
+    [
+      34.066,
+      10.823
+    ],
+    [
+      -16.732,
+      31.141
+    ],
+    [
+      -33.529,
+      -10.855
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -32.088,
+        -10.214
+      ],
+      [
+        16.676,
+        -28.318
+      ],
+      [
+        32.626,
+        10.214
+      ],
+      [
+        -16.119,
+        29.711
+      ]
+    ]
+  ]
+}

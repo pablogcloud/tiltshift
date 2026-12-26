@@ -1,0 +1,68 @@
+{
+  "id": "monterrey-centro-roberto-garza-sada",
+  "name": "Santa Catarina",
+  "origin": [
+    -100.422254,
+    25.661973
+  ],
+  "scale": [
+    100402.4990892872,
+    110782.83811251707
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C25C3 (2021). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    }
+  ],
+  "place": {
+    "id": "centro-roberto-garza-sada",
+    "name": "Centro Roberto Garza Sada de Arte, Arquitectura y Diseño",
+    "center": [
+      -100.42227361,
+      25.66194094
+    ],
+    "zoom": 18.94,
+    "pitch": 69.8,
+    "bearing": 5,
+    "altitude": 12
+  },
+  "ground": [
+    [
+      -40.963,
+      -33.433
+    ],
+    [
+      52.505,
+      6.242
+    ],
+    [
+      40.963,
+      33.433
+    ],
+    [
+      -52.505,
+      -6.242
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -40.29,
+        -31.768
+      ],
+      [
+        50.84,
+        6.914
+      ],
+      [
+        40.29,
+        31.768
+      ],
+      [
+        -50.84,
+        -6.914
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "id": "monterrey-planetario-alfa/planetario-alfa",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Planetario Alfa at Av. Roberto Garza Sada 1000, San Pedro Garza García. Opened on 11 October 1978, closed permanently to the public on 4 September 2020. Independent 2023 surface data supports the standing drum. Its state after the mayor’s April 2025 statement on redevelopment is unconfirmed. A 40 m cylinder, rising to 34 m at its high rim, inclines 63° above horizontal toward the NNE. Its roof center is approximately 12.7 m beyond the axis at the low entrance level. The cut in the hillside is expressed as a stone entrance base. Changes in grade outside the building, planting, fountain, observatory, exhibits, detached pavilions and artwork are excluded. Rib pitch, base, door recess, roof seams and dim security lighting are estimated. No reliable post-closure night view was found in Commons, the operator’s announcements or local newspapers.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m FID 38370, CVEGEO 1901900010420001. The large block contains the museum and several separate pavilions.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.35784992, 25.63707571 WGS84. Within 54 m survey the single high cylinder in axes turned 16.55° clockwise from east. The 17 m contour is approximately 39.5 × 39 m around (0,8.2). In a disk of radius 11 m there, fit a plane to surface elevations. Identify an ellipse of nearly planar returns centered about (0,12.7). Stereo source 2 February 2017.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. The roof falls to the NNE at about 28.2° toward 16.6° east of north. Peak surface elevation is about 690 m and the modelled terrain near the peak is about 659 m. The lower entrance, cut into the grade, is taken near 656 m from the historical survey. Allow about 4 m of variation in the surrounding ground level.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.35784992, 25.63707571 WGS84. Within 54 m survey the single high cylinder in axes turned 16.55° clockwise from east. The 17 m contour is approximately 39.5 × 39 m around (0,8.2). In a disk of radius 11 m there, fit a plane to surface elevations. Identify an ellipse of nearly planar returns centered about (0,12.7). Stereo source 2 February 2017.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. The roof falls to the NNE at about 28.2° toward 16.6° east of north. Peak surface elevation is about 690 m and the modelled terrain near the peak is about 659 m. The lower entrance, cut into the grade, is taken near 656 m from the historical survey. Allow about 4 m of variation in the surrounding ground level.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c25c4",
+      "record": "G14C25C4 MDS 5 m · -100.35784992, 25.63707571. Within 54 m, compare the 17 m contour with the later survey. About 40 × 40 m at (0.9,8.4) and a peak of 29.6 m relative to local terrain. Check ground levels along y −23 to −30 m south of the drum. A value near 656 m supports the lower portal datum.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404307_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C25C4, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c25c4",
+      "record": "G14C25C4 MDT 5 m · -100.35784992, 25.63707571. Within 54 m, compare the 17 m contour with the later survey. About 40 × 40 m at (0.9,8.4) and a peak of 29.6 m relative to local terrain. Check ground levels along y −23 to −30 m south of the drum. A value near 656 m supports the lower portal datum.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404321_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C25C4, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.35784992, 25.63707571. Within 54 m at 0.45 presence, isolate the single main mass above 14 m. Its center is near (−0.7,12.7) in the same frame.",
+      "use": "Post-closure identity and location check only. Reject the low estimated peak of 23 m in favor of the earlier roof survey and the published 34 m maximum.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://elceo.com/negocios/alfa-cierra-las-puertas-de-su-planetario/",
+      "use": "El CEO. Closure on 4 September 2020 after 42 years. No structural demolition inferred."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Vista_lateral_museo_Alfa.jpg",
+      "use": "Limbo@MX C, 2007-03-22. Inclined metal cylinder with continuous vertical channels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Edificio_principal_del_Planetario_Alfa.jpg",
+      "use": "Planetario Alfa, 2016-08-15. The incline largely disappears from the axial approach. Finely fluted cladding above a stone forecourt."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.gob.mx/ficha.php?disciplina=&table=monumento_icahe&table_id=1557",
+      "use": "Secretaría de Cultura, Sistema de Información Cultural, December 2010. Av. Roberto Garza Sada 1000. The designers were Fernando Garza Treviño, Samuel Weiffberger and Efraín Alemán Cuello. The five-level reinforced concrete structure has ribbed aluminum cladding. Diameter 40 m, height 34 m and axis inclined 63° above horizontal."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.sigmafoods.com/wp-content/uploads/2022/02/septiembre02_2020.pdf#page=1",
+      "use": "ALFA, announcement of 2 September 2020. Founded on 11 October 1978. Permanent closure on 4 September 2020, with exhibition donations to other institutions. No current operation assumed."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blog.sanpedro.gob.mx/news/exhibira-museo-el-centenario-exposicion-arqueologica-del-planetario-alfa/",
+      "use": "Municipio de San Pedro Garza García, 17 February 2025. Transfer of the archaeological collection to Museo El Centenario after the 2020 closure. The museums are in different places."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.milenio.com/politica/comunidad/mauricio-fernandez-niega-proyecto-area-donde-ubicaba-planetario-alfa",
+      "use": "Eduardo Mendieta, Milenio, 25 April 2025, photo Roberto Alanís. The mayor denied that a redevelopment permit application existed at the time. The archive photograph shows floor joints across the fluting and the rough stone retaining wall at the garden. Use the operator’s date of closure. The photo does not establish the site state in 2025."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://elporvenir.mx/cultural/invita-planetario-alfa-a-cursos-virtuales/67147",
+      "use": "El Porvenir, 26 March 2020, photo uncredited. The cylinder inclines away from the forecourt. The small observatory dome lies on a separate structure. A dark joint separates the long pale ribs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Museo_planetario_Alfa_Monterrey.jpg",
+      "use": "Limbo@MX C, 2007-03-22. A low dark gated entrance is inset between the stone cheeks under the broad end of the drum."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Planetario_Alfa_Monterrey.jpg",
+      "use": "User:Bunt76, 1 September 2013 (according to Exif data). Dark mottled stone, a continuous lintel, metal grating and pale channelled cladding. The fountain is separate from the cylindrical building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305170",
+      "use": "INEGI · Ortofoto Digital G14C25c4 Escala 1:10 000 con Resolución de 1 Metro (Color) · May-2007. The main drum has a plain pale sloping lid and a low approach toward the separate fountain. A much smaller observatory is southeast of the drum. Qualitative observation only. No tracing or image measurements."
+    }
+  ]
+}

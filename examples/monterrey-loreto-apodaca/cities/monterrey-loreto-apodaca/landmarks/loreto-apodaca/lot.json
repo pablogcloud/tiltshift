@@ -1,0 +1,126 @@
+{
+  "id": "monterrey-loreto-apodaca",
+  "name": "Apodaca",
+  "origin": [
+    -100.19167238,
+    25.76788378
+  ],
+  "scale": [
+    100313.64516680584,
+    110784.4478800531
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C16E3 (2020). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, Northeast, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "loreto-apodaca",
+    "name": "Loreto Apodaca Tower",
+    "center": [
+      -100.19166766,
+      25.76778796
+    ],
+    "zoom": 18.66,
+    "pitch": 56,
+    "bearing": 5.3,
+    "altitude": 25.44
+  },
+  "ground": [
+    [
+      -38.501,
+      -5.369
+    ],
+    [
+      -34.01,
+      -26.732
+    ],
+    [
+      -1.261,
+      -49.993
+    ],
+    [
+      12.419,
+      -49.656
+    ],
+    [
+      29.731,
+      -27.594
+    ],
+    [
+      41.233,
+      -9.774
+    ],
+    [
+      -11.911,
+      28.344
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -36.333,
+        -5.716
+      ],
+      [
+        -22.075,
+        -15.811
+      ],
+      [
+        -7.629,
+        2.118
+      ],
+      [
+        27.725,
+        -24.838
+      ],
+      [
+        38.045,
+        -10.47
+      ],
+      [
+        -11.658,
+        25.482
+      ]
+    ],
+    [
+      [
+        -31.512,
+        -25.989
+      ],
+      [
+        -0.956,
+        -47.624
+      ],
+      [
+        10.727,
+        -48.36
+      ],
+      [
+        26.803,
+        -25.655
+      ],
+      [
+        14.992,
+        -16.742
+      ],
+      [
+        4.644,
+        -25.282
+      ],
+      [
+        -2.323,
+        -24.307
+      ],
+      [
+        -24.346,
+        -15.869
+      ]
+    ]
+  ]
+}

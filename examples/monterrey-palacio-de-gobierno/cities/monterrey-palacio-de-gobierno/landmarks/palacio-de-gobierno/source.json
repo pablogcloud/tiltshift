@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "id": "monterrey-palacio-de-gobierno/palacio-de-gobierno",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "The seat of Nuevo León government faces the Explanada de los Héroes. INEGI’s 2017 surface minus terrain resolves a repeated center within about 0.3 m across the chosen thresholds. The main roof is near 13 m and the central rise reaches 16 m. The open court is about 20 m across and set north of center. An 88 m wide masonry body with projecting porches fits the roof and agrees with the published main frontage. A 2026 rear view shows the distinction between the central opening and roofed side courts. Corner loggias, an eight-column portico and paired windows follow the photographs. Crown finials, equipment, smaller courts and lighting are estimated. The simplified copper Victoria Alada was published in 1910, p. 393. No lettering or heraldic images. The 2007 LiDAR shows high returns in the court but 2017 and 2026 evidence supports an open court today.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1903900011690044, 19sip Gobierno Estatal Palacio de Gobierno, and 19e streets 5 de Mayo, Ignacio Zaragoza and Juan Zuazua.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 2973866, Secretaría Particular del Gobernador on 5 de Mayo between Juan Zuazua and Ignacio Zaragoza.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.3092533, 25.6725711 WGS84. In the broad block fronting Explanada de los Héroes, select the isolated main roof south of 5 de Mayo. Fit the island inside a 114 by 90 m window at heights 6, 7.5, 9 and 11 m above terrain. The long edge runs 7.8 degrees south of east. At 7.5 m the horizontal and vertical spans are 93.5 and 65 m including projections.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Locate the two-storey civic block, its south portico and open central courtyard independently of the street mesh. Compare edge elevations and check separation from LABNL.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.3092533, 25.6725711 WGS84. In the broad block fronting Explanada de los Héroes, select the isolated main roof south of 5 de Mayo. Fit the island inside a 114 by 90 m window at heights 6, 7.5, 9 and 11 m above terrain. The long edge runs 7.8 degrees south of east. At 7.5 m the horizontal and vertical spans are 93.5 and 65 m including projections.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Locate the two-storey civic block, its south portico and open central courtyard independently of the street mesh. Compare edge elevations and check separation from LABNL.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.3092533, 25.6725711. Sample the 2007 cloud-derived heights inside the 91 by 66 m block envelope. The median 13.5 m supports the two-storey body. A cluster of 18 m readings near the center conflicts with the later open courtyard. Use 2017 terrain-normalized returns and the 2026 roof view for the current condition.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.3092533, 25.6725711. Sample the 2007 cloud-derived heights inside the 91 by 66 m block envelope. The median 13.5 m supports the two-storey body. A cluster of 18 m readings near the center conflicts with the later open courtyard. Use 2017 terrain-normalized returns and the 2026 roof view for the current condition.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.3museos.com/?pieza=palacio-de-gobierno",
+      "use": "3 Museos. Building history, the eight Corinthian columns, six stained windows, elliptical court arches and the scale of the original roof finial."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cienciauanl.uanl.mx/legado-arquitectonico-del-gobierno-de-bernardo-reyes/",
+      "use": "Armando V. Flores Salazar, Ciencia UANL, 2015. Main façade in three parts, pink stone, two floors and five historic courts. Published 88 m frontage agrees with the roof survey."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:PALACIO_DE_GOB.jpg",
+      "use": "LABNL Lab Cultural Ciudadano, 2021. South elevation and recessed corner loggias."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Palacio_de_Gobierno_de_Monterrey,_Nuevo_Le%C3%B3n,_M%C3%A9xico.jpg",
+      "use": "Pequeño mar, 2022. Fluted shafts, entrance steps, balustrade and finials."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Vista_lateral_de_Palacio_de_gobierno_de_nuevo_le%C3%B3n.jpg",
+      "use": "Jqdavilac, 2015. East elevation and two levels of the corner porch."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Macroplaza_de_Monterrey_y_alrededores_-_7.jpg",
+      "use": "ProtoplasmaKid, 2023. Oblique roof and open court above the east façade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Vista_a_la_Macroplaza_de_Monterrey_desde_LABNL.jpg",
+      "use": "Christian Cariño, 2026. North elevation from LABNL, 17 upper windows, larger lower openings, red roof, plant and covered side courts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI, historical colour orthophoto G14C26A3, catalogued October 2007 with earlier dates in ancillary metadata. The principal roof mass is south of 5 de Mayo with a distinct central opening. Recent oblique evidence supersedes changes to minor roof coverings. Visual check only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mexicanlibrary.org/archivo/bicentenario/bdb/bdbpdf/MexicoEnElCentenario/MEXICO%20EN%20EL%20CENTENARIO-NUEVOLEON.pdf#page=2",
+      "use": "Müller Hermanos, México en el Centenario de su Independencia, 1910, Nuevo León, p. 393. Inspected the published plate and text confirming the winged figure above the south portico before 1931."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mexicanlibrary.org/books/mexico-en-el-centenario-de-su-independencia/",
+      "use": "Biblioteca Digital Bicentenario. Catalogue record establishing publication in 1910."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blob.elporvenir.mx/pdf/ElPorvenirpdf2025-12-30.pdf#page=16",
+      "use": "El Porvenir, 30 December 2025. The state culture secretary identifies the restored copper Victoria Alada as part of the original ensemble."
+    }
+  ]
+}

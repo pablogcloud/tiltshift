@@ -1,0 +1,168 @@
+{
+  "id": "monterrey-dolores",
+  "name": "Monterrey",
+  "origin": [
+    -100.3164786,
+    25.67740583
+  ],
+  "scale": [
+    100389.57301569046,
+    110783.07238244377
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C26A3 (2026), LiDAR 5 m G14C26A3 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "dolores",
+    "name": "Templo de Nuestra Señora de los Dolores",
+    "center": [
+      -100.31643291,
+      25.67742497
+    ],
+    "zoom": 19.77,
+    "pitch": 62.0,
+    "bearing": -54.0,
+    "altitude": 7.98
+  },
+  "ground": [
+    [
+      24.699,
+      -9.803
+    ],
+    [
+      26.315,
+      3.186
+    ],
+    [
+      15.984,
+      4.471
+    ],
+    [
+      15.932,
+      4.055
+    ],
+    [
+      -1.255,
+      6.192
+    ],
+    [
+      -1.169,
+      6.887
+    ],
+    [
+      -13.097,
+      8.371
+    ],
+    [
+      -13.29,
+      6.822
+    ],
+    [
+      -16.435,
+      7.214
+    ],
+    [
+      -19.808,
+      5.698
+    ],
+    [
+      -20.601,
+      -0.672
+    ],
+    [
+      -17.702,
+      -2.968
+    ],
+    [
+      -14.556,
+      -3.359
+    ],
+    [
+      -14.747,
+      -4.897
+    ]
+  ],
+  "replace": [
+    [
+      [
+        20.752,
+        -8.315
+      ],
+      [
+        22.145,
+        2.879
+      ],
+      [
+        16.895,
+        3.532
+      ],
+      [
+        16.84,
+        3.085
+      ],
+      [
+        -1.985,
+        5.427
+      ],
+      [
+        -1.906,
+        6.062
+      ],
+      [
+        -12.515,
+        7.381
+      ],
+      [
+        -12.699,
+        5.902
+      ],
+      [
+        -16.241,
+        6.343
+      ],
+      [
+        -19.081,
+        5.225
+      ],
+      [
+        -19.78,
+        -0.392
+      ],
+      [
+        -17.3,
+        -2.171
+      ],
+      [
+        -13.758,
+        -2.612
+      ],
+      [
+        -13.949,
+        -4.15
+      ],
+      [
+        -3.341,
+        -5.469
+      ],
+      [
+        -3.27,
+        -4.904
+      ],
+      [
+        15.555,
+        -7.245
+      ],
+      [
+        15.503,
+        -7.662
+      ]
+    ]
+  ]
+}

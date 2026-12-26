@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "id": "monterrey-el-arbol/el-arbol",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "El Árbol at Boulevard Arboleda 400-B, south of La Nube at 400. The 18 September 2023 municipal resolution gives a project height of 137.30 m, 37 levels plus roof and 167 apartments, one less than the early developer figure. Include the approximately 43 by 31.5 m shaft with alternating corner terraces, pale vertical frames, shifted roof steps, glazed upper services and its attached lower wing and pool on level seven. The lower wing makes the whole building roughly 59 by 37 m. The municipal covered-area schedule on p. 49 skips label 13 and gives about 1,184 m² on most upper floors, compared with 1,752 m² on the lower floors and 543 m² on the second penthouse. Use the successive changes for relative mass. Calibrate the arrival level to the flat site, omit below-grade parking and exclude the adjacent gardens, office towers and La Nube. Balcony sizes, terrace arrangement, lobby openings and parapets are estimates. The EdeMX oblique across La Nube shows the green gap and separate lower arrival court. ONE shows the pool and two sides of the complete tower. Tecnovidrio shows the other side with the construction crane still up. No current vertical roof photograph or reliable as-built night view emerged from the municipal and INEGI catalogs, contractor or owner. Treat the developer’s twilight image only as a design illustration. Estimate the hidden roof fittings and use isolated residential lights.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1901900010384012",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 9303686, Casa Club at Sofía 610, marks the western part of Arboleda. ID 9307160, RIC Energy at Ricardo Margáin Zozaya 444, identifies the Equus complex to the east. Both are nearby checks only.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.35480928, 25.64709136 WGS84. Use the 130 m radius around the lot. The 2017 site is a flat, low area west of two similar 70 m office returns and east of the long residential wing. The deep excavation to its north belongs to La Nube. Keep that excavation and the older buildings out of this site.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Confirm the independent southern pad, contrasting it with the excavated neighboring site. Compare the office pair approximately 89 m east and the long residential wing to the west for registration. Grade across the shaft changes by about a metre.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.35480928, 25.64709136 WGS84. Use the 130 m radius around the lot. The 2017 site is a flat, low area west of two similar 70 m office returns and east of the long residential wing. The deep excavation to its north belongs to La Nube. Keep that excavation and the older buildings out of this site.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Confirm the independent southern pad, contrasting it with the excavated neighboring site. Compare the office pair approximately 89 m east and the long residential wing to the west for registration. Grade across the shaft changes by about a metre.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.35480928, 25.64709136. In the 620 m square centered on La Nube at -100.35500260, 25.64810343 select the isolated high component about 112 m south of that shaft. Use connected cells of numerical height at least 68 m and presence at least 0.50. Average cell centers and transform EPSG:32614 to WGS84. The long axis lies 89.4 degrees clockwise from east. At 0.35 presence the center moves less than a metre and the axis varies about two degrees. At 17 m the base extends to the southwest. Effective resolution about 4 m.",
+      "use": "Adapt the 2023 numerical data for position, angle, stepped shaft envelope and southwest extension. Distinguish the block from La Nube over its own 2017 foundation pit and the paired offices immediately east. Each office center matches the independent 2017 survey within about five metres. The drop to the low garden between the projects persists even at an 8 m threshold. Treat the clipped numerical heights as relative only. Several metres of uncertainty at the base.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.odg.com.mx/proyectos/el-arbol",
+      "use": "ONE Development Group. Delivered project, area, architect and launch. The address of the sales office is not a tower anchor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.arboleda.mx/residencial/arbol",
+      "use": "Arboleda. Five lower levels of terrace apartments, lobby, shared pool and lounge on level seven. The district address beneath the amenities is a general contact location."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.odg.com.mx/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Ffef7udrdl2no%2F1fei1gn2UmcdE96asvl5pR%2F1a3efbe4736a5da8dc1db7a913d0a45d%2FCaptura_de_pantalla_2026-01-14_a_la_s__4.22.34%C3%A2__p.m..png&w=1920&q=100",
+      "use": "ONE Development Group, individual photographer unspecified, undated. Tall silver-framed shaft with open, stacked balcony corners."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://transparencia.sanpedro.gob.mx/documentosTransparenciaLinks/5306/600anexo_41059_34729.pdf#page=19",
+      "use": "San Pedro Garza García, Secretaría de Ordenamiento y Desarrollo Urbano, 2023-09-18. Number 400, the older north project, is a separate lot. The earlier 168-unit project on 11-226-002 had 65,206.64 m², agreeing with ONE’s project summary after rounding."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://transparencia.sanpedro.gob.mx/documentosTransparenciaLinks/5306/600anexo_41059_34729.pdf#page=36",
+      "use": "San Pedro Garza García, Secretaría de Ordenamiento y Desarrollo Urbano, 2023-09-18. Height analysis gives the actual project 137.30 m and allowed height 137.50 m. Reported occupation 1,905.75 m²."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://transparencia.sanpedro.gob.mx/documentosTransparenciaLinks/5306/600anexo_41059_34729.pdf#page=43",
+      "use": "San Pedro Garza García, Secretaría de Ordenamiento y Desarrollo Urbano, 2023-09-18. The municipal engineering report names El Árbol, identifies Boulevard Arboleda 400-B, and gives lot 11-226-002 an area of 6,169.76 m²."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://transparencia.sanpedro.gob.mx/documentosTransparenciaLinks/5306/600anexo_41059_34729.pdf#page=48",
+      "use": "San Pedro Garza García, Secretaría de Ordenamiento y Desarrollo Urbano, 2023-09-18. The resolution authorizes completion and identifies 167 apartments across 37 levels and the roof, plus five basement levels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://i.ytimg.com/vi/KJ5uEY8YV4A/maxresdefault.jpg",
+      "use": "EdeMX, aerial photographer unspecified, undated. The rounded wing turns back under La Nube. A clear garden and driveway separate it from the tall, pale and square El Árbol beyond. The dark office slabs are east of that pair. The roof has a pool, screen, angular core and service canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cuatro44.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2F08tcq5urwau4%2F1anxi1oXiya1HAMFb1Fgte%2Fba4c096db9f8a6465d6068e3bf190d99%2FFachada_1.jpg&w=3840&q=75",
+      "use": "ONE Development Group via Cuatro44, undated. El Árbol rises beyond the curving villa wing, on the same side of the gardens as La Nube. The dark slab on the right is separate. This picture predates El Árbol’s completion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.odg.com.mx/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Ffef7udrdl2no%2F5fH26tdewHwfj2QUjfDGrG%2F54d3cab30a7116598ecf96e02a01d77f%2FLaNube-One-23.jpg&w=3840&q=100",
+      "use": "ONE Development Group, photographer unspecified, undated. Finished glass grid and shadowed corner balconies behind the curved tower."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://grupotecnovidrio.com/wp-content/uploads/2024/09/Brochure-corp_may23.pdf#page=42",
+      "use": "Grupo Tecnovidrio, photographer unspecified, 2023-05. The crane is still in place. The narrow side toward the southern garden has a bright rectangular frame over a lower curtain return. Dark vertical slots, stepped top, pale cyan panels and thin corner projections are visible. La Nube sits beyond, confirming the pair."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.odg.com.mx/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Ffef7udrdl2no%2F7KeEzfwFN7nwkmTPGwgQnw%2F70cf1a171b9a16197407f08f99c9342b%2FCaptura_de_pantalla_2026-01-14_a_la_s__4.16.02%C3%A2__p.m..png&w=3840&q=100",
+      "use": "ONE Development Group, photographer unspecified, undated. Finished tile pool, clear guard, pale rectangular opening over a timber bench. The active construction site in the background is a different building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.elarbolarboleda.mx/assets/img/elarbol/home.jpg",
+      "use": "El Árbol / Arboleda, artist unspecified, undated. Marketing illustration, treated as a design study only. It shows landscaped arrival, glazing to the corner balconies and the outline of a shorter side wing. Compare with current photographs. The final lighting remains uncertain."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://transparencia.sanpedro.gob.mx/documentosTransparenciaLinks/5306/600anexo_41059_34729.pdf#page=49",
+      "use": "San Pedro Garza García, Secretaría de Ordenamiento y Desarrollo Urbano, 2023-09-18. Municipal schedule of covered areas shows typical upper plates about 1,184 m² and levels 3–6 about 1,752 m². Upper plates step from 1,109 m² at 34 to 543 m² at 37. Levels 38 and 39 are small services and the schedule skips label 13."
+    }
+  ]
+}

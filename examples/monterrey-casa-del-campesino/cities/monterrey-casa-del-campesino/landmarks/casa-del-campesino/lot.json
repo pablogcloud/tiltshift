@@ -1,0 +1,120 @@
+{
+  "id": "monterrey-casa-del-campesino",
+  "name": "Monterrey",
+  "origin": [
+    -100.3065913,
+    25.66518759
+  ],
+  "scale": [
+    100399.80724509861,
+    110782.8869015095
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C26A3 (2026), LiDAR 5 m G14C26A3 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "casa-del-campesino",
+    "name": "Casa del Campesino",
+    "center": [
+      -100.30660774,
+      25.66519189
+    ],
+    "zoom": 19.045,
+    "pitch": 55,
+    "bearing": 144,
+    "altitude": 2.65
+  },
+  "ground": [
+    [
+      -25.142,
+      -40.264
+    ],
+    [
+      -13.453,
+      46.189
+    ],
+    [
+      25.979,
+      40.858
+    ],
+    [
+      18.135,
+      -17.155
+    ],
+    [
+      15.063,
+      -16.739
+    ],
+    [
+      12.758,
+      -33.784
+    ],
+    [
+      11.668,
+      -33.637
+    ],
+    [
+      11.419,
+      -35.48
+    ],
+    [
+      13.104,
+      -35.708
+    ],
+    [
+      11.812,
+      -45.261
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -24.838,
+        -40.033
+      ],
+      [
+        11.581,
+        -44.957
+      ],
+      [
+        12.8,
+        -35.939
+      ],
+      [
+        11.115,
+        -35.711
+      ],
+      [
+        11.437,
+        -33.333
+      ],
+      [
+        12.527,
+        -33.48
+      ],
+      [
+        14.832,
+        -16.435
+      ],
+      [
+        17.904,
+        -16.851
+      ],
+      [
+        25.675,
+        40.626
+      ],
+      [
+        -13.221,
+        45.885
+      ]
+    ]
+  ]
+}

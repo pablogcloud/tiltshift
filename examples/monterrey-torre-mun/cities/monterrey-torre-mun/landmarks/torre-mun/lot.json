@@ -1,0 +1,104 @@
+{
+  "id": "monterrey-torre-mun",
+  "name": "Santa Catarina",
+  "origin": [
+    -100.43713311,
+    25.65942098
+  ],
+  "scale": [
+    100404.63588371474,
+    110782.7993827344
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C25C3 (2021). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, West, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "torre-mun",
+    "name": "Torre MUN",
+    "center": [
+      -100.43715821,
+      25.65945765
+    ],
+    "zoom": 18.61,
+    "pitch": 56,
+    "bearing": -142,
+    "altitude": 41.69
+  },
+  "ground": [
+    [
+      -11.65,
+      -13.585
+    ],
+    [
+      15.626,
+      -9.05
+    ],
+    [
+      12.05,
+      12.455
+    ],
+    [
+      11.784,
+      12.411
+    ],
+    [
+      8.592,
+      31.607
+    ],
+    [
+      -16.0,
+      27.518
+    ],
+    [
+      -12.808,
+      8.322
+    ],
+    [
+      -15.225,
+      7.92
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -10.552,
+        -11.527
+      ],
+      [
+        13.853,
+        -7.469
+      ],
+      [
+        10.817,
+        10.79
+      ],
+      [
+        10.501,
+        10.738
+      ],
+      [
+        7.311,
+        29.924
+      ],
+      [
+        -14.322,
+        26.328
+      ],
+      [
+        -11.132,
+        7.141
+      ],
+      [
+        -13.588,
+        6.733
+      ]
+    ]
+  ]
+}

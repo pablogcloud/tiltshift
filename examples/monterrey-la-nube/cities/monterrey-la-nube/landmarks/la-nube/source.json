@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "id": "monterrey-la-nube/la-nube",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "La Nube at Arboleda includes its complete tower and the bending, stepped villa podium. Cuatro44 reports 35 levels and 132 m. Use the design architect’s 130 m and the two published amenity levels. The upper shaft is about 51 by 28 m with a 44 by 28 m villa envelope turning east. Keep the separate 400-B tower and the opposite block beyond Sofía street outside this footprint. A continuous basement excavation, the stepped connection in the architects’ photographs and a low gap to the next property support a single structure here. Exact lobes, terrace steps, floor pitch, service enclosures, entrances and balcony details are estimates. Keep the residential lighting sparse as in the Cuatro44 dusk view. The high EdeMX obliques show the open crest, angled core, canopy and curving villa wing. Pelli Clarke & Partners show the overall terrace progression and Cuatro44 confirms the upper pool. INEGI and the municipal open data catalog did not yield a cleared vertical photograph of the completed site. Hidden roof surfaces and villa levels are approximate.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1901900010384012",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 9303686, Casa Club at Sofía 610, marks the western part of the block. ID 9307160, RIC Energy at Ricardo Margáin Zozaya 444, identifies the Equus offices toward its east. Both are neighboring checks.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.3550026, 25.64810343 WGS84. Inspect a 190 m radius south of Sofía street. The 2017 ground shows a connected basement excavation in the north portion of the block. Compare the flat unbuilt pad directly south of it with the two existing office towers farther east. Use the surveyed shaft of Torre Sofía 160 m to the east for control.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Locate the joined north and south foundation volumes of La Nube. The site falls by about 17 m into the open excavation in 2017. Use finished grade around the rim for the shared lobby level and exclude the unbuilt pad south of it. INEGI alone cannot locate the upper roof.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.3550026, 25.64810343 WGS84. Inspect a 190 m radius south of Sofía street. The 2017 ground shows a connected basement excavation in the north portion of the block. Compare the flat unbuilt pad directly south of it with the two existing office towers farther east. Use the surveyed shaft of Torre Sofía 160 m to the east for control.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Locate the joined north and south foundation volumes of La Nube. The site falls by about 17 m into the open excavation in 2017. Use finished grade around the rim for the shared lobby level and exclude the unbuilt pad south of it. INEGI alone cannot locate the upper roof.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.3550026, 25.64810343. Use the 620 m square centered at -100.35500260, 25.64810343. At numerical height at least 68 m and presence at least 0.50, select the long northern return over the 2017 excavation. Transform cell centers from EPSG:32614 to WGS84 and average. The long axis is 64.3 degrees clockwise from east. At 53 m check the separate southern wing oriented about 3 degrees clockwise from east. At 34 m they form one connected component. Its southern edge stays apart from the square El Árbol even at 17 m. Effective resolution about 4 m, several metres of uncertainty.",
+      "use": "Adapt the 2023 numerical height and presence values for the principal tower center and orientation, the bent connector and the southern villa envelope. Exclude the isolated high return 112 m farther south. The existing Sofía control matches its INEGI center within about 3 m. La Nube’s upper center varies less than two metres between 0.35 and 0.50 presence. The clipped values cannot establish roof height. Cross-check against the basement excavation, municipal address history and current obliques.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pcparch.com/work/la-nube",
+      "use": "Pelli Clarke & Partners. Completion and height, tower-villa relationship, transition from terracotta to glass, individual lobes and continuously undulating slab edges."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cuatro44.com/proyectos/la-nube",
+      "use": "Cuatro44. Executive design, alternate height and floor count. Amenity terrace on level 17."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.arboleda.mx/residencial/la-nube",
+      "use": "Arboleda. Developer confirms pool terraces on levels 17 and 35 and identifies the tower and villas as a single residential project. The footer gives a district address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pcparch.com/media/pages/work/la-nube/ffd261298f-1737998578/la-nube-hero-image.jpg",
+      "use": "Jeff Goldberg / ESTO, principal photography credited by Pelli Clarke & Partners, undated. Angular open crown above the lobes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pcparch.com/media/pages/work/la-nube/05bc5120b6-1737998553/la-nube-clouds.jpg",
+      "use": "Jeff Goldberg / ESTO, principal photography credited by Pelli Clarke & Partners, undated. Bronze-toned slab edges and curved glass."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pcparch.com/media/pages/work/la-nube/7e4b42b776-1737998565/la-nube-sunset.jpg",
+      "use": "Jeff Goldberg / ESTO, principal photography credited by Pelli Clarke & Partners, undated. The full-height upper shaft rests on a terraced, tapering villa podium."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://vitrocanceles.com.mx/wp-content/uploads/2026/11/LaNube_Mty_03.jpg",
+      "use": "Vitrocanceles, individual photographer unspecified, undated. Curved glazing transitions between terracotta and metal panel bands."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://transparencia.sanpedro.gob.mx/documentosTransparenciaLinks/5306/600anexo_41059_34729.pdf#page=19",
+      "use": "San Pedro Garza García, Secretaría de Ordenamiento y Desarrollo Urbano, 2023-09-18. Municipal resolution distinguishes Boulevard Arboleda 400 at lot 8A, 11-226-001, from the separate El Árbol lot 11-226-002. It cites an earlier 79,215 m² residential project with five shared basement levels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.odg.com.mx/proyectos/la-nube",
+      "use": "ONE Development Group. Delivered 35-level project with a reported 79,306 m². The 2016 date is the launch."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.lanubearboleda.mx/residencias.html",
+      "use": "La Nube Arboleda. One and two-level units occupy the adjoining villa building. The architect identifies the same component as a podium meeting the tower at mid-height."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cuatro44.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2F08tcq5urwau4%2F7lJggY5u9ebYnovI2UAcQ8%2F7813cbae154a6d7812fa8b27c328b626%2FLaNube-One-14__1_.jpg&w=3840&q=75",
+      "use": "ONE Development Group via Cuatro44, undated. Only isolated homes glow warm against a dark blue glass envelope. The horizontal balcony returns remain dark."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cuatro44.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2F08tcq5urwau4%2F5xLLybpQPL7xKT4y1GO3dz%2Ffc4317de81cf462791dd52131cbbd201%2F1b739097a8d05178883074d23852dd6c.jpg&w=3840&q=75",
+      "use": "ONE Development Group via Cuatro44, undated. Two distinctly rounded lobes enclose the receding balcony stack, framed with terracotta-low and silver-high strips."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cuatro44.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2F08tcq5urwau4%2F2JYY59V3cD6HviMdmThaAC%2Fd713a58a2d1bafd6773f4db778dfadb0%2F673aba36f2a282ad55d306bccbd00a51.jpg&w=3840&q=75",
+      "use": "ONE Development Group via Cuatro44, undated. Pool terrace with curved transparent screen and a pale open trellis."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cuatro44.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2F08tcq5urwau4%2F4ku1utec1SQGgJ2UW9Yucw%2F99774679ed6a3547818b130909c7861f%2F7d5990931ce4d32c3316ee52b86abdd2.jpg&w=3840&q=75",
+      "use": "ONE Development Group via Cuatro44, undated. A continuous sweep of lower slab edges follows the tower into the villa podium, with a dark soffit and warm inset panels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.odg.com.mx/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Ffef7udrdl2no%2F5fH26tdewHwfj2QUjfDGrG%2F54d3cab30a7116598ecf96e02a01d77f%2FLaNube-One-23.jpg&w=3840&q=100",
+      "use": "ONE Development Group, photographer unspecified, undated. The stepped villa link abuts the back of the tower. White-banded Sofía and pale, square El Árbol are distinct neighboring buildings beyond it."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://i.ytimg.com/vi/KJ5uEY8YV4A/maxresdefault.jpg",
+      "use": "EdeMX, aerial photographer unspecified, undated. The rounded wing turns back under La Nube. A clear garden and driveway separate it from the tall, pale and square El Árbol beyond. The dark office slabs are east of that pair. The roof has a pool, screen, angular core and service canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://i.ytimg.com/vi/KJ5uEY8YV4A/hq3.jpg",
+      "use": "EdeMX, aerial photographer unspecified, undated. The upper curtain is open rather than a solid cap, wrapping two pale canopies and an angled mechanical penthouse."
+    }
+  ]
+}

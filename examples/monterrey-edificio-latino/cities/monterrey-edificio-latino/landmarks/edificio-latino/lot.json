@@ -1,0 +1,68 @@
+{
+  "id": "monterrey-edificio-latino",
+  "name": "Monterrey",
+  "origin": [
+    -100.31101904,
+    25.67089998
+  ],
+  "scale": [
+    100395.02300627486,
+    110782.97361141267
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C26A3 (2026), LiDAR 5 m G14C26A3 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    }
+  ],
+  "place": {
+    "id": "edificio-latino",
+    "name": "Edificio Latino",
+    "center": [
+      -100.31108915,
+      25.67088639
+    ],
+    "zoom": 18.39,
+    "pitch": 60,
+    "bearing": -145,
+    "altitude": 53.5
+  },
+  "ground": [
+    [
+      -30.651,
+      -5.812
+    ],
+    [
+      13.438,
+      -12.205
+    ],
+    [
+      17.147,
+      13.378
+    ],
+    [
+      -27.533,
+      15.693
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -29.653,
+        -5.199
+      ],
+      [
+        12.803,
+        -11.355
+      ],
+      [
+        16.257,
+        12.466
+      ],
+      [
+        -26.761,
+        14.743
+      ]
+    ]
+  ]
+}

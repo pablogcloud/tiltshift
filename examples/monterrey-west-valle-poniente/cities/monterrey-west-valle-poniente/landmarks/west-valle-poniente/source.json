@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "id": "monterrey-west-valle-poniente/west-valle-poniente",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "WEST Valle Poniente is the pair of apartment towers sharing the original club and parking structure on Alfonso Reyes. Include the two towers, their open roof frames and the single elevated pool and arrival deck. The separate Farmacias del Ahorro office to the south, taller LOVFT to the east and the later WE2T and W3ST phases stay outside. Use the builder-era account of 83.3 m from the street for the overall height. It specifies 23 residential levels above ground-floor amenities and four underground parking levels. Neither numerical peak values nor the earlier twenty-storey concept were used as the final building height. The entry bays, pavement steps and residential lighting are estimates. The lower survey component loses its height signal in the south forecourt, which is left clear. The live test flags a service drive. Leave the road and drive edges alone. This site lies inside the INEGI block and more than 32 m from the nearest public street axis. The NEST aerial dated 28 October 2026 shows the stepped-back upper rooms, thin overhanging flat roofs and enclosing vertical slabs of the two finished residential towers behind the new work. No direct overhead photo of the completed original roof was found. The intermediate terrace edge, equipment locations and structural depth of the roof frames are approximate. Evalor’s completed office photos distinguish the actual tower finish from the earlier dusk illustration.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1904800010333046. Check 19e 1904800010256700007 Alfonso Reyes, 1904800010066300001 Fidel Velázquez and 1904800010213000002 Francisco Villa.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "IDs 9450904 Farmacias del Ahorro, 9392528 NLN MTCW Corporativo and 6213271 Advenio Farmacias del Ahorro identify the Alfonso Reyes 100 frontage. These are addresses at the separate office component, south of both residential towers. The residential property is 100-B.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c3",
+      "record": "G14C25C3 MDS · -100.4422879, 25.65979114 WGS84. Inspect a 120 m radius about the midpoint. The source survey on 2 February 2017 predates both towers. The later common footprint has no return higher than 4 m over grade, with a median ground height of 667.6 m and central 90 percent from 666.7 to 670 m. To the east a tall narrow footprint reaches 132 m. It is a different building.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Check the pre-existing east neighbor and choose the undeveloped strip fronting Alfonso Reyes. Set a level stepped base on this part of the earlier grade. The two high returns in 2023 are distinct from the older tower and from the low offices to the south.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851370_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C3, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c3",
+      "record": "G14C25C3 MDT · -100.4422879, 25.65979114 WGS84. Inspect a 120 m radius about the midpoint. The source survey on 2 February 2017 predates both towers. The later common footprint has no return higher than 4 m over grade, with a median ground height of 667.6 m and central 90 percent from 666.7 to 670 m. To the east a tall narrow footprint reaches 132 m. It is a different building.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Check the pre-existing east neighbor and choose the undeveloped strip fronting Alfonso Reyes. Set a level stepped base on this part of the earlier grade. The two high returns in 2023 are distinct from the older tower and from the low offices to the south.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852858_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C3, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023-west",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_2zXsb-BTGbs.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.4422879, 25.65979114. In a square 828 m across centered at −100.44268026, 25.65898930, choose the pair of new components north of the office frontage at 68 m and presence at least 0.50. Mean centers in EPSG:32614 transformed to WGS84 are −100.44234089, 25.66002769 and −100.44223491, 25.65955459. Use their common midpoint. Both shift by less than 0.2 m at 75 m. Effective resolution about 4 m.",
+      "use": "Adapt the almost parallel 36 by 30 and 34 by 28 m envelopes to one pair of slabs parallel to the street. They turn around 77.0 and 77.5 degrees clockwise from east. A common support is visible at 4 m with 0.12 presence and at 6 m with 0.15. The lower extent is less certain. Cross-check with the 2017 east tower, independent address and the published club, parking levels and side views of the original pair. The later phases are outside this selection.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_2zXsb-BTGbs.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, West, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nest.com.mx/proyecto/west",
+      "use": "NEST. Established residential phase marked finished, with occupied homes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.ctfassets.net/pdlb5p6go5he/5DOKuNb4Vy674WquI7s4YX/588ceedcda887892235cd7845e8ba817/west-feature-image_3x.png?w=3840&fm=webp&q=85",
+      "use": "NEST, creator unspecified, undated. The developer depicts narrow paired towers with dark enclosing frames. Promotional view, exact finish and image processing unverified."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.ctfassets.net/pdlb5p6go5he/5RsiBmfQnZz4y89RVVnSTm/880667d2b443c9327dd4384c3b8b8806/DJI_20261028100030_0151_D.JPG?w=2000&fm=webp&q=75",
+      "use": "NEST, individual photographer unspecified, October 2026, 2026-10-28. Identify only the two finished buildings at the left behind the new work. Paired recessed balconies on the back elevation are separated by opaque panels. The upper apartments step back under a projecting flat canopy. Do not copy the unfinished third structure."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://infoobras.mx/alistan-fase-estructural-de-torres-de-depas-en-valle-poniente/",
+      "use": "Infoobras, 2019-02-15. Two towers designed by KMD, 23 apartment levels over ground-floor amenities, four parking basements, projected 83.3 m from street level. This was a construction-stage report."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://infoobras.mx/levantan-ultimos-niveles-de-complejo-de-depas-en-valle-poniente/",
+      "use": "Infoobras, 2020-05-22. Site visit near completion of concrete work. Identifies the two residential buildings opposite the US consulate, a common clubhouse and pool, and the separately occupied office building for Farmacias del Ahorro."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://nidoregio.com/public/project.php?property_id=13",
+      "use": "Nido Regio. Site text gives Alfonso Reyes 100-B and the cluster identity. The brochure and the construction report both quote 83.3 m. Only its address and project text are used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.kmdarchitects.com/valle-poniente",
+      "use": "KMD Architects. Earlier proposal of twenty storeys and three parking basements. Use solely for design authorship. The 2019 construction report supersedes those counts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://evalor.mx/proyectos/west/",
+      "use": "Evalor. The separate glazed office component contains five office levels and four parking levels. Distinguish it from the WEST residential pair."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://evalor.mx/_astro/10-1.BHYx02DT_Z1O301g.webp",
+      "use": "Evalor, photographer not identified, undated. The two pale stone and glass residential buildings stand behind the sunshades of the corner offices. Tall open hoods, dark recessed balconies and a two-part opening in the outer wall near the roof. The dark tower with a red projection is LOVFT."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://evalor.mx/_astro/5-3.jJDVNTTY_Z1qVdxl.webp",
+      "use": "Evalor, individual photographer unspecified, undated. Deeply shaded stacked corner balconies behind the office. Illumination is much more subdued than in the evening marketing illustration."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.ctfassets.net/pdlb5p6go5he/6zv21gUKsMkzvN7ipUoO4k/daa3bd370cd90550bc0a47115d2a5d85/4_SLIDER.jpg?w=2700&fm=webp&q=85",
+      "use": "NEST, individual photographer unspecified, undated. The amenity terrace includes a long rectangular pool with pale paving, planting along the edge and open seating."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.ctfassets.net/pdlb5p6go5he/56seTX873niWo4YA0E7zqP/9a4b1b055c4fc3cd2179539144173d79/2_SLIDER.jpg?w=2700&fm=webp&q=85",
+      "use": "NEST, individual photographer unspecified, undated. Cream stone and indirect amber lighting below the tall ceiling at reception."
+    }
+  ]
+}

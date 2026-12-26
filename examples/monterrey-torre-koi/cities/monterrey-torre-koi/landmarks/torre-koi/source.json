@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "id": "monterrey-torre-koi/torre-koi",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Torre KOI is the tall Siqueiros-facing building of Complejo VAO. Only the tower and its adjoining section of the raised arrival and service deck are included. The lower office wing to the northeast, both named LIU towers, the west service hall and public streets are outside this lot. The 2017 INEGI surface minus terrain gives a near-square 46 m shaft turning about 6 degrees clockwise from east, a clipped southeast corner and a southwest-shifted crown of roughly 30 m. The grade changes by a few metres across the site. The base is leveled locally. CVU gives the completed architectural height of 279.1 m, compared to 279.5 m from Vitro. The 2017 survey predates final completion. Office and residential plate divisions, exact extent of shared parking beneath the terrace, entries, crown plant and individual window bays are estimates. No artwork or logos. The San Pedro open-data catalog, INEGI orthophoto listings and architecture galleries yielded no cleared vertical photo of the finished tower. Obliques from VFO and IDEI show the cluster arrangement, setback and ribbed roof enclosure. Approximate the hidden roof deck.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 190190001044A046",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 9238311, Banorte módulo KOI, David Alfaro Siqueiros 106. IDs 12272732, VAO 2, and 11757364, LIU West, identify the adjacent site.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.3218909, 25.6421374 WGS84. Inspect 175 m around this point. The isolated southern roof above 115 m at VAO reaches about 265 m in February 2017. Separate its 13 m contour from LIU to the north and the service building to the west. Examine setbacks above 160 and 210 m.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Position KOI on the southern part of the shared parking deck. Infer the sloped street edge, footprint, shoulders, top offset and azimuth.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.3218909, 25.6421374 WGS84. Inspect 175 m around this point. The isolated southern roof above 115 m at VAO reaches about 265 m in February 2017. Separate its 13 m contour from LIU to the north and the service building to the west. Examine setbacks above 160 and 210 m.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Position KOI on the southern part of the shared parking deck. Infer the sloped street edge, footprint, shoulders, top offset and azimuth.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/torre-koi/13057",
+      "use": "Council on Vertical Urbanism. Completed 2017, architectural height and floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.v-fo.com/projects/koi-tower/",
+      "use": "VFO Arquitectos. Faceting in response to landscape and wind. Service levels raise the shared VAO plaza 15 m above the street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://projects.vitroglazings.com/koi-sky-residences/?lang=es",
+      "use": "Vitro Architectural Glass. Address, bluish reflective façade, glass and metal faceting, published completion dimensions."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.v-fo.com/upload/v-fo/media/imagenes/torre-koi_01.jpg",
+      "use": "VFO Arquitectos, photographer unspecified, undated. Tower distinction from two lower LIU siblings, ribbed crown, raised plaza and planted sloping roof."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://projects.vitroglazings.com/project-assets/images/720/koi%20(4).jpg",
+      "use": "Vitro, photographer unspecified, undated. Corner terraces and central recessed balcony stack."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://projects.vitroglazings.com/project-assets/images/720/koi%20(2).jpg",
+      "use": "Vitro, photographer unspecified, undated. Vertical blue metal and glass fins change into fine horizontal trim above the lower block."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Ko_by_Victor_M._Torres.jpg",
+      "use": "Shiroka via Wikimedia Commons, 2017-11-02. Stepped shoulder, terminal fins and dark horizontal office glazing behind the elevated approach."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.skyscrapercenter.com/building/torrekoi_ext-top_-28c-29idei.jpg",
+      "use": "IDEI via The Skyscraper Center, undated. Tall ribbed metal screens rise from a glazed high belt, standing above pronounced pale floor edges."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.skyscrapercenter.com/building/torrekoi_ext-night_-28c-29idei.jpg",
+      "use": "IDEI via The Skyscraper Center, undated. A few strong cool lights and pale rim strips punctuate a largely dark shaft. The common base is warmer than the tower."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://obras.expansion.mx/construccion/2018/04/27/torre-koi-asi-se-construyo-el-rascacielos-mas-alto-de-mexico",
+      "use": "Obras / Expansión, interviews with VFO and Stark + Ortiz. Five underground parking levels, offices below homes, stepped mass, shared raised plaza with a reflecting pool."
+    }
+  ]
+}

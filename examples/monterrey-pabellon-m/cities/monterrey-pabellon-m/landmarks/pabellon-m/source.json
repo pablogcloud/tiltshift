@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "id": "monterrey-pabellon-m/pabellon-m",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Connected Pabellón M development at Juárez 1102. Includes the hotel and office tower, the lower convention and commercial wings, cinemas and ovoid auditorium on their shared base. Excludes the neighboring hotel, public streets and pedestrian bridge beyond the block. Landa + Martínez give 206.5 m and 52 levels. INEGI elevations based on 2017 imagery locate the roughly 33 m square upper roof about 48 m west and 47 m south of the lot origin in the rotated frame. The block and surface support an angle near −11 degrees. The auditorium reaches about 44 m and the western hall about 55 m. The structure behind the glazing, multipurpose wing divisions, roof fixtures, ground entrances, room use and exact panel rhythm are estimates. The contiguous commercial plinth, recessed connections and south arrival are simplified on level ground. No lettering, tenant branding or artwork.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1903900011686028",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 6148094, Pabellón M, Benito Juárez 1102",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.31684908, 25.66566392 WGS84. 135 m about the reported lot center. Isolate the SW roof over 100 m and the north, west and auditorium roofs above 18 m.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Rectify the connected podium and locate the southwest tower, north wing and auditorium on its east. Estimate height changes and replacement boundary.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.31684908, 25.66566392 WGS84. 135 m about the reported lot center. Isolate the SW roof over 100 m and the north, west and auditorium roofs above 18 m.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Rectify the connected podium and locate the southwest tower, north wing and auditorium on its east. Estimate height changes and replacement boundary.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://landamartinez.com/proyectos/pabellon-m/",
+      "use": "Landa + Martínez, built in 2016. Height, level count, office and hotel program, six commercial levels and metal-clad auditorium."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://landamartinez.com/wp-content/uploads/2024/04/Slider2-31.jpg",
+      "use": "Landa + Martínez project gallery, overhead at dusk, capture date unspecified. Square landing deck, paired parallel projecting fins, pale auditorium east of the tower, long flat north and west roofs. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://landamartinez.com/wp-content/uploads/2018/07/DD-P9-PM-06-scaled.jpg",
+      "use": "Project photographers via Landa + Martínez. Dark volumes meet a pair of open transfer levels behind projecting concrete walls."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://landamartinez.com/wp-content/uploads/2018/07/DD-LM-T411-09-1-scaled.jpg",
+      "use": "Landa + Martínez, sunset oblique. Blue-green glazing, concrete blades above the roof edge, amber lobby uplighting and sparse rooms."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://landamartinez.com/wp-content/uploads/2018/07/MG_4208-2048x1377.jpg",
+      "use": "Landa + Martínez. Deep commercial atrium, broad concrete piers, layered galleries and warm concealed lighting."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Pabell%C3%B3nM_vista_completa.jpg",
+      "use": "Andrés Agustín I, September 2022. The lower two tower volumes are separated from the crown by deep shadow gaps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Pabell%C3%B3nM_Arqut.jpg",
+      "use": "Andrés Agustín I, September 2022. Pale seams of the auditorium, dark display box and glazed arrival."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Pabell%C3%B3n_M.jpg",
+      "use": "Andrés Agustín I, September 2022. Recessed lower glazing and concrete edges."
+    }
+  ]
+}

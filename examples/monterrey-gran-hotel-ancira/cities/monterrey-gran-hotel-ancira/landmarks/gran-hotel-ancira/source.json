@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "id": "monterrey-gran-hotel-ancira/gran-hotel-ancira",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "The 1912 Beaux-Arts hotel after its western extension and additional mansard floor. The rounded Hidalgo entrance has a recessed portico, attics and bowed balconies. The Ocampo corner has a chamfer and a single high dormer. Original simplified stone ornament, night accents and canopies. INEGI defines the three street frontages, roof breaks, covered atrium and central equipment. Approximate upper roof fittings, internal service walls, bay spacing and entrance depths. The lower neighbouring property on Hidalgo and separate parking are outside this footprint. No lettering, logos, portraits or reproduced reliefs.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m block 1903900011741004. 19e Miguel Hidalgo y Costilla 1903900010960100028 north of the hotel, Melchor Ocampo 1903900010694200004 to its south and Mariano Escobedo 1903900011310600001 to its east.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 6364885 Gamma Gran Hotel Ancira, Melchor Ocampo 443. ID 2918516 Dirección de Patrimonio Municipal, Hidalgo 430 in the lower northwest section of the block.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.31269436, 25.66600196 WGS84. Local axes at −10.6° from east. Search ±49 by ±30 m for the continuous roof above 18 m between Ocampo and Hidalgo. The 18 to 22 m contours give a width of 81 to 84 m and a depth of 52 to 54 m. The Hidalgo wing ends near x −22 m. The south extension reaches x −41 m. The central low rectangle at x 6 to 26 and y −7 to 10 is part of the covered hotel.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Orient to the three streets and roof signal. Follow the western step back to exclude the different 8 to 13 m premises in the northwest. Keep the Ocampo footprint within the 19m block, excluding projecting shades and the drop-off. The median north edge of the 22 m contour is near y 25.8 m. The 21 m contour typically reaches x ±40 m on the sides. The street-facing roof is about 23 to 24 m high. The two central plant rises near x −5, y 7 and x −1, y −6 reach about 30 and 29 m.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.31269436, 25.66600196 WGS84. Local axes at −10.6° from east. Search ±49 by ±30 m for the continuous roof above 18 m between Ocampo and Hidalgo. The 18 to 22 m contours give a width of 81 to 84 m and a depth of 52 to 54 m. The Hidalgo wing ends near x −22 m. The south extension reaches x −41 m. The central low rectangle at x 6 to 26 and y −7 to 10 is part of the covered hotel.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Orient to the three streets and roof signal. Follow the western step back to exclude the different 8 to 13 m premises in the northwest. Keep the Ocampo footprint within the 19m block, excluding projecting shades and the drop-off. The median north edge of the 22 m contour is near y 25.8 m. The 21 m contour typically reaches x ±40 m on the sides. The street-facing roof is about 23 to 24 m high. The two central plant rises near x −5, y 7 and x −1, y −6 reach about 30 and 29 m.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.31269436, 25.66600196. Within ±49 m east and ±30 m north in the rotated frame, check the 22 to 24 m roof stepping back in the northwest, the lower 13 to 16 m interior at x 11 to 26, and two 28 to 30 m returns close to the central plant. The 2007 grid is too coarse for individual bays or dormers.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.31269436, 25.66600196. Within ±49 m east and ±30 m north in the rotated frame, check the 22 to 24 m roof stepping back in the northwest, the lower 13 to 16 m interior at x 11 to 26, and two 28 to 30 m returns close to the central plant. The 2007 grid is too coarse for individual bays or dormers.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=monumento_icahe&table_id=1507",
+      "use": "Secretaría de Cultura, SIC. History, western extension and added mansard roof. No linked map data used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.redalyc.org/pdf/402/40211814003.pdf",
+      "use": "Ciencia UANL, El primer centenario del Gran Hotel Ancira. Entrance opposite Plaza Hidalgo, leaded-glass lobby, hotel additions, executive floor and motor entrance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.fiestamericanatravelty.com/gamma-hoteles/hoteles/gamma-monterrey-gran-hotel-ancira/galeria",
+      "use": "Gamma, official gallery, exterior and night photographs. Red ground-floor awnings on Escobedo, bevel at Ocampo, dark mansards with individually lit dormers and warm uplights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Gran_Hotel_Ancira_desde_la_Plaza_Hidalgo.jpg",
+      "use": "Luis Alvaz, 2004. Plaza Hidalgo entrance and recessed white columns. Rounded balcony with balustrade, three-window bay, round sidelights and arched upper crest."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:HOTEL_ANCIRA.jpg",
+      "use": "Documentacion LABNL, 2014. Projecting cornice, dormer profiles and light wrought metal balcony guards."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Gran_Hotel_Ancira_Monterrey.jpg",
+      "use": "Rick González, 2015. Night appearance of historic corner, lit crown and relatively dark guest floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI, historical colour orthophoto G14C26A3, catalogued October 2007 with earlier dates in ancillary metadata. The roof surrounds a lighter rectangular central cover. The west end steps back on the Hidalgo side. Visual check only."
+    }
+  ]
+}

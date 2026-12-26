@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "id": "monterrey-edificio-latino/edificio-latino",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "The Condominio del Norte in central Monterrey opened in 1961. The upper slab measures roughly 28 × 17 m on the 2017 surface and 31 × 19 m in the older survey. The two fits agree on the center within a metre. The finer fit receives twice the weight. The offset commercial wing occupies the corner to the west and follows the change in street angle. The southern neighbor and the tower east of the site are separate. The main roof is estimated from the 84 m plateau with the eastern service head rising towards the older 89 m return. Published heights disagree. The open crown and aerial above the surveyed roof, number of facade modules, podium recesses and night lighting are estimates. Advertising and the modern mural are omitted. Historical obliques and a 2007 orthophoto supplement the front photos. No clear recent overhead or uncluttered night view was found.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1903900011690003. Northwest corner at Juan Ignacio Ramón and Mariano Escobedo in 19e. The larger city block includes multiple buildings.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "IDs 11742336 at Juan Ignacio Ramón 506 and 6236155, Edificio Latino at 504. Use for the two frontages only.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.31101904, 25.67089998 WGS84. Find the isolated slab within 21 m east and west and 15 m north and south. Fit an 11–83 m ramp and check contours at 45 m. Compare the 18 m annex on the west to the lower northern frontage.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Estimate the slab, annex, skew of the street facade and stepped roof. The two ground grids and the block corner resolve the lower building adjoining the tower.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.31101904, 25.67089998 WGS84. Find the isolated slab within 21 m east and west and 15 m north and south. Fit an 11–83 m ramp and check contours at 45 m. Compare the 18 m annex on the west to the lower northern frontage.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Estimate the slab, annex, skew of the street facade and stepped roof. The two ground grids and the block corner resolve the lower building adjoining the tower.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.31101904, 25.67089998. Examine the 45 m upper contour within 22 m and compare with the west wing at 14–20 m. Check the highest return separately from the narrow mast.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.31101904, 25.67089998. Examine the 45 m upper contour within 22 m and compare with the west wing at 14–20 m. Check the highest return separately from the narrow mast.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://patrimoniomonterrey.com/propiedades/condominio-del-norte-edificio-latino",
+      "use": "Patrimonio de Monterrey, record 056. Architects, construction dates, corner location, later broadcast use and an unfinished 1960 view."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://fermintellez.blogspot.com/2013/10/el-condominio-del-norte-edificio-latino.html",
+      "use": "Fermín Téllez. Historical rear and roof obliques, podium and side elevations, separate stair tower and later glazing in the October 2008 view."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://marisolrodriguezrealestate.easybroker.com/property/renta-oficinas-torre-latino",
+      "use": "Marisol Rodríguez, listing EB-UP6081. The street facade in a photograph marked 2013 has blue strip glazing, pale end walls and a projecting frame above the entrance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.flickr.com/photos/fermin_tellez/2849863544",
+      "use": "Fermín Téllez. Dusk silhouette showing steps at the service core and a slender communications mast."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://es.wikipedia.org/wiki/Edificio_Latino",
+      "use": "Secondary height claim and office use. Height descriptions vary in their treatment of the aerial. No position used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Vista_a_la_Macroplaza_de_Monterrey_desde_LABNL.jpg",
+      "use": "Christian Cariño, 5 June 2026. North face at the right of the photograph. The pale mullion divides broad ribbon glazing from the recessed east bay. The split crown, curved penthouse canopy, antenna and uneven street base remain in place."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI, G14C26A3, October 2007. Qualitative check of the pale side wing, service roof and surrounding roofs. No photo measurements."
+    }
+  ]
+}
