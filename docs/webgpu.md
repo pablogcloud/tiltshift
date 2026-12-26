@@ -21,6 +21,8 @@ The explorer uses the same terrain on both renderers. SDK callers can opt in wit
 
 At zoom 9 and closer, the camera follows [Mapzen elevation](sources.md#world-terrain) with 1.25× vertical exaggeration. The map checks the view after movement ends. The `'us'` bounds include neighboring areas across borders. City pack rectangles retain their local relief. Standalone models remain rigid and use elevation at their anchor, so the entire footprint need not meet a steep slope. The existing `terrain` option controls local city relief independently.
 
+Outside the United States much of this elevation comes from radar, which records treetops and roofs. From level 12 up, [broad-ground.ts](../src/broad-ground.ts) replaces those bumps with a surface averaged over about 150 m, so level streets do not rise over low buildings. Ground steeper than 35% keeps its full detail, with a blend from 15%. On such hills a slope can still cover part of a wide, low building. The bare ground surveys of the United States stay as they are.
+
 ## Terrain rendering
 
 Both backends share MapLibre's DEM selection, camera, terrain mesh and picking. The WebGPU backend draws each stack of roads, fills and imagery into mipmapped textures. A displaced grid drapes them over the DEM. The depth pass handles label visibility. Buildings use centroid elevation and extend ground-level walls below the surface.

@@ -30,8 +30,10 @@ test('the terrain index covers tile boundaries and honors later catalog addition
 test('only matching public elevation requests are transformed',()=>{
   const f=foundationTerrain(()=>[lot]);
   assert.deepEqual(f.tile(terrarium+'15/16384/16384.png'),{z:15,x:16384,y:16384});
-  for(const url of ['https://example.org/15/16384/16384.png',terrarium+'13/4096/4096.png',
-    terrarium+'15/16390/16384.png',terrarium+'15/16384/16384.pbf'])assert.equal(f.tile(url),undefined);
+  // Denver is inside the surveys of the United States and has no lot here.
+  for(const url of ['https://example.org/15/16384/16384.png',terrarium+'11/1024/1024.png',
+    terrarium+'15/6827/12436.png',terrarium+'15/16384/16384.pbf'])assert.equal(f.tile(url),undefined);
+  assert.deepEqual(f.tile(terrarium+'13/4096/4096.png'),{z:13,x:4096,y:4096});
 });
 
 test('a footprint crossing the dateline is local to the adjacent tiles',()=>{
