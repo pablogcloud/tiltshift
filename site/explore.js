@@ -1,5 +1,6 @@
 import {enableShare,viewport} from './ui/share.js'
 import {isNight} from './ui/theme.js'
+import {surveyLinks} from './ui/survey-links.js'
 import {loadHomes} from './ui/homes.js'
 import {mapHeading,mapTitle} from './ui/title.js'
 import {startFiles,initialCatalog,regionAt} from './ui/startup.js'
@@ -49,7 +50,7 @@ const near=()=>viewpoint.center&&cityNear(viewpoint.center,viewpoint.zoom)?.id
 const opening=viewpoint.center?undefined:Array.from(city.options).find(o=>o.value===preferred)?.value||
   (preferred||placeId?undefined:city.value)
 let redirect=startFiles(opening,{
-  view:viewpoint.center&&[...viewpoint.center,viewpoint.zoom],place:placeId,preview:true,windows,first,
+  view:viewpoint.center&&[...viewpoint.center,viewpoint.zoom],place:placeId,preferred,preview:true,windows,first,
   // Use the same module as the SDK. Requesting the library separately
   // would make some phones download it twice.
   world:()=>import('./instant/map.js').catch(()=>{})
@@ -119,9 +120,9 @@ function styleControls(scene){
 }
 // Load the selected model's public credit history independently of drawing.
 // A late response from the previous selection must never replace this one.
-let creditKey,creditRequest
+let creditKey,creditRequest,links=surveyLinks([])
 function loadCredits(){
-  const key=city.value&&place.value?city.value+'/'+place.value:''
+  const key=city.value&&place.value?links.source(city.value,place.value)+'/'+place.value:''
   if(!window.map||key===creditKey||!['tiltshiftmaps.com','www.tiltshiftmaps.com'].includes(location.hostname))return
   creditKey=key
   creditRequest?.abort()
@@ -137,7 +138,7 @@ function updateURL(){
   loadCredits()
   ride.hidden=place.value!=='roosevelt-tram'
   const search=new URLSearchParams()
-  if(city.value)search.set('city',city.value)
+  if(city.value)search.set('city',links.source(city.value,place.value))
   if(place.value)search.set('place',place.value)
   if(viewpoint.center){
     viewport(search)
@@ -176,9 +177,12 @@ async function start(){
   const {createMap,loadCatalog,drawStill}=await import('./instant/instant.js')
   const catalog=await initialCatalog(loadCatalog)
   const cities=catalog.cities.filter(c=>c.places.length)
+  links=surveyLinks(cities)
+  const destination=links.resolve(preferred,placeId)
   function appendHomes(list){
     const known=new Set(catalog.cities.map(c=>c.id))
-    for(const home of list)if(!known.has(home.id)){
+    for(const home of list){
+      if(known.has(home.id)||links.resolve(home.id,home.places[0]?.id).city!==home.id)continue
       known.add(home.id)
       catalog.cities.push(home)
       cities.push(home)
@@ -190,7 +194,7 @@ async function start(){
   else if(early){
     // Do not substitute a different landmark for an unresolved link.
     if(!requested&&!viewpoint.center&&(
-      preferred&&!cities.some(c=>c.id===preferred)||
+      destination.city&&!cities.some(c=>c.id===destination.city)||
       placeId&&!cities.some(c=>c.places.some(p=>p.id===placeId))
     ))throw Error('Building directory unavailable')
     notify(unavailable)
@@ -199,9 +203,9 @@ async function start(){
   finder.index(cities)
   if(requested)viewpoint=cityView(requested)??{}
   const at=viewpoint.center&&regionAt(catalog.cities,[...viewpoint.center,viewpoint.zoom])
-  const region=viewpoint.center?at:cities.find(c=>c.id===(requested||preferred))||
+  const region=viewpoint.center?at:cities.find(c=>c.id===(requested||destination.city))||
     cities.find(c=>c.places.some(l=>l.id===placeId))||cities.find(c=>c.id==='new-york')||cities[0]
-  let selected=requested?undefined:placeId
+  let selected=requested?undefined:destination.place
   // A shared camera does not imply selection of a nearby address.
   if(at&&!at.places.some(p=>p.id===selected))selected=undefined
   // A shared camera can be anywhere. Don't imply the selected city

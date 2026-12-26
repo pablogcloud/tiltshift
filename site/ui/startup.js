@@ -1,5 +1,6 @@
 // Fetch while the map modules load. Some browsers download a fetch
 // preload again, even for an identical same-origin request.
+import {surveyLinks} from './survey-links.js'
 import {coveredCell} from './coverage.js'
 
 let files,ready
@@ -19,7 +20,7 @@ async function unpack(response,id){
 }
 
 // With a preview, the overview can wait until the visible city is complete.
-export function startFiles(city,{view,place,preview,windows,first,world}={}){
+export function startFiles(city,{view,place,preferred,preview,windows,first,world}={}){
   // The page may collect these before the catalog has named a city.
   ready=undefined
   const early=files=new Map(),requests=new Map()
@@ -77,7 +78,9 @@ export function startFiles(city,{view,place,preview,windows,first,world}={}){
       if(!response?.ok)return
       const {cities}=await response.clone().json()
       if(redirected)return
-      const found=view?regionAt(cities,view):cities.find(c=>c.places.some(p=>p.id===place))
+      const target=!view&&preferred&&surveyLinks(cities).resolve(preferred,place).city
+      const found=view?regionAt(cities,view):cities.find(c=>c.id===target&&c.places.some(p=>p.id===place))||
+        cities.find(c=>c.places.some(p=>p.id===place))
       if(found&&/^[a-z0-9-]+$/.test(found.id))region(found.id,found)
       else if(view&&!wide)world?.()
     }).catch(()=>undefined)

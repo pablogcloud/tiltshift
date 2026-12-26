@@ -96,3 +96,16 @@ test('a survey with terrain and an overview still starts both files',async t=>{
   await initialCatalog(loadCatalog)
   assert.deepEqual(requests,['/tiles/catalog.json','/tiles/bay/city.json','/tiles/bay/terrain.bkh','/tiles/bay/overview.bka'])
 })
+
+test('an old city and place pair warms the matching survey even when a place ID repeats',async t=>{
+  const requests=[]
+  const moved={...region,id:'river',surveyContext:true,surveyOrigins:{old:['rail']}}
+  t.mock.method(globalThis,'fetch',async url=>{
+    requests.push(url)
+    if(url==='/tiles/catalog.json')return Response.json({version:1,cities:[region,moved]})
+    return Response.json({...city,id:'river'})
+  })
+  startFiles(undefined,{preferred:'old',place:'rail',preview:true})
+  await initialCatalog(loadCatalog)
+  assert.deepEqual(requests,['/tiles/catalog.json','/tiles/river/city.json'])
+})
