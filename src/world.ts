@@ -1,5 +1,6 @@
 import type {CalculateTileZoomFunction,ExpressionSpecification as Expr,FilterSpecification,LayerSpecification,
   GeoJSONSource,Map as Host,RasterTileSource,SkySpecification,StyleSpecification,VectorSourceSpecification} from 'maplibre-gl';
+import type {RetainedWall} from './camera/survey-walls';
 import {surveyReplaces} from './survey-infill';
 import {covered,inside} from './visibility';
 import type {Batch} from './gl/scene';
@@ -10,7 +11,7 @@ import {driveway,replaced,share,type Drive} from './access';
 import {coverCredit,coverIndex,hasCover} from './cover';
 import {coverageAt,hidesTile,local,rootURL,solidAt,survey,type Region} from './catalog';
 import type {TiltshiftLayer} from './layer';
-import type {CityManifest,LngLat,Point,Theme} from './types';
+import type {CityManifest,LngLat,Theme} from './types';
 
 /** An OpenMapTiles-compatible TileJSON URL or vector source, e.g. PMTiles.
  * The default service is external. Set false to use only bundled data. */
@@ -347,19 +348,33 @@ const buildingZoom:CalculateTileZoomFunction=(zoom,along,height,center)=>{
   return Math.max(zoom>=14&&distance<=1.3*center?14:13,detail);
 };
 type Coordinates=number[][][];
-interface Outline {
+interface Outline extends RetainedWall {
   original:Coordinates;
-  height:number;
-  rings:Point[][];
   west:number;south:number;east:number;north:number;
   hidden?:boolean;
+  detail?:boolean;
 }
+// Source queries include the tile buffer. Give the wall builder the
+// visible rectangle so it can cut each edge as the host stencil would.
+// Unknown tile metadata leaves the normal world extrusion untouched.
+interface SourceTile {z:number;x:number;y:number}
+function clipOf(city:CityManifest,{z,x,y}:SourceTile):NonNullable<RetainedWall['clip']>{
+  const n=2**z,lat=(v:number)=>Math.atan(Math.sinh(Math.PI*(1-2*v/n)))*180/Math.PI;
+  const [west,south]=toLocal(city,[x/n*360-180,lat(y+1)]);
+  const [east,north]=toLocal(city,[(x+1)/n*360-180,lat(y)]);
+  return [west,south,east,north];
+}
+
+function crosses(p:Outline,f:Pick<Outline,'west'|'east'|'south'|'north'>){
+  return p.east>f.west&&p.west<f.east&&p.north>f.south&&p.south<f.north;
+}
+
 function sameRings(a:Coordinates,b:Coordinates) {
   return a.length===b.length&&a.every((ring,i)=>ring.length===b[i].length&&
     ring.every(([x,y],j)=>x===b[i][j][0]&&y===b[i][j][1]));
 }
 
-function outlineOf(city:CityManifest,original:Coordinates,height=0):Outline {
+function outlineOf(city:CityManifest,original:Coordinates,id:number,height=0,base=0,clip?:RetainedWall['clip']):Outline {
   let west=Infinity,south=Infinity,east=-Infinity,north=-Infinity;
   const rings=original.map(ring=>ring.map(point=>{
     const p=toLocal(city,point as LngLat);
@@ -367,7 +382,7 @@ function outlineOf(city:CityManifest,original:Coordinates,height=0):Outline {
     east=Math.max(east,p[0]);north=Math.max(north,p[1]);
     return p;
   }));
-  return {original,height,rings,west,south,east,north};
+  return {id,base,clip,original,height,rings,west,south,east,north};
 }
 
 function span(batch:Batch) {
@@ -383,11 +398,53 @@ function span(batch:Batch) {
 // refer to local grade, so only apply this check to flat-frame surveys.
 function coveredTower(p:Outline,batches:readonly Batch[]){
   if(p.height<80)return true;
-  const [shell,...holes]=p.rings;
   for(let i=0;i<8;i++)for(let j=0;j<8;j++){
     const x=p.west+(i+.5)*(p.east-p.west)/8,y=p.south+(j+.5)*(p.north-p.south)/8;
-    if(!inside(x,y,shell)||holes.some(h=>inside(x,y,h)))continue;
+    if(!inRoof(p,x,y))continue;
     if(batches.some(b=>b.field&&covered(b.field,x,y,b.landmark?1:p.height/1.5-1,b.offset)))return true;
+  }
+  return false;
+}
+
+function inRoof(p:Outline,x:number,y:number){
+  if(!inside(x,y,p.rings[0]))return false;
+  for(let i=1;i<p.rings.length;i++)if(inside(x,y,p.rings[i]))return false;
+  return true;
+}
+
+// Compare roof areas. The common factor of two cancels in the ratio.
+function roofArea(p:Outline){
+  let area=0;
+  for(const ring of p.rings){
+    let sum=0;
+    for(let i=0,j=ring.length-1;i<ring.length;j=i++){
+      sum+=ring[j][0]*ring[i][1]-ring[j][1]*ring[i][0];
+    }
+    area+=ring===p.rings[0]?Math.abs(sum):-Math.abs(sum);
+  }
+  return area;
+}
+
+// An adjacent tile may contain only an eave, just outside the mask. Apply
+// the existing footprint threshold in both directions. The covered roof
+// must repeat enough of this piece, and the extension beyond that roof
+// must be too small to count as another replacement on its own.
+function repeatedEdge(p:Outline,parts:Outline[]){
+  const clip=p.clip;
+  if(!clip||!p.rings.length)return false;
+  for(const q of parts){
+    if(!q.hidden||!q.clip||q.height!==p.height||q.base!==p.base||
+       q.clip.every((v,i)=>v===clip[i])||!crosses(p,q))continue;
+    let count=0,shared=0;
+    for(let i=0;i<8;i++)for(let j=0;j<8;j++){
+      const x=p.west+(i+.5)*(p.east-p.west)/8,y=p.south+(j+.5)*(p.north-p.south)/8;
+      if(!inRoof(p,x,y))continue;
+      count++;
+      if(inRoof(q,x,y))shared++;
+    }
+    if(!count||shared/count<replaced)continue;
+    const area=roofArea(p);
+    if(area>0&&(1-shared/count)*area<replaced*roofArea(q))return true;
   }
   return false;
 }
@@ -395,12 +452,13 @@ function coveredTower(p:Outline,batches:readonly Batch[]){
 /** A single upload can change dozens of visible fields in sequence.
  * Keep only the current world fragments and recheck roofs where a field
  * entered, left, moved, or yielded some of its coverage to finer tiles. */
-export function surveyMatcher(){
+export function surveyMatcher(paint?:(city:CityManifest,walls:readonly RetainedWall[])=>void){
+  let painted:Outline[]=[],excluded:readonly number[]=[];
   let previous:CityManifest|undefined,hidden:number[]=[];
   let shapes=new Map<number,Outline[]>(),fields=new Map<Batch,ReturnType<typeof span>>();
   return (city:CityManifest,batches:readonly Batch[],changed:boolean,
-          query:()=>ReturnType<Host['querySourceFeatures']>)=>{
-    if(previous!==city){shapes.clear();previous=city;changed=true;}
+          query:()=>ReturnType<Host['querySourceFeatures']>,lots:readonly number[]=[])=>{
+    if(previous!==city){shapes.clear();painted=[];previous=city;changed=true;}
     const dirty:ReturnType<typeof span>[]=[];
     const current=new Map<Batch,ReturnType<typeof span>>();
     for(const batch of batches){
@@ -414,34 +472,80 @@ export function surveyMatcher(){
     }
     for(const old of fields.values())dirty.push(old);
     fields=current;
-    if(!changed&&!dirty.length)return hidden;
+    if(!changed&&!dirty.length&&(!paint||lots.length===excluded.length&&lots.every((id,i)=>excluded[i]===id)))return hidden;
+    excluded=lots;
     if(changed){
-      const next=new Map<number,Outline[]>();
-      for(const {id,geometry:g,properties} of query()){
+      const next=new Map<number,Outline[]>(),clips=new Map<SourceTile,NonNullable<RetainedWall['clip']>>();
+      for(const feature of query()){
+        const {id,geometry:g,properties}=feature;
+        const {tile}=feature as {tile?:SourceTile};
         if(typeof id!=='number')continue;
         const polygons=g.type==='Polygon'?[g.coordinates]:g.type==='MultiPolygon'?g.coordinates:[];
         const list=next.get(id)??[];
         const height=city.surveyContext&&!city.terrain?Number(properties?.render_height)||0:0;
+        let clip:RetainedWall['clip'];
+        if(paint&&tile&&height>0&&properties?.hide_3d!==true){
+          clip=clips.get(tile);
+          if(!clip)clips.set(tile,clip=clipOf(city,tile));
+        }
+        const base=clip?Number(properties?.render_min_height??0):0;
         for(const p of polygons){
           const old=shapes.get(id)?.[list.length];
-          list.push(old&&old.height===height&&sameRings(p,old.original)?old:outlineOf(city,p,height));
+          const same=old&&old.height===height&&old.base===base&&
+            (old.clip===clip||clip?.every((v,i)=>v===old.clip?.[i]))&&sameRings(p,old.original);
+          list.push(same?old:outlineOf(city,p,id,height,base,clip));
         }
-        if(!polygons.length)list.push(outlineOf(city,[]));
+        if(!polygons.length)list.push(outlineOf(city,[],id));
         next.set(id,list);
       }
       shapes=next;
     }
     hidden=[];
-    // A world id can span multiple tiles. Keep it if even one fragment
-    // has no corresponding roof, including fragments added by a new tile.
+    const walls:Outline[]=[];
+    const omitted=new Set(paint?excluded:[]);
+    const lotsInView=paint?excluded.flatMap(id=>shapes.get(id)??[]):[];
+    // Keep the world ID for any distinct uncovered roof, including one
+    // added when a neighboring tile enters the view.
     for(const [id,list] of shapes){
-      let hide=true;
+      const start=walls.length;
+      let uncovered=false,matched=false;
       for(const p of list){
-        if(p.hidden===undefined||dirty.some(f=>p.east>f.west&&p.west<f.east&&p.north>f.south&&p.south<f.north))
+        // A neighboring overzoom tile can include only the buffer around
+        // a building. Its stencil never draws that fragment. A buffer or
+        // a collapsed ring must neither veto a match nor authorize one.
+        if(city.surveyContext&&p.rings.length){
+          if(p.west===p.east||p.south===p.north)continue;
+          if(p.clip){
+            const [w,s,e,n]=p.clip;
+            if(p.west>=e||p.east<=w||p.north<=s||p.south>=n)continue;
+          }
+        }
+        if(p.hidden===undefined||dirty.some(f=>crosses(p,f))){
           p.hidden=surveyReplaces(p.rings,batches)&&coveredTower(p,batches);
-        if(!p.hidden)hide=false;
+          // Decoration never contributes a field to the coverage test.
+          if(p.clip&&p.height>=30&&!p.hidden&&p.base>=0&&p.height-p.base>=3){
+            p.detail=batches.some(b=>{
+              const f=fields.get(b);
+              return f&&crosses(p,f);
+            });
+          }else p.detail=false;
+        }
+        if(p.hidden){matched=true;continue;}
+        uncovered=true;
+        if(!p.detail||omitted.has(id))continue;
+        // A lot can replace a tower in one tile while a buffered sliver
+        // still has its old ID in the next. Don't light up the seam.
+        if(!lotsInView.some(q=>q.height===p.height&&crosses(p,q)))walls.push(p);
       }
-      if(hide)hidden.push(id);
+      if(matched&&(!uncovered||list.every(p=>p.hidden!==false||repeatedEdge(p,list)))){
+        // A repeated edge must not leave a strip of lit windows behind.
+        walls.length=start;
+        hidden.push(id);
+      }
+    }
+    if(paint&&(painted.length!==walls.length||walls.some((part,i)=>painted[i]!==part))){
+      paint(city,walls);
+      painted=walls;
     }
     return hidden;
   };
@@ -694,18 +798,31 @@ export function bindWorld(map:Host,layer:TiltshiftLayer,source:WorldSource,label
     if(event.sourceId===planet&&(event.tile||event.sourceDataType==='content'))tilesChanged=true;
   };
   map.on('sourcedata',changed);
-  const replacements=()=>{
+  const replacements=(near:boolean,lots:number[])=>{
     const city=layer.infillCity,batches=layer.infillBatches;
-    if(!city||!batches){match=undefined;return [];}
-    match??=surveyMatcher();
+    if(!near||!city||!batches){
+      if(match&&city&&source===OPENFREEMAP)layer.setWorldWalls(city,[]);
+      match=undefined;
+      return [];
+    }
+    match??=surveyMatcher(source===OPENFREEMAP?(c,walls)=>layer.setWorldWalls(c,walls):undefined);
     // Relayout also fires a per-tile source event for our own filters.
     // Collect the burst, always accepting the final state when loaded.
     const changed=tilesChanged&&(performance.now()>=checkAfter||map.isSourceLoaded(planet));
     if(changed){tilesChanged=false;checkAfter=performance.now()+180;}
-    return match(city,batches,changed,()=>map.querySourceFeatures(planet,{sourceLayer:'building'}));
+    return match(city,batches,changed,()=>map.querySourceFeatures(planet,{sourceLayer:'building'}),lots);
   };
+  let movingCity:CityManifest|undefined,filterAfter=0;
   const fit=(lots:readonly Region[])=>{
     const near=map.getZoom()>=14,sites=lots.filter(r=>r.access||r.replace),now=performance.now();
+    // Changing the hidden IDs relays out every building layer. During a
+    // continuous move, collect uploads for a few frames before the next
+    // relayout. New cities, zoom crossings and the final frame run at once.
+    const city=layer.infillCity;
+    if(near&&!sites.length&&source===OPENFREEMAP&&city?.surveyContext&&layer.infillBatches&&map.isMoving()){
+      if(movingCity===city&&now<filterAfter)return;
+      movingCity=city;
+    }else movingCity=undefined;
     // Its own id can hide a building before anybody looks at the tiles.
     for(const r of sites)if(!fits.has(r))fits.set(r,{drives:[],hidden:r.replace?[plotID(r)]:[]});
     const open=near?sites.filter(r=>!fits.get(r)!.done&&map.getBounds().contains(r.origin)):[];
@@ -737,8 +854,10 @@ export function bindWorld(map:Host,layer:TiltshiftLayer,source:WorldSource,label
       drawn=paved;
       map.getSource<GeoJSONSource>(drives)?.setData({type:'FeatureCollection',features:found.flatMap(f=>f.drives)});
     }
-    const hidden=[...new Set([...found.flatMap(f=>f.hidden),...(near?replacements():[])])].sort((a,b)=>a-b);
+    const omitted=found.flatMap(f=>f.hidden);
+    const hidden=[...new Set([...omitted,...replacements(near,omitted)])].sort((a,b)=>a-b);
     if(hidden.join()===without.join())return;
+    if(movingCity)filterAfter=now+67;
     without=hidden;fresh=true;
     for(const entry of layers)if('source-layer' in entry&&entry['source-layer']==='building'){
       const own=entry.filter as FilterSpecification;
