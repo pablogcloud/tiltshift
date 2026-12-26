@@ -2,7 +2,7 @@ import {readFile} from 'node:fs/promises'
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import {execFileSync} from 'node:child_process'
-import {bundled} from '../scripts/notices.mjs'
+import {bundled} from '../../scripts/notices.mjs'
 
 test('both MapLibre builds ship a notice for all bundled code',async()=>{
   const names=await bundled()

@@ -29,7 +29,7 @@ test('restore only the tested site, indexes and ledger meshes into a fresh publi
   const head=git(checkout,'rev-parse','HEAD'),tree=git(checkout,'rev-parse','HEAD^{tree}')
   git(root,'clone','--quiet',checkout,publish)
   const inputs={...process.env,BASE:base,HEAD:head,TREE:tree}
-  const script=fileURLToPath(new URL('../scripts/code-artifact.mjs',import.meta.url))
+  const script=fileURLToPath(new URL('../../scripts/code-artifact.mjs',import.meta.url))
   const run=(cwd,action,env=inputs)=>execFileSync(process.execPath,[script,action,bundle],{cwd,env,stdio:'pipe'})
   const files={'.cache/site/static.jpg':originalAsset,'.cache/site/start.js':'compiled source','.cache/share-index.json':'[]',
     '.cache/building-shell.json':'{}','tiles/catalog.json':'{}','tiles/boston/city.json':'{}','tiles/boston/landmarks/hall.bkm':'mesh'}
@@ -87,7 +87,7 @@ test('a release checkout without old file versions packs and restores a pull req
   const build=checkout('build'),publish=checkout('publish')
   git(build,'merge','-q','--no-ff','--no-edit',head)
   const tree=git(build,'rev-parse','HEAD^{tree}')
-  const script=fileURLToPath(new URL('../scripts/code-artifact.mjs',import.meta.url))
+  const script=fileURLToPath(new URL('../../scripts/code-artifact.mjs',import.meta.url))
   const run=(cwd,action,extra={})=>execFileSync(process.execPath,[script,action,bundle],{cwd,env:{...env,BASE:base,HEAD:head,TREE:tree,...extra},stdio:'pipe'})
   const files={'.cache/site/portrait.webp':current,'.cache/site/added.webp':added,'.cache/site/start.js':'compiled source',
     '.cache/share-index.json':'[]','.cache/building-shell.json':'{}','tiles/catalog.json':'{}','tiles/boston/city.json':'{}',

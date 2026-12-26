@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import {changedModels,publishReview,uploadPair} from '../scripts/model-pr.mjs'
-import {description,validatePair} from '../scripts/model-review.mjs'
+import {changedModels,publishReview,uploadPair} from '../../scripts/model-pr.mjs'
+import {description,validatePair} from '../../scripts/model-review.mjs'
 
 const repo='example/map',head='abc123',branch='ts/object/boston/hall/model'
 const row={city:'boston',cityName:'Boston',id:'hall',name:'Hall',folder:'cities/boston/landmarks/hall',
@@ -148,7 +148,7 @@ test('a release pushes both previews together and never replaces another contrib
   git('commit','-qm','Day and night · previous','--allow-empty')
   const parent=git('rev-parse','HEAD')
   git('push','-q','origin','previews')
-  const script=new URL('../scripts/model-pr.mjs',import.meta.url).href
+  const script=new URL('../../scripts/model-pr.mjs',import.meta.url).href
   const upload=()=>execFileSync(process.execPath,['--input-type=module','-e',`
     import {pushPair} from '${script}'
     const images=Object.fromEntries(Object.entries(${JSON.stringify(images)}).map(([name,value])=>[name,Buffer.from(value.data)]))

@@ -8,7 +8,10 @@ import {gunzipSync,gzipSync} from 'node:zlib';
 import {MODELS,packer} from '../../scripts/pack.mjs';
 import {source} from '../modules.mjs';
 import {Kernel,binary,decodeModel,difference,narrow} from './compare.mjs';
+import {runPool} from './pool.mjs';
 import {rng} from './random.mjs';
+
+const codecWorker=new URL('./worker.mjs',import.meta.url);
 
 const {Unpacker}=await source('src/models.ts');
 const pack=await packer(),exact=b=>b.buffer.slice(b.byteOffset,b.byteOffset+b.length);
@@ -40,35 +43,20 @@ function random(seed) {
 
 // ALL=1 goes through every model instead of every fortieth.
 test('packed landmarks of every city come back byte for byte and draw the same',{timeout:1800000},async()=>{
-  const unpacker=await module(),kernel=await Kernel.load(binary),place=[120.5,-80.25,3];
+  const targets=files.filter((_,i)=>process.env.ALL||i%40===0);
+  const results=await runPool(codecWorker,targets,{task:'packed-models-cities'});
   let before=0,after=0,kept=0;
-  for(const file of files.filter((_,i)=>process.env.ALL||i%40===0)) {
-    const zipped=readFileSync(file),small=pack(zipped,true);
-    before+=zipped.length;after+=(small??zipped).length;
-    if(!small){kept++;continue;}
-    const raw=gunzipSync(zipped),got=unpacker.unpack(exact(small));
-    assert.ok(got&&raw.equals(Buffer.from(got)),file);
-    const want=kernel.model(exact(raw),place),mesh=decodeModel(got,place);
-    narrow(mesh);
-    assert.ok(want,file);
-    assert.equal(difference(want,kernel.model(got,place)),undefined,file);
-    assert.equal(difference(want,mesh),undefined,file);
-  }
+  for(const r of results){before+=r.before;after+=r.after;kept+=r.kept;}
   assert.ok(after<before*.75,`${after} of ${before} bytes`);
   assert.ok(kept<files.length/50,kept+' kept');
 });
 
 test('random models survive packing, whatever they hold',async()=>{
-  const unpacker=await module();
-  let packed=0;
-  for(let seed=0;seed<+(process.env.FUZZ||400);seed++) {
-    // A weak gzip, so that few of them stay as they are.
-    const raw=random(seed),small=pack(gzipSync(raw,{level:0}),true);
-    if(!small)continue;
-    packed++;
-    assert.ok(raw.equals(Buffer.from(unpacker.unpack(exact(small)))),'seed '+seed);
-  }
-  assert.ok(packed>200,packed+' packed');
+  const count=+(process.env.FUZZ||400);
+  const seeds=Array.from({length:count},(_,seed)=>seed);
+  const results=await runPool(codecWorker,seeds,{task:'packed-models-fuzz'});
+  const packed=results.reduce((sum,r)=>sum+r.packed,0);
+  assert.ok(packed>Math.floor(count/2),packed+' packed');
 });
 
 test('a damaged, cut or foreign file is refused, and the next one is fine',async()=>{
