@@ -114,7 +114,13 @@ def register(city):
             text(item,'name')
             text(item,'use',8)
             parsed = url(item)
-            if key in LOT_SURVEYS:
+            if city.name == "monterrey":
+                from monterrey_sources import SOURCES
+                layer = SOURCES.get(key)
+                require(layer is not None, f"Unreviewed Monterrey layer {key}")
+                layer.check(item)
+                grant = layer.terms_url
+            elif key in LOT_SURVEYS:
                 prefix, expected = LOT_SURVEYS[key]
                 require(city.name.startswith(prefix + "-"), f"Wrong city for {key}")
                 require(all(item.get(k) == value for k, value in expected.items()),
@@ -177,7 +183,7 @@ def data_source(datasets, key, record, use):
                 STATEMENT.fullmatch(record[len(prefix):]),
                 f"Use {prefix}<statement UUID> from that revision")
     fields = ("url", "terms", "termsUrl")
-    if key in LOT_SURVEYS or datasets[key]["terms"] in ("CC-BY-4.0", "NJOGIS-2025", "NOAA-9842"):
+    if key in LOT_SURVEYS or datasets[key]["terms"] in ("CC-BY-4.0", "NJOGIS-2025", "NOAA-9842", "INEGI-Libre-Uso"):
         fields += ("credit",)
     return dict(kind="data", dataset=key, record=record, use=use,
                 **{k: datasets[key][k] for k in fields})

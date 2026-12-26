@@ -81,6 +81,23 @@ def describe(city, height_source, authority, ref, tile):
             surveys.append(("dc-heights", f"OID_ORIG {ref}", "Median normalized roof elevation in metres."))
     elif city == "san-francisco":
         surveys.append(("sf-footprints", "Filtered row "+ref, "Outline and survey height. Zero-based CSV row in sf16_bldgid order."))
+    elif city == "monterrey":
+        require(authority and height_source in ("flat", "assumed"), "Unexpected Monterrey building")
+        if isinstance(ref, list) and len(ref) == 2:
+            code, sheet = ref
+        else:
+            code, sheet = ref, None
+        require(isinstance(code, str) and code, "Expected a Monterrey Open Buildings code")
+        surveys.append(("open-buildings-867", f"Plus Code {code}", "Open Buildings v3 contextual roof outline."))
+        if height_source == "flat":
+            surveys.append(("open-buildings-temporal-87-2023-manifest", f"Plus Code {code}",
+                            "June 2023 Temporal 2.5D height and presence estimate."))
+            if sheet:
+                tag = str(sheet).lower()
+                surveys.append((f"inegi-mds-{tag}", f"Sheet {sheet}, Plus Code {code}",
+                                "INEGI 1.5 m digital surface model for independent height cross-check."))
+                surveys.append((f"inegi-mdt-{tag}", f"Sheet {sheet}, Plus Code {code}",
+                                "INEGI 1.5 m bare-earth model for independent height cross-check."))
     else:
         raise ValueError(f"Specify the survey mapping for {city}")
     if height_source in ("height", "gable", "hip", "steps", "shed"):
