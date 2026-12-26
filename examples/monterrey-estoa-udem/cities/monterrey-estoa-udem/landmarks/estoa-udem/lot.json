@@ -1,0 +1,186 @@
+{
+  "id": "monterrey-estoa-udem",
+  "name": "Santa Catarina",
+  "origin": [
+    -100.42158,
+    25.66398
+  ],
+  "scale": [
+    100400.81849787463,
+    110782.86857296225
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C25C3 (2021). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, West, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "estoa-udem",
+    "name": "Estoa de la Universidad de Monterrey",
+    "center": [
+      -100.42159494,
+      25.66401611
+    ],
+    "zoom": 18.25,
+    "pitch": 61.0,
+    "bearing": -32.0,
+    "altitude": 14.0
+  },
+  "ground": [
+    [
+      3.5,
+      -62.5
+    ],
+    [
+      21.5,
+      -43.5
+    ],
+    [
+      40.5,
+      26.5
+    ],
+    [
+      38.5,
+      50.0
+    ],
+    [
+      25.0,
+      60.5
+    ],
+    [
+      -11.5,
+      73.5
+    ],
+    [
+      -34.5,
+      53.0
+    ],
+    [
+      -43.0,
+      41.5
+    ],
+    [
+      -37.5,
+      18.0
+    ],
+    [
+      -32.5,
+      -36.0
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -39.954,
+        40.742
+      ],
+      [
+        -32.04,
+        51.055
+      ],
+      [
+        -28.074,
+        48.012
+      ],
+      [
+        -11.028,
+        70.226
+      ],
+      [
+        1.665,
+        60.485
+      ],
+      [
+        -3.205,
+        54.139
+      ],
+      [
+        11.869,
+        42.572
+      ],
+      [
+        23.435,
+        57.646
+      ],
+      [
+        35.732,
+        48.21
+      ],
+      [
+        25.992,
+        35.516
+      ],
+      [
+        37.892,
+        26.385
+      ],
+      [
+        25.717,
+        10.518
+      ],
+      [
+        18.577,
+        15.997
+      ],
+      [
+        10.054,
+        4.89
+      ],
+      [
+        -2.639,
+        14.63
+      ],
+      [
+        -5.379,
+        11.06
+      ],
+      [
+        -19.659,
+        22.018
+      ],
+      [
+        -10.832,
+        33.521
+      ],
+      [
+        -19.956,
+        40.522
+      ],
+      [
+        -27.261,
+        31.002
+      ]
+    ],
+    [
+      [
+        -29.682,
+        -34.576
+      ],
+      [
+        2.845,
+        -59.535
+      ],
+      [
+        18.434,
+        -42.505
+      ],
+      [
+        10.5,
+        -36.418
+      ],
+      [
+        12.326,
+        -34.038
+      ],
+      [
+        -13.854,
+        -13.948
+      ]
+    ]
+  ]
+}

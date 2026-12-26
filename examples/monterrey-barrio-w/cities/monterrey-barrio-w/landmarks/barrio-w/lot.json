@@ -1,0 +1,104 @@
+{
+  "id": "monterrey-barrio-w",
+  "name": "Monterrey",
+  "origin": [
+    -100.311385,
+    25.674635
+  ],
+  "scale": [
+    100391.8943150107,
+    110783.03031382537
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C26A3 (2026). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "barrio-w",
+    "name": "Barrio W",
+    "center": [
+      -100.31136766,
+      25.67461488
+    ],
+    "zoom": 17.6,
+    "pitch": 58,
+    "bearing": -42,
+    "altitude": 48.0
+  },
+  "ground": [
+    [
+      -22.706,
+      -42.147
+    ],
+    [
+      16.897,
+      -47.01
+    ],
+    [
+      24.55,
+      15.322
+    ],
+    [
+      26.039,
+      15.139
+    ],
+    [
+      28.745,
+      37.174
+    ],
+    [
+      -4.208,
+      41.22
+    ],
+    [
+      -9.765,
+      -4.04
+    ],
+    [
+      -17.904,
+      -3.041
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -22.037,
+        -41.625
+      ],
+      [
+        16.573,
+        -46.365
+      ],
+      [
+        24.226,
+        15.967
+      ],
+      [
+        25.715,
+        15.784
+      ],
+      [
+        28.274,
+        36.627
+      ],
+      [
+        -3.685,
+        40.551
+      ],
+      [
+        -9.267,
+        -4.907
+      ],
+      [
+        -17.406,
+        -3.908
+      ]
+    ]
+  ]
+}

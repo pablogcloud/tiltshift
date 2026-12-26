@@ -1,0 +1,92 @@
+{
+  "id": "monterrey-los-arcangeles-iii",
+  "name": "San Pedro Garza García",
+  "origin": [
+    -100.34173382,
+    25.66000415
+  ],
+  "scale": [
+    100404.1476157258,
+    110782.80823275163
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C25C4 (2021). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    }
+  ],
+  "place": {
+    "id": "los-arcangeles-iii",
+    "name": "Los Arcángeles Torre III",
+    "center": [
+      -100.34174386,
+      25.66000992
+    ],
+    "zoom": 18.2,
+    "pitch": 61,
+    "bearing": 34,
+    "altitude": 64.64
+  },
+  "ground": [
+    [
+      -28.136,
+      11.164
+    ],
+    [
+      1.11,
+      -32.815
+    ],
+    [
+      11.46,
+      -26.457
+    ],
+    [
+      20.889,
+      -14.427
+    ],
+    [
+      13.356,
+      3.87
+    ],
+    [
+      -4.757,
+      21.315
+    ],
+    [
+      -20.476,
+      17.805
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -26.279,
+        10.82
+      ],
+      [
+        1.501,
+        -30.8
+      ],
+      [
+        10.481,
+        -25.314
+      ],
+      [
+        19.147,
+        -14.172
+      ],
+      [
+        12.147,
+        3.016
+      ],
+      [
+        -5.233,
+        19.622
+      ],
+      [
+        -19.733,
+        16.441
+      ]
+    ]
+  ]
+}

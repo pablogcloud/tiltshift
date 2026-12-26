@@ -1,0 +1,24 @@
+{
+  "id": "monterrey-torre-chroma",
+  "name": "San Pedro Garza García",
+  "origin": [
+    -100.35223778,
+    25.65210424
+  ],
+  "center": [
+    -100.35223778,
+    25.65210424
+  ],
+  "bounds": [
+    -512,
+    -512,
+    512,
+    512
+  ],
+  "sources": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C25C4 (2021). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    }
+  ]
+}

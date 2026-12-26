@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "id": "monterrey-torres-acacia/torres-acacia",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Torres Acacia is the third phase of Distrito Armida. Two residential towers rise from one continuous elevated terrace with a padel court, pool and separate lobbies. Include only the supporting gallery and the three connected retail projections. Keep the two pedestrian courts recessed. Olma is the wider, later building to the west. The Malva offices are on the opposite block. Neither is included. Use the common public name without assigning an unconfirmed number to either slab. Estimate 95.4 m from the 26 upper levels, podium and service roof. The marketed programme counts 29 floors. The wings measure about 43 by 17 and 37 by 18 m. The exact entrance, plant, paving and canopy arrangements and night occupancy are estimates. The November 2024 Edificios de México oblique shows both flat roofs with inset lift heads and a continuous elevated terrace. In January 2026 the two Acacia buildings are still clearly visible beyond the later Olma structure. ECOTONO’s July 2025 gallery shows the arcade beneath the terrace. The stepped footprint omits the two entrances to the shopping courts. No true vertical view of the completed roof was available. The live lot check flags a service route and finds no generic towers here. The entire ground polygon is at least 6.3 m inside the official 2025 block and 16.7 m from its nearest named street axis. The 2024 and 2026 views show the new continuous building and the open pedestrian approaches. Preserve both forecourts and recheck internal service access when the live area is updated.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1901900010401030. Check 19e 1901900010018900003, Frida Kahlo and 1901900010211200001, Humberto Junco Voigt.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 11843176 Tacos Atarantados on Circuito Frida Kahlo 303 opposite the Acacia frontage and ID 6165203 Viviendas y Construcciones Metropolitanas on Humberto Junco Voigt 2221 identify both streets. Plaza Armida administration is ID 11733884 at Lázaro Cárdenas 303 across Frida Kahlo. None is the residential centroid.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.32158773, 25.64661726 WGS84. Within 110 m of the midpoint isolate the block between Frida Kahlo and Humberto Junco Voigt. The paired 2017 source surfaces show no high buildings then. Over the later support area, relative height is below 5.1 m. Median terrain height is 600.2 m. The central 90 percent of ground samples fall between 597.9 and 601.8 m.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Use the earlier development edge across Frida Kahlo to separate the commercial and residential phases. The northern hill is outside the site. Allow for a few metres of side-to-side grade change at the shared platform, modeled level.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.32158773, 25.64661726 WGS84. Within 110 m of the midpoint isolate the block between Frida Kahlo and Humberto Junco Voigt. The paired 2017 source surfaces show no high buildings then. Over the later support area, relative height is below 5.1 m. Median terrain height is 600.2 m. The central 90 percent of ground samples fall between 597.9 and 601.8 m.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Use the earlier development edge across Frida Kahlo to separate the commercial and residential phases. The northern hill is outside the site. Allow for a few metres of side-to-side grade change at the shared platform, modeled level.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.32158773, 25.64661726. Use a square 498 m across centered on −100.32158773, 25.64661726. In the block select the two components at height at least 68 m and presence at least 0.50. Transform mean projected sample coordinates from EPSG:32614 to WGS84. The high centers are −100.32187962, 25.64674808 and −100.32129583, 25.64648643. Their midpoint is the common origin. At 74 m both centers stay within 0.4 m. Effective detail is around 4 m.",
+      "use": "Adapt the high components to the two offset parallel slabs. Western orientation −35.2° and eastern −34.2° from east. The lower component remains continuous at 4 m with 0.15 presence and at 5 m with 0.16. At 7 m with 0.30 presence it resolves into three front roof projections and the taller structures. Keep only those overlapping the visual and numerical position of the supporting gallery. The exact outer edge is more uncertain than the towers. Check against the Frida Kahlo street axis and both dated obliques. The later Olma tower is absent in this vintage.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://distritoarmida.com/residencial/",
+      "use": "Distrito Armida. Two residential towers of 29 levels in the advertised programme. Each has its own lobby. The common phase includes a 4,500 m² shopping promenade, a padel court, pool and family amenities."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.jerde.com/projects/7477/distrito-armida",
+      "use": "The Jerde Partnership. The district includes distinct structures at various stages. The complete master plan does not show present conditions."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://distritoarmida.com/proyecto/",
+      "use": "Distrito Armida. Developer’s phase breakdown. Use the individual project records to distinguish office, residential and future phases."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ecotono.mx/proyectos/distrito-armida/",
+      "use": "ECOTONO. Public-space work marked built, 2019–24. Its 15,000 m² of landscape belong to a phased multi-building project."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://constructorahfc.com/wp-content/uploads/2026/05/CURRICULUM-HFC-1.pdf#page=9",
+      "use": "Constructora HFC, 2026-05. Hydromechanical, electrical and finish packages of 17,000 m² for each of the two Acacia towers, dated 2023."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.edemx.com/site/edificios-de-san-pedro-garza-garcia/",
+      "use": "Edificios de México. Acacia is listed with 26 levels and a 2024 year. Distinguish this count from the 29 levels in the developer’s programme. No measured height is given."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://i.ytimg.com/vi/CbTzO6vVg8s/maxresdefault.jpg",
+      "use": "Edificios de México (EdeMX), individual aerial photographer unspecified, 2024-11. The left-hand structure is Olma under construction. The two completed gridded towers at center and right are Acacia. They rise from the same planted terrace. A blue padel court spans the space between them. A pool stands behind the low front shops. The open shopping and service courts should stay clear."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://i.ytimg.com/vi/xg1udG3H1dQ/maxresdefault.jpg",
+      "use": "Edificios de México (EdeMX), individual aerial photographer unspecified, 2026-01. The third, wider façade at left is Olma. Its banded façade is distinct from Acacia’s double-height grids at center and right. The two earlier roofs have small rear enclosures. A single terrace runs across the gap and continues over the retail gallery. Timber-colored canopies mark the outer end."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ecotono.mx/wp-content/uploads/2025/07/Distrito-Armida-Ecotono-Jul25-Entrega-10-scaled.jpg",
+      "use": "ECOTONO, individual photographer unspecified, 2025-07. Tall double-storey frames at right and left. Two pale commercial volumes project from a lower continuous gallery with small external seating courts. The black-glass end face contrasts with the pale framing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ecotono.mx/wp-content/uploads/2025/07/Distrito-Armida-Ecotono-Jul25-Entrega-2-scaled.jpg",
+      "use": "ECOTONO, individual photographer unspecified, 2025-07. Dark apartment glazing and inset balconies within the broad white frame. A cantilever shades the shop access."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ecotono.mx/wp-content/uploads/2025/07/Distrito-Armida-Ecotono-Jul25-Entrega-3-scaled.jpg",
+      "use": "ECOTONO, individual photographer unspecified, 2025-07. A planted walkway and low outdoor tables lead to the glazed base. The shared deck extends above the passage between the projecting shopfronts."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "monterrey-estacion-cadereyta",
+  "name": "Cadereyta Jiménez",
+  "origin": [
+    -99.98920052,
+    25.60732045
+  ],
+  "scale": [
+    100448.21593801762,
+    110782.00930757856
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, Información Topográfica 1:50 000 G14C27 (2021), LiDAR 5 m G14C27D1 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, Cadereyta, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "estacion-cadereyta",
+    "name": "Antigua Estación Cadereyta",
+    "center": [
+      -99.98921563,
+      25.6073194
+    ],
+    "zoom": 20.35,
+    "pitch": 69.0,
+    "bearing": 60.0,
+    "altitude": 2.81
+  },
+  "ground": [
+    [
+      -18.217,
+      -1.384
+    ],
+    [
+      14.389,
+      -11.228
+    ],
+    [
+      18.201,
+      1.399
+    ],
+    [
+      -14.405,
+      11.243
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -16.758,
+        0.923
+      ],
+      [
+        -9.531,
+        -1.259
+      ],
+      [
+        -9.548,
+        -1.317
+      ],
+      [
+        11.207,
+        -7.583
+      ],
+      [
+        13.499,
+        0.009
+      ],
+      [
+        5.266,
+        2.495
+      ],
+      [
+        5.494,
+        3.251
+      ],
+      [
+        2.057,
+        4.288
+      ],
+      [
+        1.829,
+        3.532
+      ],
+      [
+        -7.256,
+        6.275
+      ],
+      [
+        -7.247,
+        6.304
+      ],
+      [
+        -14.475,
+        8.486
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "monterrey-metropolitan-ii",
+  "name": "San Pedro Garza García",
+  "origin": [
+    -100.3332014,
+    25.6496816
+  ],
+  "scale": [
+    100412.78879349912,
+    110782.65160225006
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C25C4 (2021), MDS y MDT 1.5 m G14C26A3 (2026). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    }
+  ],
+  "place": {
+    "id": "metropolitan-ii",
+    "name": "Metropolitan Center Torre II",
+    "center": [
+      -100.33323583,
+      25.64982744
+    ],
+    "zoom": 17.67,
+    "pitch": 59,
+    "bearing": 44,
+    "altitude": 87.02
+  },
+  "ground": [
+    [
+      -44.436,
+      -7.642
+    ],
+    [
+      11.475,
+      -22.153
+    ],
+    [
+      30.242,
+      39.232
+    ],
+    [
+      -24.946,
+      56.105
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -43.378,
+        -6.951
+      ],
+      [
+        10.907,
+        -21.101
+      ],
+      [
+        29.23,
+        38.831
+      ],
+      [
+        -24.371,
+        55.218
+      ]
+    ]
+  ]
+}

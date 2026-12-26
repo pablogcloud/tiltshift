@@ -1,0 +1,84 @@
+{
+  "id": "monterrey-centro-medico-ave",
+  "name": "Monterrey",
+  "origin": [
+    -100.35334229,
+    25.66956821
+  ],
+  "scale": [
+    100396.13847886586,
+    110782.95339487115
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C25C4 (2021), LiDAR 5 m G14C25C4 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    }
+  ],
+  "place": {
+    "id": "centro-medico-ave",
+    "name": "Centro Médico AVE",
+    "center": [
+      -100.35336454,
+      25.66959907
+    ],
+    "zoom": 18.34,
+    "pitch": 59,
+    "bearing": -19,
+    "altitude": 51.75
+  },
+  "ground": [
+    [
+      -30.699,
+      -9.486
+    ],
+    [
+      -27.15,
+      -11.179
+    ],
+    [
+      -18.73,
+      -14.0
+    ],
+    [
+      14.905,
+      -25.006
+    ],
+    [
+      27.505,
+      13.315
+    ],
+    [
+      -6.115,
+      24.369
+    ],
+    [
+      -18.305,
+      28.209
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -29.436,
+        -8.849
+      ],
+      [
+        -25.793,
+        -10.573
+      ],
+      [
+        14.382,
+        -23.782
+      ],
+      [
+        26.335,
+        12.574
+      ],
+      [
+        -17.64,
+        27.032
+      ]
+    ]
+  ]
+}

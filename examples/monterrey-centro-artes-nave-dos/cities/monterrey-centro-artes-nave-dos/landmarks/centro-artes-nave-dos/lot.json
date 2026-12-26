@@ -1,0 +1,152 @@
+{
+  "id": "monterrey-centro-artes-nave-dos",
+  "name": "Monterrey",
+  "origin": [
+    -100.28344614,
+    25.67749307
+  ],
+  "scale": [
+    100389.49992542564,
+    110783.07370703382
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, MDS y MDT 1.5 m G14C26A3 (2026), LiDAR 5 m G14C26A3 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "centro-artes-nave-dos",
+    "name": "Centro de las Artes · Nave Dos",
+    "center": [
+      -100.28349846,
+      25.67752572
+    ],
+    "zoom": 19.18,
+    "pitch": 63,
+    "bearing": 143,
+    "altitude": 1.75
+  },
+  "ground": [
+    [
+      -40.66,
+      -7.497
+    ],
+    [
+      28.904,
+      -29.564
+    ],
+    [
+      40.66,
+      7.497
+    ],
+    [
+      -3.949,
+      21.647
+    ],
+    [
+      1.267,
+      38.09
+    ],
+    [
+      -23.688,
+      46.006
+    ],
+    [
+      -26.424,
+      37.38
+    ],
+    [
+      -29.923,
+      38.489
+    ],
+    [
+      -31.701,
+      32.885
+    ],
+    [
+      -28.202,
+      31.775
+    ],
+    [
+      -33.609,
+      14.732
+    ],
+    [
+      -34.886,
+      15.137
+    ],
+    [
+      -37.232,
+      7.74
+    ],
+    [
+      -35.955,
+      7.335
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -39.48,
+        -6.885
+      ],
+      [
+        28.292,
+        -28.383
+      ],
+      [
+        39.48,
+        6.885
+      ],
+      [
+        -5.13,
+        21.036
+      ],
+      [
+        0.086,
+        37.478
+      ],
+      [
+        -23.076,
+        44.826
+      ],
+      [
+        -25.813,
+        36.199
+      ],
+      [
+        -29.311,
+        37.309
+      ],
+      [
+        -30.52,
+        33.496
+      ],
+      [
+        -27.022,
+        32.387
+      ],
+      [
+        -32.997,
+        13.552
+      ],
+      [
+        -34.274,
+        13.957
+      ],
+      [
+        -36.052,
+        8.352
+      ],
+      [
+        -34.775,
+        7.947
+      ]
+    ]
+  ]
+}

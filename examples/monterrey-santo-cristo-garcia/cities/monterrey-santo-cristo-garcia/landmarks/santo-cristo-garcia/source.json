@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "monterrey-santo-cristo-garcia/santo-cristo-garcia",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "An L-shaped chapel with two vaulted bays, transverse sacristy and splayed buttresses. The stepped ochre and ivory front faces the forecourt. The separate open bell cell, pyramidal lantern and metal cross stand on the right side of the entrance. The courtyard gate and iron fence stop inside the historic block. The sacristy openings, unphotographed rear, roof covering and warm evening lights are schematic.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19sip 4165 Iglesia Santo Cristo at −100.597264716, 25.811921938, inside 19m 33102, CVEGEO 1901800010156007. The corner adjoins Mariano Escobedo 19e 85192, with Hidalgo 89772 and 86890 on opposite sides of the split junction. The short connecting road segments 89773 and 89771 are called Juárez in this register. The church point sits near the front of the nave.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c15d4",
+      "record": "G14C15D4 MDS · -100.597229813, 25.811829507 WGS84. Inspect the 2016 G14C15D4 1.5 m surface minus terrain within ±24 m of the church marker. At about 5.7 m above grade a north-facing structure runs south to a lower transverse wing. The northern return lies near X −3.5 to +6.0 m at Y 0. Two upper groups near 8.6 and 8.8 m identify the front and the higher eastern vault. Compare the ground around the entrance and along Escobedo.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Translate the church marker 3.50 m east and 10.24 m south. The two epochs of INEGI data agree on an 8 to 9 m roof crest. The west return encloses the sacristy. The 2016 surface leans farther east in the south than the 2023 estimate, so the gently oblique axis and rear width are approximate. The bell cell and cross are too narrow for an independent height fix. Their proportions above the 7.4 m wall are an architectural estimate.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851264_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C15D4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c15d4",
+      "record": "G14C15D4 MDT · -100.597229813, 25.811829507 WGS84. Inspect the 2016 G14C15D4 1.5 m surface minus terrain within ±24 m of the church marker. At about 5.7 m above grade a north-facing structure runs south to a lower transverse wing. The northern return lies near X −3.5 to +6.0 m at Y 0. Two upper groups near 8.6 and 8.8 m identify the front and the higher eastern vault. Compare the ground around the entrance and along Escobedo.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Translate the church marker 3.50 m east and 10.24 m south. The two epochs of INEGI data agree on an 8 to 9 m roof crest. The west return encloses the sacristy. The 2016 surface leans farther east in the south than the 2023 estimate, so the gently oblique axis and rear width are approximate. The bell cell and cross are too narrow for an independent height fix. Their proportions above the 7.4 m wall are an architectural estimate.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852742_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C15D4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c15d4",
+      "record": "G14C15D4 MDS 5 m · -100.597229813, 25.811829507. Use the 2007 5 m grid around the 19sip marker. In the stated model frame the returns at (−1.3, 0.0), (−0.5, 5.0) and (−5.4, 5.8) are 8.8, 8.0 and 8.2 m. A pair of roughly 6 m front returns and the west arm at (4.5, 4.1) support a lower front bay and a shorter rear wing.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825397746_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C15D4, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c15d4",
+      "record": "G14C15D4 MDT 5 m · -100.597229813, 25.811829507. Use the 2007 5 m grid around the 19sip marker. In the stated model frame the returns at (−1.3, 0.0), (−0.5, 5.0) and (−5.4, 5.8) are 8.8, 8.0 and 8.2 m. A pair of roughly 6 m front returns and the west arm at (4.5, 4.1) support a lower front bay and a shorter rear wing.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825397760_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C15D4, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023-garcia",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_Z-UqzrYVZyU.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.597229813, 25.811829507. 2023 tile_Z-UqzrYVZyU.tif. Within ±24 m of the 19sip point, threshold band 3 at 0.47 and band 2 at 4.5 m. A roughly 239 m² L-shaped group runs from the front southward. Its western edge changes from X −3.5 near the front to about −9 m behind Y −15. The eastern edge is displaced several metres from the 2016 estimate in the rear. Resolution about 4 m.",
+      "use": "Independent check of the L-shaped roof, the two flanking lanes and the lower return to the west. Do not use the smoothed peak to estimate the slender belfry. No imagery used.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_Z-UqzrYVZyU.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, García, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=monumento_icahe&table_id=1439",
+      "use": "Secretaría de Cultura, SIC. The federal culture record names the Hidalgo and Escobedo corner and dates the current building to 1820. It describes two stone and ashlar bays with a groin vault, the stepped front and the L-shaped plan with sacristy. Its photograph shows the tower on the right of the door. No linked map data used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gobiernodigital.inah.gob.mx/Transparencia/Archivos/1673419047.PDF#page=33",
+      "use": "INAH, Registro Público de Monumentos. Record 2HMO00001462 identifies the Santo Cristo chapel in García. The main parish is a different listing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Capilla_del_Santo_Cristo_de_la_Agon%C3%ADa_2.jpg",
+      "use": "Jqdavilac, Wikimedia Commons, 6 October 2015, CC BY-SA 4.0. Open square belfry with a suspended bell, blue diamonds in the octagonal spire, flanking niches, stepped finials, iron gates and buttresses on the side return. Appearance only. No tracing or geodata."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463302858",
+      "use": "INEGI, G14C15D4, May 2007. Historical appearance only. The roof turns west at the rear and the entrance faces an open forecourt at the intersection. No dimensions or coordinates derived from the photograph."
+    }
+  ]
+}

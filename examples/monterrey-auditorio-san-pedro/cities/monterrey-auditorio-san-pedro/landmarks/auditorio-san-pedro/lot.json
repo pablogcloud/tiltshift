@@ -1,0 +1,104 @@
+{
+  "id": "monterrey-auditorio-san-pedro",
+  "name": "San Pedro Garza García",
+  "origin": [
+    -100.38229474,
+    25.66668158
+  ],
+  "scale": [
+    100398.5560953371,
+    110782.9095778384
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C25C4 (2021), LiDAR 5 m G14C25C4 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    }
+  ],
+  "place": {
+    "id": "auditorio-san-pedro",
+    "name": "Auditorio San Pedro",
+    "center": [
+      -100.38229528,
+      25.66663499
+    ],
+    "zoom": 19.45,
+    "pitch": 61,
+    "bearing": 18,
+    "altitude": 6.84
+  },
+  "ground": [
+    [
+      -36.224,
+      -21.019
+    ],
+    [
+      0.447,
+      -39.355
+    ],
+    [
+      11.628,
+      -39.355
+    ],
+    [
+      18.783,
+      -36.224
+    ],
+    [
+      34.435,
+      -4.919
+    ],
+    [
+      33.541,
+      2.236
+    ],
+    [
+      28.622,
+      5.814
+    ],
+    [
+      30.858,
+      10.286
+    ],
+    [
+      -10.286,
+      30.858
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -28.845,
+        -9.615
+      ],
+      [
+        -22.584,
+        -12.746
+      ],
+      [
+        -21.489,
+        -10.554
+      ],
+      [
+        8.519,
+        -25.558
+      ],
+      [
+        19.946,
+        -2.706
+      ],
+      [
+        22.137,
+        -3.801
+      ],
+      [
+        28.845,
+        9.615
+      ],
+      [
+        -9.615,
+        28.845
+      ]
+    ]
+  ]
+}

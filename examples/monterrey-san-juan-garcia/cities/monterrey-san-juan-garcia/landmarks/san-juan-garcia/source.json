@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "monterrey-san-juan-garcia/san-juan-garcia",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "The historic parish of San Juan Bautista in García, rebuilt in the 1880s. A central wood-roofed nave rises above side aisles. The ochre portal, paired columns, split peaks, tall belfry and upper clock stage follow the municipal view. The clock-bearing upper stage and pale roof cap are confirmed by an earlier archival photograph. Bell stage, clock, cap and finial elevations are estimates from their construction and storey count. Neither survey resolves the narrow tower top. The rear returns, individual bays, ornamental details and lighting are simplified. No devotional imagery, lettering or public art.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m 1901800010122025. 19e Arnulfo García 1901800010023100002 on the east, Presbítero Pablo Alfonso H. Treviño Bustinza 1901800010057000001 on the west and Joaquín García 1901800010056900002 across the rear. 19sip 4448 says Parque and is not used for identity.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 7318742 Parroquia San Juan Bautista on Hidalgo identifies the forecourt on the same block. The establishment pin is about 36 m from the center of the nave.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c15d4",
+      "record": "G14C15D4 MDS · -100.59455544, 25.81219414 WGS84. Inspect ±18 by ±26 m rotated −22.9° from east. The 4.6 m and 5.3 m roof components are 22.0 by 44.0 m and 21.6 by 43.2 m. The 5.3 to 5.7 m sections taper behind local y 13 m. Use the lower end of that envelope at the rear edges where the Arnulfo García street line converges. The front left part projects farther toward Hidalgo and the right aisle is set back. The 10.3 m survey peak near the choir misses the narrow tower.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Use the common axis of the two contours and the 2007 center aisle. Align the building obliquely to Hidalgo and terminate the model at the entrance steps, before the freestanding forecourt fence. Keep the ground close to the actual structure, stepped returns and stair. The ground rises about 2.3 m toward the rear in 43 m. Represent the church platform and stair on a flat lot. A future city fit must reinstate the broader slope and the lower perimeter gate.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851264_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C15D4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c15d4",
+      "record": "G14C15D4 MDT · -100.59455544, 25.81219414 WGS84. Inspect ±18 by ±26 m rotated −22.9° from east. The 4.6 m and 5.3 m roof components are 22.0 by 44.0 m and 21.6 by 43.2 m. The 5.3 to 5.7 m sections taper behind local y 13 m. Use the lower end of that envelope at the rear edges where the Arnulfo García street line converges. The front left part projects farther toward Hidalgo and the right aisle is set back. The 10.3 m survey peak near the choir misses the narrow tower.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Use the common axis of the two contours and the 2007 center aisle. Align the building obliquely to Hidalgo and terminate the model at the entrance steps, before the freestanding forecourt fence. Keep the ground close to the actual structure, stepped returns and stair. The ground rises about 2.3 m toward the rear in 43 m. Represent the church platform and stair on a flat lot. A future city fit must reinstate the broader slope and the lower perimeter gate.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852742_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C15D4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c15d4",
+      "record": "G14C15D4 MDS 5 m · -100.59455544, 25.81219414. Compare ±19 by ±28 m at −22.9 degrees on the 2007 5 m grid. A raised strip about 8 to 10 m high runs above lower aisles on both sides. The front edge is undersampled. Do not use for the tower elevation.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825397746_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C15D4, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c15d4",
+      "record": "G14C15D4 MDT 5 m · -100.59455544, 25.81219414. Compare ±19 by ±28 m at −22.9 degrees on the 2007 5 m grid. A raised strip about 8 to 10 m high runs above lower aisles on both sides. The front edge is undersampled. Do not use for the tower elevation.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825397760_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C15D4, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://garcia.gob.mx/rutas/",
+      "use": "Municipio de García, Rutas, Iglesia San Juan Bautista. Cream walls, warm stone trim, clock facing the plaza, square tower with slit lantern, separate low forecourt wall and gate."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=monumento_icahe&table_id=1440",
+      "use": "Secretaría de Cultura, SIC. Reconstruction in the 1880s, three aisles and square tower with clock and finials. Older paint scheme not used. No linked map data used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://templosnl.blogspot.com/2021/09/",
+      "use": "Templos de Nuevo León, entry 125 on García, September 2021. Oblique alignment to the plaza, three naves, wood-beam roof, two tower levels and clock. February 2020 photographs show the clock, masonry cupola, ochre paired columns, recessed round window and the separate portal."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://latalachanoreste.com/2019/07/19/iglesias-mas-antiguas-de-la-zona-metropolitana/",
+      "use": "La Talacha Noreste, July 2019. History of the founding and 19th century rebuilding."
+    }
+  ]
+}

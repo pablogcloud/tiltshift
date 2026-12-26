@@ -1,0 +1,84 @@
+{
+  "id": "monterrey-senor-de-la-expiracion",
+  "name": "Guadalupe",
+  "origin": [
+    -100.26020714,
+    25.67670751
+  ],
+  "scale": [
+    100390.15806455826,
+    110783.06177976722
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C26A4 (2026), LiDAR 5 m G14C26A4 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    }
+  ],
+  "place": {
+    "id": "senor-de-la-expiracion",
+    "name": "Santuario del Señor de la Expiración",
+    "center": [
+      -100.26017415,
+      25.67670378
+    ],
+    "zoom": 19.95,
+    "pitch": 64,
+    "bearing": -68,
+    "altitude": 5.08
+  },
+  "ground": [
+    [
+      23.033,
+      -7.82
+    ],
+    [
+      22.645,
+      6.995
+    ],
+    [
+      11.089,
+      6.693
+    ],
+    [
+      11.129,
+      5.133
+    ],
+    [
+      -21.869,
+      4.269
+    ],
+    [
+      -21.522,
+      -8.986
+    ]
+  ],
+  "replace": [
+    [
+      [
+        20.137,
+        -6.865
+      ],
+      [
+        19.796,
+        6.15
+      ],
+      [
+        11.888,
+        5.943
+      ],
+      [
+        11.929,
+        4.394
+      ],
+      [
+        -20.78,
+        3.537
+      ],
+      [
+        -20.479,
+        -7.929
+      ]
+    ]
+  ]
+}

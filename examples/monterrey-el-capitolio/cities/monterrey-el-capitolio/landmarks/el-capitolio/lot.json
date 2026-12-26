@@ -1,0 +1,96 @@
+{
+  "id": "monterrey-el-capitolio",
+  "name": "Monterrey",
+  "origin": [
+    -100.352974,
+    25.664457
+  ],
+  "scale": [
+    100400.41905671518,
+    110782.87581269353
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, MDS y MDT 1.5 m G14C25C4 (2021). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "el-capitolio",
+    "name": "Edificio El Capitolio",
+    "center": [
+      -100.352974,
+      25.664457
+    ],
+    "zoom": 16.7,
+    "pitch": 58,
+    "bearing": 28,
+    "altitude": 38.0
+  },
+  "ground": [
+    [
+      -16.046,
+      -11.643
+    ],
+    [
+      5.372,
+      -9.769
+    ],
+    [
+      16.91,
+      -0.528
+    ],
+    [
+      15.812,
+      12.024
+    ],
+    [
+      -5.407,
+      10.167
+    ],
+    [
+      -17.11,
+      0.511
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -15.12,
+        -10.759
+      ],
+      [
+        4.306,
+        -9.059
+      ],
+      [
+        3.574,
+        -0.691
+      ],
+      [
+        15.628,
+        0.363
+      ],
+      [
+        14.721,
+        10.724
+      ],
+      [
+        -4.306,
+        9.059
+      ],
+      [
+        -3.574,
+        0.691
+      ],
+      [
+        -16.026,
+        -0.398
+      ]
+    ]
+  ]
+}

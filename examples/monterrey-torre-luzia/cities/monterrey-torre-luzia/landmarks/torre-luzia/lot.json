@@ -1,0 +1,72 @@
+{
+  "id": "monterrey-torre-luzia",
+  "name": "Monterrey",
+  "origin": [
+    -100.298925,
+    25.672815
+  ],
+  "scale": [
+    100393.4189164363,
+    110783.0026831373
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C26A3 (2026). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "torre-luzia",
+    "name": "Torre Luzía",
+    "center": [
+      -100.29890689,
+      25.67279544
+    ],
+    "zoom": 17.7,
+    "pitch": 58,
+    "bearing": 34,
+    "altitude": 40.0
+  },
+  "ground": [
+    [
+      -31.609,
+      -12.493
+    ],
+    [
+      37.325,
+      -15.111
+    ],
+    [
+      40.428,
+      20.354
+    ],
+    [
+      -28.21,
+      26.359
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -30.625,
+        -11.575
+      ],
+      [
+        36.346,
+        -14.824
+      ],
+      [
+        39.344,
+        19.445
+      ],
+      [
+        -27.401,
+        25.284
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "monterrey-angeles-valle-oriente",
+  "name": "San Pedro Garza García",
+  "origin": [
+    -100.32102617,
+    25.64446212
+  ],
+  "scale": [
+    100417.15686823333,
+    110782.57242116694
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C26A3 (2026). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "angeles-valle-oriente",
+    "name": "Torre Hospital Ángeles Valle Oriente",
+    "center": [
+      -100.32098143,
+      25.64447601
+    ],
+    "zoom": 18.19,
+    "pitch": 55,
+    "bearing": 68,
+    "altitude": 68.78
+  },
+  "ground": [
+    [
+      -26.496,
+      -1.966
+    ],
+    [
+      6.12,
+      -25.924
+    ],
+    [
+      26.551,
+      1.888
+    ],
+    [
+      -6.065,
+      25.847
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -24.609,
+        -1.627
+      ],
+      [
+        5.895,
+        -24.035
+      ],
+      [
+        24.674,
+        1.529
+      ],
+      [
+        -5.83,
+        23.937
+      ]
+    ]
+  ]
+}

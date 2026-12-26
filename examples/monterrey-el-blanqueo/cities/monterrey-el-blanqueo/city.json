@@ -1,0 +1,24 @@
+{
+  "id": "monterrey-el-blanqueo",
+  "name": "Santa Catarina",
+  "origin": [
+    -100.44123038,
+    25.6659383
+  ],
+  "center": [
+    -100.44123038,
+    25.6659383
+  ],
+  "bounds": [
+    -512,
+    -512,
+    512,
+    512
+  ],
+  "sources": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C25C3 (2021), LiDAR 5 m G14C25C3 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    }
+  ]
+}

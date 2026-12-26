@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "id": "monterrey-estoa-udem/estoa-udem",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Estoa de la Universidad de Monterrey (UDEM), designed by Tatiana Bilbao Estudio and inaugurated in May 2019 as the western gateway to the campus. Although UDEM uses a San Pedro Garza García postal address, both stacked pavilion clusters sit about 37.5 m west of the municipal line inside Santa Catarina, roughly 222 m north-northeast of CRGS. Subtracting the pre-construction 2017 INEGI 1.5 m surface (G14C25C3, showing an empty 636.4 m excavation pit against 645-649 m eastern campus grade) from the June 2023 Open Buildings 2.5D Temporal field (tile_2zXsb-BTGbs.tif, presence >= 0.45) cleanly isolates two interlocking pavilion groups aligned on a common orthogonal grid turned 37.5 degrees clockwise from east: a north cluster (~56 x 54 m, heights 15-20 m over the lower northern deck) and a south cluster (~41 x 21 m, heights 8.5-11.2 m beside the upper campus plaza). Straight-down and oblique aerial photographs by Iwan Baan on tatianabilbao.com confirm the mauve-taupe board-formed concrete boxes, terracotta-toned retaining plinth, pale arched concrete stoa porticos weaving through the planted central courtyard, sunken lightwells, green roofs, rooftop louvers, and deep corner loggias. The four semi-underground parking levels sit within the flat lot plinth; exact module widths, glazing mullions, parapet depths, pergola spacing, lighting, and courtyard trees are procedural estimates. The nearby 1982 Manuel Felguérez sculpture Teorema lunar on the southern plaza is intentionally omitted, and the lot stops clear of the curved northwestern campus access road.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19mun Santa Catarina (19048) vs San Pedro Garza García (19019); 19m campus block 1904800010348063 and 19e campus loop road south of Avenida Ignacio Morones Prieto. Both clusters center about 37.5 m west of the municipal boundary.",
+      "use": "Confirm municipal containment inside Santa Catarina, campus road clearance, and block context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 6366392, Universidad de Monterrey, Avenida Ignacio Morones Prieto 4500. Institutional campus address only.",
+      "use": "Check institutional identity and postal address. Not used as a building centroid.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c3",
+      "record": "G14C25C3 MDS · -100.42158, 25.66398 WGS84 (+/- 120 m). Stereo capture dated 2 February 2017 shows open excavated ground prior to Estoa construction.",
+      "use": "Baseline pre-construction surface confirming all detected 2023 massing on this parcel is the post-2017 Estoa complex.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851370_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C3, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c3",
+      "record": "G14C25C3 MDT · -100.42158, 25.66398 WGS84 (+/- 120 m). Records the 636.4 m flat excavation pit bounded by 645-649 m natural campus grade to the east and 641-645 m to the west.",
+      "use": "Bare-earth reference explaining the stepped semi-underground parking plinth beneath the main plaza deck and the height differential between the northern and southern pavilion clusters.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852858_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C3, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023-west",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_2zXsb-BTGbs.tif, bands 2 and 3, EPSG:32614. Centered at -100.42158, 25.66398 WGS84 (+/- 100 m), presence >= 0.45. Resolves the north cluster (-100.421534, 25.664317, ~56 x 54 m, heights 15-20 m) and south cluster (-100.421630, 25.663649, ~41 x 21 m, heights 8.5-11.2 m) on a common -37.5 degree grid.",
+      "use": "Primary post-construction position, -37.5 degree modular grid orientation, cluster footprints, wing projections, courtyard separation, and relative roof heights.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_2zXsb-BTGbs.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, West, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tatianabilbao.com/projects/estoa-udem",
+      "use": "Tatiana Bilbao Estudio project portfolio, photographs by Iwan Baan (including straight-down top-down overhead view, oblique north-facing aerial, and courtyard/portico views). Confirmed stacked mauve-taupe concrete volumes, terracotta-brown retaining plinth, pale arched concrete stoa pergolas, sunken lightwells, green roof terraces, rooftop mechanical louvers, and deep corner loggias. Visual reference only; not measured or traced."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://udem.edu.mx/es/institucional/noticia/inaugura-udem-su-nueva-puerta-de-entrada",
+      "use": "Universidad de Monterrey inauguration report (May 2019). Confirms Tatiana Bilbao authorship, proximity to CRGS, four semi-underground parking levels, main public plaza, and three above-plaza levels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.archdaily.com/918952/estoa-tatiana-bilbao-estudio",
+      "use": "ArchDaily architectural profile. Confirms 2.4-hectare campus gateway lot, pre-existing excavation reuse for underground parking, green roofs, terraced courtyards, and mixed-use academic/student program."
+    }
+  ]
+}

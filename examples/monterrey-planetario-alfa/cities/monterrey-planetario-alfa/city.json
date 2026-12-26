@@ -1,0 +1,28 @@
+{
+  "id": "monterrey-planetario-alfa",
+  "name": "San Pedro Garza García",
+  "origin": [
+    -100.35784992,
+    25.63707571
+  ],
+  "center": [
+    -100.35784992,
+    25.63707571
+  ],
+  "bounds": [
+    -512,
+    -512,
+    512,
+    512
+  ],
+  "sources": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, MDS y MDT 1.5 m G14C25C4 (2021), LiDAR 5 m G14C25C4 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ]
+}

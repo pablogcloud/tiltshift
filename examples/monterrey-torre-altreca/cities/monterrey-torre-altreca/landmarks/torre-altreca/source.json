@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "id": "monterrey-torre-altreca/torre-altreca",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Torre Altreca. Pale vertical core, blue curtain wall and open stacked terraces above a screened garage. Count and height conventions differ. ANCORE gives 24 office and 11 parking levels, CVU gives 30 above ground and 140 m overall. The 2017 surface and bare terrain yield a peak near 142 m. Above 120 m the roughly 27 by 24 m upper envelope is centered about 11 m north of the base center. A slim higher return marks the west core. The 20 m cut outlines the 62 by 34 m parking base. At 64 m the surface extends farther south. Both ANCORE’s oblique and CELO’s opposite photo show a low open terrace above the rear garage there. Keep the low rear garden roof. Its exact separation from the tall glass wall, terrace shapes, foyer, parking levels above grade, service openings, lighting and equipment are estimates. The level base approximates a several-metre change of grade. No signs. MIDE Monterrey, INEGI orthophoto listings and available building galleries yielded no cleared overhead photo. ANCORE’s aerial oblique identifies the offset shaft, top core and stepped edge. Hidden roof plant is estimated. No verified night reference was found. Keep the opaque slab and garage unlit.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1903900012769025",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 6862702, VCD Construcción y Desarrollo, Altreca, San Jerónimo 310. Registered frontage only. The second number 310 establishment is distant and does not position the roof.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.355959, 25.6734197 WGS84. At the isolated 142 m return, compare the 11 and 20 m cuts over 90 m to isolate the parking base. Use 120 m for the upper office shaft and 134 m for the narrow west service core. A broad 64 m return at the rear conflicts with the low terrace in the contractor’s oblique.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Position the office tower, stepped terrace limits and parking envelope. The narrower entry face is toward San Jerónimo at the north.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.355959, 25.6734197 WGS84. At the isolated 142 m return, compare the 11 and 20 m cuts over 90 m to isolate the parking base. Use 120 m for the upper office shaft and 134 m for the narrow west service core. A broad 64 m return at the rear conflicts with the low terrace in the contractor’s oblique.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Position the office tower, stepped terrace limits and parking envelope. The narrower entry face is toward San Jerónimo at the north.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/altreca/43956",
+      "use": "Council on Vertical Urbanism. Height 140 m, completed 2016."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ancore.com.mx/altreca",
+      "use": "ANCORE. Office and garage levels, total project size and completion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5762d4f7bebafb3df576081e/1510678882903-5LRBMG8NR0DEIP17130E/ALTERCA02+copy.jpg",
+      "use": "ANCORE, photographer unspecified, undated. Tall rear core extends beyond the roof and the shorter front is interrupted by several staggered open terraces."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5762d4f7bebafb3df576081e/1509403030160-NY2CMQVIVBIE5NB7MSJF/ALTERCA08.jpg",
+      "use": "ANCORE, photographer unspecified, undated. Dark narrow slats, a transparent lobby and a projecting horizontal canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5762d4f7bebafb3df576081e/1509403055670-U937G4SCL9T7ISLNLJOA/altreca4.jpg",
+      "use": "ANCORE, photographer unspecified, undated. Deep setbacks in the blue façade below the offset crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5762d4f7bebafb3df576081e/1510678932796-5DUKKD9OSF19DDTJUVUW/ALTERCA01+copy+copy.jpg",
+      "use": "ANCORE, individual photographer unspecified, undated. A narrow end elevation reveals three distinct large recesses on one side, a glazing slot near the other, and a pale core above the cap."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.alick.com.mx/proyectos/altreca/",
+      "use": "Alick Asociados Arquitectos. Built 2016, dual glass envelope, 24 office levels and 11 parking levels, 41,500 m². The illustration on this entry shows an associated terrace project, so only the text is used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.altreca.com.mx/",
+      "use": "Altreca. San Jerónimo 310, 24 office levels totaling 16,800 m² and 11 parking levels. The leasing gross total differs from the architect’s."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.wixstatic.com/media/87b0fe_92889ac01246492aa3a4f67006af8148~mv2_d_4187_2848_s_4_2.jpg/v1/fit/w_410,h_279,q_90,enc_avif,quality_auto/87b0fe_92889ac01246492aa3a4f67006af8148~mv2_d_4187_2848_s_4_2.jpg",
+      "use": "Altreca, photographer unspecified. A projecting white surround on the lower terrace, an open notch in the middle and a deep, high rectangular slot toward the pale vertical core."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://celofacades.com/wp-content/uploads/2023/08/ea910-22926726455_997cd20ed4_h.jpg",
+      "use": "CELO Façades, photographer unspecified. The pale spine is punctured by a tall narrow row of dark recesses along its west side. A pale rear garage wall is visible below the glazing. The supplier dates its scope to 2015."
+    }
+  ]
+}
