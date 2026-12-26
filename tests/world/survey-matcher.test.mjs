@@ -110,3 +110,14 @@ test('a single visible ID never repaints a covered fragment for another tile',()
   assert.deepEqual(match(city,[b],true,()=>[tower(),tower(12,15,{render_height:230})]),[]);
   assert.deepEqual(uploads[0].map(p=>p.height),[230]);
 });
+
+test('an empty overzoom clip does not restore a tower already covered by a landmark',()=>{
+  const match=surveyMatcher(),field=[{...roof(),landmark:'hotel'}];
+  const hotel=building(0,134),edge=building(10,134);
+  edge.geometry.coordinates=[Array.from({length:4},()=>[10,4])];
+  assert.deepEqual(match(city,field,true,()=>[hotel,edge]),[1]);
+  assert.deepEqual(match(city,field,true,()=>[edge,hotel]),[1]);
+  assert.deepEqual(match(city,field,true,()=>[edge]),[]);
+  assert.deepEqual(match(city,field,true,()=>[edge,hotel,building(10,134)]),[]);
+  assert.deepEqual(match(city,[],true,()=>[hotel,edge]),[]);
+});

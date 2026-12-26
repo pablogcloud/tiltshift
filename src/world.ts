@@ -465,8 +465,11 @@ export function surveyMatcher(paint?:(city:CityManifest,walls:readonly RetainedW
     // A world id can span multiple tiles. Keep it if even one fragment
     // has no corresponding roof, including fragments added by a new tile.
     for(const [id,list] of shapes){
-      let hide=true;
+      let hide=true,matched=false;
       for(const p of list){
+        // Overzooming can copy a corner into the adjacent tile as a ring
+        // with no width or height. It has no roof to test for coverage.
+        if(city.surveyContext&&p.rings.length&&(p.west===p.east||p.south===p.north))continue;
         if(p.hidden===undefined||dirty.some(f=>crosses(p,f))){
           p.hidden=surveyReplaces(p.rings,batches)&&coveredTower(p,batches);
           // Decoration never contributes a field to the coverage test.
@@ -478,14 +481,14 @@ export function surveyMatcher(paint?:(city:CityManifest,walls:readonly RetainedW
             });
           }else p.detail=false;
         }
-        if(p.hidden)continue;
+        if(p.hidden){matched=true;continue;}
         hide=false;
         if(!p.detail||omitted.has(id))continue;
         // A lot can replace a tower in one tile while a buffered sliver
         // still has its old ID in the next. Don't light up the seam.
         if(!lotsInView.some(q=>q.height===p.height&&crosses(p,q)))walls.push(p);
       }
-      if(hide)hidden.push(id);
+      if(hide&&matched)hidden.push(id);
     }
     if(paint&&(painted.length!==walls.length||walls.some((part,i)=>painted[i]!==part))){
       paint(city,walls);
