@@ -162,3 +162,67 @@ test('coalesce survey roof work only during a continuous move in the same city',
   zoom=16;now++;render();
   assert.deepEqual(writes.at(-1),[1]);
 });
+
+test('a neighboring buffer cannot veto or authorize a survey match',()=>{
+  const {match,uploads}=tracker();
+  for(const height of [11,49]){
+    const main=tower(2,15,{render_height:height});
+    const copy=tower(0,15,{render_height:height},{z:2,x:1,y:1});
+    const model={...roof(4,60),landmark:'theater'};
+    assert.deepEqual(match(city,[model],true,()=>[main,copy]),[15]);
+    assert.deepEqual(match(city,[model],true,()=>[copy]),[]);
+    assert.deepEqual(match(city,[model],true,()=>[copy,main]),[15]);
+    assert.deepEqual(match(city,[],false,noFetch),[]);
+    assert.deepEqual(match(city,[model],false,noFetch),[15]);
+    delete copy.tile;
+    // Without a tile owner the old conservative rule still applies.
+    assert.deepEqual(match(city,[model],true,()=>[main,copy]),[]);
+  }
+  assert.deepEqual(uploads,[]);
+});
+
+function part(w,e,t=tile,h=42,base=0){
+  const f=tower(0,15,{render_height:h,render_min_height:base},t);
+  f.geometry.coordinates=[[[w,1],[e,1],[e,5],[w,5],[w,1]]];
+  return f;
+}
+
+test('a buffered eave can follow its covered roof without losing its neighbors or lighting a seam',()=>{
+  const west={z:2,x:1,y:1};
+  const main=part(-1.25,5.5),edge=part(-1.5,1.5,west),annex=part(-7,1.5,west);
+  const model={...roof(2,60),landmark:'hotel'};
+  const under=roof(-7,5);
+  const {match,uploads}=tracker();
+  const b=[model,{...under,field:{...under.field,values:new Uint16Array(36)}}];
+  assert.deepEqual(match(city,b,true,()=>[main,edge]),[15]);
+  assert.deepEqual(match(city,b,true,()=>[edge,main]),[15]);
+  assert.deepEqual(uploads,[]);
+  // A narrow end cap shares half its area with the main roof. A full
+  // neighboring wing with the same overlap fraction is still a separate part.
+  const cap=part(-4,1.5,west),wing=part(-4,1.5,west);
+  cap.geometry.coordinates[0].forEach(v=>{v[1]=1+(v[1]-1)*.15});
+  assert.deepEqual(match(city,b,true,()=>[main,cap]),[15]);
+  assert.deepEqual(match(city,b,true,()=>[main,wing]),[]);
+  assert.deepEqual(match(city,b,true,()=>[main,annex]),[]);
+  assert.deepEqual(uploads.at(-1).map(w=>w.id),[15]);
+  assert.deepEqual(match(city,b,true,()=>[main,edge]),[15]);
+  assert.deepEqual(uploads.at(-1),[]);
+  assert.deepEqual(match(city,b,true,()=>[edge,main,part(-19,-14,west)]),[]);
+  assert.deepEqual(match(city,b,true,()=>[main,part(-1.5,1.5,west,94)]),[]);
+  assert.deepEqual(match(city,b,true,()=>[main,part(-1.5,1.5,west,42,16)]),[]);
+  assert.deepEqual(match(city,b,true,()=>[main,part(-1.5,1.5)]),[]);
+  assert.deepEqual(match(city,b,true,()=>[main,edge]),[15]);
+  assert.deepEqual(match(city,[],false,noFetch),[]);
+  assert.deepEqual(match(city,b,false,noFetch),[15]);
+  assert.deepEqual(surveyMatcher()(city,b,true,()=>[main,edge]),[]);
+  assert.deepEqual(match({...city,surveyContext:false},b,true,()=>[main,edge]),[]);
+});
+
+test('a roof in an open courtyard is not a buffered copy of the surrounding shell',()=>{
+  const main=part(-2,6);
+  main.geometry.coordinates.push([[-1.5,1.1],[-1.5,4.9],[1.5,4.9],[1.5,1.1],[-1.5,1.1]]);
+  const inner=part(-1,1,{z:2,x:1,y:1});
+  const {match}=tracker();
+  assert.deepEqual(match(city,[roof(2,60)],true,()=>[main]),[15]);
+  assert.deepEqual(match(city,[roof(2,60)],true,()=>[main,inner]),[]);
+});

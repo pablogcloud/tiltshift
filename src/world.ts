@@ -398,11 +398,53 @@ function span(batch:Batch) {
 // refer to local grade, so only apply this check to flat-frame surveys.
 function coveredTower(p:Outline,batches:readonly Batch[]){
   if(p.height<80)return true;
-  const [shell,...holes]=p.rings;
   for(let i=0;i<8;i++)for(let j=0;j<8;j++){
     const x=p.west+(i+.5)*(p.east-p.west)/8,y=p.south+(j+.5)*(p.north-p.south)/8;
-    if(!inside(x,y,shell)||holes.some(h=>inside(x,y,h)))continue;
+    if(!inRoof(p,x,y))continue;
     if(batches.some(b=>b.field&&covered(b.field,x,y,b.landmark?1:p.height/1.5-1,b.offset)))return true;
+  }
+  return false;
+}
+
+function inRoof(p:Outline,x:number,y:number){
+  if(!inside(x,y,p.rings[0]))return false;
+  for(let i=1;i<p.rings.length;i++)if(inside(x,y,p.rings[i]))return false;
+  return true;
+}
+
+// Compare roof areas. The common factor of two cancels in the ratio.
+function roofArea(p:Outline){
+  let area=0;
+  for(const ring of p.rings){
+    let sum=0;
+    for(let i=0,j=ring.length-1;i<ring.length;j=i++){
+      sum+=ring[j][0]*ring[i][1]-ring[j][1]*ring[i][0];
+    }
+    area+=ring===p.rings[0]?Math.abs(sum):-Math.abs(sum);
+  }
+  return area;
+}
+
+// An adjacent tile may contain only an eave, just outside the mask. Apply
+// the existing footprint threshold in both directions. The covered roof
+// must repeat enough of this piece, and the extension beyond that roof
+// must be too small to count as another replacement on its own.
+function repeatedEdge(p:Outline,parts:Outline[]){
+  const clip=p.clip;
+  if(!clip||!p.rings.length)return false;
+  for(const q of parts){
+    if(!q.hidden||!q.clip||q.height!==p.height||q.base!==p.base||
+       q.clip.every((v,i)=>v===clip[i])||!crosses(p,q))continue;
+    let count=0,shared=0;
+    for(let i=0;i<8;i++)for(let j=0;j<8;j++){
+      const x=p.west+(i+.5)*(p.east-p.west)/8,y=p.south+(j+.5)*(p.north-p.south)/8;
+      if(!inRoof(p,x,y))continue;
+      count++;
+      if(inRoof(q,x,y))shared++;
+    }
+    if(!count||shared/count<replaced)continue;
+    const area=roofArea(p);
+    if(area>0&&(1-shared/count)*area<replaced*roofArea(q))return true;
   }
   return false;
 }
@@ -442,7 +484,7 @@ export function surveyMatcher(paint?:(city:CityManifest,walls:readonly RetainedW
         const list=next.get(id)??[];
         const height=city.surveyContext&&!city.terrain?Number(properties?.render_height)||0:0;
         let clip:RetainedWall['clip'];
-        if(paint&&tile&&height>=30&&properties?.hide_3d!==true){
+        if(paint&&tile&&height>0&&properties?.hide_3d!==true){
           clip=clips.get(tile);
           if(!clip)clips.set(tile,clip=clipOf(city,tile));
         }
@@ -462,33 +504,44 @@ export function surveyMatcher(paint?:(city:CityManifest,walls:readonly RetainedW
     const walls:Outline[]=[];
     const omitted=new Set(paint?excluded:[]);
     const lotsInView=paint?excluded.flatMap(id=>shapes.get(id)??[]):[];
-    // A world id can span multiple tiles. Keep it if even one fragment
-    // has no corresponding roof, including fragments added by a new tile.
+    // Keep the world ID for any distinct uncovered roof, including one
+    // added when a neighboring tile enters the view.
     for(const [id,list] of shapes){
-      let hide=true,matched=false;
+      const start=walls.length;
+      let uncovered=false,matched=false;
       for(const p of list){
-        // Overzooming can copy a corner into the adjacent tile as a ring
-        // with no width or height. It has no roof to test for coverage.
-        if(city.surveyContext&&p.rings.length&&(p.west===p.east||p.south===p.north))continue;
+        // A neighboring overzoom tile can include only the buffer around
+        // a building. Its stencil never draws that fragment. A buffer or
+        // a collapsed ring must neither veto a match nor authorize one.
+        if(city.surveyContext&&p.rings.length){
+          if(p.west===p.east||p.south===p.north)continue;
+          if(p.clip){
+            const [w,s,e,n]=p.clip;
+            if(p.west>=e||p.east<=w||p.north<=s||p.south>=n)continue;
+          }
+        }
         if(p.hidden===undefined||dirty.some(f=>crosses(p,f))){
           p.hidden=surveyReplaces(p.rings,batches)&&coveredTower(p,batches);
           // Decoration never contributes a field to the coverage test.
-          if(p.clip&&!p.hidden&&p.base>=0&&p.height-p.base>=3){
-            const [west,south,east,north]=p.clip;
-            p.detail=crosses(p,{west,south,east,north})&&batches.some(b=>{
+          if(p.clip&&p.height>=30&&!p.hidden&&p.base>=0&&p.height-p.base>=3){
+            p.detail=batches.some(b=>{
               const f=fields.get(b);
               return f&&crosses(p,f);
             });
           }else p.detail=false;
         }
         if(p.hidden){matched=true;continue;}
-        hide=false;
+        uncovered=true;
         if(!p.detail||omitted.has(id))continue;
         // A lot can replace a tower in one tile while a buffered sliver
         // still has its old ID in the next. Don't light up the seam.
         if(!lotsInView.some(q=>q.height===p.height&&crosses(p,q)))walls.push(p);
       }
-      if(hide&&matched)hidden.push(id);
+      if(matched&&(!uncovered||list.every(p=>p.hidden!==false||repeatedEdge(p,list)))){
+        // A repeated edge must not leave a strip of lit windows behind.
+        walls.length=start;
+        hidden.push(id);
+      }
     }
     if(paint&&(painted.length!==walls.length||walls.some((part,i)=>painted[i]!==part))){
       paint(city,walls);
