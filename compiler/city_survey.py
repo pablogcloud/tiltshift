@@ -19,6 +19,7 @@ from scipy.ndimage import distance_transform_edt
 import shapely as sh
 
 import buildings
+from city_surveys import vegetation
 from common import City, compact_json, place_links
 from store import Index, polygons, project
 from tile import Tile, SIZE
@@ -363,7 +364,7 @@ def indices(city, cells, models):
     )
 
 
-def bake(city, db, stats, models, record):
+def bake(city, db, stats, models, record, trees):
     z = SIZE[1]
     left, bottom, right, top = (v // z for v in city.bounds)
     cells = {}
@@ -409,11 +410,14 @@ def bake(city, db, stats, models, record):
                         record.write(compact_json([a, c, tile.counts[2] - 1, ref, building[7]]) + b"\n")
                         stats["buildings"] += 1
                         stats["height_" + building[7]] += 1
+                    vegetation.write(tiles, trees.get((i, j), ()), cells, stats)
                     for (_, a, c), tile in tiles.items():
                         save(tile, a, c)
             save(far, u, v)
     if stats["buildings"] + stats["replaced"] != stats["indexed"]:
         raise ValueError("Building count changed during compilation")
+    if stats["trees_input"] != sum(stats[k] for k in ("trees", "trees_blocked", "trees_overlap", "trees_outside")):
+        raise ValueError("Regional tree count changed during compilation")
     return indices(city, cells, models)
 
 
@@ -441,7 +445,13 @@ def compile_pack(config, path, assets, output, window=None):
             cache=Path(tmp),
             output=root,
         )
-        attribution = [{"name": s["credit"], "href": s["termsUrl"]} for s in config["sources"]]
+        # One provider may contribute multiple lidar windows. Keep each
+        # receipt in source.json, but show the same credit and URL only once.
+        attribution = []
+        for source in config["sources"]:
+            credit = {"name": source["credit"], "href": source["termsUrl"]}
+            if credit not in attribution:
+                attribution.append(credit)
         models = []
         if assets:
             for model, credits in regions(city, assets):
@@ -455,6 +465,10 @@ def compile_pack(config, path, assets, output, window=None):
             ingest(city, db, features(path), stats, window)
             db.cx.commit()
             bounds = db.cx.execute("SELECT min(west),min(south),max(east),max(north) FROM boxes").fetchone()
+            trees, tree_sources = vegetation.load(city, assets, db, models, stats, window)
+            for group in trees.values():
+                xy = np.array([r[:2] for r in group])
+                bounds = [*np.minimum(bounds[:2], xy.min(axis=0)), *np.maximum(bounds[2:], xy.max(axis=0))]
             # Include the full reaches of models near waterfronts and parks.
             for m in models:
                 x, y = m["position"][:2]
@@ -472,7 +486,7 @@ def compile_pack(config, path, assets, output, window=None):
             with (Path(tmp) / "records.gz").open("wb") as f, gzip.GzipFile(
                 fileobj=f, filename="", mode="wb", mtime=0
             ) as record:
-                ceilings, coverage = bake(city, db, stats, models, record)
+                ceilings, coverage = bake(city, db, stats, models, record, trees)
         common = dict(
             id=name,
             name=config["name"],
@@ -499,6 +513,8 @@ def compile_pack(config, path, assets, output, window=None):
             recordsSha256=sha(Path(tmp) / "records.gz"),
             assets=sha(assets / "assets.json") if assets else None,
         )
+        if tree_sources:
+            audit["vegetation"] = tree_sources
         (city.out / "source.json").write_bytes(compact_json(audit))
         (Path(tmp) / "records.gz").rename(archive)
         root.rename(output)
