@@ -157,15 +157,16 @@ function updateURL(){
 
 // Reuse the attribution published with each city manifest.
 function attribution(cities){
-  const links=new Map()
+  // Keep distinct source names even when they link to the same license.
+  const links=new Set()
   for(const region of cities)for(const item of region.attribution){
     const url=new URL(item.href)
     if(url.protocol!=='https:')continue
     const a=document.createElement('a')
     a.href=url.href;a.textContent=item.name;a.rel='noopener noreferrer';a.target='_blank'
-    links.set(a.href,a.outerHTML)
+    links.add(a.outerHTML)
   }
-  return [...links.values()]
+  return [...links]
 }
 
 async function start(){
