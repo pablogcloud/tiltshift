@@ -105,6 +105,27 @@ export async function check(lot) {
   return problems;
 }
 
+// Match the 960 × 640 review viewport. The default street-level view suits
+// small houses, but it cuts the crown off towers and the ends off stadiums.
+export function lotViews({ground,origin,scale,place},height=0) {
+  const xs=ground.map(p=>p[0]),ys=ground.map(p=>p[1]);
+  const mid=a=>(Math.min(...a)+Math.max(...a))/2;
+  const x=mid(xs),y=mid(ys),center=[origin[0]+x/scale[0],origin[1]+y/scale[1]];
+  const {bearing}=place;
+  const radius=Math.max(...ground.map(([u,v])=>Math.hypot(u-x,v-y)));
+  const metres=40075016.68558*Math.cos(origin[1]*Math.PI/180)/512;
+  // Even at zero pitch, an off-centre tower projects beyond its own base.
+  // Leave 270 px for the radius at roof level with a 1.5 × 640 px lens.
+  const overhead=Math.log2(metres*270/Math.max(1,radius+height*270/960));
+  // Elevation is sticky in MapLibre. Clear it before looking straight down.
+  const main=place.zoom<19.2||overhead<19
+    ? {center:place.center,zoom:place.zoom-.24,pitch:place.pitch,bearing,elevation:place.altitude}
+    : {zoom:19,pitch:52,bearing,elevation:0};
+  const top={zoom:Math.min(19.2,overhead),pitch:0,bearing,elevation:0};
+  const wide={zoom:Math.min(17,main.zoom-1,top.zoom-1),pitch:55,bearing,elevation:0};
+  return {center,main,top,wide};
+}
+
 /** The model in place on the live map, for a person to look at. */
 export async function shots(page,service,lot,folder) {
   const {lotRegion}=await library(),origin='http://127.0.0.1:'+service.address().port;
@@ -117,11 +138,11 @@ export async function shots(page,service,lot,folder) {
     const {createMap}=await import(origin+'/instant/instant.js');
     window.map=await createMap({container:'map',catalog,city:catalog.cities[0].id});
   },{catalog,origin});
-  const [w,s,e,n]=[0,1].flatMap(k=>[Math.min(...lot.ground.map(p=>p[k])),Math.max(...lot.ground.map(p=>p[k]))]).reduce((a,v,i)=>(a[[0,2,1,3][i]]=v,a),[]);
-  const center=[lot.origin[0]+(w+e)/2/lot.scale[0],lot.origin[1]+(s+n)/2/lot.scale[1]];
-  const bearing=lot.place.bearing;
-  for(const [name,theme,view] of [['lot-day','day',{zoom:19,pitch:52,bearing}],['lot-night','night',{zoom:19,pitch:52,bearing}],
-    ['lot-top','day',{zoom:19.2,pitch:0,bearing}],['lot-wide','day',{zoom:17,pitch:55,bearing}]]){
+  const manifest=await (await fetch(origin+'/tiles/'+lot.id+'/city.json')).json();
+  const model=manifest.landmarks.find(m=>m.id===lot.place.id);
+  const {center,main,top,wide}=lotViews(lot,model.height);
+  for(const [name,theme,view] of [['lot-day','day',main],['lot-night','night',main],
+    ['lot-top','day',top],['lot-wide','day',wide]]){
     await page.evaluate(async({theme,view,center})=>{
       map.tiltshift.setTheme(theme,{duration:0});map.jumpTo({center,...view});
       const end=performance.now()+12000;
