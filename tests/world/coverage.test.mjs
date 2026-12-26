@@ -100,7 +100,7 @@ test('sparse ground outside Eastern Avenue leaves room for the world street grid
 function above(r,[x,y],metres,zoom){
   const at=([px,py])=>({toArray:()=>[r.origin[0]+(x+(px-300)*metres/600)/r.scale[0],
     r.origin[1]+(y-(py-300)*metres/600)/r.scale[1]]});
-  return {getRoll:()=>0,getZoom:()=>zoom,getCenter:()=>at([300,300]),unproject:at,
+  return {getRoll:()=>0,getPitch:()=>0,getBearing:()=>0,getVerticalFieldOfView:()=>35,getZoom:()=>zoom,getCenter:()=>at([300,300]),unproject:at,
     getCanvas:()=>({clientWidth:600,clientHeight:600})};
 }
 
