@@ -3706,8 +3706,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "austin/allens-boots",
+   "audited": "2026-12-26",
    "name": "Allens Boots",
    "description": "The city outline joins most of a commercial block. Reference views center on the south end where the address and elevated sign coincide. Neighboring shops retain their stepped roofs. The unlettered sign, window divisions, awning and finishes are simplified.",
    "checked": "2026-12-23",
@@ -3754,10 +3754,10 @@
     }
    ],
    "recipe": "cities/austin/landmarks/allens-boots/model.py",
-   "recipeSha256": "406632bdddab1588605013142c2e06ff177b08d5e798edd2ce43a5451990d64e",
+   "recipeSha256": "181117ec6aab83f4f1795d182ef49334c1adc83cec33e052f8a50dd7e6f5c702",
    "files": {
-    "landmarks/allens-boots.bkm": "0abd8ec6e658fa55d7875c73cd0668ffe3cb33a8a8f0c0238b3998a8b2055fdc",
-    "landmarks/allens-boots-small.bkm": "3071fe8997d1a38c21bd9eabd0083565306eef3ee73f3d3a6c3328e896fccd36"
+    "landmarks/allens-boots.bkm": "e50166fe63c150a033e14a29e6a786431f3111a09f0d4f644788ee01a137fc57",
+    "landmarks/allens-boots-small.bkm": "83da504209a8f3c146892f1dcd58ae6cf610c50869fa625cc569a102c51b53b5"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -4459,8 +4459,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "austin/austin-motel",
+   "audited": "2026-12-26",
    "name": "Austin Motel",
    "description": "The pool court and four motel buildings follow surveyed outlines. Recessed doors and terraces step up the hill. Arch spacing, sign proportions, umbrellas and paving are interpreted. The blank red roadside silhouette omits lettering.",
    "checked": "2026-12-23",
@@ -4531,9 +4531,9 @@
     }
    ],
    "recipe": "cities/austin/landmarks/austin-motel/model.py",
-   "recipeSha256": "23398db28da0bee3bee7999bd82485d71f4f067346e05a5886b0c35cd60ca973",
+   "recipeSha256": "420a417f45f001f4f3d0dbaea38a1216cbd0ab1112cfbb897b137ccbe0fff4ea",
    "files": {
-    "landmarks/austin-motel.bkm": "e98de7e1dc299845b6a37e988ea6039957894032e30c9de9a730d79e9bfadc2c"
+    "landmarks/austin-motel.bkm": "3c9fdce5ad081fbe3a43c76b69cafbe48c0e1d6d2261789649f739530e6940f5"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -6100,8 +6100,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "austin/bullock-museum",
+   "audited": "2026-12-26",
    "name": "Bullock Texas State History Museum",
    "description": "Alternating red granite and light bands wrap around a copper-domed rotunda. The east-facing steps and attached exhibition halls use measured tiers. The radial glazing, smaller drums and paving are stylized. No forecourt sculpture is reproduced.",
    "checked": "2026-12-23",
@@ -6142,10 +6142,10 @@
     }
    ],
    "recipe": "cities/austin/landmarks/bullock-museum/model.py",
-   "recipeSha256": "f4160dea25bdbde9bdc1d81efeecc0f428fea65d51bba1c76991476b4d8b78b5",
+   "recipeSha256": "338a8f5e650d007af78ad4a7fd54f5ab60c0d84a390857011a5a38f163976548",
    "files": {
-    "landmarks/bullock-museum.bkm": "cf79ab55312e5942d31cb791499190be7e04ed2355ffe52350952f62139dc165",
-    "landmarks/bullock-museum-small.bkm": "4c0cdc712a66450be7b21cdfb17dd7c768fe18ac774758b675efe4e054728adf"
+    "landmarks/bullock-museum.bkm": "a1bc002c2df3ecc5aac4ab8867bfe99eb2405b4fe90dc251e8ff0b19a2a541a2",
+    "landmarks/bullock-museum-small.bkm": "b38600029ef39c30f762641c134cc0241f1c0688f25e279abceb660c532c02be"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -10704,8 +10704,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "austin/jones-center",
+   "audited": "2026-12-26",
    "name": "The Contemporary Austin – Jones Center",
    "description": "The museum occupies only the narrow southern portion of the shared survey block. Neighboring stores are simplified from the roof returns. The individual green inserts use an original scatter pattern with slightly larger panes. The canopy keeps its perimeter clear of lettering and art.",
    "checked": "2026-12-23",
@@ -10764,10 +10764,10 @@
     }
    ],
    "recipe": "cities/austin/landmarks/jones-center/model.py",
-   "recipeSha256": "e4844a9153789113d8ea1a1b20ad64293873f3c239ec32f6128f4f4114ba0784",
+   "recipeSha256": "90d7c5a131592a306156e69df0f03e2fb650a862713c4f70bdc880c97ec3b83c",
    "files": {
-    "landmarks/jones-center.bkm": "e375603d533af98b3f32bbaf8459424c35fe3b13f7e055dcc8356814ef597c09",
-    "landmarks/jones-center-small.bkm": "360bcf44a0f6acebf9ac01b795a40363ade23805657e3757e8787a307fa35820"
+    "landmarks/jones-center.bkm": "79f7596d1dde5d24cceff5e12a9d740089cdc4bfc6a4d2d431293b5e5afa1cc8",
+    "landmarks/jones-center-small.bkm": "4013b7ba1e5d045c32b7a54cd6fb2eeaa630b1c27f968ffe30a51c04f55d4a41"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -16814,8 +16814,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "austin/texas-state-capitol",
+   "audited": "2026-12-26",
    "name": "Texas State Capitol",
    "description": "Pink granite wings and a stepped rotunda. The main axes and limits follow the city footprint. Laser elevations separate the ridges, drum, cupola and lantern. The window pattern, stair, ribs and unfigured finial are original approximations.",
    "checked": "2026-12-23",
@@ -16853,10 +16853,10 @@
     }
    ],
    "recipe": "cities/austin/landmarks/texas-state-capitol/model.py",
-   "recipeSha256": "7491d3b4a74918046f1cdcaeb956f6fb21f0168cabe5285907049843ef434dc9",
+   "recipeSha256": "ac972c348d12351dd71f2edba5588109a3d8e816aec2ef0bab42cd56357b3b8c",
    "files": {
-    "landmarks/texas-state-capitol.bkm": "df9bf46166fa1a00b47e856dfdb8d1b001bf55577b1b4fe2f7eb66f8509912ca",
-    "landmarks/texas-state-capitol-small.bkm": "6acf2c6b8de67315083e117458da682be35aa20e3b65b1404ac2fa4c70c63f7f"
+    "landmarks/texas-state-capitol.bkm": "7722deb413caf88c45967af5c2e375aea617d60a717a4010fa6659371d6fb551",
+    "landmarks/texas-state-capitol-small.bkm": "a67e919f840da25ebaf4109195ad3dd47d9fa480b896377bf7dcb0bc0f9e2c15"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -19022,8 +19022,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "austin/ut-tower",
+   "audited": "2026-12-26",
    "name": "UT Tower and Main Building",
    "description": "The south reading rooms and roofed wings surround a recessed court. The surveyed roof profile places the clock tower toward the north. The window divisions, clock hands, orange lighting and aerial equipment are illustrative.",
    "checked": "2026-12-23",
@@ -19070,10 +19070,10 @@
     }
    ],
    "recipe": "cities/austin/landmarks/ut-tower/model.py",
-   "recipeSha256": "e6de41dddf49413d79642da973dfd8a5c776e25cb5932476ddaecb18b505a0b6",
+   "recipeSha256": "8937a5418bfb99128c9a0591f9613eee6f71430887c4444394f520c8d3c92581",
    "files": {
-    "landmarks/ut-tower.bkm": "8e2f646d3dd48587907fc1be348b2941acc33844c8515ba0a38482738d22e9fc",
-    "landmarks/ut-tower-small.bkm": "9500f8d592420df9e1ace2e658dd2830edf6ab2a397f7bef5e52c064c4a13537"
+    "landmarks/ut-tower.bkm": "865d3f308efffb7fbc6a80be8b4bdf0d4e1e9c2d827c83b6df86a458ccf0d17b",
+    "landmarks/ut-tower-small.bkm": "f71a7f602b751faa1aa4439c9d3fa9847bcfaf47f71cc12aca5125fda1bb5a95"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -32188,8 +32188,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "boston/north-south-markets",
+   "audited": "2026-12-26",
    "name": "North & South Markets",
    "description": "Two original rows of narrow gabled shops and dormers facing the market. Lot divisions and outdoor seating are approximations.",
    "checked": "2026-12-22",
@@ -32218,10 +32218,10 @@
     }
    ],
    "recipe": "cities/boston/landmarks/north-south-markets/model.py",
-   "recipeSha256": "0e09bfdf0827078ba9f278c9ebdaed402656ac48c7c23946e573aee26c1234a8",
+   "recipeSha256": "13c74e8ebbb3edfbdb43becfd8ea7ef3cb25a1eadb22281708270c3c452d3887",
    "files": {
-    "landmarks/north-south-markets.bkm": "6ea204298b92a3a3e3ac991f4975adf5d7ba1b5f7e91f50625666e67a4b2c6e9",
-    "landmarks/north-south-markets-small.bkm": "6fed308297546146c31cfa89d2bae904d8c889be066506ac53e3b2d5b28a1d89"
+    "landmarks/north-south-markets.bkm": "38040c35141a9f9128c5529615ae7d24b33286051aefcea63e68eafc5a248a9e",
+    "landmarks/north-south-markets-small.bkm": "95d94ec6ad552f3bc4c2706a9a8b1f3ec16c1627c631e0ab63167750f6fbc6fe"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -100956,8 +100956,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "san-francisco/450-sutter-street",
+   "audited": "2026-12-26",
    "name": "450 Sutter Street",
    "description": "450 Sutter Street. DataSF footprint and mask. Estimated height reference 102 m. USGS laser survey for scale and form. Original stylized reconstruction. Heights rounded, facade spacing, roof details, colors and lighting estimated.",
    "checked": "2026-12-23",
@@ -100992,10 +100992,10 @@
     }
    ],
    "recipe": "cities/san-francisco/landmarks/450-sutter-street/model.py",
-   "recipeSha256": "ca4dab9c42acf3c9c957799e8b3817c6e44066dd58e8ee25544c13a5de9683e0",
+   "recipeSha256": "d8879ccc2992998aca194fcfa7483bef8269865594744b7bc235db9275502397",
    "files": {
-    "landmarks/450-sutter-street.bkm": "a4ba9cb7ceba3ebdbac40ed3f8460480f8053ed720132087c1bac62e56a99271",
-    "landmarks/450-sutter-street-small.bkm": "d3ce2ece16105f91b53ea313743c049746567452bbc1b3788ad3b571dd16bc30"
+    "landmarks/450-sutter-street.bkm": "004017d7fb2ef67d3ecf32df4d4a785b9c64e93227d90168cfd85c9006198d81",
+    "landmarks/450-sutter-street-small.bkm": "81302436c5a17162edc69bf6a95e7a01fa65f07baaeb3ff29115109e058e2b12"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -107294,8 +107294,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "san-francisco/asian-art-museum",
+   "audited": "2026-12-26",
    "name": "Asian Art Museum",
    "description": "Asian Art Museum. DataSF footprint and mask. Estimated height reference 30 m. USGS laser survey for scale and form. Original stylized reconstruction. Heights rounded, facade spacing, roof details, colors and lighting estimated.",
    "checked": "2026-12-23",
@@ -107336,10 +107336,10 @@
     }
    ],
    "recipe": "cities/san-francisco/landmarks/asian-art-museum/model.py",
-   "recipeSha256": "b5887f40b597ac6c0d53db100437957a1055880d1864a4cecef6e9126578117c",
+   "recipeSha256": "b0b916ab67dd5416e67dc99853538a41fdbe5dfeaa1868c89bfa0215c0a4ee68",
    "files": {
-    "landmarks/asian-art-museum.bkm": "23485f2a8ab54ddcca5d6fd82f6380fbb76cc7f0251e2cfcf513f13b15d1d403",
-    "landmarks/asian-art-museum-small.bkm": "1ea08e79a18dc6052c21d6714bd5320ab26690fe516489cdea1f0ebe2289547a"
+    "landmarks/asian-art-museum.bkm": "c0c984d63ef8c9a4094caa3632b56f5933785b70c883bb643cfeb7d1bd441c26",
+    "landmarks/asian-art-museum-small.bkm": "c2ef43a92b5da5f9e40eed64ea72de9b41a0ea50fe5519058763f6403060520f"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -107593,8 +107593,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "san-francisco/bill-graham-civic-auditorium",
+   "audited": "2026-12-26",
    "name": "Bill Graham Civic Auditorium",
    "description": "Bill Graham Civic Auditorium. DataSF footprint and mask. Estimated height reference 32 m. USGS laser survey for scale and form. Original stylized reconstruction. Heights rounded, facade spacing, roof details, colors and lighting estimated.",
    "checked": "2026-12-23",
@@ -107635,10 +107635,10 @@
     }
    ],
    "recipe": "cities/san-francisco/landmarks/bill-graham-civic-auditorium/model.py",
-   "recipeSha256": "bf7ab8707fd55ca32ee57876d5f41b3929cfce6f9e394312b4e24950d17529df",
+   "recipeSha256": "8a57e07ccf480581c55e6772c1031145cdface78057750abed1a6083fe7e4053",
    "files": {
-    "landmarks/bill-graham-civic-auditorium.bkm": "11d8d419175a1144eabf9707e2097110474e10225eb6108c9e389dfbb3ed1bc4",
-    "landmarks/bill-graham-civic-auditorium-small.bkm": "fe80429744fb32dd25c5a0373aba0363053fe28862d74aafdc14d13ad11c84bb"
+    "landmarks/bill-graham-civic-auditorium.bkm": "13e4ba7d481dd44dcd31557f046127fcf179abfd3c6e457e4e84f0424ee1b92a",
+    "landmarks/bill-graham-civic-auditorium-small.bkm": "6bfc4cf80776bd9e57d77b5e39353ace215e3eae7c98291ca1f64b359e8a0b47"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -107646,8 +107646,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "san-francisco/cable-car-museum",
+   "audited": "2026-12-26",
    "name": "Cable Car Museum",
    "description": "Cable Car Museum. DataSF footprint and mask. Estimated height reference 20 m. USGS laser survey for scale and form. Original stylized reconstruction. Heights rounded, facade spacing, roof details, colors and lighting estimated.",
    "checked": "2026-12-23",
@@ -107688,10 +107688,10 @@
     }
    ],
    "recipe": "cities/san-francisco/landmarks/cable-car-museum/model.py",
-   "recipeSha256": "7a5e0deb4f6fecfa318efb4b62fb4534b128d5ccafcbb2328c90ec8c1d9af104",
+   "recipeSha256": "9964aec688824ae08618cf3150190ff9885304cafda906060073e001a0fc782c",
    "files": {
-    "landmarks/cable-car-museum.bkm": "2db38daf5ae3ffb588fe936e4300f06bd2a1e2023d8d86cf56f016295d17a7cd",
-    "landmarks/cable-car-museum-small.bkm": "a0e27634cbc77e66dda403d2c1844761c1f3fd867cb644e5c4ca92709ab42a33"
+    "landmarks/cable-car-museum.bkm": "3ce83bc79b227bfe26c1d85d5eba92e62069a3c8789460e3408e715c8d4e2935",
+    "landmarks/cable-car-museum-small.bkm": "c578d2d5dc424975fa8ce64b81475efaf9f9f32b11ebc29b55f6730da3adc584"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -107699,8 +107699,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "san-francisco/california-academy-of-sciences",
+   "audited": "2026-12-26",
    "name": "California Academy of Sciences",
    "description": "California Academy of Sciences. DataSF footprint and mask. Estimated height reference 24 m. USGS laser survey for scale and form. Original stylized reconstruction. Heights rounded, facade spacing, roof details, colors and lighting estimated. Living roof mounds and skylight placement are illustrative.",
    "checked": "2026-12-23",
@@ -107741,10 +107741,10 @@
     }
    ],
    "recipe": "cities/san-francisco/landmarks/california-academy-of-sciences/model.py",
-   "recipeSha256": "ebfd1233db53220c7cf1e88fd252356bf38153822b41163e171531eaf69bbe78",
+   "recipeSha256": "d60fd050d59d16929a77a2ab7449effb1ef01eeeb8c696c3796bc6da942c0965",
    "files": {
-    "landmarks/california-academy-of-sciences.bkm": "65a9af0b9ceb4fb13be140ddf1b2aa7f6605a202ba8fd9028bf810185a110b77",
-    "landmarks/california-academy-of-sciences-small.bkm": "b08b59d61ca5ba52acc0d051f8fbd67f4f8e9c5e84a829c0d7d5b4cd45461211"
+    "landmarks/california-academy-of-sciences.bkm": "4fcdd18069c24790549c8e9361172fdd70da37a13fffed3ad9cb5321c1fbc65d",
+    "landmarks/california-academy-of-sciences-small.bkm": "a7853d43a129c5a99d52d35f731d690f40c8501bdb741d25ad7d5d31f6f9b966"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -107814,8 +107814,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "san-francisco/castro-theatre",
+   "audited": "2026-12-26",
    "name": "Castro Theatre",
    "description": "Castro Theatre. DataSF footprint and mask. Estimated height reference 21 m. USGS laser survey for scale and form. Original stylized reconstruction. Heights rounded, facade spacing, roof details, colors and lighting estimated.",
    "checked": "2026-12-23",
@@ -107856,10 +107856,10 @@
     }
    ],
    "recipe": "cities/san-francisco/landmarks/castro-theatre/model.py",
-   "recipeSha256": "31cc67a65b65444411a56b4d29b755306ad0b1ab019a1707e903061455c4e027",
+   "recipeSha256": "7cadca87a7304c28ab1325be18be1512b65219610e87e41b1da6648fac5632af",
    "files": {
-    "landmarks/castro-theatre.bkm": "11016d89f7fcee8a426d57d81839e30b74883199a21841d960db87f88effc827",
-    "landmarks/castro-theatre-small.bkm": "a5b0d6c3c237f8b14f4e015c9220a92634fa6be9df5766d0bbfb14b2f0541a04"
+    "landmarks/castro-theatre.bkm": "8fb41265ede3a8eef1a88be7c23bdf50a480703829a67c1a6544aac2df03c6d9",
+    "landmarks/castro-theatre-small.bkm": "1dcee9acca407ef2170ca9948ca781414cce48ca4a6ab68bf80f06e2cc722eed"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -108546,8 +108546,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "san-francisco/curran-theatre",
+   "audited": "2026-12-26",
    "name": "Curran Theatre",
    "description": "Curran Theatre. DataSF footprint and mask. Estimated height reference 28 m. USGS laser survey for scale and form. Original stylized reconstruction. Heights rounded, facade spacing, roof details, colors and lighting estimated.",
    "checked": "2026-12-23",
@@ -108588,10 +108588,10 @@
     }
    ],
    "recipe": "cities/san-francisco/landmarks/curran-theatre/model.py",
-   "recipeSha256": "cec8ee630dbce77675f1ada6faf27b35af17d475b1198b14b742730e70f8897f",
+   "recipeSha256": "64a7df970c7d963955cfc4fbde521699b18ab70cb1cf1dc40364e16ff6337b15",
    "files": {
-    "landmarks/curran-theatre.bkm": "8366830bbf2b477a5504bc6e58bd2181c0214d69106e44ea3d3e1f5e9d8a4240",
-    "landmarks/curran-theatre-small.bkm": "fcd11bfa9057382938f901536d200bc0da240e6a3b09bde4d8a926e6db5b91ed"
+    "landmarks/curran-theatre.bkm": "09a829ffd088f74b9ffd26dfaff0ce262013c85a326e6bd3ed2ecd093cf8debc",
+    "landmarks/curran-theatre-small.bkm": "c86ecab1e4b9e5a19ce5981155d67ae4870f6c614e214a13f5c88b55d881223a"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -108652,8 +108652,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "san-francisco/de-young-museum",
+   "audited": "2026-12-26",
    "name": "de Young Museum",
    "description": "de Young Museum. DataSF footprint and mask. Estimated height reference 44 m. USGS laser survey for scale and form. Original stylized reconstruction. Heights rounded, facade spacing, roof details, colors and lighting estimated. Copper envelope and tower twist are approximate.",
    "checked": "2026-12-23",
@@ -108694,10 +108694,10 @@
     }
    ],
    "recipe": "cities/san-francisco/landmarks/de-young-museum/model.py",
-   "recipeSha256": "79acefce548b0809297ff39fbd1df734afb7b10cd38573611f10b4174c1ba9a6",
+   "recipeSha256": "c12fb5bbe81f7fc4f9e8c732a9b0cb871f8e944749445d412c46f1c97b09549f",
    "files": {
-    "landmarks/de-young-museum.bkm": "6b6ff91e71655dae9591b20f59160882f63b1ac9a09ab837564adddbdfb73458",
-    "landmarks/de-young-museum-small.bkm": "78217f6d25c9ee571bb51613c6389adf889ac5e7e2599e078568de8b76550389"
+    "landmarks/de-young-museum.bkm": "7fa9b8b9687b458e82b1aa9d1f976a81693925a5fd300fab245e26536f5e6885",
+    "landmarks/de-young-museum-small.bkm": "3dbec55dde8946ddaef4c5e40d98efec103c2aaec406bc03fb625d257bf4c6e6"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -109325,8 +109325,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "san-francisco/fort-point",
+   "audited": "2026-12-26",
    "name": "Fort Point",
    "description": "Fort Point. DataSF footprint and mask. Estimated height reference 17 m. USGS laser survey for scale and form. Original stylized reconstruction. Heights rounded, facade spacing, roof details, colors and lighting estimated.",
    "checked": "2026-12-23",
@@ -109367,10 +109367,10 @@
     }
    ],
    "recipe": "cities/san-francisco/landmarks/fort-point/model.py",
-   "recipeSha256": "b01a87f02d00ddf0bcc568f2ea102d609ead5d7fe7b6caf048f315ee1ba15d79",
+   "recipeSha256": "c703f0d49e4136529b284676b33d6eb96d1efeb0b1d5307000948b40a80a763a",
    "files": {
-    "landmarks/fort-point.bkm": "55ea0178b5faad10fa64c3eb738ac75c076b7f6ce5ed563a57c5369756155e60",
-    "landmarks/fort-point-small.bkm": "617447c7ed3d673327cd879e8d8794b5ebf14b7b308da80d20a8e164b02aef7b"
+    "landmarks/fort-point.bkm": "7956698816b238842f26676fad579a6cab4c8000ba5003cef1a700ef60330fab",
+    "landmarks/fort-point-small.bkm": "ba68540b071eb3974b95dd9626239fb973a8ea81abc2e656cd90e47b1d941a95"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -109739,8 +109739,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "san-francisco/ghirardelli-square",
+   "audited": "2026-12-26",
    "name": "Ghirardelli Square",
    "description": "Ghirardelli Square. DataSF footprint and mask. Estimated height reference 27 m. USGS laser survey for scale and form. Original stylized reconstruction. Heights rounded, facade spacing, roof details, colors and lighting estimated. Models the principal brick blocks without lettering.",
    "checked": "2026-12-23",
@@ -109781,10 +109781,10 @@
     }
    ],
    "recipe": "cities/san-francisco/landmarks/ghirardelli-square/model.py",
-   "recipeSha256": "83c7a427a548d64b1d76ffd3a8836761f7bc59d4d71e5b0176c03015c089f2e8",
+   "recipeSha256": "ff236f758b5fc4db2f548fb8ab14d76f3189ede9844e148e47c13d0bc3573925",
    "files": {
-    "landmarks/ghirardelli-square.bkm": "e7bc6a7ea4e26f28c7d0a103fb8e27a3be42a95c8e3d2f8c24f17a106511b565",
-    "landmarks/ghirardelli-square-small.bkm": "3cf1e0cccddb22e9d90501b4c96d51f6dd9eef92e90579eccc7046c17b5b1b52"
+    "landmarks/ghirardelli-square.bkm": "4a64e906cb380b8f78f7d6a76fc4b740f8aaedb83f32a0c0dfc6411bcbaf29cb",
+    "landmarks/ghirardelli-square-small.bkm": "616c2def55d5c5b4bef161b902675a2f17d7c42ce1cf2e5fe3a7c1b052fb8d4f"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -111171,8 +111171,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "san-francisco/intercontinental-mark-hopkins",
+   "audited": "2026-12-26",
    "name": "InterContinental Mark Hopkins",
    "description": "InterContinental Mark Hopkins. DataSF footprint and mask. Estimated height reference 94 m. USGS laser survey for scale and form. Original stylized reconstruction. Heights rounded, facade spacing, roof details, colors and lighting estimated.",
    "checked": "2026-12-23",
@@ -111213,10 +111213,10 @@
     }
    ],
    "recipe": "cities/san-francisco/landmarks/intercontinental-mark-hopkins/model.py",
-   "recipeSha256": "b9f4264ca1ab798937fadc6302650cd7bd601b70cef55c51e8a2bf756c3e89fd",
+   "recipeSha256": "843dc2428bfd5dbee67298d70de520418ecbc4cdbbdbd6cf1d4b7594dc029aff",
    "files": {
-    "landmarks/intercontinental-mark-hopkins.bkm": "85686e872903b85fc8b4d2bd263261c1741b8935d53bbdc75915935bafa2a197",
-    "landmarks/intercontinental-mark-hopkins-small.bkm": "bbdd25147d1201ff2c0f81fd8ca262282b1f13be2f265bb2b3977f6094817cf9"
+    "landmarks/intercontinental-mark-hopkins.bkm": "846ddce7e3317b59b2baaafc81e2d52bc377d7be8ceacfecb792f900ec13863c",
+    "landmarks/intercontinental-mark-hopkins-small.bkm": "51cf889faf5cfc66578bfb11c4cc8e5492b828ecfb56b9fbe0564c7915adae72"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -112473,8 +112473,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "san-francisco/mission-dolores-basilica",
+   "audited": "2026-12-26",
    "name": "Mission Dolores Basilica",
    "description": "Mission Dolores Basilica. DataSF footprint and mask. Estimated height reference 39 m. USGS laser survey for scale and form. Original stylized reconstruction. Heights rounded, facade spacing, roof details, colors and lighting estimated. Simplified basilica dome and towers.",
    "checked": "2026-12-23",
@@ -112515,10 +112515,10 @@
     }
    ],
    "recipe": "cities/san-francisco/landmarks/mission-dolores-basilica/model.py",
-   "recipeSha256": "c410b7cecddca5d0d7fedb109c417289344b6681e60a86b53a6570f0f2478628",
+   "recipeSha256": "002f08458006fff274e077f1c87b02e359ec034de380b3a5063087ff7b52a3f3",
    "files": {
-    "landmarks/mission-dolores-basilica.bkm": "6d934c02045eedf1d5a09f5f2015f339430724a228637b9283fac623739dd002",
-    "landmarks/mission-dolores-basilica-small.bkm": "a8a28c3a2664494415f1a1c77e3aa2e30f0b592db0c6c8c3e0018b7fa447a38b"
+    "landmarks/mission-dolores-basilica.bkm": "e1a673bed10042e036860d8e98c64399564bbaa2aac12df13e4fe48ee1859d65",
+    "landmarks/mission-dolores-basilica-small.bkm": "44026906c8b9688066ab45dd6b13a0109c41a0d8d1bcdbd4f76fb5b7f6b44472"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -112526,8 +112526,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "san-francisco/mission-high-school",
+   "audited": "2026-12-26",
    "name": "Mission High School",
    "description": "Mission High School. DataSF footprint and mask. Estimated height reference 41 m. USGS laser survey for scale and form. Original stylized reconstruction. Heights rounded, facade spacing, roof details, colors and lighting estimated.",
    "checked": "2026-12-23",
@@ -112568,10 +112568,10 @@
     }
    ],
    "recipe": "cities/san-francisco/landmarks/mission-high-school/model.py",
-   "recipeSha256": "5343d852ba926b2ba5dfdf7aafb07528dd6cdbcc57229ab0e55eb0bfc79589ea",
+   "recipeSha256": "74c45138afff21a9c79d07cdc1699cd5e1ad7d87991fb703629d288353b4fa72",
    "files": {
-    "landmarks/mission-high-school.bkm": "ce5f4760b51a466fa959dca6fbe8a5c6f48eaa6533ad744b5ed2b6988d4dcad7",
-    "landmarks/mission-high-school-small.bkm": "6bdc6b7ee5c06ed572a33fc809f0d7e853fee8965c7aa28e6a1ecc80baa292e1"
+    "landmarks/mission-high-school.bkm": "dc037d445333ae70b0e9640756f78be01d25209e2762e6bcc65f7e626e9f61ef",
+    "landmarks/mission-high-school-small.bkm": "ff5edecb303c82384b130af4af759d809e7e4ff8b3a33f132e17d4a9fe8096c4"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -114934,8 +114934,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "san-francisco/pier-39",
+   "audited": "2026-12-26",
    "name": "Pier 39",
    "description": "Pier 39. DataSF footprint and mask. Estimated height reference 14 m. USGS laser survey for scale and form. Original stylized reconstruction. Heights rounded, facade spacing, roof details, colors and lighting estimated. Northern pier buildings only. The base map retains the other structures.",
    "checked": "2026-12-23",
@@ -114967,10 +114967,10 @@
     }
    ],
    "recipe": "cities/san-francisco/landmarks/pier-39/model.py",
-   "recipeSha256": "ef56c84083d0bda36387d54882ad5a8f70b1fb4763d89384a53ede23600dcf6d",
+   "recipeSha256": "c00baa3411ba376d8b2242cb3c04d4a092424531274db2e535724669f5b83a4f",
    "files": {
-    "landmarks/pier-39.bkm": "322df0175198af60d094e0a6f999416f013aba956b1c6cd7134f8263f50f2d4a",
-    "landmarks/pier-39-small.bkm": "73c6c675913038d812e54060dd375f5a3f8950de578c1864cd9c74ae0ed73820"
+    "landmarks/pier-39.bkm": "04d96fe63ec69a183274b2d14e89a284d10920c2886dff1342e83a1d1f8c80bb",
+    "landmarks/pier-39-small.bkm": "7519de9d7eda850b5e2ccc4de18ea34e6ec7f64c865026d5ff4bdd1ea9f9742c"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -115250,8 +115250,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "san-francisco/russ-building",
+   "audited": "2026-12-26",
    "name": "Russ Building",
    "description": "Russ Building. DataSF footprint and mask. Estimated height reference 133 m. USGS laser survey for scale and form. Original stylized reconstruction. Heights rounded, facade spacing, roof details, colors and lighting estimated.",
    "checked": "2026-12-23",
@@ -115292,10 +115292,10 @@
     }
    ],
    "recipe": "cities/san-francisco/landmarks/russ-building/model.py",
-   "recipeSha256": "6503c1302708cd5e2f359d57ca18ceb3dbb720ce07e48f3f73c2dec5a7223cd7",
+   "recipeSha256": "b4f67b10d5601fdda7c296a9b83d783033a1836478b85d2a9a1e3ff7e78c2b05",
    "files": {
-    "landmarks/russ-building.bkm": "ec0967a394737536b16f82679725c680a4e31e641435504493146a29624ab44b",
-    "landmarks/russ-building-small.bkm": "ae42f81f131fbfdcc8016e20c24e63023bf40106c2a632db34e85adb82e06e7b"
+    "landmarks/russ-building.bkm": "2e02c57987e241380c4aa2dfc3e64a3b986c14423e0a6facac315140c4dd9fb0",
+    "landmarks/russ-building-small.bkm": "6d70cb3e368c6207f5db3946c98671444bac256f62921a87a5da840c8c6f7e23"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -115389,8 +115389,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "san-francisco/saint-ignatius-church",
+   "audited": "2026-12-26",
    "name": "Saint Ignatius Church",
    "description": "Saint Ignatius Church. DataSF footprint and mask. Estimated height reference 65 m. USGS laser survey for scale and form. Original stylized reconstruction. Heights rounded, facade spacing, roof details, colors and lighting estimated. Simplified church roof and twin towers.",
    "checked": "2026-12-23",
@@ -115431,10 +115431,10 @@
     }
    ],
    "recipe": "cities/san-francisco/landmarks/saint-ignatius-church/model.py",
-   "recipeSha256": "83190084301204971272dcd629a9ae6353a0d96f014dd87c50fe43bef797f42d",
+   "recipeSha256": "13c1efe9b1f696f151bb892348f43f6b79599db5691c819c2ec50b7bef9dc3ab",
    "files": {
-    "landmarks/saint-ignatius-church.bkm": "1b9fc04414ad6f19c9ba96365411f9b8f03fb381e73a0d6c27e0d0522bad4354",
-    "landmarks/saint-ignatius-church-small.bkm": "254c41c207c393490c976c553aa48225fc9334571fc7f26167570d16edfb301f"
+    "landmarks/saint-ignatius-church.bkm": "6cce5300331fe1298d75b5c7ee9782c0e801196b0013ad9c44dbcdbbf9e22a2b",
+    "landmarks/saint-ignatius-church-small.bkm": "6cdd0215bbb96c1d8102329605b3ee3ff288260152257655d88cf4d48ae41841"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -115931,8 +115931,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "san-francisco/san-francisco-main-library",
+   "audited": "2026-12-26",
    "name": "San Francisco Main Library",
    "description": "San Francisco Main Library. DataSF footprint and mask. Estimated height reference 31 m. USGS laser survey for scale and form. Original stylized reconstruction. Heights rounded, facade spacing, roof details, colors and lighting estimated.",
    "checked": "2026-12-23",
@@ -115973,10 +115973,10 @@
     }
    ],
    "recipe": "cities/san-francisco/landmarks/san-francisco-main-library/model.py",
-   "recipeSha256": "1f42cd5baf971e5b68dcc9617b41ad3782407ea1076aacb34ebc8feaf552d974",
+   "recipeSha256": "f393457b8467210998b09e1b3c337e46c969af164232a744cd0d78737ba78370",
    "files": {
-    "landmarks/san-francisco-main-library.bkm": "ed6d4f5c5c0c088c72eea7b43c290de671e5e6faa3f6dcdb2784fff4db8ed082",
-    "landmarks/san-francisco-main-library-small.bkm": "ff46d6d4b2e13ff30fed97ad2f2f367599a12035085ab7ae6f3a13e4c292adcf"
+    "landmarks/san-francisco-main-library.bkm": "991d97f41c774498195d8c0d24aa5be8804b991d9ea65691da120e9c359d59a8",
+    "landmarks/san-francisco-main-library-small.bkm": "9222e8563cda53be3bc379b777d4136a2b7dff5f1299a1fa28a37a74c57db635"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -116263,8 +116263,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "san-francisco/san-francisco-museum-of-modern-art",
+   "audited": "2026-12-26",
    "name": "San Francisco Museum of Modern Art",
    "description": "San Francisco Museum of Modern Art. DataSF footprint and mask. Estimated height reference 52 m. USGS laser survey for scale and form. Original stylized reconstruction. Heights rounded, facade spacing, roof details, colors and lighting estimated. Stepped galleries and striped skylight are illustrative.",
    "checked": "2026-12-23",
@@ -116305,10 +116305,10 @@
     }
    ],
    "recipe": "cities/san-francisco/landmarks/san-francisco-museum-of-modern-art/model.py",
-   "recipeSha256": "01b53611d39953aba114088a5dfbd92c5f750a230ca7dec0d76c60c6dc4a5078",
+   "recipeSha256": "c381695e4e2b4f9749b62e9d3ece63d66f9a958012e80b79c59bd5e6c0d4c218",
    "files": {
-    "landmarks/san-francisco-museum-of-modern-art.bkm": "95056f8c55e3de59e613a6753783ec40637b168589f820f7d534006fa09b91e1",
-    "landmarks/san-francisco-museum-of-modern-art-small.bkm": "25d30ea46ca113f453d2670778a556f4c989eb365aaf8a4b289183841bed6b70"
+    "landmarks/san-francisco-museum-of-modern-art.bkm": "9b61b04b0201c1658bafbf35c091881047c7503edd7638026e5838fedd32f8ca",
+    "landmarks/san-francisco-museum-of-modern-art-small.bkm": "695ee474c853687a6d4746327c8c7f743b7320a730bf68d4e6f865d8e8af2055"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -117502,8 +117502,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "san-francisco/the-westin-st-francis",
+   "audited": "2026-12-26",
    "name": "The Westin St Francis",
    "description": "The Westin St Francis. DataSF footprint and mask. Estimated height reference 122 m. USGS laser survey for scale and form. Original stylized reconstruction. Heights rounded, facade spacing, roof details, colors and lighting estimated.",
    "checked": "2026-12-23",
@@ -117550,10 +117550,10 @@
     }
    ],
    "recipe": "cities/san-francisco/landmarks/the-westin-st-francis/model.py",
-   "recipeSha256": "9046a747c19a90dbaba4367d85aec017d530990d01ad9baeb993f874f5a827e4",
+   "recipeSha256": "700045d766fc1fe690229c9702cae33eb0d08295d7e43bd0203fca65950f94c7",
    "files": {
-    "landmarks/the-westin-st-francis.bkm": "0fc54461a1dc3726170045cfe9a413bce4c62983f38c907a68573776f6d21439",
-    "landmarks/the-westin-st-francis-small.bkm": "134ae75cc89bc2feae952b7e3cf852b4f932a0e63ed95c7bece9525abf925145"
+    "landmarks/the-westin-st-francis.bkm": "1bec41525cbeede0d8ee634580ae588ec68119798a7b2fefb8f15e871b81d1bc",
+    "landmarks/the-westin-st-francis-small.bkm": "36379b8eed6fa498d707596247149d64e96eb47d3a5db65cdda8c9322596666c"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -117712,8 +117712,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "san-francisco/transamerica-pyramid",
+   "audited": "2026-12-26",
    "name": "Transamerica Pyramid",
    "description": "Transamerica Pyramid. DataSF footprint and mask. Estimated height reference 260 m. USGS laser survey for scale and form. Original stylized reconstruction. Heights rounded, facade spacing, roof details, colors and lighting estimated.",
    "checked": "2026-12-23",
@@ -117760,10 +117760,10 @@
     }
    ],
    "recipe": "cities/san-francisco/landmarks/transamerica-pyramid/model.py",
-   "recipeSha256": "1ea8757eed1ce77d30fc322a8ff5469432ad1ff0c449ac1a43fda7521e2bc351",
+   "recipeSha256": "dce23f8f16bccf9054a03f1340f899567da2fc69799e55625a63dc3106c4419a",
    "files": {
-    "landmarks/transamerica-pyramid.bkm": "1e8241ca3ae3a98bb31d90e233b5584f75c921c9631b63d6d111c6ed60352532",
-    "landmarks/transamerica-pyramid-small.bkm": "e814c5574907a061b1dccb666dacc764c3dc04fe06a0bb4bdbbc806f80571f42"
+    "landmarks/transamerica-pyramid.bkm": "b994ac1e40bf2d3c56c09d57d9eb9a72b522b00c2b8276902cf399dfb0eb52ca",
+    "landmarks/transamerica-pyramid-small.bkm": "2d7cf69a62df4b1189eb00c44777faa4e25c4340cc8bd9d0a4a6c3389f39fa91"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -118073,8 +118073,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "san-francisco/walt-disney-family-museum",
+   "audited": "2026-12-26",
    "name": "Walt Disney Family Museum",
    "description": "Walt Disney Family Museum. DataSF footprint and mask. Estimated height reference 16 m. USGS laser survey for scale and form. Original stylized reconstruction. Heights rounded, facade spacing, roof details, colors and lighting estimated.",
    "checked": "2026-12-23",
@@ -118115,10 +118115,10 @@
     }
    ],
    "recipe": "cities/san-francisco/landmarks/walt-disney-family-museum/model.py",
-   "recipeSha256": "186bfb69c71c2ba3eedf89722001e1f83c0f01356425dba3ac97bab39890edd3",
+   "recipeSha256": "80ff1ffbc4d0c27ea17294f4f08784e6cc3eb26b0caf347263aa1d39636339c4",
    "files": {
-    "landmarks/walt-disney-family-museum.bkm": "e4e61705b3768ab87a30d3317bf05d0772ba12de5884d04e283a85eebfbbb8a8",
-    "landmarks/walt-disney-family-museum-small.bkm": "8db35c6153b0918b6a27fd7499a7bb7581f06ddce2535d31d36111e8c6354eb2"
+    "landmarks/walt-disney-family-museum.bkm": "6589d46bf2b565904fe1a18fb868e0a54efbc366042fedd5b57e76b9a44b6b3c",
+    "landmarks/walt-disney-family-museum-small.bkm": "ffecb39de755ab33ca1d90116a2257a8b3b27a8708082949803fc893142e5fa6"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -118126,8 +118126,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "san-francisco/war-memorial-opera-house",
+   "audited": "2026-12-26",
    "name": "War Memorial Opera House",
    "description": "War Memorial Opera House. DataSF footprint and mask. Estimated height reference 46 m. USGS laser survey for scale and form. Original stylized reconstruction. Heights rounded, facade spacing, roof details, colors and lighting estimated.",
    "checked": "2026-12-23",
@@ -118168,10 +118168,10 @@
     }
    ],
    "recipe": "cities/san-francisco/landmarks/war-memorial-opera-house/model.py",
-   "recipeSha256": "200ad548915e66970eb5eca9b829df54e78d799a6ccffa2d68860ef1af0b378f",
+   "recipeSha256": "9603661b20e72465c960f2e23ceed86baf9585ba1b6bdd26708cd6d2d67ef01e",
    "files": {
-    "landmarks/war-memorial-opera-house.bkm": "44a76cc288f597609d76b4346643eaa7cfca3e61615817a1da03ce19ff140dc8",
-    "landmarks/war-memorial-opera-house-small.bkm": "5f992498b8267a04dbb1b50270574d28bb20a22c7e4847ed258696c0016ec24c"
+    "landmarks/war-memorial-opera-house.bkm": "62f645924853c56ab72ad428476905e0cac1f8234d169d650013f3f59aaacbcd",
+    "landmarks/war-memorial-opera-house-small.bkm": "bc3fcab8a98af90531b30c8e4f508ab6b931be40a8ed53adf41c7311e0940428"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -118179,8 +118179,8 @@
    "otherInputs": []
   },
   {
-   "audited": "2026-12-23",
    "id": "san-francisco/war-memorial-veterans-building",
+   "audited": "2026-12-26",
    "name": "War Memorial Veterans Building",
    "description": "War Memorial Veterans Building. DataSF footprint and mask. Estimated height reference 38 m. USGS laser survey for scale and form. Original stylized reconstruction. Heights rounded, facade spacing, roof details, colors and lighting estimated.",
    "checked": "2026-12-23",
@@ -118221,10 +118221,10 @@
     }
    ],
    "recipe": "cities/san-francisco/landmarks/war-memorial-veterans-building/model.py",
-   "recipeSha256": "161c97bf5ff02d08c8191b796e605e72fb1bcedc502bd46d6cd09d224c4ecfe2",
+   "recipeSha256": "c7321a996de98b3b66c72c10996a6185d419dbc56dc59de95e6b999023e57688",
    "files": {
-    "landmarks/war-memorial-veterans-building.bkm": "65823c49bc1ef0842909b33efb95924a87585a999f5da8025137724af8556a39",
-    "landmarks/war-memorial-veterans-building-small.bkm": "88b8a32612ddf668561875b2cf8ee78982eaa6660a690e6459055c8dc4367b69"
+    "landmarks/war-memorial-veterans-building.bkm": "c35efd9ca1cd4ea32011232906acee058e46b3f5a58857dc28a14253e66a596e",
+    "landmarks/war-memorial-veterans-building-small.bkm": "d3a7b5329ab8f8f47c0591d7a93385c1dc6b11080856c1b6da1455cdae4ed754"
    },
    "onDisk": true,
    "rebuilt": true,

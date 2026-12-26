@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "id": "century-city-center/century-city-center",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Century City Center, 1950 Avenue of the Stars, Los Angeles, a 37 storey office tower. Its exterior was nearly complete in a December 2025 photograph and completion was announced for 2026. No opening report was found by the date checked. No permitted survey shows the tower. The 2023 USGS point cloud predates it and shows the open excavation, which places it: the walls lie at the site angle, 164.5 m apart from street to rear against 163.6 m from stated dimensions, and the north wall is 1.2 m from where stated dimensions put it. Written figures on the city's 2013 site plan and section give the 10 ft setback from Avenue of the Stars, 44 ft 6 in from the north line, a tower 123 ft deep and 213 ft 8 in long including the open strip under its southeast end, and the floor levels, plant floors and roof deck. Only figures written on those sheets were used. The drawings were not traced, scaled or measured. The apex uses the 564 ft published for the building as built, against about 570 ft in 2013, so small later design changes may be missed. By eye from photographs: folded street corners, white fins and sunshades, pale green glass, leaning lobby wall and columns. Estimated: every fold position, crown slopes, number of fins, lobby height, roof plant, colours and lighting. The north and garden sides were not seen finished and repeat the visible ones. The low buildings, garage and garden around the tower are left out. The position should be good to a few metres and the outline to about a metre.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "Point cloud clipped to local x -300..-90, y -10..190 m from -118.413489163, 34.059052921 (659,712 returns, depth 14)",
+      "use": "Position and angle from the excavation walls, checked against stated site dimensions, and street level",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/CA_LosAngeles_1_B23/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://planning.lacity.gov/eir/CenturyCityCenter/DEIR/files/Volume1%203.0%20Project%20Description.pdf",
+      "use": "City of Los Angeles, Subsequent EIR, March 2013, section 3 with figures 3.5 and 3.6a. Written dimensions, setbacks, floor levels, 37 storeys, lobby and facade description. Drawings not traced or scaled.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://la.urbanize.city/post/century-city-center-enters-home-stretch-1950-s-ave-stars",
+      "use": "Search excerpt only. 37 storeys, about 564 ft to the apex and expected completion in 2026.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Century_City_Center_(December_19,_2025).jpg",
+      "use": "Folded corner, fins, sunshades, lobby wall, leaning columns and state of completion.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Century_City_Center_(September_2025).jpg",
+      "use": "Same corner in other light. Glass colour and crown.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Century_City_Center_(construction)_September_2024.jpg",
+      "use": "Frame and floor count toward the southeast end.",
+      "terms": "reference-only"
+    }
+  ]
+}

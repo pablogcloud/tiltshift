@@ -3454,5 +3454,29 @@
   "constellation-place/constellation-place": {
     "tiles": "https://tiles.tiltshiftmaps.com/examples/32b9c32d/",
     "images": "8ed6fd993e4c0a86"
+  },
+  "fairmont-century-plaza/fairmont-century-plaza": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/0608c02f/",
+    "images": "e33d72bf5e117684"
+  },
+  "century-city-center/century-city-center": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/d7e63e1e/",
+    "images": "b08c22465b4e1290"
+  },
+  "century-park-los-angeles/century-park-los-angeles": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/5979efda/",
+    "images": "3dcca119735edb1d"
+  },
+  "avenue-of-the-stars-2000/avenue-of-the-stars-2000": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/5431263a/",
+    "images": "6208a981b8b05f3e"
+  },
+  "century-plaza-towers/century-plaza-towers": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/15b9598b/",
+    "images": "50b5bc2bcb54d68c"
+  },
+  "berlin-hauptbahnhof/berlin-hauptbahnhof": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/3e82b552/",
+    "images": "0c80a8c74977cf13"
   }
 }

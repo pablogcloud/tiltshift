@@ -1,6 +1,6 @@
 """Transamerica Pyramid. Local measurements in metres. See source.json."""
-from math import cos, sin, pi
-from art import ashlar, glass, metal, rectangle, scale, window
+from math import hypot, cos, sin, pi
+from art import room_window, ashlar, glass, metal, rectangle, scale
 
 PLACE = {'name': 'Transamerica Pyramid',
  'at': [-122.40278269, 37.79520073],
@@ -32,8 +32,20 @@ def build(m):
     m.prism(square(15), 15, 204, stone, roof=square(204))
     for i in range(46):
         z = 17 + i * 4
-        if m.detail or i % 3 == 0:
-            m.sides(scale(square(z), 1.009), z, scale(square(z + 1.65), 1.009), z + 1.65, window('496273'))
+        bottom = scale(square(z), 1.009)
+        top = scale(square(z + 1.65), 1.009)
+        for side in range(4):
+            a, b = bottom[side], bottom[(side + 1) % 4]
+            c, d = top[side], top[(side + 1) % 4]
+            bays = max(1, round(hypot(b[0] - a[0], b[1] - a[1]) / 3))
+            def point(left, right, t, height):
+                return (left[0] + t * (right[0] - left[0]), left[1] + t * (right[1] - left[1]), height)
+            for bay in range(bays):
+                start, end = bay / bays, (bay + 1) / bays
+                tint = room_window("496273", *point(a, b, (start + end) / 2, z))
+                if m.detail or tint.kind == 67:
+                    m.quad(point(a, b, start, z), point(a, b, end, z),
+                           point(c, d, end, z + 1.65), point(c, d, start, z + 1.65), tint)
     for s in (-1, 1):
         m.box(0, s * 10, 107, 8, 8, 57, stone)
         m.box(0, s * 10, 164, 8, 8, 7, stone)

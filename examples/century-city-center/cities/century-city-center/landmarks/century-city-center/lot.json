@@ -1,0 +1,68 @@
+{
+  "id": "century-city-center",
+  "name": "Los Angeles",
+  "origin": [
+    -118.416203605,
+    34.059606109
+  ],
+  "scale": [
+    92320.20792391979,
+    110923.46307520167
+  ],
+  "attribution": [
+    {
+      "name": "USGS 3DEP",
+      "href": "https://www.usgs.gov/3d-elevation-program"
+    }
+  ],
+  "place": {
+    "id": "century-city-center",
+    "name": "Century City Center",
+    "center": [
+      -118.41620361,
+      34.05960611
+    ],
+    "zoom": 16.9,
+    "pitch": 58,
+    "bearing": 45,
+    "altitude": 85
+  },
+  "ground": [
+    [
+      -36.878,
+      13.334
+    ],
+    [
+      6.12,
+      -38.734
+    ],
+    [
+      36.878,
+      -13.334
+    ],
+    [
+      -6.12,
+      38.734
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -35.189,
+        13.173
+      ],
+      [
+        6.281,
+        -37.045
+      ],
+      [
+        35.189,
+        -13.173
+      ],
+      [
+        -6.281,
+        37.045
+      ]
+    ]
+  ]
+}
