@@ -1,6 +1,6 @@
 """Bullock Texas State History Museum · Austin, Texas."""
 from math import cos, pi, sin, tau
-from art import ashlar, brass, lit_stone, metal, rectangle, standing_seam, window
+from art import curtain, room_window, ashlar, brass, lit_stone, metal, rectangle, standing_seam
 from architecture import mechanical
 
 PLACE = {'name': 'Bullock Texas State History Museum',
@@ -18,7 +18,7 @@ def build(m):
     granite=ashlar("c78971")
     stone=lit_stone("e9c6ac")
     dark=brass("75543d")
-    windowband=window("324957")
+    windowband="324957"
     copper=standing_seam("718e87")
     rim=metal("546860")
     roof="b9b4ac"
@@ -39,14 +39,14 @@ def build(m):
             if i==1 or i==2:
                 for j in range(n):
                     a=(j+.5)*size
-                    wall.panel(a,3.2,3.7,9.84,windowband,.11)
+                    wall.panel(a,3.2,3.7,9.84,room_window(windowband, *wall.pt(a, 3.2)),.11)
                     if m.detail:
                         wall.panel(a,3.2,.26,9.84,dark,.18)
                         wall.box(j*size+.32,1,.85,.8,h-1.7,granite,.45)
                     if h>20:
-                        wall.arch(a,14.22,3.41,6.44,windowband,.11,6)
+                        wall.arch(a,14.22,3.41,6.44,room_window(windowband, *wall.pt(a, 14.22)),.11,6)
             elif m.detail:
-                wall.row(n,h-4.17,2.16,size*.51,windowband,.54,.089)
+                wall.row(n,h-4.17,2.16,size*.51,lambda bay: room_window(windowband, *wall.pt(.54+(wall.length-1.08)*(bay+.5)/n, h-4.17)),.54,.089)
     m.box(32,-22.2,-3,16.2,13.3,19.76,granite,bottom=False,top=roof)
     m.box(26,21.7,-4,11.6,25.5,21.31,granite,bottom=False,top=roof)
     for x,y in [(-24.7,4.15),(2,31),(-4,-27.7)]:
@@ -54,7 +54,7 @@ def build(m):
     # Drum surrounds the window wall. The semicircular steps face east.
     x,y=24.6,-.53
     n=36 if m.detail else 18
-    for r,z,h,c in [(14.86,-3,5.32,granite),(14.24,2.32,18.02,windowband),
+    for r,z,h,c in [(14.86,-3,5.32,granite),(14.24,2.32,18.02,curtain(windowband)),
                     (15.5,20.34,.96,stone),(14.94,21.3,1.51,granite),
                     (15.68,22.81,.61,stone),(12.93,23.42,2.44,rim)]:
         m.column(x,y,z,r,h,c,n,cap=roof)
