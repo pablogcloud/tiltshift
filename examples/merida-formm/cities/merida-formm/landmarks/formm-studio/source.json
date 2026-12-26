@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "merida-formm/formm-studio",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "FORMM Studio and three set-back apartment levels above and behind it at Calle 1B #325A, Campestre, Mérida, Yucatán. Centroid, street bearing (-17.2 degrees) and stepped plan extents follow two adjoining Google Research Open Buildings v3 tile 8f5 polygons: the deep 31.8 by 13.4 m apartment block (76HG298J+R9G7, confidence 0.9004) and the front-west 12.6 by 12.3 m single-storey office wing (76HG298J+R84Q, confidence 0.7817), separated by a narrow 2.2 m interior courtyard slot. The street-facing white fascia, dark steel beam, leaning tree in the open front court, frameless teal-banded glass double doors, concrete return wall with three blank mounting plates, dark side gate, left concrete wall, palms and warm forecourt reflect four private contributor photographs observed by eye. The contributor confirmed the single-storey FORMM studio plus three set-back apartment levels (four storeys overall) and the small walled courtyard behind the north elevation. Floor heights (about 3.8 m parapet on the front office wing and 13.2 m parapet on the apartment block), balcony rhythm, recessed glazing, low rooftop mechanical units, courtyard planting and night lighting are estimates. INEGI 20 cm orthophoto F16C42d3d (25 February 2020) predates the completed building and was inspected for block context only; no newer permitted top-down photograph was found.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "open-buildings-8f5",
+      "record": "S2 tile 8f5, full plus codes 76HG298J+R9G7 (centroid 21.01705915, -89.61904719, confidence 0.9004) and 76HG298J+R84Q (centroid 21.01701895, -89.61915993, confidence 0.7817)",
+      "use": "Both polygons converted to local metres, rotated to the street axis (-17.2 deg) and simplified for placement, building replacement and stepped plan extents of the office wing and deep apartment block.",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/8f5_buildings.csv.gz",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings v3, tile 8f5 (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.formm.mx/es/contact",
+      "use": "FORMM Creative Group business address at Calle 1B #325A, Campestre, Mérida."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://srvshyweb.yucatan.gob.mx/cgi-bin/wspd_cgi.sh/WService=wscatastro/pubconsultacatastral.r",
+      "use": "Yucatán Consulta Catastral (Nomenclatura, Mérida, Calle 1B #325A, Campestre, between Calles 42 and 44). Confirms cross streets and multi-unit condominium registration (Proyecto Mérida Campestre / Nuevo Campestre)."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=794551099254",
+      "use": "Fuente: INEGI, Ortoimagen 20 cm F16C42d3d (captured 2020-02-25). Checked for block context; predates the current building."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "city": "merida-formm",
+  "checked": "2026-12-26",
+  "scope": "Standalone lot for FORMM Studio (front-west single-storey office wing) and the three set-back apartment levels rising behind and beside it at Calle 1B #325A, Campestre, Mérida, Yucatán. Two adjoining Open Buildings v3 footprints anchor position, bearing and overall plan extents.",
+  "datasets": {
+    "open-buildings-8f5": {
+      "name": "Google Research, Open Buildings v3, 8f5",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/8f5_buildings.csv.gz",
+      "credit": "Google Research, Open Buildings v3, tile 8f5 (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/",
+      "sha256": {
+        "8f5_buildings.csv.gz": "833f6e5502a6e0824cfe1e8c6e4af171ee8881c3305201e37de7d875d09b712f"
+      },
+      "use": "Centroid, street orientation (-17.2 deg) and simplified plan extents of the main deep apartment block (76HG298J+R9G7, 31.8 by 13.4 m) and adjoining front-west office wing (76HG298J+R84Q, 12.6 by 12.3 m)."
+    }
+  }
+}
