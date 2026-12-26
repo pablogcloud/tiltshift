@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "id": "monterrey/palacio-municipal-santiago",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Santiago’s old presidencia and history museum, a stone corner building around a courtyard. Model the two-storey Juárez front, one-storey uphill return, entrance landings, projecting balconies and urn-topped balustrade. The open court is inferred from coarser elevations. The new uphill offices are excluded. Local terrain study.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m FID 105428, CVEGEO 190490001010A004 and 19sip FID 16680 Presidencia Municipal Santiago in the downhill part of the block. 19e Licenciado Benito Juárez García 1904900010050200011 marks the plaza-facing elevation. Mariano Abasolo 1904900010163500002 climbs to the high entrance. José María Coss 1904900010049500001 and Cuauhtémoc 1904900010048400003 close the block. Abasolo separates the old town hall from the church.",
+      "use": "Check the host block and its relationship to the named street axes. Statistical references only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "DENUE 8844252, Santiago, -100.15126975, 25.42460416. The municipal establishment point falls outside the inner courtyard, on the Juárez approach to the old civic building.",
+      "use": "Check the establishment name and street. The establishment pin is excluded from the fitted center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c36b4",
+      "record": "G14C36B4 MDS 5 m at [-100.15117251, 25.42479697]. Paired 5 m LiDAR from 2008. Rotate the offsets around this origin by -28 degrees to read local axes. At x -20 to +10, y -12 to +17, 5 m LiDAR roof heights are 7.6 to 9.6 m at several Juárez samples and around 6 to 7 m on Abasolo. There is a lower area at the centre of the old block. The public road goes uphill to the east. The bare-earth samples span about 5 m under the historic range.",
+      "use": "Surface in the 2008 roof-to-ground comparison. The historic palace and 2004 administrative addition are separate buildings. The old courtyard and two principal elevations form one unit, ending at the step in the parapet before the uphill offices. The 5 m grids do not resolve the party wall exactly. Use the open court and its surrounding high roof, limiting the uphill extent to x +9.45.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825421915_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C36B4, fuente 2008, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c36b4",
+      "record": "G14C36B4 MDT 5 m at [-100.15117251, 25.42479697]. Paired 5 m LiDAR from 2008. Rotate the offsets around this origin by -28 degrees to read local axes. At x -20 to +10, y -12 to +17, 5 m LiDAR roof heights are 7.6 to 9.6 m at several Juárez samples and around 6 to 7 m on Abasolo. There is a lower area at the centre of the old block. The public road goes uphill to the east. The bare-earth samples span about 5 m under the historic range.",
+      "use": "Bare earth in the 2008 roof-to-ground comparison. The historic palace and 2004 administrative addition are separate buildings. The old courtyard and two principal elevations form one unit, ending at the step in the parapet before the uphill offices. The 5 m grids do not resolve the party wall exactly. Use the open court and its surrounding high roof, limiting the uphill extent to x +9.45. The 5 m bare earth data are interpolated onto the 4 m terrain grid.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825421939_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C36B4, fuente 2008, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023-santiago",
+      "record": "8662c_2023_06_30/tile_EzHRxWJqwSM.tif, EPSG:32614, bands 2 and 3, sampled around [-100.15117251, 25.42479697]. Rotate the offsets around this origin by -28 degrees. Retain nominal 2023 building presence above 0.29 in 2 m bins over the block. The estimates have an effective spatial resolution of about 4 m.",
+      "use": "2023 presence and height estimates distinguish a hollow at x -14 to -4 and y -5 to +6. They indicate a high outer range on Juárez at x -20 to -14 and a second north-south range at x -3 to +9. The southern frontage follows the road as it climbs. The later eastern annex continues behind these roofs.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_EzHRxWJqwSM.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, Santiago, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=monumento_icahe&table_id=1553",
+      "use": "Secretaría de Cultura, Sistema de Información Cultural. Late 19th century per the national catalogue, restored in 1978 and partly converted to a museum in 2006. Ornate ashlar palace, uneven bays, railings and urns. Text and exterior photograph only. No map data.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://mirror.santiago.gob.mx/wp-content/uploads/2016/05/Recorrido-por-Santiago-NL.pdf#page=43",
+      "use": "Municipio de Santiago, Recorrido por Santiago, pp. 42–44, distinguishes the older building from the civic centre replaced by new offices in 2004. It gives the conflicting 1911 date for the old palace.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://sic.gob.mx/ficha.php?table=museo&table_id=1324",
+      "use": "Secretaría de Cultura, Museo de Historia de Santiago. Museum identity only. No embedded map inputs.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Palacio_Municipal_en_Santiago_NL.jpg",
+      "use": "Jqdavilac via Wikimedia Commons, CC BY-SA 4.0. Two levels on Juárez and one on Abasolo, staggered façade, balconies, uphill access and adjacent building. Visual reference only.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.mexicoenfotos.com/imagenes/galerias/MX12224690439404.jpg",
+      "use": "México en Fotos, public view of Santiago municipal offices at Christmas. Historical amber window and cornice lighting reference only. Seasonal ornaments excluded.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://nuevoleon.travel/parroquia-de-santiago-apostol/",
+      "use": "Secretaría de Turismo de Nuevo León. Opposite oblique with pale current municipal façade, short parapet return and distinct higher building uphill. Photograph only, no map data.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463307419",
+      "use": "INEGI G14C36B4, April 2008 orthophoto. Visual comparison of the pale church, dark long nave, broad steps and old town hall beside it. No dimensions or coordinates taken from the photo.",
+      "terms": "reference-only"
+    }
+  ]
+}
