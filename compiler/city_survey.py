@@ -19,6 +19,7 @@ from scipy.ndimage import distance_transform_edt
 import shapely as sh
 
 import buildings
+from city_surveys import vegetation
 from common import City, compact_json, place_links
 from store import Index, polygons, project
 from tile import Tile, SIZE
@@ -30,6 +31,47 @@ CONFIG = Path(__file__).with_name("city_surveys")
 def sha(path):
     with path.open("rb") as f:
         return file_digest(f, "sha256").hexdigest()
+
+
+def survey_angles(survey):
+    """Only the listed, reviewed cameras need to clear a new neighboring roof."""
+    if not re.fullmatch("[a-z0-9]+(-[a-z0-9]+)*", survey):
+        raise ValueError("Invalid survey name")
+    path = CONFIG / "sightlines" / (survey + ".json")
+    if not path.is_file():
+        return {}
+    views = json.loads(path.read_bytes())
+    if not isinstance(views, dict):
+        raise ValueError("Expected a sightline register")
+    for key, view in views.items():
+        if (
+            not isinstance(view, dict)
+            or set(view) != {"manifest", "mesh", "bearing", "pitch"}
+            or not all(
+                isinstance(view[k], str) and re.fullmatch("[0-9a-f]{64}", view[k])
+                for k in ("manifest", "mesh")
+            )
+        ):
+            raise ValueError(f"Invalid sightline inputs for {key}")
+        if (
+            any(type(view[k]) not in (float, int) for k in ("bearing", "pitch"))
+            or not -180 <= view["bearing"] < 180
+            or not 0 <= view["pitch"] <= 65
+        ):
+            raise ValueError(f"Invalid sightline angles for {key}")
+    return views
+
+
+def survey_view(model, views, files, folder):
+    """A revised source camera or mesh always keeps its own authored view."""
+    view = views.get(model["id"])
+    if (
+        view is None
+        or files[folder + "/city.json"] != view["manifest"]
+        or files[folder + "/" + model["file"]] != view["mesh"]
+    ):
+        return model
+    return dict(model, bearing=view["bearing"], pitch=view["pitch"])
 
 
 def config_for(name):
@@ -44,6 +86,26 @@ def config_for(name):
     if not re.fullmatch("[0-9a-f]{64}", config["sha256"]):
         raise ValueError("Missing survey fingerprint")
     return config
+
+
+def world_replacements(city, models):
+    """Keep explicit masks for open-air sites with little roof coverage.
+
+    The host can merge unrelated roofs of equal height into one feature.
+    Its existing lot splitter needs geographic rings at catalog load time
+    to separate just the footprints covered by these models.
+    """
+    sites = {m["id"]: m for m in models}
+    result = []
+    for key in city.config["worldReplacements"]:
+        if key not in sites:
+            raise ValueError("Missing replacement landmark " + key)
+        rings = [m["ring"] for m in sites[key]["masks"] if "building" in m["layers"]]
+        if not rings:
+            raise ValueError("No building masks for " + key)
+        for ring in rings:
+            result.append([[round(v, 8) for v in city.ll(x, y)] for x, y in ring])
+    return result
 
 
 def number(value):
@@ -67,11 +129,95 @@ def features(path):
             yield row
 
 
-def ingest(city, db, rows, stats, window=None):
+def wing_masks(config, models, field="retainedWings"):
+    """Select building masks only for explicitly reviewed pairs of IDs."""
+    by_id = {m["id"]: m for m in models}
+    cuts = {}
+    for key, site in config.get(field, {}).items():
+        if site not in by_id or site not in config.get("worldReplacements", []):
+            raise ValueError(f"{key}: unknown shared roof landmark {site}")
+        mask = sh.union_all(
+            [sh.Polygon(m["ring"]).buffer(0) for m in by_id[site]["masks"] if "building" in m["layers"]]
+        )
+        if mask.is_empty:
+            raise ValueError(f"{key}: no building masks for {site}")
+        cuts[key] = mask
+    return cuts
+
+
+def check_fragment(key, shape, mask):
+    # Some surveys divide a stadium into individual strips. A tall edge
+    # strip can have its centroid outside the authored roof. Do not apply
+    # a more aggressive overlap rule to unrelated buildings nearby.
+    if shape.area < 5 or shape.area > mask.area / 2 or shape.intersection(mask).area < shape.area * 0.1:
+        raise ValueError(f"{key}: footprint no longer matches the reviewed landmark fragment")
+
+
+def retain_wings(key, shape, mask):
+    # Inputs are projected in metres. A small setback keeps the quantized
+    # wall from coinciding with a custom wall. Preserve existing courtyards.
+    if shape.intersection(mask).area < 0.1 * mask.area:
+        raise ValueError(f"{key}: landmark no longer occupies the shared roof")
+    result = shape.difference(mask.buffer(0.6, join_style="mitre"))
+    if result.area < max(100, 0.1 * shape.area):
+        raise ValueError(f"{key}: no substantial building wings remain")
+    return result
+
+
+def roof_parts(city, key, shape, height, sections):
+    """Clip reviewed roof sections in order, after any landmark subtraction.
+
+    The windows only select existing survey geometry. A tower wins over its
+    podium and omitted areas (such as a road between wings) stay clear.
+    """
+    if sections is None:
+        for poly in polygons(shape):
+            yield key, poly, height
+        return
+    if not sections:
+        raise ValueError(f"{key}: empty roof section list")
+    names = set()
+    for section in sections:
+        name = section["name"]
+        if not re.fullmatch("[a-z0-9]+(-[a-z0-9]+)*", name) or name in names:
+            raise ValueError(f"{key}: invalid or duplicate roof section {name}")
+        names.add(name)
+        # Section heights are in metres, independent of the source's unit.
+        h = number(section.get("height", height))
+        if not 1.5 <= h <= 620:
+            raise ValueError(f"{key}/{name}: invalid roof section height")
+        window = sh.Polygon(section["ring"])
+        if not window.is_valid or window.is_empty or not sh.box(-180, -90, 180, 90).covers(window):
+            raise ValueError(f"{key}/{name}: invalid WGS84 roof section")
+        clip = project(city, window)
+        parts = [p for p in polygons(shape.intersection(clip)) if p.area >= 5]
+        if not parts:
+            raise ValueError(f"{key}/{name}: roof section misses the remaining footprint")
+        for poly in parts:
+            yield f"{key}/{name}", poly, h
+        shape = shape.difference(clip)
+
+
+def ingest(city, db, rows, stats, window=None, models=()):
     """Write the same municipal record read by buildings.match and pack.py."""
     fields = dict(id="id", height="height", levels="levels", year="year", role="role")
     fields.update(city.config.get("fields", {}))
     factor = {"m": 1, "ft": 0.3048, "us-ft": 1200 / 3937}[city.config.get("unit", "m")]
+    cuts = wing_masks(city.config, models)
+    fragments = wing_masks(city.config, models, "landmarkFragments")
+    if fragments.keys() & cuts.keys():
+        raise ValueError("A landmark fragment cannot also have retained wings")
+    sections = city.config.get("wingSections", {})
+    if not sections.keys() <= cuts.keys():
+        raise ValueError("Roof sections require a reviewed shared roof")
+    # Source polygons can also join neighboring buildings across a skywalk.
+    # Keep only the reviewed roofs, without inventing a landmark or changing
+    # the mask of a nearby custom building.
+    separate = dict(city.config.get("roofSections", {}))
+    if separate.keys() & (cuts.keys() | fragments.keys()):
+        raise ValueError("A reviewed roof cannot also be a landmark host or fragment")
+    if any(not isinstance(parts, list) or not parts for parts in separate.values()):
+        raise ValueError("Expected a nonempty list of reviewed roof sections")
     for row in rows:
         stats["input"] += 1
         props = row["properties"]
@@ -96,13 +242,25 @@ def ingest(city, db, rows, stats, window=None):
         if not shape.is_valid:
             stats["repaired"] += 1
             shape = sh.make_valid(shape)
+        if fragments and str(key) in fragments:
+            check_fragment(key, shape, fragments.pop(str(key)))
+            stats["landmark_fragments"] += 1
+            continue
+        reviewed = None
+        if cuts and str(key) in cuts:
+            shape = retain_wings(key, shape, cuts.pop(str(key)))
+            reviewed = sections.get(str(key))
+            stats["shared_roofs"] += 1
+        elif separate and str(key) in separate:
+            reviewed = separate.pop(str(key))
+            stats["split_roofs"] += 1
         height = number(props[fields["height"]]) * factor
         levels = int(number(props.get(fields["levels"])))
         year = int(number(props.get(fields["year"])))
         role = str(props.get(fields["role"]) or "")
         if not 1.5 <= height <= 620:
             height = 0
-        for poly in polygons(shape):
+        for ref, poly, h in roof_parts(city, key, shape, height, reviewed):
             if window:
                 lng, lat = city.ll(*poly.centroid.coords[0])
                 if not window[0] <= lng < window[2] or not window[1] <= lat < window[3]:
@@ -112,9 +270,15 @@ def ingest(city, db, rows, stats, window=None):
                 continue
             if not city.contains(*poly.centroid.coords[0]):
                 raise ValueError(f"{key}: outside the city frame, check CRS and bounds")
-            db.add("building", poly, [key, round(height, 2), year, levels, role, []])
+            db.add("building", poly, [ref, round(h, 2), year, levels, role, []])
             stats["indexed"] += 1
-            stats["with_height" if height else "without_height"] += 1
+            stats["with_height" if h else "without_height"] += 1
+    if cuts and window is None:
+        raise ValueError("Missing shared survey roof: " + ", ".join(sorted(cuts)))
+    if fragments and window is None:
+        raise ValueError("Missing reviewed landmark fragment: " + ", ".join(sorted(fragments)))
+    if separate and window is None:
+        raise ValueError("Missing reviewed roof: " + ", ".join(sorted(separate)))
     if not stats["indexed"]:
         raise ValueError("No usable buildings in the requested area")
 
@@ -166,11 +330,28 @@ def replacements(model, path, lot):
     return masks
 
 
+def regional_landmarks(config, folder, models):
+    """Borrow named landmarks at a boundary without consuming their whole city."""
+    selection = config.get("regionLandmarks", {})
+    if not set(selection) <= set(config["regions"]):
+        raise ValueError("Unknown landmark source region")
+    if folder not in selection:
+        return models
+    requested = selection[folder]
+    if not isinstance(requested, list) or not requested or len(set(requested)) != len(requested):
+        raise ValueError("Invalid landmark selection for " + folder)
+    found = [m for m in models if m["id"] in requested]
+    if sorted(m["id"] for m in found) != sorted(requested):
+        raise ValueError("Missing or repeated source landmark in " + folder)
+    return found
+
+
 def regions(city, assets):
     """Move source site coordinates into a common frame. Mesh vertices stay model-local."""
     index = json.loads((assets / "assets.json").read_text())
     if index["survey"] != city.key:
         raise ValueError("Wrong asset directory")
+    views = survey_angles(city.key)
     lots = {r["lot"]["id"]: r["lot"] for r in index["lots"]}
     if len(lots) != len(index["lots"]) or {lot["name"].split(",")[0] for lot in lots.values()} != set(
         city.config["lots"]
@@ -178,6 +359,8 @@ def regions(city, assets):
         raise ValueError("Mismatched standalone sites")
     if sorted(c["id"] for c in index["cities"]) != sorted(city.config["regions"]):
         raise ValueError("Mismatched source regions")
+    if index.get("regionLandmarks", {}) != city.config.get("regionLandmarks", {}):
+        raise ValueError("Mismatched source landmark selection")
     folders = [c["id"] for c in index["cities"]] + list(lots)
     seen = set()
     for folder in folders:
@@ -201,7 +384,7 @@ def regions(city, assets):
         def move(pt):
             return [round(pt[0] + dx, 3), round(pt[1] + dy, 3), *pt[2:]]
 
-        for model in data["landmarks"]:
+        for model in regional_landmarks(city.config, folder, data["landmarks"]):
             if model["id"] in seen:
                 raise ValueError("Repeated landmark id " + model["id"])
             seen.add(model["id"])
@@ -227,19 +410,26 @@ def regions(city, assets):
                     if target.exists():
                         raise ValueError("Conflicting mesh " + model[field])
                     shutil.copyfile(path, target)
-            yield model, data["attribution"]
+            yield survey_view(model, views, index["files"], folder), data["attribution"]
 
 
-def landmark_masks(models):
+def landmark_masks(models, combine=False):
     """A broad surveyed podium can contain a custom tower but miss its centroid.
     Keep the world map beneath a replaced complex instead of hiding the tower.
     """
-    rings = [
-        sh.Polygon(mask["ring"]).buffer(0)
-        for m in models
-        for mask in m["masks"]
-        if "building" in mask["layers"]
-    ]
+    rings = []
+    for model in models:
+        parts = [
+            sh.Polygon(mask["ring"]).buffer(0)
+            for mask in model["masks"]
+            if "building" in mask["layers"]
+        ]
+        rings.extend(parts)
+        # A single surveyed podium can span several wings of one landmark.
+        # Test the union as well as each wing. Never double-count overlaps or
+        # combine masks belonging to unrelated buildings across a street.
+        if combine and len(parts) > 1:
+            rings.append(sh.union_all(parts))
     return sh.STRtree([ring for ring in rings if not ring.is_empty])
 
 
@@ -294,11 +484,11 @@ def indices(city, cells, models):
     )
 
 
-def bake(city, db, stats, models, record):
+def bake(city, db, stats, models, record, trees):
     z = SIZE[1]
     left, bottom, right, top = (v // z for v in city.bounds)
     cells = {}
-    masks = landmark_masks(models)
+    masks = landmark_masks(models, city.config.get("combineBuildingMasks", False))
 
     def save(tile, i, j):
         if len(tile.data) > MAX_BYTES:
@@ -340,11 +530,14 @@ def bake(city, db, stats, models, record):
                         record.write(compact_json([a, c, tile.counts[2] - 1, ref, building[7]]) + b"\n")
                         stats["buildings"] += 1
                         stats["height_" + building[7]] += 1
+                    vegetation.write(tiles, trees.get((i, j), ()), cells, stats)
                     for (_, a, c), tile in tiles.items():
                         save(tile, a, c)
             save(far, u, v)
     if stats["buildings"] + stats["replaced"] != stats["indexed"]:
         raise ValueError("Building count changed during compilation")
+    if stats["trees_input"] != sum(stats[k] for k in ("trees", "trees_blocked", "trees_overlap", "trees_outside")):
+        raise ValueError("Regional tree count changed during compilation")
     return indices(city, cells, models)
 
 
@@ -372,7 +565,13 @@ def compile_pack(config, path, assets, output, window=None):
             cache=Path(tmp),
             output=root,
         )
-        attribution = [{"name": s["credit"], "href": s["termsUrl"]} for s in config["sources"]]
+        # One provider may contribute multiple lidar windows. Keep each
+        # receipt in source.json, but show the same credit and URL only once.
+        attribution = []
+        for source in config["sources"]:
+            credit = {"name": source["credit"], "href": source["termsUrl"]}
+            if credit not in attribution:
+                attribution.append(credit)
         models = []
         if assets:
             for model, credits in regions(city, assets):
@@ -383,9 +582,13 @@ def compile_pack(config, path, assets, output, window=None):
         stats["landmarks"] = len(models)
         db = Index(city, "survey", write=True)
         with closing(db.cx):
-            ingest(city, db, features(path), stats, window)
+            ingest(city, db, features(path), stats, window, models)
             db.cx.commit()
             bounds = db.cx.execute("SELECT min(west),min(south),max(east),max(north) FROM boxes").fetchone()
+            trees, tree_sources = vegetation.load(city, assets, db, models, stats, window)
+            for group in trees.values():
+                xy = np.array([r[:2] for r in group])
+                bounds = [*np.minimum(bounds[:2], xy.min(axis=0)), *np.maximum(bounds[2:], xy.max(axis=0))]
             # Include the full reaches of models near waterfronts and parks.
             for m in models:
                 x, y = m["position"][:2]
@@ -403,7 +606,7 @@ def compile_pack(config, path, assets, output, window=None):
             with (Path(tmp) / "records.gz").open("wb") as f, gzip.GzipFile(
                 fileobj=f, filename="", mode="wb", mtime=0
             ) as record:
-                ceilings, coverage = bake(city, db, stats, models, record)
+                ceilings, coverage = bake(city, db, stats, models, record, trees)
         common = dict(
             id=name,
             name=config["name"],
@@ -414,8 +617,16 @@ def compile_pack(config, path, assets, output, window=None):
             home=config["home"],
             surveyContext=True,
         )
+        if "localDepression" in config:
+            from city_surveys.site_relief import local_relief
+
+            grid = local_relief(config, assets, models)
+            common["terrain"] = "terrain.bkh"
+            (city.out / common["terrain"]).write_bytes(grid)
         manifest = dict(common, version=1, ceilings=ceilings, landmarks=models)
         catalog = dict(version=1, cities=[dict(common, coverage=coverage, places=place_links(models))])
+        if assets and config.get("worldReplacements"):
+            catalog["cities"][0]["replace"] = world_replacements(city, models)
         (city.out / "city.json").write_bytes(compact_json(manifest))
         (root / "catalog.json").write_bytes(compact_json(catalog))
         audit = dict(
@@ -428,6 +639,8 @@ def compile_pack(config, path, assets, output, window=None):
             recordsSha256=sha(Path(tmp) / "records.gz"),
             assets=sha(assets / "assets.json") if assets else None,
         )
+        if tree_sources:
+            audit["vegetation"] = tree_sources
         (city.out / "source.json").write_bytes(compact_json(audit))
         (Path(tmp) / "records.gz").rename(archive)
         root.rename(output)

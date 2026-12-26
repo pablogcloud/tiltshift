@@ -55,6 +55,13 @@ def audit(survey, path, output, assets=None):
             for field in ("file", "overview"):
                 if field in model and files[model[field]] != sha(city / model[field]):
                     raise ValueError("Changed landmark " + model["id"])
+    if "localDepression" in config:
+        from city_surveys.site_relief import local_relief
+
+        if region.get("terrain") != "terrain.bkh" or manifest.get("terrain") != "terrain.bkh":
+            raise ValueError("Missing local terrain")
+        if (city / "terrain.bkh").read_bytes() != local_relief(config, assets, manifest["landmarks"]):
+            raise ValueError("Changed local terrain")
     west, south, east, north = manifest["bounds"]
     w, h = (east - west) // 256, (north - south) // 256
     coverage = region["coverage"]
@@ -69,9 +76,21 @@ def audit(survey, path, output, assets=None):
     fields = {"height": "height", "levels": "levels", "id": "id", **config.get("fields", {})}
     factor = {"m": 1, "ft": 0.3048, "us-ft": 1200 / 3937}[config.get("unit", "m")]
     expected = {}
+    wings = config.get("wingSections", {})
+    separate = config.get("roofSections", {})
+    if not wings.keys() <= config.get("retainedWings", {}).keys():
+        raise ValueError("Unmatched shared roof sections")
+    if separate.keys() & (config.get("retainedWings", {}).keys() | config.get("landmarkFragments", {}).keys()):
+        raise ValueError("Roof sections conflict with landmark edits")
+    if counts.get("split_roofs", 0) != len(separate):
+        raise ValueError("Reviewed roof count differs")
+    sections = {**wings, **separate}
+    parents = {}
     for row in features(path):
         props = row["properties"]
         key = props[fields["id"]]
+        if sections and str(key) in sections:
+            parents[str(key)] = key
         if key in expected:
             raise ValueError(f"Duplicate survey ID {key}")
         h = number(props[fields["height"]]) * factor
@@ -84,18 +103,49 @@ def audit(survey, path, output, assets=None):
             expected[key] = None
     if len(expected) != counts["input"]:
         raise ValueError("Survey count differs")
+    fragments = config.get("landmarkFragments", {})
+    if fragments:
+        excluded = [key for key in expected if str(key) in fragments]
+        if len(excluded) != len(fragments) or counts.get("landmark_fragments") != len(fragments):
+            raise ValueError("Landmark fragment count differs")
+        for key in excluded:
+            del expected[key]
+    missing = set()
+    for parent, parts in sections.items():
+        if parent not in parents or not parts:
+            raise ValueError(f"Unmatched roof sections for {parent}")
+        original = expected.pop(parents[parent])
+        for part in parts:
+            key = f"{parent}/{part['name']}"
+            if key in expected:
+                raise ValueError(f"Duplicate roof section {key}")
+            expected[key] = round(round(number(part["height"]), 2) * 10) if "height" in part else original
+            missing.add(key)
 
     sizes = Counter()
     seen = Counter()
     styles = Counter()
     methods = Counter()
 
+    if [entry["region"] for entry in source.get("vegetation", [])] != config.get("vegetationRegions", []):
+        raise ValueError("Vegetation sources differ")
+    trees = Counter()
+
+    def check_points(level, points):
+        for point in points:
+            _, kind, x, y, h, _, _ = struct.unpack("<BBhhBBB", point)
+            if level < 2 or kind > 2 or not h or max(abs(x), abs(y)) > 4096:
+                raise ValueError("Invalid survey tree")
+        trees[level] += len(points)
+
     @lru_cache(maxsize=16)
     def commands(x, y):
         tile = city / "3" / f"{x}_{y}.bkt"
         data = gzip.decompress(tile.read_bytes())
-        parts = []
-        raw = decode(data, building_commands=parts)
+        parts, points = [], []
+        raw = decode(data, building_commands=parts, point_commands=points)
+        if (x, y) not in sizes:
+            check_points(3, points)
         if struct.unpack_from("<4sBhh", raw) != (b"BK01", 3, x, y):
             raise ValueError(f"Wrong address in {tile}")
         sizes[x, y] = len(parts)
@@ -104,6 +154,8 @@ def audit(survey, path, output, assets=None):
     with gzip.open(record) as rows:
         for line in rows:
             x, y, index, key, method = json.loads(line)
+            if missing:
+                missing.discard(key)
             if index != seen[x, y]:
                 raise ValueError(f"Repeated or missing command in {x}_{y}")
             command = commands(x, y)[index]
@@ -119,6 +171,8 @@ def audit(survey, path, output, assets=None):
             styles[style] += 1
             methods[method] += 1
 
+    if missing:
+        raise ValueError(f"Missing roof sections {sorted(missing)}")
     # Check the complete grid, including empty tiles near the edge. A
     # missing empty tile otherwise turns into a late 404 while panning.
     total = storage = 0
@@ -132,18 +186,25 @@ def audit(survey, path, output, assets=None):
                     if (x, y) not in sizes and commands(x, y):
                         raise ValueError(f"Missing all records for {tile}")
                 else:
-                    raw = decode(gzip.decompress(tile.read_bytes()), building_commands=[])
+                    points = []
+                    raw = decode(gzip.decompress(tile.read_bytes()), building_commands=[], point_commands=points)
+                    check_points(level, points)
                     if struct.unpack_from("<4sBhh", raw) != (b"BK01", level, x, y):
                         raise ValueError(f"Wrong address in {tile}")
+    if trees[3] != counts.get("trees", 0) or trees[2] != counts.get("trees_medium", 0):
+        raise ValueError("Vegetation counts differ")
     if total != counts["tiles"] or storage != counts["tile_bytes"]:
         raise ValueError("Grid count or size differs")
     if seen != sizes or seen.total() != counts["buildings"]:
         raise ValueError("Tile and record counts differ")
     if any(counts.get("height_" + key, 0) != value for key, value in methods.items()):
         raise ValueError("Height counts differ")
-    return dict(
+    results = dict(
         pack=name, commands=seen.total(), tiles=total, detailTiles=len(sizes), styles=styles, heights=methods
     )
+    if source.get("vegetation"):
+        results.update(trees=trees[3], treesMedium=trees[2])
+    return results
 
 
 if __name__ == "__main__":

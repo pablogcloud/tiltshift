@@ -1,0 +1,359 @@
+{
+  "home": {
+    "center": [
+      -81.6409,
+      30.32448
+    ],
+    "zoom": 15.35,
+    "bearing": -79,
+    "pitch": 63,
+    "altitude": 14
+  },
+  "id": "jacksonville",
+  "lots": [],
+  "name": "Jacksonville",
+  "origin": [
+    -81.683107,
+    30.34499
+  ],
+  "packId": "jacksonville-city",
+  "regions": [
+    "jacksonville"
+  ],
+  "sha256": "5e82db50accea5f4342cc1d705b27667085384572eb7214b08e5e2cacc2c24fa",
+  "sources": [
+    {
+      "credit": "USA Structures — Oak Ridge National Laboratory (ORNL) and Federal Emergency Management Agency (FEMA) Geospatial Response Office. Adapted for 3D display under CC BY 4.0.",
+      "extractSha256": "74dee70af415191f1bd4d4a5132fb82f813a0bec5ed554b338f8c4dce270baef",
+      "name": "USA Structures",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://www.arcgis.com/home/item.html?id=0ec8512ad21e4bb987d7e848d14e7e24"
+    },
+    {
+      "credit": "U.S. Census Bureau, TIGERweb. Used to select the survey area.",
+      "geoid": "1235000",
+      "name": "TIGERweb incorporated places",
+      "sha256": "5e7f296449e40386970ee7e5258fbb38460614999dee3a37ea1535d163423ed3",
+      "terms": "Public domain",
+      "termsUrl": "https://www.census.gov/about/policies/open-gov/open-data.html",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4"
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 8,
+      "name": "USGS 3DEP FL_Peninsular_FDEM_Duval_2018",
+      "nodesSha256": "6ed1d37b3221c3d355dda649fdeed885b83304f25667bc6f0ba444a614a16842",
+      "sha256": "bf9d59911fc0d7b02ed1a14c9d911f7ae83f6eee81a36039fb488e70eddd8af2",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/FL_Peninsular_FDEM_Duval_2018/ept.json",
+      "windows": [
+        [
+          -81.6545154,
+          30.3090869,
+          -81.6201726,
+          30.3387311
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 6,
+      "name": "USGS 3DEP FL_Peninsular_FDEM_Duval_2018",
+      "nodesSha256": "33d10294d29d0dde27ebd409bdfbb94c17f641230c6ee9f5ae13fd29b6b15726",
+      "sha256": "bf9d59911fc0d7b02ed1a14c9d911f7ae83f6eee81a36039fb488e70eddd8af2",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/FL_Peninsular_FDEM_Duval_2018/ept.json"
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 8,
+      "name": "USGS 3DEP FL_Peninsular_FDEM_Clay_2018",
+      "nodesSha256": "3c23ad6baa23d8ac86ec3f49179ad81a534fc4442d7aa7316ea14bc501f5cec5",
+      "sha256": "d8bbd8f1dbace0a2b450566853a2f5f3d8542cb2a902ad8cbbc5691c40a30fff",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/FL_Peninsular_FDEM_Clay_2018/ept.json",
+      "windows": [
+        [
+          -82.0203576,
+          30.186,
+          -82.0053038,
+          30.1925
+        ],
+        [
+          -81.997777,
+          30.186,
+          -81.9751963,
+          30.1925
+        ],
+        [
+          -81.9601426,
+          30.186,
+          -81.9526156,
+          30.1925
+        ],
+        [
+          -81.7418632,
+          30.186,
+          -81.7343363,
+          30.2055
+        ],
+        [
+          -81.7343364,
+          30.1925,
+          -81.6967019,
+          30.199
+        ],
+        [
+          -81.7343364,
+          30.199,
+          -81.7117556,
+          30.2055
+        ],
+        [
+          -81.7268095,
+          30.186,
+          -81.7042288,
+          30.1925
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 9,
+      "name": "USGS 3DEP FL_Peninsular_FDEM_StJohns_2018",
+      "nodesSha256": "900e1c2b9afd9b966c487840139f9545a69ab5447d5fb2a49898d722984e86cf",
+      "sha256": "4415f4529584069daa835f93652811cf64e0b585fb682db30cc7ac3f43247136",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/FL_Peninsular_FDEM_StJohns_2018/ept.json",
+      "windows": [
+        [
+          -81.5837989,
+          30.121,
+          -81.568745,
+          30.1275
+        ],
+        [
+          -81.576272,
+          30.1145,
+          -81.568745,
+          30.121
+        ],
+        [
+          -81.5386376,
+          30.1015,
+          -81.50853,
+          30.108
+        ],
+        [
+          -81.5386376,
+          30.1079999,
+          -81.5160569,
+          30.1145
+        ],
+        [
+          -81.4483151,
+          30.1015,
+          -81.4332613,
+          30.108
+        ],
+        [
+          -81.4407882,
+          30.1079999,
+          -81.4332613,
+          30.121
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 8,
+      "name": "USGS 3DEP FL_Peninsular_FDEM_Duval_2018",
+      "nodesSha256": "3e6621276c71f0e1fae2f5f1176f462f0daf9e7ad0415bb2f8fdcb05bc99ac03",
+      "sha256": "bf9d59911fc0d7b02ed1a14c9d911f7ae83f6eee81a36039fb488e70eddd8af2",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/FL_Peninsular_FDEM_Duval_2018/ept.json",
+      "windows": [
+        [
+          -81.73,
+          30.315,
+          -81.56,
+          30.38
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 8,
+      "name": "USGS 3DEP FL_Peninsular_FDEM_Duval_2018",
+      "nodesSha256": "a7478016c4c3333f17fcd66ede0b27e9a875a238f4f0d41792e1fb0dc9513fae",
+      "sha256": "bf9d59911fc0d7b02ed1a14c9d911f7ae83f6eee81a36039fb488e70eddd8af2",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/FL_Peninsular_FDEM_Duval_2018/ept.json",
+      "windows": [
+        [
+          -81.73,
+          30.27,
+          -81.56,
+          30.315
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 7,
+      "name": "USGS 3DEP FL_Peninsular_FDEM_Duval_2018",
+      "nodesSha256": "62648c16c24c7e9a65ae2776e93a694b1133e22a9cb4231c68e332effedcdf1a",
+      "sha256": "bf9d59911fc0d7b02ed1a14c9d911f7ae83f6eee81a36039fb488e70eddd8af2",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/FL_Peninsular_FDEM_Duval_2018/ept.json",
+      "windows": [
+        [
+          -82.0695,
+          30.3,
+          -81.2967,
+          30.34
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 7,
+      "name": "USGS 3DEP FL_Peninsular_FDEM_Duval_2018",
+      "nodesSha256": "263693e23195a1271487f1652f62f6bcef2312c06bebdb4d820013f1588e94df",
+      "sha256": "bf9d59911fc0d7b02ed1a14c9d911f7ae83f6eee81a36039fb488e70eddd8af2",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/FL_Peninsular_FDEM_Duval_2018/ept.json",
+      "windows": [
+        [
+          -82.0695,
+          30.34,
+          -81.2967,
+          30.38
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 7,
+      "name": "USGS 3DEP FL_Peninsular_FDEM_Duval_2018",
+      "nodesSha256": "393b174b03dd2d65e5619b6bfd3e7e0a6a99c4062b1d8002f9fbbd6d8b36f5ef",
+      "sha256": "bf9d59911fc0d7b02ed1a14c9d911f7ae83f6eee81a36039fb488e70eddd8af2",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/FL_Peninsular_FDEM_Duval_2018/ept.json",
+      "windows": [
+        [
+          -82.0695,
+          30.25,
+          -81.2967,
+          30.3
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 7,
+      "name": "USGS 3DEP FL_Peninsular_FDEM_Duval_2018",
+      "nodesSha256": "d6dd4497c18ec2ecb4c5f27d0c890dc3058c94c943734de053b933f0e525b83f",
+      "sha256": "bf9d59911fc0d7b02ed1a14c9d911f7ae83f6eee81a36039fb488e70eddd8af2",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/FL_Peninsular_FDEM_Duval_2018/ept.json",
+      "windows": [
+        [
+          -82.0695,
+          30.38,
+          -81.2967,
+          30.43
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 7,
+      "name": "USGS 3DEP FL_Peninsular_FDEM_Duval_2018",
+      "nodesSha256": "fbc733771c92e301dbeb84c6d9ff58a950a69cd9e8c8f7e796f83a7268eeb541",
+      "sha256": "bf9d59911fc0d7b02ed1a14c9d911f7ae83f6eee81a36039fb488e70eddd8af2",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/FL_Peninsular_FDEM_Duval_2018/ept.json",
+      "windows": [
+        [
+          -82.0695,
+          30.195,
+          -81.2967,
+          30.25
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 7,
+      "name": "USGS 3DEP FL_Peninsular_FDEM_Duval_2018",
+      "nodesSha256": "a9154cc757d5e9e604e4ac55834a4ff1fc130f633ae66140102d80432c49dc10",
+      "sha256": "bf9d59911fc0d7b02ed1a14c9d911f7ae83f6eee81a36039fb488e70eddd8af2",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/FL_Peninsular_FDEM_Duval_2018/ept.json",
+      "windows": [
+        [
+          -82.0695,
+          30.43,
+          -81.2967,
+          30.49
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 7,
+      "name": "USGS 3DEP FL_Peninsular_FDEM_Duval_2018",
+      "nodesSha256": "16f54af1dd71f197be3aa4fb5fcc01b3be9322057191918e34f2e486ee3127f5",
+      "sha256": "bf9d59911fc0d7b02ed1a14c9d911f7ae83f6eee81a36039fb488e70eddd8af2",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/FL_Peninsular_FDEM_Duval_2018/ept.json",
+      "windows": [
+        [
+          -82.0695,
+          30.08,
+          -81.2967,
+          30.195
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 7,
+      "name": "USGS 3DEP FL_Peninsular_FDEM_Duval_2018",
+      "nodesSha256": "1d151c95b6d442069baf0803a4b126bf3706647af7d24125aff2a056a3a35f05",
+      "sha256": "bf9d59911fc0d7b02ed1a14c9d911f7ae83f6eee81a36039fb488e70eddd8af2",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/FL_Peninsular_FDEM_Duval_2018/ept.json",
+      "windows": [
+        [
+          -82.0695,
+          30.49,
+          -81.2967,
+          30.61
+        ]
+      ]
+    }
+  ],
+  "vegetationRegions": [
+    "jacksonville"
+  ],
+  "worldReplacements": [
+    "everbank-stadium"
+  ]
+}
