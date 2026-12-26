@@ -165,7 +165,7 @@ def retain_wings(key, shape, mask):
 
 
 def roof_parts(city, key, shape, height, sections):
-    """Clip reviewed roof sections in order, after subtracting the landmark.
+    """Clip reviewed roof sections in order, after any landmark subtraction.
 
     The windows only select existing survey geometry. A tower wins over its
     podium and omitted areas (such as a road between wings) stay clear.
@@ -210,6 +210,14 @@ def ingest(city, db, rows, stats, window=None, models=()):
     sections = city.config.get("wingSections", {})
     if not sections.keys() <= cuts.keys():
         raise ValueError("Roof sections require a reviewed shared roof")
+    # Source polygons can also join neighboring buildings across a skywalk.
+    # Keep only the reviewed roofs, without inventing a landmark or changing
+    # the mask of a nearby custom building.
+    separate = dict(city.config.get("roofSections", {}))
+    if separate.keys() & (cuts.keys() | fragments.keys()):
+        raise ValueError("A reviewed roof cannot also be a landmark host or fragment")
+    if any(not isinstance(parts, list) or not parts for parts in separate.values()):
+        raise ValueError("Expected a nonempty list of reviewed roof sections")
     for row in rows:
         stats["input"] += 1
         props = row["properties"]
@@ -243,6 +251,9 @@ def ingest(city, db, rows, stats, window=None, models=()):
             shape = retain_wings(key, shape, cuts.pop(str(key)))
             reviewed = sections.get(str(key))
             stats["shared_roofs"] += 1
+        elif separate and str(key) in separate:
+            reviewed = separate.pop(str(key))
+            stats["split_roofs"] += 1
         height = number(props[fields["height"]]) * factor
         levels = int(number(props.get(fields["levels"])))
         year = int(number(props.get(fields["year"])))
@@ -266,6 +277,8 @@ def ingest(city, db, rows, stats, window=None, models=()):
         raise ValueError("Missing shared survey roof: " + ", ".join(sorted(cuts)))
     if fragments and window is None:
         raise ValueError("Missing reviewed landmark fragment: " + ", ".join(sorted(fragments)))
+    if separate and window is None:
+        raise ValueError("Missing reviewed roof: " + ", ".join(sorted(separate)))
     if not stats["indexed"]:
         raise ValueError("No usable buildings in the requested area")
 

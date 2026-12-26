@@ -76,7 +76,15 @@ def audit(survey, path, output, assets=None):
     fields = {"height": "height", "levels": "levels", "id": "id", **config.get("fields", {})}
     factor = {"m": 1, "ft": 0.3048, "us-ft": 1200 / 3937}[config.get("unit", "m")]
     expected = {}
-    sections = config.get("wingSections", {})
+    wings = config.get("wingSections", {})
+    separate = config.get("roofSections", {})
+    if not wings.keys() <= config.get("retainedWings", {}).keys():
+        raise ValueError("Unmatched shared roof sections")
+    if separate.keys() & (config.get("retainedWings", {}).keys() | config.get("landmarkFragments", {}).keys()):
+        raise ValueError("Roof sections conflict with landmark edits")
+    if counts.get("split_roofs", 0) != len(separate):
+        raise ValueError("Reviewed roof count differs")
+    sections = {**wings, **separate}
     parents = {}
     for row in features(path):
         props = row["properties"]
@@ -104,8 +112,8 @@ def audit(survey, path, output, assets=None):
             del expected[key]
     missing = set()
     for parent, parts in sections.items():
-        if parent not in parents or parent not in config.get("retainedWings", {}) or not parts:
-            raise ValueError(f"Unmatched shared roof {parent}")
+        if parent not in parents or not parts:
+            raise ValueError(f"Unmatched roof sections for {parent}")
         original = expected.pop(parents[parent])
         for part in parts:
             key = f"{parent}/{part['name']}"
