@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import {source} from '../modules.mjs'
+import {surveyLinks} from '../../site/ui/survey-links.js'
 
 const {loadCatalog,openRegion}=await source('src/catalog.ts')
 const fields=['id','name','center']
@@ -117,4 +118,59 @@ test('missing places come from the complete catalog, and a failure can be retrie
   await fillPlaces(river)
   assert.deepEqual(river,full.cities[1])
   assert.deepEqual(requests,[bundle,address,'/tiles/catalog.json',address,'/tiles/catalog.json'])
+})
+
+test('a place in a survey without terrain or an overview only starts its manifest',async t=>{
+  const requests=serve(t,()=>assert.fail('unexpected opening pair'))
+  startFiles(undefined,{place:'rail'})
+  assert.deepEqual(await read(),city)
+  assert.deepEqual(requests,['/tiles/catalog.json','/tiles/bay/city.json'])
+})
+
+test('a survey with terrain and an overview still starts both files',async t=>{
+  const requests=[]
+  const supplied={...region,terrain:'terrain.bkh',overview:'overview.bka'}
+  t.mock.method(globalThis,'fetch',async url=>{
+    requests.push(url)
+    if(url==='/tiles/catalog.json')return Response.json({version:1,cities:[supplied]})
+    return Response.json(city)
+  })
+  startFiles(undefined,{place:'rail'})
+  await initialCatalog(loadCatalog)
+  assert.deepEqual(requests,['/tiles/catalog.json','/tiles/bay/city.json','/tiles/bay/terrain.bkh','/tiles/bay/overview.bka'])
+})
+
+test('an old city and place pair warms the matching survey even when a place ID repeats',async t=>{
+  const requests=[]
+  const moved={...region,id:'river',surveyContext:true,surveyOrigins:{old:['rail']}}
+  t.mock.method(globalThis,'fetch',async url=>{
+    requests.push(url)
+    if(url==='/tiles/catalog.json')return Response.json({version:1,cities:[region,moved]})
+    return Response.json({...city,id:'river'})
+  })
+  startFiles(undefined,{preferred:'old',place:'rail',preview:true})
+  await initialCatalog(loadCatalog)
+  assert.deepEqual(requests,['/tiles/catalog.json','/tiles/river/city.json'])
+})
+
+test('an opening pair keeps the source of deferred models without fetching the whole catalog',async t=>{
+  const requests=[]
+  const survey={...other,later:address,surveyContext:true,surveyOrigins:{old:['rail']}}
+  t.mock.method(globalThis,'fetch',async url=>{
+    requests.push(url)
+    if(url===bundle)return Response.json({catalog:{version:1,cities:[compact.cities[0],survey]},city,fields})
+    assert.equal(url,address)
+    return Response.json([{...region.places[0],name:'Other station'}])
+  })
+  startFiles('bay',options)
+  const {cities}=await initialCatalog(loadCatalog)
+  const links=surveyLinks(cities)
+  assert.deepEqual(links.resolve('old'),{city:'river',place:'rail'})
+  assert.deepEqual(requests,[bundle])
+  const destination=links.resolve('old','rail')
+  const target=await fillPlaces(cities.find(c=>c.id===destination.city))
+  assert.equal(target.places[0].name,'Other station')
+  assert.equal(links.source(target.id,destination.place),'old')
+  assert.equal(links.source('bay','rail'),'bay')
+  assert.deepEqual(requests,[bundle,address])
 })
