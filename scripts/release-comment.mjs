@@ -196,7 +196,8 @@ export async function main([action,state],{repo,event,run,pull,preparedBase,api=
     const id=run.split('/').pop()
     const duration=timing(id,nowISO)
     const note=`<!-- prepared ${id} ${preparedBase} -->\n**Ready to ship** · [Staged build](${run}) against \`${preparedBase.slice(0,7)}\`${duration?' · Preparation '+duration:''}\n\n`
-    return write(old,pull,comment(head).replace(empty,note+empty))
+    write(old,pull,comment(head).replace(empty,note+empty))
+    return {ready:true}
   }
   if(action==='start'||action==='promote'){
     const head=ticked(event)
@@ -211,31 +212,15 @@ export async function main([action,state],{repo,event,run,pull,preparedBase,api=
     if((now.state!=='open'&&!resume)||now.draft||now.base.ref!=='main')return
     if(now.head.sha!==head)return put(comment(now.head.sha))
     const current=ready&&mainTip()===ready[2]
-    // This hint can only select a slower route. Every sibling still has
-    // to pass its own writer, checkbox, plan and revision checks.
-    let together=false
-    if(action==='promote'&&current&&!resume&&event.comment.updated_at){
-      const at=Date.parse(event.comment.updated_at)
-      try{
-        const start=encodeURIComponent(new Date(at-20000).toISOString())
-        const recent=api(root+'/actions/workflows/release-comment.yml/runs?event=issue_comment&per_page=50&created=%3E%3D'+start)
-        if(recent.workflow_runs.some(r=>/^Release checkbox [1-9]\d*$/.test(r.display_title)&&
-          r.display_title!=='Release checkbox '+number&&Math.abs(Date.parse(r.created_at)-at)<=20000&&
-          (r.status!=='completed'||r.conclusion==='success'))){
-          const files=api(root+'/pulls/'+number+'/files?per_page=100')
-          together=forkModel(files.flatMap(f=>f.previous_filename?[f.previous_filename,f.filename]:[f.filename]))
-        }
-      }catch{console.warn('Could not check for overlapping clicks. Using the signed preparation.')}
-    }
-    if(action==='promote'&&(current&&!together||resume)){
+    // The publish lock and base check handle overlapping approvals.
+    if(action==='promote'&&(current||resume)){
       put(comment(head,'queued',run))
       return {approved:{head,prepared_run:ready[1],base:ready[2]}}
     }
     put(comment(head,'queued',`https://github.com/${repo}/actions/workflows/release.yml`))
     const inputs={pull_request:String(number),head}
     if(event.comment.updated_at)inputs.approved_at=event.comment.updated_at
-    if(together)inputs.restage=true
-    else if(current)inputs.prepared_run=ready[1]
+    if(current)inputs.prepared_run=ready[1]
     try{api(`${root}/actions/workflows/release.yml/dispatches`,'POST',{ref:'main',inputs})}
     catch(error){put(comment(head,'failed',run));throw error}
     return
@@ -274,6 +259,7 @@ if(import.meta.url===pathToFileURL(process.argv[1]||'').href){
   if(process.argv[2]==='refresh')await settle('repos/'+repo,id)
   const result=await main(process.argv.slice(2),{repo,pull,request:fetch,preparedBase:process.env.BASE,attempt:process.env.GITHUB_RUN_ATTEMPT,
     event:JSON.parse(await readFile(path,'utf8')),run:`${server}/${repo}/actions/runs/${id}`})
+  if(result?.ready&&process.env.GITHUB_OUTPUT)await appendFile(process.env.GITHUB_OUTPUT,'ready=true\n')
   if(process.argv[2]==='promote'&&result?.approved){
     const {head,prepared_run,base}=result.approved
     await appendFile(process.env.GITHUB_OUTPUT,`head=${head}\nprepared_run=${prepared_run}\nbase=${base}\n`)

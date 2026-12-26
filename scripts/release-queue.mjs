@@ -4,6 +4,7 @@ import {execFile,execFileSync} from 'node:child_process'
 import {appendFileSync,readFileSync} from 'node:fs'
 import {pathToFileURL} from 'node:url'
 import {setTimeout as sleep} from 'node:timers/promises'
+import {phase} from './release-progress.mjs'
 import {forkModel,releasable} from './release-comment.mjs'
 
 const repo='tiltshift-maps/tiltshift'
@@ -51,7 +52,9 @@ function checkWorkflows(tip,tree){
   const include=rev=>{for(const entry of workflows(rev))needed.delete(entry)}
   include(tip)
   if(!needed.size)return
-  // The planning job fetches all branches. A pull ref alone does not count.
+  // The publishing checkout holds only main, so fetch the other branches here.
+  // A pull ref alone does not count.
+  git('fetch','--quiet','--prune','--no-tags','--filter=blob:none','origin','+refs/heads/*:refs/remotes/origin/*')
   const refs=new Set(git('for-each-ref','--format=%(objectname)','refs/remotes/origin/').split('\n').filter(Boolean))
   if(refs.delete(head))include(head)
   for(const ref of refs){
@@ -175,6 +178,7 @@ async function main(action){
       console.log('Main advanced. Queued the code tests against its new parent.')
       return
     }
+    await phase('merge')
     const {kind,tree}=candidate()
     if(kind!=='code'||tree!==process.env.TREE)throw Error('The tested merge no longer matches this PR')
     const commit=git('commit-tree',tree,'-p',base,'-p',head,'-m','Merge pull request #'+pull)
