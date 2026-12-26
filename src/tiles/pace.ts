@@ -14,6 +14,8 @@ export class Pace {
   private trip=600;
   private since=0;
   private small=0;
+  /** Downloads so far that came over the network. */
+  heard=0;
   get roomy(){return this.window>=6;}
   /** `beside` counts the extra models that shared the wire with this file.
    * Those are `extra` themselves. They are sent last and wait longest,
@@ -27,6 +29,7 @@ export class Pace {
     // Without a record of this transfer, assume that an instant answer
     // was a cached one.
     if(entry&&entry.startTime>=performance.now()-ms-5?cached(entry):ms<20)return;
+    this.heard++;
     // One round trip and a share of about 1.6 Mbps per transfer.
     const due=120+bytes/200;
     // Allow the time that each extra model takes on such a link.
