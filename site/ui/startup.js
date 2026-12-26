@@ -128,7 +128,7 @@ export function fillPlaces(region){
     pending=read(region.later,data=>data)
       .catch(()=>read(directory,data=>data.cities.find(c=>c.id===region.id)?.places))
       .then(places=>{
-        region.places=places
+        region.places=region.lent?places.filter(p=>!region.lent.has(p.id)):places
         delete region.later
         return region
       }).finally(()=>arriving.delete(region))

@@ -32,4 +32,4 @@ A full handoff retires the previous region locally. The explorer resolves a city
 
 Run `node --test tests/integration/preview-surveys.test.mjs` for the directory tests. With the explorer changes, `node --test tests/web/survey-links.test.mjs tests/web/opening-files.test.mjs` also covers old links and missing terrain files.
 
-The preview is for the map. The site’s publication catalog, author history, licensed portraits, search listings and share images still use the original IDs. Keep those inputs separate from this temporary catalog. A public rollout needs a versioned tile release and checks for each of those services. This command has no upload or deploy step.
+The preview is for the map. The site’s publication catalog, author history, licensed portraits, search listings and share images still use the original IDs. Keep those inputs separate from this temporary catalog. This command has no upload or deploy step. [Publish city surveys](publish-surveys.md) covers that.

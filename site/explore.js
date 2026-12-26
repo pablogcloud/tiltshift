@@ -2,6 +2,7 @@ import {enableShare,viewport} from './ui/share.js'
 import {isNight} from './ui/theme.js'
 import {surveyLinks} from './ui/survey-links.js'
 import {loadHomes} from './ui/homes.js'
+import {addSurveys,loadSurveys} from './ui/surveys.js'
 import {mapHeading,mapTitle} from './ui/title.js'
 import {startFiles,initialCatalog,fillPlaces,regionAt} from './ui/startup.js'
 import {addLocation} from './ui/location.js'
@@ -174,11 +175,19 @@ async function start(){
   // Flatiron is in the New York pack. A shared camera or a link to
   // another place may need a standalone building from the first frame.
   const atFlatiron=!viewpoint.center&&(!preferred||preferred==='new-york')&&(!placeId||placeId==='flatiron')
-  const early=atFlatiron?undefined:loadHomes()
+  const early=atFlatiron?undefined:loadHomes(),surveys=atFlatiron?undefined:loadSurveys()
   const {createMap,loadCatalog,drawStill}=await import('./instant/instant.js')
   const catalog=await initialCatalog(loadCatalog)
   const cities=catalog.cities.filter(c=>c.places.length||c.later)
+  // Without the surveys, the original regions are still complete.
+  const appendSurveys=list=>{
+    if(!list)return
+    addSurveys(catalog.cities,list)
+    cities.splice(0,cities.length,...catalog.cities.filter(c=>c.places.length||c.later))
+    links=surveyLinks(cities)
+  }
   links=surveyLinks(cities)
+  appendSurveys(await surveys)
   const destination=links.resolve(preferred,placeId)
   function appendHomes(list){
     const known=new Set(catalog.cities.map(c=>c.id))
@@ -228,13 +237,14 @@ async function start(){
   async function finishDirectory(){
     if(started)return
     started=true
-    const list=await loadHomes('low')
+    const [list,added]=await Promise.all([loadHomes('low'),loadSurveys('low')])
     if(!list){
       started=false
       notify(unavailable)
       return
     }
     search.removeEventListener('focusin',finishDirectory)
+    appendSurveys(added)
     appendHomes(list)
     regions=[...cities,...worldCities]
     finder.index(cities)

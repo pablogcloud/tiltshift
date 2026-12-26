@@ -35,7 +35,9 @@ test('borrowing a boundary landmark preserves the rest of the source city',()=>{
   assert.equal(links.resolve('washington-dc','pentagon').city,'arlington-va')
   assert.equal(links.source('arlington-va','pentagon'),'washington-dc')
   assert.equal(links.resolve('washington-dc','library').city,'washington-dc')
-  assert.equal(links.resolve('old-la','missing').city,'old-la')
+  // A misspelt place still opens the city in the link, not New York.
+  assert.deepEqual(links.resolve('old-la','missing'),{city:'los-angeles',place:'union-station'})
+  assert.equal(links.resolve('washington-dc','missing').city,'washington-dc')
 })
 
 test('only IDs in a survey can claim a source name',()=>{

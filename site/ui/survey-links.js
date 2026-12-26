@@ -27,7 +27,8 @@ export function surveyLinks(cities){
       const entries=forward.get(city)
       // A source city can lend just one landmark and still have its own menu.
       // Fully retired regions retain their original menu order in the register.
-      if(entries&&!place&&!present.has(city))
+      // An unknown place in one opens there too, as it did in the original.
+      if(entries&&!present.has(city)&&!entries.has(place))
         place=[...entries.keys()].find(id=>entries.get(id).canOpen(id))
       const survey=entries?.get(place)
       return {city:survey?.canOpen(place)?survey.id:city,place}
