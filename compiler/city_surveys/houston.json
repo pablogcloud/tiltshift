@@ -1,0 +1,1182 @@
+{
+  "home": {
+    "center": [
+      -95.39953,
+      29.71838
+    ],
+    "zoom": 16.72,
+    "bearing": -113,
+    "pitch": 56,
+    "altitude": 8
+  },
+  "id": "houston",
+  "lots": [],
+  "name": "Houston",
+  "origin": [
+    -95.46119,
+    29.836095
+  ],
+  "regions": [
+    "houston-sports",
+    "rice"
+  ],
+  "sha256": "eee6c5f695db28052a8c50e5446855718501ef8d234fef89080e529bd130eab3",
+  "sources": [
+    {
+      "credit": "USA Structures — Oak Ridge National Laboratory (ORNL) and Federal Emergency Management Agency (FEMA) Geospatial Response Office. Adapted for 3D display under CC BY 4.0.",
+      "extractSha256": "e2bd84a9d8c0aac68c6647bd5fb1a0f545b479caf1fd54045c4b5049e43b38ff",
+      "name": "USA Structures",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://www.arcgis.com/home/item.html?id=0ec8512ad21e4bb987d7e848d14e7e24"
+    },
+    {
+      "credit": "U.S. Census Bureau, TIGERweb. Used to select the survey area.",
+      "geoid": "4835000",
+      "name": "TIGERweb incorporated places",
+      "sha256": "46b23252a51d45dab01eb7c6d468e1263cd7fb5d3f7868b19be00ce484932306",
+      "terms": "Public domain",
+      "termsUrl": "https://www.census.gov/about/policies/open-gov/open-data.html",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4"
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 7,
+      "name": "USGS 3DEP TX_Coastal_B1_2018",
+      "nodesSha256": "3be0d3d45f5a546329a0e75edab91859a0d116779abdd363a4cd8dd31c35aee8",
+      "sha256": "3c951a573749c9e8bffdc2e651b780640bca27b30a071f1c6bbdeb984f734766",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/TX_Coastal_B1_2018/ept.json"
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 9,
+      "name": "USGS 3DEP TX_Coastal_B2_Z15_2018",
+      "nodesSha256": "962bd31ee9b2b702512d27993429461c25096f5348fe27b5b4f33d60d589759c",
+      "sha256": "014ca9eb790d4167c8a48ef636902c80733b7289f2bb29d16bbf77ccd165b660",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/TX_Coastal_B2_Z15_2018/ept.json",
+      "windows": [
+        [
+          -95.8657125,
+          29.77,
+          -95.8582229,
+          29.7765
+        ],
+        [
+          -95.8507335,
+          29.6985,
+          -95.8432438,
+          29.705
+        ],
+        [
+          -95.8432439,
+          29.692,
+          -95.8057963,
+          29.6985
+        ],
+        [
+          -95.8357544,
+          29.705,
+          -95.8282648,
+          29.7115
+        ],
+        [
+          -95.8282649,
+          29.6985,
+          -95.7983068,
+          29.705
+        ],
+        [
+          -95.8207754,
+          29.679,
+          -95.8132858,
+          29.6855
+        ],
+        [
+          -95.8207754,
+          29.7115,
+          -95.7983068,
+          29.718
+        ],
+        [
+          -95.8207754,
+          29.7245,
+          -95.8132858,
+          29.731
+        ],
+        [
+          -95.8132859,
+          29.718,
+          -95.8057963,
+          29.7245
+        ],
+        [
+          -95.8132859,
+          29.731,
+          -95.8057963,
+          29.744
+        ],
+        [
+          -95.8057964,
+          29.705,
+          -95.7983068,
+          29.7115
+        ],
+        [
+          -95.8057964,
+          29.7245,
+          -95.7983068,
+          29.731
+        ],
+        [
+          -95.8057964,
+          29.744,
+          -95.7908173,
+          29.757
+        ],
+        [
+          -95.7983069,
+          29.692,
+          -95.7533697,
+          29.6985
+        ],
+        [
+          -95.7983069,
+          29.7375,
+          -95.7908173,
+          29.744
+        ],
+        [
+          -95.7983069,
+          29.77,
+          -95.7833278,
+          29.7765
+        ],
+        [
+          -95.7908174,
+          29.6985,
+          -95.7458802,
+          29.705
+        ],
+        [
+          -95.7908174,
+          29.705,
+          -95.7833278,
+          29.7115
+        ],
+        [
+          -95.7908174,
+          29.7634999,
+          -95.7833278,
+          29.77
+        ],
+        [
+          -95.7833279,
+          29.7115,
+          -95.7608592,
+          29.718
+        ],
+        [
+          -95.7833279,
+          29.731,
+          -95.7458802,
+          29.7375
+        ],
+        [
+          -95.7833279,
+          29.7375,
+          -95.7683488,
+          29.744
+        ],
+        [
+          -95.7758384,
+          29.6855,
+          -95.7533697,
+          29.692
+        ],
+        [
+          -95.7683489,
+          29.744,
+          -95.7608592,
+          29.7505
+        ],
+        [
+          -95.7608593,
+          29.6725,
+          -95.7458802,
+          29.679
+        ],
+        [
+          -95.7608593,
+          29.7245,
+          -95.7533697,
+          29.731
+        ],
+        [
+          -95.7533698,
+          29.6595,
+          -95.7084327,
+          29.666
+        ],
+        [
+          -95.7533698,
+          29.666,
+          -95.7383907,
+          29.6725
+        ],
+        [
+          -95.7533698,
+          29.705,
+          -95.7458802,
+          29.7115
+        ],
+        [
+          -95.7533698,
+          29.718,
+          -95.7458802,
+          29.7245
+        ],
+        [
+          -95.7533698,
+          29.7375,
+          -95.7458802,
+          29.744
+        ],
+        [
+          -95.7458803,
+          29.653,
+          -95.7309012,
+          29.6595
+        ],
+        [
+          -95.7309013,
+          29.7115,
+          -95.7234117,
+          29.718
+        ],
+        [
+          -95.7159223,
+          29.679,
+          -95.7084327,
+          29.6855
+        ],
+        [
+          -95.7009433,
+          29.718,
+          -95.6859642,
+          29.7245
+        ],
+        [
+          -95.6934538,
+          29.6725,
+          -95.6784747,
+          29.692
+        ],
+        [
+          -95.6934538,
+          29.692,
+          -95.6859642,
+          29.7115
+        ],
+        [
+          -95.6934538,
+          29.7245,
+          -95.6859642,
+          29.731
+        ],
+        [
+          -95.6859643,
+          29.6985,
+          -95.6784747,
+          29.705
+        ],
+        [
+          -95.6634957,
+          29.6725,
+          -95.6335376,
+          29.679
+        ],
+        [
+          -95.6560062,
+          29.6399999,
+          -95.6485166,
+          29.6595
+        ],
+        [
+          -95.6560062,
+          29.666,
+          -95.6410271,
+          29.6725
+        ],
+        [
+          -95.6560062,
+          29.6855,
+          -95.6485166,
+          29.692
+        ],
+        [
+          -95.6485167,
+          29.6595,
+          -95.6410271,
+          29.666
+        ],
+        [
+          -95.6485167,
+          29.679,
+          -95.6410271,
+          29.6855
+        ],
+        [
+          -95.6260482,
+          29.6595,
+          -95.5960901,
+          29.666
+        ],
+        [
+          -95.6260482,
+          29.666,
+          -95.6035796,
+          29.6725
+        ],
+        [
+          -95.5211951,
+          29.5685,
+          -95.5062159,
+          29.5945
+        ],
+        [
+          -95.5137056,
+          29.5945,
+          -95.4462999,
+          29.601
+        ],
+        [
+          -95.5137056,
+          29.601,
+          -95.4762579,
+          29.6075
+        ],
+        [
+          -95.5137056,
+          29.6075,
+          -95.4912369,
+          29.614
+        ],
+        [
+          -95.5137056,
+          29.614,
+          -95.5062159,
+          29.6205
+        ],
+        [
+          -95.506216,
+          29.5815,
+          -95.4462999,
+          29.5945
+        ],
+        [
+          -95.4987265,
+          29.575,
+          -95.4912369,
+          29.5815
+        ],
+        [
+          -95.4837475,
+          29.5165,
+          -95.4762579,
+          29.523
+        ],
+        [
+          -95.4837475,
+          29.5295,
+          -95.4762579,
+          29.5425
+        ],
+        [
+          -95.4837475,
+          29.575,
+          -95.4537894,
+          29.5815
+        ],
+        [
+          -95.4687685,
+          29.5295,
+          -95.4537894,
+          29.5425
+        ],
+        [
+          -95.461279,
+          29.5165,
+          -95.4537894,
+          29.5295
+        ],
+        [
+          -95.461279,
+          29.5555,
+          -95.4462999,
+          29.562
+        ],
+        [
+          -95.461279,
+          29.601,
+          -95.4462999,
+          29.6075
+        ],
+        [
+          -95.4537895,
+          29.536,
+          -95.4462999,
+          29.5555
+        ],
+        [
+          -95.4537895,
+          29.562,
+          -95.4388104,
+          29.5685
+        ],
+        [
+          -95.4463,
+          29.549,
+          -95.4388104,
+          29.5555
+        ],
+        [
+          -95.3489364,
+          29.588,
+          -95.3414468,
+          29.5945
+        ],
+        [
+          -95.3339573,
+          29.5945,
+          -95.3189782,
+          29.601
+        ],
+        [
+          -95.3264678,
+          29.601,
+          -95.2590622,
+          29.6075
+        ],
+        [
+          -95.3114888,
+          29.5945,
+          -95.2815307,
+          29.601
+        ],
+        [
+          -95.2740413,
+          29.5945,
+          -95.2590622,
+          29.601
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 10,
+      "name": "USGS 3DEP TX_Coastal_B1_2018",
+      "nodesSha256": "cc9ab058284657c00bece16054523fe38c6c4ff6eb17f1cbea305d9031baedbd",
+      "sha256": "3c951a573749c9e8bffdc2e651b780640bca27b30a071f1c6bbdeb984f734766",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/TX_Coastal_B1_2018/ept.json",
+      "windows": [
+        [
+          -95.437,
+          29.66,
+          -95.37,
+          29.74
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 9,
+      "name": "USGS 3DEP TX_Coastal_B1_2018",
+      "nodesSha256": "37d4405a37bc14a55b81a9f6f016ae6cbdf040161892bee9cdfde0e9f2bd5f1c",
+      "sha256": "3c951a573749c9e8bffdc2e651b780640bca27b30a071f1c6bbdeb984f734766",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/TX_Coastal_B1_2018/ept.json",
+      "windows": [
+        [
+          -95.49,
+          29.73,
+          -95.3,
+          29.83
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 9,
+      "name": "USGS 3DEP TX_Coastal_B1_2018",
+      "nodesSha256": "cd0f44603d1843b7abf34f90a0f56bd98b9e74b1c39fdcd0245348c84b30d8da",
+      "sha256": "3c951a573749c9e8bffdc2e651b780640bca27b30a071f1c6bbdeb984f734766",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/TX_Coastal_B1_2018/ept.json",
+      "windows": [
+        [
+          -95.49,
+          29.63,
+          -95.3,
+          29.73
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 8,
+      "name": "USGS 3DEP TX_Coastal_B1_2018",
+      "nodesSha256": "59da583b30ce0f82a0dac87e0f98b59ab37af6bec20949bd42aa9e3e304acf21",
+      "sha256": "3c951a573749c9e8bffdc2e651b780640bca27b30a071f1c6bbdeb984f734766",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/TX_Coastal_B1_2018/ept.json",
+      "windows": [
+        [
+          -95.9297,
+          29.63,
+          -94.9926,
+          29.69
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 8,
+      "name": "USGS 3DEP TX_Coastal_B1_2018",
+      "nodesSha256": "7989cbd85ae7d3dea5b33f24d80e519d739a74bf3e83a5497f0a105d410e8254",
+      "sha256": "3c951a573749c9e8bffdc2e651b780640bca27b30a071f1c6bbdeb984f734766",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/TX_Coastal_B1_2018/ept.json",
+      "windows": [
+        [
+          -95.9297,
+          29.69,
+          -94.9926,
+          29.74
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 8,
+      "name": "USGS 3DEP TX_Coastal_B1_2018",
+      "nodesSha256": "c1563c62c28f929cc8fec666a0f9f9cc6a0adddcd15308975ab15f3fc2e00dae",
+      "sha256": "3c951a573749c9e8bffdc2e651b780640bca27b30a071f1c6bbdeb984f734766",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/TX_Coastal_B1_2018/ept.json",
+      "windows": [
+        [
+          -95.9297,
+          29.74,
+          -94.9926,
+          29.78
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 8,
+      "name": "USGS 3DEP TX_Coastal_B1_2018",
+      "nodesSha256": "5e7ac7d6eb6c3b5033b0cc4672b09be97d7d2380119136db647f20c0136bf19b",
+      "sha256": "3c951a573749c9e8bffdc2e651b780640bca27b30a071f1c6bbdeb984f734766",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/TX_Coastal_B1_2018/ept.json",
+      "windows": [
+        [
+          -95.9297,
+          29.78,
+          -94.9926,
+          29.83
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 8,
+      "name": "USGS 3DEP TX_Coastal_B1_2018",
+      "nodesSha256": "2c550a2cd834c65faf3f1cdb6b49763fcf5bff2915cb25b325f61deab9fe9b78",
+      "sha256": "3c951a573749c9e8bffdc2e651b780640bca27b30a071f1c6bbdeb984f734766",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/TX_Coastal_B1_2018/ept.json",
+      "windows": [
+        [
+          -95.9297,
+          29.49,
+          -94.9926,
+          29.63
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 8,
+      "name": "USGS 3DEP TX_Coastal_B1_2018",
+      "nodesSha256": "ebe4eb4aa66f86386c6bb1c7c8926ab489c8142304a9aa9af3fb9b604c7751b5",
+      "sha256": "3c951a573749c9e8bffdc2e651b780640bca27b30a071f1c6bbdeb984f734766",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/TX_Coastal_B1_2018/ept.json",
+      "windows": [
+        [
+          -95.9297,
+          29.83,
+          -94.9926,
+          29.88
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 8,
+      "name": "USGS 3DEP TX_Coastal_B1_2018",
+      "nodesSha256": "775726309080a89bca9a2a1dc21277b0aee45ec438d595da65ebe11eaad34eab",
+      "sha256": "3c951a573749c9e8bffdc2e651b780640bca27b30a071f1c6bbdeb984f734766",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/TX_Coastal_B1_2018/ept.json",
+      "windows": [
+        [
+          -95.9297,
+          29.88,
+          -94.9926,
+          29.93
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 8,
+      "name": "USGS 3DEP TX_Coastal_B1_2018",
+      "nodesSha256": "f48afd479a326f9eff71da67eba4defebec129128ae85e16ead0e55a374d8326",
+      "sha256": "3c951a573749c9e8bffdc2e651b780640bca27b30a071f1c6bbdeb984f734766",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/TX_Coastal_B1_2018/ept.json",
+      "windows": [
+        [
+          -95.9297,
+          29.93,
+          -94.9926,
+          30.01
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 8,
+      "name": "USGS 3DEP TX_Coastal_B1_2018",
+      "nodesSha256": "2eed4ec6cd79595262a50f87344ce2c1eacbe47a2333f5d0527250295364fcd5",
+      "sha256": "3c951a573749c9e8bffdc2e651b780640bca27b30a071f1c6bbdeb984f734766",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/TX_Coastal_B1_2018/ept.json",
+      "windows": [
+        [
+          -95.9297,
+          30.01,
+          -94.9926,
+          30.19
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 9,
+      "name": "USGS 3DEP TX_Coastal_B1_2018",
+      "nodesSha256": "c3a8165d21f830d6bae946a06dff47d11e9fbcdcf3e997cbd88909f7a0d2c79f",
+      "sha256": "3c951a573749c9e8bffdc2e651b780640bca27b30a071f1c6bbdeb984f734766",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/TX_Coastal_B1_2018/ept.json",
+      "windows": [
+        [
+          -95.65,
+          29.63,
+          -95.49,
+          29.75
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 9,
+      "name": "USGS 3DEP TX_Coastal_B1_2018",
+      "nodesSha256": "b011576ca93b85ffb90bbe0a9cd26055fa87d9a3481f19f342c068154d944a5b",
+      "sha256": "3c951a573749c9e8bffdc2e651b780640bca27b30a071f1c6bbdeb984f734766",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/TX_Coastal_B1_2018/ept.json",
+      "windows": [
+        [
+          -95.5,
+          29.83,
+          -95.28,
+          29.915
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 9,
+      "name": "USGS 3DEP TX_Coastal_B1_2018",
+      "nodesSha256": "cd789535f239aabb3f2d88f475a753a0170c03148b4f095805a968c0aa345c37",
+      "sha256": "3c951a573749c9e8bffdc2e651b780640bca27b30a071f1c6bbdeb984f734766",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/TX_Coastal_B1_2018/ept.json",
+      "windows": [
+        [
+          -95.65,
+          29.75,
+          -95.49,
+          29.83
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 9,
+      "name": "USGS 3DEP TX_Coastal_B1_2018",
+      "nodesSha256": "901d5304ec5203c3c697a08bafe96f9ad7d32205cb82ea063e04b3f54a51a854",
+      "sha256": "3c951a573749c9e8bffdc2e651b780640bca27b30a071f1c6bbdeb984f734766",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/TX_Coastal_B1_2018/ept.json",
+      "windows": [
+        [
+          -95.55,
+          29.56,
+          -95.3,
+          29.63
+        ]
+      ]
+    }
+  ],
+  "vegetationRegions": [
+    "houston-sports",
+    "rice"
+  ],
+  "worldReplacements": [
+    "nrg-stadium",
+    "fondren-library",
+    "lovett-hall"
+  ],
+  "retainedWings": {
+    "121875757": "fondren-library",
+    "125268707": "lovett-hall"
+  },
+  "wingSections": {
+    "121875757": [
+      {
+        "name": "north-end",
+        "ring": [
+          [
+            -95.39967773,
+            29.71901275
+          ],
+          [
+            -95.39976176,
+            29.71917666
+          ],
+          [
+            -95.40025371,
+            29.71898644
+          ],
+          [
+            -95.40016968,
+            29.71882253
+          ]
+        ],
+        "height": 10.5
+      },
+      {
+        "name": "north-link",
+        "ring": [
+          [
+            -95.39963012,
+            29.71889776
+          ],
+          [
+            -95.39968719,
+            29.71900909
+          ],
+          [
+            -95.3998537,
+            29.71894471
+          ],
+          [
+            -95.39979662,
+            29.71883338
+          ]
+        ],
+        "height": 8.2
+      },
+      {
+        "name": "north-return",
+        "ring": [
+          [
+            -95.39979662,
+            29.71883338
+          ],
+          [
+            -95.3998537,
+            29.71894471
+          ],
+          [
+            -95.39995209,
+            29.71890667
+          ],
+          [
+            -95.39989501,
+            29.71879534
+          ]
+        ],
+        "height": 10.9
+      },
+      {
+        "name": "north-wing",
+        "ring": [
+          [
+            -95.39915168,
+            29.7188711
+          ],
+          [
+            -95.39926119,
+            29.71908472
+          ],
+          [
+            -95.39992343,
+            29.71882865
+          ],
+          [
+            -95.39981391,
+            29.71861503
+          ]
+        ],
+        "height": 10.9
+      },
+      {
+        "name": "north-walk",
+        "ring": [
+          [
+            -95.39983392,
+            29.71865406
+          ],
+          [
+            -95.39986446,
+            29.71871363
+          ],
+          [
+            -95.40005367,
+            29.71864046
+          ],
+          [
+            -95.40002313,
+            29.7185809
+          ]
+        ],
+        "height": 5.7
+      },
+      {
+        "name": "south-wing",
+        "ring": [
+          [
+            -95.39871362,
+            29.71801661
+          ],
+          [
+            -95.39883156,
+            29.71824667
+          ],
+          [
+            -95.39939541,
+            29.71802865
+          ],
+          [
+            -95.39927747,
+            29.71779859
+          ]
+        ],
+        "height": 11.6
+      },
+      {
+        "name": "south-end",
+        "ring": [
+          [
+            -95.39954137,
+            29.71749965
+          ],
+          [
+            -95.39968248,
+            29.71777489
+          ],
+          [
+            -95.40004765,
+            29.71763369
+          ],
+          [
+            -95.39990655,
+            29.71735845
+          ]
+        ],
+        "height": 15.3
+      },
+      {
+        "name": "south-return",
+        "ring": [
+          [
+            -95.39909716,
+            29.71768126
+          ],
+          [
+            -95.39916202,
+            29.71780779
+          ],
+          [
+            -95.39961045,
+            29.7176344
+          ],
+          [
+            -95.39954559,
+            29.71750787
+          ]
+        ],
+        "height": 15.6
+      },
+      {
+        "name": "south-walk",
+        "ring": [
+          [
+            -95.39932338,
+            29.71788815
+          ],
+          [
+            -95.39935708,
+            29.71795388
+          ],
+          [
+            -95.3998055,
+            29.71778049
+          ],
+          [
+            -95.39977181,
+            29.71771476
+          ]
+        ],
+        "height": 5.8
+      }
+    ],
+    "125268707": [
+      {
+        "name": "north-end",
+        "ring": [
+          [
+            -95.3981928,
+            29.71958838
+          ],
+          [
+            -95.39827219,
+            29.71974326
+          ],
+          [
+            -95.39866953,
+            29.71958962
+          ],
+          [
+            -95.39859014,
+            29.71943475
+          ]
+        ],
+        "height": 11.4
+      },
+      {
+        "name": "north-walk",
+        "ring": [
+          [
+            -95.398322,
+            29.71942029
+          ],
+          [
+            -95.39837255,
+            29.71951888
+          ],
+          [
+            -95.39849553,
+            29.71947133
+          ],
+          [
+            -95.39844499,
+            29.71937273
+          ]
+        ],
+        "height": 6.6
+      },
+      {
+        "name": "north-wing",
+        "ring": [
+          [
+            -95.39815955,
+            29.71928473
+          ],
+          [
+            -95.39824442,
+            29.71945028
+          ],
+          [
+            -95.39895585,
+            29.7191752
+          ],
+          [
+            -95.39887098,
+            29.71900964
+          ]
+        ],
+        "height": 12.5
+      },
+      {
+        "name": "north-gate",
+        "ring": [
+          [
+            -95.39799012,
+            29.71936993
+          ],
+          [
+            -95.39802066,
+            29.7194295
+          ],
+          [
+            -95.39819851,
+            29.71936073
+          ],
+          [
+            -95.39816798,
+            29.71930116
+          ]
+        ],
+        "height": 5.9
+      },
+      {
+        "name": "south-end",
+        "ring": [
+          [
+            -95.39752555,
+            29.71822052
+          ],
+          [
+            -95.39762201,
+            29.71840867
+          ],
+          [
+            -95.39808557,
+            29.71822942
+          ],
+          [
+            -95.39798912,
+            29.71804127
+          ]
+        ],
+        "height": 14.3
+      },
+      {
+        "name": "south-return",
+        "ring": [
+          [
+            -95.39784906,
+            29.71832087
+          ],
+          [
+            -95.39789097,
+            29.71840262
+          ],
+          [
+            -95.3980045,
+            29.71835873
+          ],
+          [
+            -95.39796259,
+            29.71827698
+          ]
+        ],
+        "height": 10.6
+      },
+      {
+        "name": "south-walk",
+        "ring": [
+          [
+            -95.39772607,
+            29.71836843
+          ],
+          [
+            -95.39776799,
+            29.71845018
+          ],
+          [
+            -95.39789097,
+            29.71840262
+          ],
+          [
+            -95.39784906,
+            29.71832087
+          ]
+        ],
+        "height": 5.9
+      },
+      {
+        "name": "south-wing",
+        "ring": [
+          [
+            -95.39773298,
+            29.71846371
+          ],
+          [
+            -95.39783049,
+            29.71865392
+          ],
+          [
+            -95.39853719,
+            29.71838066
+          ],
+          [
+            -95.39843968,
+            29.71819045
+          ]
+        ],
+        "height": 12.3
+      },
+      {
+        "name": "south-gate",
+        "ring": [
+          [
+            -95.3976617,
+            29.71861876
+          ],
+          [
+            -95.39769119,
+            29.71867628
+          ],
+          [
+            -95.39781701,
+            29.71862763
+          ],
+          [
+            -95.39778753,
+            29.71857011
+          ]
+        ],
+        "height": 5.7
+      }
+    ]
+  }
+}
