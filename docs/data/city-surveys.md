@@ -36,7 +36,7 @@ The staging command reads regional assets against the pinned release and standal
 
 The browser captures the original and candidate catalogs at one camera in daylight and at night. It waits for the vector map, the survey and refinement to finish and rejects load errors and camera drift. The captures omit UI and credits. Show the source credits in the register and credit OpenFreeMap, MapLibre and [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) alongside shared images. Override the view with `VIEW` containing a JSON object with the same fields as `home`. Set `CHANNEL=chromium` if using an installed Playwright Chromium build.
 
-Serve `pack/` as an SDK tile root to try other locations. The generated directory is separate from the repository’s pinned release. The surrounding terrain and specialist road layers of a full city survey are outside this building-only adapter. Keep raw data, screenshots, meshes and generated packs out of source commits. A published release would also need normal distribution, attribution and per-building provenance checks.
+Serve `pack/` as an SDK tile root to try other locations. The generated directory is separate from the repository’s pinned release. [Publish city surveys](../integration/publish-surveys.md) puts it on the site. The surrounding terrain and specialist road layers of a full city survey are outside this building-only adapter. Keep raw data, screenshots, meshes and generated packs out of source commits. A published release would also need normal distribution, attribution and per-building provenance checks.
 
 ## Add a source
 

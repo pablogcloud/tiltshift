@@ -70,6 +70,7 @@
     "serve": "node scripts/serve.mjs",
     "model": "node scripts/model.mjs",
     "tiles": "node scripts/tiles.mjs",
+    "surveys": "node scripts/surveys.mjs",
     "setup": "node scripts/setup.mjs",
     "release": "node scripts/release.mjs",
     "site": "node scripts/site.mjs",
