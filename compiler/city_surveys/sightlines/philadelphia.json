@@ -1,0 +1,20 @@
+{
+  "hyatt-centric-center-city": {
+    "bearing": 75,
+    "pitch": 49,
+    "manifest": "3b7cb6abf201f33cd851a1155dcf06bc50e4b9d18bbd8b52ebc10466f094a45f",
+    "mesh": "012072001d98c7341b235aa41b1de678cc3368dd4ab1a2edca7520fc147f13df"
+  },
+  "philadelphia-miller-theater": {
+    "bearing": -132,
+    "pitch": 58,
+    "manifest": "50d9fc5886ec48c9564927546706fe7782bf17188bff661d57de35b08d2d82a9",
+    "mesh": "720a7c6478c9bda543276af83e6b168a28148ae55bd6844e06f63a80913cb219"
+  },
+  "union-league": {
+    "bearing": -109,
+    "pitch": 30,
+    "manifest": "80a7f7ab3d691a03335bd8f4f016b328974e7957796ffa4d07acb235edc7bbec",
+    "mesh": "a02340abf78d3f8df25b01aeadf6a36f2344101284d23d603448f1a134de0629"
+  }
+}

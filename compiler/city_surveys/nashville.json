@@ -1,0 +1,227 @@
+{
+  "home": {
+    "center": [
+      -86.80212441,
+      36.14706741
+    ],
+    "zoom": 17.65,
+    "bearing": -92,
+    "pitch": 59,
+    "altitude": 11
+  },
+  "id": "nashville",
+  "lots": [],
+  "name": "Nashville",
+  "origin": [
+    -86.785147,
+    36.18664
+  ],
+  "regions": [
+    "nashville-arena",
+    "nashville-sports",
+    "vanderbilt"
+  ],
+  "sha256": "59f2ea5e0ce71de7e6d19e4ff52cb960fabee2a8a6cdae5415774194e135f92f",
+  "sources": [
+    {
+      "credit": "USA Structures — Oak Ridge National Laboratory (ORNL) and Federal Emergency Management Agency (FEMA) Geospatial Response Office. Adapted for 3D display under CC BY 4.0.",
+      "extractSha256": "964d67b47fc7e4d9f032425d4914eabab4fc8c1f9575d6ef3661ee9119b0c60a",
+      "name": "USA Structures",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://www.arcgis.com/home/item.html?id=0ec8512ad21e4bb987d7e848d14e7e24"
+    },
+    {
+      "credit": "U.S. Census Bureau, TIGERweb. Used to select the survey area.",
+      "geoid": "4752006",
+      "name": "TIGERweb incorporated places",
+      "sha256": "69525cf89c8033d4e1858ba36a08b40c45282a38403c030bdb04ba65e0fe1b4d",
+      "terms": "Public domain",
+      "termsUrl": "https://www.census.gov/about/policies/open-gov/open-data.html",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4"
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 8,
+      "name": "USGS 3DEP TN_DavidsonCo_1_2022",
+      "nodesSha256": "5ab593f9d88d2a85afd43f1b24fcdf2e63dfa06f3b3106c8ddde517f25935196",
+      "sha256": "2dff854ba15528a9e850c2a7e2ab590538155b1a294cf695980f92b0424a442e",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/TN_DavidsonCo_1_2022/ept.json",
+      "windows": [
+        [
+          -86.7934872,
+          36.147053,
+          -86.7634463,
+          36.1713075
+        ],
+        [
+          -86.7862907,
+          36.1543074,
+          -86.7562471,
+          36.1785618
+        ],
+        [
+          -86.8171425,
+          36.1349402,
+          -86.7871063,
+          36.1591946
+        ],
+        [
+          -86.8177262,
+          36.1360927,
+          -86.7876896,
+          36.1603471
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 6,
+      "name": "USGS 3DEP TN_DavidsonCo_1_2022",
+      "nodesSha256": "d4a504210391425100e064059600fde16154f7e25023e871efbf20754c9da61b",
+      "sha256": "2dff854ba15528a9e850c2a7e2ab590538155b1a294cf695980f92b0424a442e",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/TN_DavidsonCo_1_2022/ept.json"
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 7,
+      "name": "USGS 3DEP TN_DavidsonCo_1_2022",
+      "nodesSha256": "9e751253a757a282525294701f110d65eb81bfb385b97bb11aa71f2a42a40ec7",
+      "sha256": "2dff854ba15528a9e850c2a7e2ab590538155b1a294cf695980f92b0424a442e",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/TN_DavidsonCo_1_2022/ept.json",
+      "windows": [
+        [
+          -87.07,
+          35.96,
+          -86.5,
+          36.07
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 7,
+      "name": "USGS 3DEP TN_DavidsonCo_1_2022",
+      "nodesSha256": "6b5f5e4768a152d3f232fcf8a4b25ba40a3ab048e3cc2b8b9ac072d9ef7c36da",
+      "sha256": "2dff854ba15528a9e850c2a7e2ab590538155b1a294cf695980f92b0424a442e",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/TN_DavidsonCo_1_2022/ept.json",
+      "windows": [
+        [
+          -87.07,
+          36.07,
+          -86.5,
+          36.115
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 7,
+      "name": "USGS 3DEP TN_DavidsonCo_1_2022",
+      "nodesSha256": "7cf9f9e1def7992ebe1ac088a8de51a6159c97422d8050af2a8801fec55f1520",
+      "sha256": "2dff854ba15528a9e850c2a7e2ab590538155b1a294cf695980f92b0424a442e",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/TN_DavidsonCo_1_2022/ept.json",
+      "windows": [
+        [
+          -87.07,
+          36.115,
+          -86.5,
+          36.145
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 7,
+      "name": "USGS 3DEP TN_DavidsonCo_1_2022",
+      "nodesSha256": "e57eabb30ea667e597dd0f599dd26f5140b8015aa24243d0939b70a2bef61fed",
+      "sha256": "2dff854ba15528a9e850c2a7e2ab590538155b1a294cf695980f92b0424a442e",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/TN_DavidsonCo_1_2022/ept.json",
+      "windows": [
+        [
+          -87.07,
+          36.145,
+          -86.5,
+          36.18
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 7,
+      "name": "USGS 3DEP TN_DavidsonCo_1_2022",
+      "nodesSha256": "124371a1c95d1f7e89b2be907e36a6a311e80e8847c9d018e7f3470d5fca24e8",
+      "sha256": "2dff854ba15528a9e850c2a7e2ab590538155b1a294cf695980f92b0424a442e",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/TN_DavidsonCo_1_2022/ept.json",
+      "windows": [
+        [
+          -87.07,
+          36.18,
+          -86.5,
+          36.22
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 7,
+      "name": "USGS 3DEP TN_DavidsonCo_1_2022",
+      "nodesSha256": "c45f512f50c8df345a499bf25d7c8b43f8a46fbd771f7a1147daf3e2f10971e7",
+      "sha256": "2dff854ba15528a9e850c2a7e2ab590538155b1a294cf695980f92b0424a442e",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/TN_DavidsonCo_1_2022/ept.json",
+      "windows": [
+        [
+          -87.07,
+          36.22,
+          -86.5,
+          36.29
+        ]
+      ]
+    },
+    {
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "depth": 7,
+      "name": "USGS 3DEP TN_DavidsonCo_1_2022",
+      "nodesSha256": "264da752f1cf6b083fe7714fc92eca481671df5fd1ca1601f8a35b24d02accbe",
+      "sha256": "2dff854ba15528a9e850c2a7e2ab590538155b1a294cf695980f92b0424a442e",
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/TN_DavidsonCo_1_2022/ept.json",
+      "windows": [
+        [
+          -87.07,
+          36.29,
+          -86.5,
+          36.42
+        ]
+      ]
+    }
+  ],
+  "vegetationRegions": [
+    "nashville-arena",
+    "nashville-sports",
+    "vanderbilt"
+  ],
+  "worldReplacements": [
+    "bridgestone-arena",
+    "nissan-stadium-titans",
+    "benson-hall",
+    "kirkland-hall"
+  ]
+}

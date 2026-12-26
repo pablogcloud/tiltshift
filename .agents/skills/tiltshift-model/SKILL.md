@@ -104,6 +104,7 @@ Follow [the Somerset example](../../../examples/somerset/README.md) and read [co
 ## Night windows at both detail levels
 
 - Treat `window()` and `warm()` as lights. Both illuminate the entire face, even with a dark daytime tint. Use `glass()` for dark panes. Keep most bays dark and vary the occupied rooms by floor, bay and facade with a deterministic pattern.
+- For repeated room windows, use `room_window(daytime_color, *wall.pt(bay_center, sill_height))` from `art` or pass the model-local x, y and z directly. It lights about 16% of rooms and returns dark glass for the rest. Choose the material once per room, including arched tops and divided panes. For custom patterns, count the occupied bays on the broadest facade and record the fraction in visual review.
 - Keep the same occupied bays when `m.detail` is false. To save triangles, merge dark panes and retain small individual lit panels, or use `curtain()` for procedural room lighting. Never replace a row of rooms with a full-width emissive strip or wrap a whole occupied floor in a glowing box. Reserve continuous lighting for intentional features such as signs or architectural accents.
 - Check the night and wide shots against neighboring buildings. In preview, orbit to see the broad faces and zoom through the detail switch at night. If a facade turns into bright horizontal stripes, a solid glowing wall or a sudden jump in brightness, fix it and repeat the check before release.
 
