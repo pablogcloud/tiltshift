@@ -333,6 +333,17 @@ function themedLayers(layers:LayerSpecification[]) {
 
 const coverId='bk-land-cover';
 
+const earlyZoom=11.5;
+const blockZoom:CalculateTileZoomFunction=(zoom,along,height,center)=>{
+  const distance=Math.hypot(along,height);
+  const detail=zoom-1.5*Math.log2(Math.max(1,distance/center));
+  if(zoom<12.5)return detail;
+  // Below map zoom 12 (zoom < 13 on the half-size source), tighten the horizon
+  // cap so distant z13 tiles stay bounded at steep pitches.
+  const reach=zoom<13?Math.max(1.5*center,6/2**13):Math.max(1.8*center,8/2**13);
+  if(distance>reach)return detail;
+  return Math.max(13,detail);
+};
 // At steep pitch the apparent area of a ground tile falls as distance³.
 // Keep the host's adaptive detail beyond the neighborhoods in focus.
 const buildingZoom:CalculateTileZoomFunction=(zoom,along,height,center)=>{
@@ -582,16 +593,16 @@ export function bindWorld(map:Host,layer:TiltshiftLayer,source:WorldSource,label
     if(!vectors)return;
     vectors.roundZoom=zoom>=12.5&&zoom<13;
     vectors.calculateTileZoom=zoom>=12?buildingZoom:undefined;
-    // At 12–12.5 only the buildings need a finer grid. Isolate the
+    // At 11.5–12.5 only the buildings need a finer grid. Isolate the
     // half-size tiles so they can't change line widths or label spacing.
-    const early=live&&streets&&zoom>=12&&zoom<12.5;
+    const early=live&&streets&&zoom>=earlyZoom&&zoom<12.5;
     if(earlyBlocks===early)return;
     earlyBlocks=early;
     if(early&&!map.getSource(blocks)){
       map.addSource(blocks,{type:'vector',url:source,minzoom:13,maxzoom:13});
       const grid=map.getSource(blocks)!;
       grid.tileSize=256;
-      grid.calculateTileZoom=buildingZoom;
+      grid.calculateTileZoom=blockZoom;
       // This grid only has roofs, and the survey hides them. Test at z12,
       // where its edge is softest, so zooming can't uncover a skipped tile.
       // Above 60 degrees a tall roof can lean out past that edge.
@@ -613,8 +624,13 @@ export function bindWorld(map:Host,layer:TiltshiftLayer,source:WorldSource,label
       if((entry.type!=='fill'&&entry.type!=='fill-extrusion')||entry['source-layer']!=='building'||
         entry.id.startsWith('bk-houses-'))continue;
       const id=entry.id+'-blocks';
-      if(early&&!map.getLayer(id))map.addLayer({...entry,id,source:blocks},entry.id);
-      else show(id,early);
+      if(early&&!map.getLayer(id)){
+        const full=entry.type==='fill'?.36:1;
+        const opacity:Expr=['interpolate',['linear'],['zoom'],
+          earlyZoom,0,12,['case',['global-state','bk-streets'],full,0]];
+        const paint=entry.type==='fill'?{'fill-opacity':opacity}:{'fill-extrusion-opacity':opacity};
+        map.addLayer({...entry,id,source:blocks,minzoom:earlyZoom,paint:{...entry.paint,...paint}},entry.id);
+      } else show(id,early);
     }
   };
   let request:AbortController|undefined;

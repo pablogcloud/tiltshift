@@ -83,16 +83,16 @@ await session(async(browser,origin,family)=>{
     assert.ok(requested.includes(zoom<14?13:14),'wrong tile detail at '+zoom);
     if(zoom<14)assert.ok(!requested.includes(14),'street-level tiles fetched early');
   }
-  await open([...london,11.9,0,0]);
+  await open([...london,11.4,0,0]);
   assert.ok(!requested.some(z=>z>=13),'distant view fetched building tiles');
   // Zoom through the two tile grids in both directions on the same map.
-  for(const zoom of [12.2,12.8,13.1,12.49,11.9]){
+  for(const zoom of [12.2,12.8,13.1,12.49,11.9,11.4]){
     await page.evaluate(zoom=>{map.setZoom(zoom);},zoom);
     await ready();
     const drawn=await page.evaluate(()=>map.queryRenderedFeatures(map.project(map.getCenter()),{
       layers:map.getLayersOrder().filter(id=>id.startsWith('bk-houses'))
     }).map(f=>f.layer.id.replace(/^bk-houses-(?!blocks).*/,'bk-houses')));
-    assert.deepEqual(drawn,zoom<12?[]:[zoom<12.5?'bk-houses-blocks':'bk-houses']);
+    assert.deepEqual(drawn,zoom<11.5?[]:[zoom<12.5?'bk-houses-blocks':'bk-houses']);
   }
   // Above 60 degrees the host can request several zoom levels at once.
   // A coarser tile in the middle of the screen erases a whole neighborhood.
