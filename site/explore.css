@@ -84,9 +84,9 @@ body.night{--location:#62baff}
 #sources svg{width:15px;height:15px}
 @media(max-width:640px){#credits.settled span:not(:focus-within){display:none}}
 @media(max-width:300px){#credits span{white-space:normal}}
-#source-panel{box-sizing:border-box;width:min(390px,calc(100vw - 32px));max-height:calc(100dvh - 48px);padding:0 22px;border:0;border-radius:21px;background:#fff;color:var(--ink);box-shadow:0 12px 50px #091a3840;overscroll-behavior:contain}
+#source-panel{box-sizing:border-box;scroll-padding-top:58px;width:min(390px,calc(100vw - 32px));max-height:calc(100dvh - 48px);padding:0 22px;border:0;border-radius:21px;background:#fff;color:var(--ink);box-shadow:0 12px 50px #091a3840;overscroll-behavior:contain}
 #source-panel::backdrop{background:#09172b52}
-#source-panel form{display:flex;align-items:center;justify-content:space-between;margin:10px -10px 8px 0}
+#source-panel form{position:sticky;top:0;background:inherit;display:flex;align-items:center;justify-content:space-between;margin:0 -10px 0 0;padding:10px 0 8px}
 #source-panel h2{font-size:20px;letter-spacing:-.04em;margin:0}
 #source-panel button{height:40px;width:40px}
 .night #source-panel{background:#172037}
