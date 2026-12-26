@@ -3454,5 +3454,9 @@
   "constellation-place/constellation-place": {
     "tiles": "https://tiles.tiltshiftmaps.com/examples/32b9c32d/",
     "images": "8ed6fd993e4c0a86"
+  },
+  "fairmont-century-plaza/fairmont-century-plaza": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/0608c02f/",
+    "images": "e33d72bf5e117684"
   }
 }
