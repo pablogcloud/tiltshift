@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "merida-el-sabino/el-sabino",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "El Sabino, Temozón Norte, Mérida, Yucatán (Tablaje 51190). Standalone lot for the completed 18-apartment building designed by FORMM Creative Group. Position, street bearing (+6.45 degrees CCW), and building replacement outline follow Google Research Open Buildings v3 tile 8f5 polygon 76HG392H+WW35 (34.5 by 19.7 m, 569.8 m², confidence 0.8978), which captures both the west-side raised tree courtyard recess (La Plazola) and the stepped south elevation. FORMM reports 18 apartments and a 15 m height, and the published Memoria Descriptiva specifies a 20 by 50 m lot with open ground-level parking, three residential floors, retained courtyard trees, and a roof lounge. Street entrance, garage shutter, balconies, sliding steel screens (cartelas), raised courtyard galleries, and white roof bar follow completion photographs observed by eye where these differ from early design renderings. Bay widths, rear openings, setbacks, mechanical units, trees, and night lighting are estimates. No photos, artwork, logos, or signage are embedded. No newer permitted top-down orthophoto covering the completed building was found.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "open-buildings-8f5",
+      "record": "S2 tile 8f5, full plus code 76HG392H+WW35 (centroid 21.05225044, -89.62019243, area 569.8 m², confidence 0.8978)",
+      "use": "12-vertex building footprint converted to local metres, rotated to the building axis (+6.45 deg CCW), and centered on its bounding midpoint (-89.62020445, 21.05224565) for map placement, bearing, and building replacement.",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/8f5_buildings.csv.gz",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings v3, tile 8f5 (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.formm.mx/work/el-sabino",
+      "terms": "reference-only",
+      "use": "FORMM Creative Group. Project identity, reported 15 m height, 18-apartment count, sliding steel screens (cartelas), and elevated tree courtyard (La Plazola)."
+    },
+    {
+      "kind": "reference",
+      "url": "https://assets.easybroker.com/property_files/2212617/129268/Memoria_Descriptiva__El_Sabino_.pdf#page=1",
+      "terms": "reference-only",
+      "use": "El Sabino Memoria Descriptiva. 20 by 50 m lot dimensions, ground-level parking below three apartment floors, retained trees in raised plaza, and roof terrace."
+    },
+    {
+      "kind": "reference",
+      "url": "https://vivenmerida.com/propiedad/departamento-en-venta-en-temozon-norte/",
+      "terms": "reference-only",
+      "use": "Viven Mérida. Completion photographs observed by eye for stepped bays, garage gate, dark metal frames, circular tree planters, open galleries, and roof lounge."
+    },
+    {
+      "kind": "reference",
+      "url": "https://srvshyweb.yucatan.gob.mx/cgi-bin/wspd_cgi.sh/WService=wscatastro/pubconsultacatastral.r",
+      "terms": "reference-only",
+      "use": "Yucatán Consulta Catastral. Confirms Tablaje 51190 in Temozón Norte with 18 residential condominium units."
+    }
+  ]
+}
