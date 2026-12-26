@@ -210,6 +210,41 @@ function bounds(points:readonly Point[]){
   return {w,s,e,n};
 }
 
+// A station or pier can share a long podium with the next block. If
+// the mask covers one entire end, separate it at the model's own edge.
+// Keep holes, ambiguous cuts and partial side overlaps on the normal path.
+function coveredEnd(ring:Ring,mask:Ring){
+  const axis=Math.sign(area(mask));
+  if(!axis)return;
+  const edges=mask.map(([x,y],i)=>{
+    const [a,b]=mask[(i+1)%4],size=Math.hypot(a-x,b-y);
+    return ([u,v]:Point)=>axis*((a-x)*(v-y)-(b-y)*(u-x))/size;
+  });
+  if(!edges.every((side,i)=>side(mask[(i+2)%4])>0))return;
+  for(const side of edges){
+    // Avoid tangents and cuts that would snap back onto a vertex.
+    if(ring.some(p=>Math.abs(side(p))<=Math.SQRT2))continue;
+    const end:Ring=[],rest:Ring=[];
+    const joins:Ring=[];
+    for(let i=0;i<ring.length;i++){
+      const p=ring[i],q=ring[(i+1)%ring.length],u=side(p),v=side(q);
+      (u>=0?end:rest).push(p);
+      if((u>=0)===(v>=0))continue;
+      const t=u/(u-v);
+      const at:Point=[Math.round(p[0]+t*(q[0]-p[0])),Math.round(p[1]+t*(q[1]-p[1]))];
+      end.push(at);rest.push(at);joins.push(at);
+    }
+    // The source and the registered outline are on different grids.
+    // Allow one grid diagonal at the joins, never an uncovered wing.
+    if(joins.length!==2||!end.every(p=>edges.every(f=>f(p)>=-Math.SQRT2)))continue;
+    const sign=Math.sign(area(ring));
+    if(area(end)*sign<replaced*Math.abs(area(mask))||area(rest)*sign<=0)continue;
+    // A cut must not collapse to one point in the integer encoding.
+    if(joins[0][0]===joins[1][0]&&joins[0][1]===joins[1][1])continue;
+    return {end,rest};
+  }
+}
+
 /** Separate the host roofs that may need independent coverage tests. */
 export function split(tile:ArrayBuffer,x:number,y:number,lots:Region[]):ArrayBuffer {
   const sites=lots.flatMap(r=>centers(r,x,y));
@@ -235,19 +270,35 @@ export function split(tile:ArrayBuffer,x:number,y:number,lots:Region[]):ArrayBuf
     // A small buffer includes setbacks and adjacent parts of the same
     // complex. This is a prefilter only. The matcher tests the actual roof.
     const gap=at/64;
-    const owner=(ring:Ring,multiple:boolean)=>{
+    const independent=()=>{
+      // 28 bits of tile coordinates followed by 23 bits of polygon index.
+      // This is separate from plotID and exact in a double.
+      if(number>=2**23)throw Error('Too many building polygons');
+      return 2**51+(x*span+y)*2**23+number;
+    };
+    const owner=(shape:Ring[],multiple:boolean)=>{
+      const ring=shape[0];
       const {w,s,e,n}=bounds(ring);
       for(const {limits:r,lot,id,footprints} of areas){
         // Avoid a projection and point-in-polygon tests for unrelated blocks.
         if(r.w*at>e+1||r.s*at>n+1||r.e*at<w-1||r.n*at<s-1)continue;
         const outline=ring.map(([u,v])=>local(lot,geographic((x*at+u)/size,(y*at+v)/size)));
-        if(share(outline,footprints)>=replaced)return id;
+        const fraction=share(outline,footprints);
+        // Apply the same coverage threshold to the part worth keeping.
+        if(fraction>0&&fraction<1-replaced&&lot.surveyContext&&shape.length===1){
+          for(const mask of lot.replace!){
+            if(mask.length!==4)continue;
+            const cut=coveredEnd(ring,mask.map(p=>{
+              const [u,v]=mercator(p);
+              return [u*size-x*at,v*size-y*at];
+            }));
+            if(cut)return {id,shape:[cut.end],rest:[cut.rest]};
+          }
+        }
+        if(fraction>=replaced)return {id,shape};
       }
       if(!multiple||!sites.some(([u,v])=>u*at>=w-gap&&u*at<=e+gap&&v*at>=s-gap&&v*at<=n+gap))return;
-      // 28 bits of tile coordinates followed by 23 bits of polygon index.
-      // This is separate from plotID and exact in a double.
-      if(number>=2**23)throw Error('Too many building polygons');
-      return 2**51+(x*span+y)*2**23+number;
+      return {id:independent(),shape};
     };
     return join(fields.flatMap(f=>{
       if(f.id!==2)return [f.raw];
@@ -258,10 +309,16 @@ export function split(tile:ArrayBuffer,x:number,y:number,lots:Region[]):ArrayBuf
       const rest:Ring[][]=[],own=new Map<number,Ring[][]>();
       const shapes=polygons(geometry.body);
       for(const shape of shapes){
-        const id=owner(shape[0],shapes.length>1);
+        const part=owner(shape,shapes.length>1);
+        if(!part)rest.push(shape);
+        else {
+          if(part.rest){
+            if(shapes.length>1)own.set(independent(),[part.rest]);
+            else rest.push(part.rest);
+          }
+          own.set(part.id,[...own.get(part.id)??[],part.shape]);
+        }
         number++;
-        if(id===undefined)rest.push(shape);
-        else own.set(id,[...own.get(id)??[],shape]);
       }
       if(!own.size)return [f.raw];
       const feature=(shapes:Ring[][],id?:number)=>block(2,join([

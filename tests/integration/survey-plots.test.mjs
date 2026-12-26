@@ -118,3 +118,58 @@ test('the tile transform observes a change of catalog and respects the caller’
     assert.deepEqual(await adapter.route(url,'Source'),{url:url+'?v=2',headers});
   }finally{adapter.remove();}
 });
+
+const podium=[[470,460],[530,460],[530,860],[470,860]];
+const station={...survey,replace:[box(500,500,46).map(p=>at(...p))]};
+const extentOf=ring=>[Math.min(...ring.map(p=>p[1])),Math.max(...ring.map(p=>p[1]))];
+
+test('a station can replace the end of a longer podium and leave the far end in the world',()=>{
+  for(const reverse of [false,true]){
+    const city={...station,replace:station.replace.map(r=>reverse?[...r].reverse():r)};
+    for(const bottom of [860,660]){
+      const outline=podium.map(([u,v])=>[u,Math.min(v,bottom)]);
+      const raw=fixture([outline,neighbor]);
+      const result=split(raw,x,y,[city]),parts=read(result);
+      const removed=parts.find(p=>p.id===plotID(city));
+      const retained=parts.find(p=>p.id>=2**51);
+      assert.equal(parts.length,3);
+      assert.deepEqual(extentOf(removed.rings[0]),[460,546]);
+      assert.deepEqual(extentOf(retained.rings[0]),[546,bottom]);
+      assert.deepEqual(parts.find(p=>p.id===3002117670).rings,[neighbor]);
+      assert.ok(parts.every(p=>p.height===143));
+      assert.deepEqual(split(raw,x,y,[city]),result);
+    }
+  }
+});
+
+test('oblique cuts use the same integer vertices for the station and the remainder',()=>{
+  const tilted=[[460,448],[548,456],[540,548],[452,540]];
+  const city={...survey,replace:[tilted.map(p=>at(...p))]};
+  const parts=read(split(fixture([podium]),x,y,[city]));
+  assert.equal(parts.length,2);
+  const [left,right]=parts.map(p=>p.rings[0]);
+  const seam=left.filter(([x,y])=>right.some(q=>x===q[0]&&y===q[1]));
+  assert.deepEqual(seam.sort(),[[470,542],[530,547]]);
+  assert.equal(left.length+right.length,podium.length+4);
+});
+
+test('a side overlap, a hole or a disconnected section cannot claim the end of a roof',()=>{
+  const cavity=box(500,500,14).reverse();
+  const notch=[[470,460],[490,460],[490,625],[510,625],[510,460],[530,460],[530,950],[470,950]];
+  const side={...station,replace:[box(540,500,35).map(p=>at(...p))]};
+  for(const [site,rings]of [[station,[podium,cavity]],[station,[notch]],[side,[podium]],
+    [{...station,surveyContext:false},[podium]],[survey,[podium]]]){
+    const raw=fixture(rings);
+    assert.deepEqual(split(raw,x,y,[site]),raw);
+  }
+});
+
+test('a tangent or nearly collapsed vertex stays in the original outline',()=>{
+  const withJoin=[[470,460],[530,460],[530,546],[530,860],[470,860]];
+  for(const delta of [-1,0,1]){
+    const mask=box(500,500+delta,46).map(p=>at(...p));
+    const city={...survey,replace:[mask]};
+    const raw=fixture([withJoin]);
+    assert.deepEqual(split(raw,x,y,[city]),raw);
+  }
+});
