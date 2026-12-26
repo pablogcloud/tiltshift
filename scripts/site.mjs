@@ -28,7 +28,7 @@ export function address(text,list,base,id){
   return text.replace(/(?<!<s>)(["'`])\/tiles\/([\w./-]*)/g,(_,quote,path)=>
     quote+base+(list.files[path]?placed(list,path):id+'/'+path))
 }
-// The menu of the map lists the same cities, see site/explore.js.
+// The menu of the map lists every city with a file of its own, see site/explore.js.
 const many=c=>c.places.filter(p=>p.group!=='detail').length>=10
 // A named city needs the catalog and its manifest together. The catalog's
 // places are a projection of the landmarks in menu order. Keep that order
@@ -249,12 +249,18 @@ if(process.argv[1]===fileURLToPath(import.meta.url)){
     }
     if(deploy||rehearsal){
       const {prepareLedger,previousHead,recordLive}=await import('./authorship.mjs')
+      const {phase}=await import('./release-progress.mjs')
+      if(deploy)await phase('authors')
       const ledger=await prepareLedger(await previousHead())
       await writeFile(out+'/authorship-deployment.txt',ledger.release.id)
+      if(deploy)await phase('activate')
       run('npx',['wrangler@4.176.0','deploy','--config','hosting/wrangler.jsonc',
         // Automation has a token instead of a person's login.
         ...rehearsal?['--dry-run','--outdir','.cache/worker-rehearsal']:process.env.CLOUDFLARE_API_TOKEN?[]:['--profile','tiltshift']])
-      if(deploy)await recordLive(ledger)
+      if(deploy){
+        await phase('live')
+        await recordLive(ledger)
+      }
     }
   }catch(error){console.error(error.message);process.exitCode=1}
 }

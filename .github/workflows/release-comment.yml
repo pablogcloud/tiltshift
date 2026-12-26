@@ -1,4 +1,10 @@
 name: Release checkbox
+run-name: >-
+  ${{ github.event_name == 'issue_comment' && github.event.issue.pull_request &&
+  github.event.comment.user.login == 'github-actions[bot]' && github.event.sender.type == 'User' &&
+  startsWith(github.event.comment.body, '<!-- tiltshift release ') &&
+  contains(github.event.comment.body, '- [x] **Release to tiltshiftmaps.com**') &&
+  format('Release checkbox {0}', github.event.issue.number) || github.event.pull_request.title || github.workflow }}
 # Only trusted scripts from the default branch run here. A prepared
 # checkbox uses the same protected queue as a manual or cold release.
 on:
@@ -68,8 +74,6 @@ jobs:
     env:
       MODE: promote
       PULL: ${{ github.event.issue.number }}
-    outputs:
-      live: ${{ steps.activate.outcome == 'success' && !steps.activate.outputs.restaged }}
     steps:
       - *approve
       - id: inputs
@@ -107,6 +111,7 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           HEAD: ${{ steps.approval.outputs.head }}
           BASE: ${{ steps.approval.outputs.base }}
+          RELEASE_PROGRESS: '1'
           PREPARED_RUN: ${{ steps.approval.outputs.prepared_run }}
           APPROVED_AT: ${{ github.event.comment.updated_at }}
           DOWNLOAD: ${{ steps.inputs.outputs.download }}
@@ -117,24 +122,27 @@ jobs:
         run: |
           cd "$RUNNER_TEMP/trusted"
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          node scripts/release-progress.mjs publishing || true
           node scripts/catalog-publish.mjs "$RUNNER_TEMP/catalog"
+      - name: Report publication
+        if: always() && steps.approval.outputs.prepared_run
+        continue-on-error: true
+        env:
+          RELEASE_PROGRESS: '1'
+          GH_TOKEN: ${{ github.token }}
+          HEAD: ${{ steps.approval.outputs.head }}
+          RESULT: ${{ job.status }}
+          OBSOLETE: ${{ steps.activate.outputs.restaged == 'true' }}
+        run: node "$RUNNER_TEMP/trusted/scripts/release-progress.mjs" close
       - if: always() && steps.approval.outputs.prepared_run
         env:
           GH_TOKEN: ${{ github.token }}
           STATE: ${{ steps.activate.outputs.restaged == 'true' && 'queued' || steps.activate.outcome == 'success' && 'live' || 'failed' }}
         run: node "$RUNNER_TEMP/release-comment.mjs" report "$STATE"
 
-  # Refresh other ready PRs after releasing the production lock.
-  refresh:
-    needs: publish
-    if: needs.publish.outputs.live == 'true'
-    permissions: {contents: read, pull-requests: write, actions: write}
-    runs-on: ubuntu-24.04
-    timeout-minutes: 5
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with: {ref: main, persist-credentials: false, sparse-checkout: scripts}
-      - run: node scripts/release-comment.mjs refresh
+      - name: Schedule background preview refresh
+        if: always() && steps.activate.outcome == 'success' && !steps.activate.outputs.restaged
         continue-on-error: true
+        run: gh workflow run release-refresh.yml --repo "$GITHUB_REPOSITORY" --ref main
         env:
           GH_TOKEN: ${{ github.token }}

@@ -3398,5 +3398,61 @@
   "berlin-victory-column/berlin-victory-column": {
     "tiles": "https://tiles.tiltshiftmaps.com/examples/add66f94/",
     "images": "8dd40996b838a883"
+  },
+  "merida-teatro-peon-contreras/teatro-peon-contreras": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/fdb01123/",
+    "images": "2bea67fa5e196504"
+  },
+  "berlin-berghain/berlin-berghain": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/e0ab39a5/",
+    "images": "ff4cde2962c61477"
+  },
+  "berlin-olympiastadion/berlin-olympiastadion": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/95833701/",
+    "images": "142abfee1eedc9e8"
+  },
+  "buckman-tavern/buckman-tavern": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/70c70aa3/",
+    "images": "58c45f1cddb15ff5"
+  },
+  "ho-chi-minh-city-opera-house/opera-house": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/df4c0ab4/",
+    "images": "ebd534ba5607c379"
+  },
+  "berlin-cathedral/berlin-cathedral": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/e1ca5fd2/",
+    "images": "83e7e5f1195acbd8"
+  },
+  "ho-chi-minh-city-binh-tay-market/binh-tay-market": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/3c1bed64/",
+    "images": "875fe092121f46d2"
+  },
+  "ho-chi-minh-city-tan-dinh-church/tan-dinh-church": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/744951c5/",
+    "images": "aec0b8b4bb50fbdb"
+  },
+  "berlin-memorial-church/berlin-memorial-church": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/19091110/",
+    "images": "3bc6df0259e2ddf1"
+  },
+  "merida-la-plancha/gran-parque-la-plancha": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/c6f7b5cf/",
+    "images": "d323f7ea32608c02"
+  },
+  "ho-chi-minh-city-museum/museum": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/4ca5662b/",
+    "images": "90106d09501fdfcb"
+  },
+  "wilson-farm/wilson-farm": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/816feea2/",
+    "images": "b6107c6d20cf639b"
+  },
+  "lexington-battle-green/lexington-battle-green": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/665a4f43/",
+    "images": "bc259f8e3c3b33f3"
+  },
+  "constellation-place/constellation-place": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/32b9c32d/",
+    "images": "8ed6fd993e4c0a86"
   }
 }

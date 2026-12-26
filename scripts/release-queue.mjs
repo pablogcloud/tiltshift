@@ -4,7 +4,8 @@ import {execFile,execFileSync} from 'node:child_process'
 import {appendFileSync,readFileSync} from 'node:fs'
 import {pathToFileURL} from 'node:url'
 import {setTimeout as sleep} from 'node:timers/promises'
-import {releasable} from './release-comment.mjs'
+import {phase} from './release-progress.mjs'
+import {forkModel,releasable} from './release-comment.mjs'
 
 const repo='tiltshift-maps/tiltshift'
 const {HEAD:head,PULL:pull,BASE:base}=process.env
@@ -51,7 +52,9 @@ function checkWorkflows(tip,tree){
   const include=rev=>{for(const entry of workflows(rev))needed.delete(entry)}
   include(tip)
   if(!needed.size)return
-  // The planning job fetches all branches. A pull ref alone does not count.
+  // The publishing checkout holds only main, so fetch the other branches here.
+  // A pull ref alone does not count.
+  git('fetch','--quiet','--prune','--no-tags','--filter=blob:none','origin','+refs/heads/*:refs/remotes/origin/*')
   const refs=new Set(git('for-each-ref','--format=%(objectname)','refs/remotes/origin/').split('\n').filter(Boolean))
   if(refs.delete(head))include(head)
   for(const ref of refs){
@@ -75,6 +78,11 @@ function candidate(){
   git('fetch','--quiet','origin','refs/pull/'+pull+'/head')
   if(git('rev-parse','FETCH_HEAD')!==head)throw Error('A newer commit arrived')
   const files=git('diff','--no-renames','--name-only','-z',tip+'...'+head).split('\0').filter(Boolean)
+  if(process.env.FORK_MODEL==='true'){
+    if(process.env.OPERATION!=='stage'||!forkModel(files))throw Error('Expected a model-only fork preparation')
+    const modes=git('ls-tree','-r',head,'--',...files).split('\n')
+    if(modes.some(line=>!/^100644 blob /.test(line)))throw Error('Fork preparation requires plain model files')
+  }
   const kind=route(files)
   const tree=git('merge-tree','--write-tree',tip,head)
   if(!/^[a-f0-9]{40}$/.test(tree))throw Error('Unexpected merge tree')
@@ -84,9 +92,17 @@ function candidate(){
 
 // Publish the required check only on the exact, tested merge commit. The PR
 // head never gets a passing queue check, even while production is deploying.
-export function pushMain(commit){
-  if(!process.env.GITHUB_ACTIONS||!base||git('rev-parse',commit+'^1')!==base||git('rev-parse',commit+'^2')!==head)
-    throw Error('Expected a queued merge of the tested main revision')
+export function verifyChain(base,head,commit,members=[]){
+  let parent=base
+  for(const row of [...members,{head,commit}]){
+    if(!/^[a-f0-9]{40}$/.test(row.commit)||git('show','-s','--format=%P',row.commit)!==parent+' '+row.head)
+      throw Error('Expected a queued merge of the tested main revision')
+    parent=row.commit
+  }
+}
+export function pushMain(commit,members=[],confirm=undefined){
+  if(!process.env.GITHUB_ACTIONS||!base||members.length&&!confirm)throw Error('Expected a queued merge of the tested main revision')
+  verifyChain(base,head,commit,members)
   current()
   const ref='refs/heads/release-candidates/'+commit
   const push=target=>execFileSync('git',['push','--quiet','origin',target],{stdio:'inherit'})
@@ -95,6 +111,7 @@ export function pushMain(commit){
     run('gh','api','repos/'+repo+'/check-runs','--method','POST','-f','name=Release queue',
       '-f','head_sha='+commit,'-f','status=completed','-f','conclusion=success',
       '-f','details_url=https://github.com/'+repo+'/actions/runs/'+process.env.GITHUB_RUN_ID)
+    for(const member of members)confirm(member)
     current()
     push(commit+':refs/heads/main')
   }finally{
@@ -161,6 +178,7 @@ async function main(action){
       console.log('Main advanced. Queued the code tests against its new parent.')
       return
     }
+    await phase('merge')
     const {kind,tree}=candidate()
     if(kind!=='code'||tree!==process.env.TREE)throw Error('The tested merge no longer matches this PR')
     const commit=git('commit-tree',tree,'-p',base,'-p',head,'-m','Merge pull request #'+pull)

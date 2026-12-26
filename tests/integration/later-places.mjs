@@ -38,8 +38,9 @@ await session(async browser=>{
     rule=(id,_res,send)=>{asked.push(id);if(id==='austin')held.push(send);else send()}
     let {page,errors}=await open()
     await page.waitForFunction(()=>!!window.map?.tiltshift)
-    assert.deepEqual(await page.locator('#city option').evaluateAll(all=>all.map(o=>o.value).filter(Boolean).sort()),
-      ['new-york',...Object.values(later)].sort())
+    // Smaller cities are in the menu, too.
+    const menu=await page.locator('#city option').evaluateAll(all=>all.map(o=>o.value))
+    assert.deepEqual(['new-york',...Object.values(later)].filter(id=>!menu.includes(id)),[])
     await page.locator('#city').selectOption('austin')
     assert.equal(await page.locator('nav').isVisible(),false)
     assert.match(await page.locator('#notice').textContent(),/Opening/)

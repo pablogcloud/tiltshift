@@ -1,3 +1,4 @@
+import {foundationTerrain} from './foundation-terrain';
 import {addProtocol,removeProtocol,type RequestParameters,type RequestTransformFunction} from 'maplibre-gl';
 import {replaced,share} from './access';
 import {local,type Region} from './catalog';
@@ -31,23 +32,49 @@ function within(cities:readonly Region[],x:number,y:number) {
   });
 }
 
-/** Route the tiles with a lot through split(). */
-export function plots(cities:()=>readonly Region[],inner?:RequestTransformFunction|null) {
+/** Keep the last few results of split(). Close up, the host asks for the same
+ * tile once for every level it overzooms to, and again as the view turns. */
+export function memo(run:typeof split,size=4):typeof split {
+  const kept:{x:number;y:number;tile:Uint8Array;lots:Region[];result:ArrayBuffer}[]=[];
+  return (tile,x,y,lots)=>{
+    const now=new Uint8Array(tile);
+    const at=kept.findIndex(k=>k.x===x&&k.y===y&&k.tile.length===now.length&&
+      k.lots.length===lots.length&&k.lots.every((lot,i)=>lot===lots[i])&&k.tile.every((b,i)=>b===now[i]));
+    const own=at<0?{x,y,tile:now,lots,result:run(tile,x,y,lots)}:kept.splice(at,1)[0];
+    kept.unshift(own);
+    kept.length=Math.min(kept.length,size);
+    // The host moves the buffer that it gets to a worker, so keep this one.
+    return own.result.slice(0);
+  };
+}
+
+/** Prepare world buildings and terrain only on tiles containing a standalone lot. */
+export function plots(cities:()=>readonly Region[],inner?:RequestTransformFunction|null,levelTerrain=false) {
   // Each map has its own catalog.
-  const scheme='tiltshift-plots-'+maps++;
+  const scheme='tiltshift-plots-'+maps++,apart=memo(split);
+  const foundations=levelTerrain?foundationTerrain(cities):undefined;
   addProtocol(scheme,async(request,abort)=>{
     const mark=request.url.lastIndexOf('#'),url=request.url.slice(scheme.length+3,mark);
-    const [x,y]=request.url.slice(mark+1).split('/').map(Number);
+    const target=request.url.slice(mark+1);
     const {headers,credentials}=request as RequestParameters;
     const response=await fetch(url,{headers,credentials,signal:abort.signal});
     if(!response.ok)throw Object.assign(Error('HTTP '+response.status+' '+url),{status:response.status});
     const data=await response.arrayBuffer();
     let result=data;
     // The tile still serves as it is.
-    try{result=split(data,x,y,within(cities(),x,y));}catch(error){console.warn(error);}
+    try{
+      if(target==='terrain'){
+        const tile=foundations?.tile(url);
+        if(foundations&&tile)result=await foundations.level(tile,data,abort.signal);
+      }else{
+        const [x,y]=target.split('/').map(Number);
+        result=apart(data,x,y,within(cities(),x,y));
+      }
+    }catch(error){if(abort.signal.aborted)throw error;console.warn(error);}
     return {data:result,cacheControl:response.headers.get('Cache-Control'),expires:response.headers.get('Expires')};
   });
   const route=(request:RequestParameters):RequestParameters=>{
+    if(foundations?.tile(request.url))return {...request,url:scheme+'://'+request.url+'#terrain'};
     const at=/\/(\d+)\/(\d+)\/(\d+)\.(?:pbf|mvt)(?:\?|$)/.exec(request.url);
     if(!at||+at[1]!==detail||!/^https?:/.test(request.url)||!within(cities(),+at[2],+at[3]).length)return request;
     return {...request,url:scheme+'://'+request.url+'#'+at[2]+'/'+at[3]};

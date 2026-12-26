@@ -5,7 +5,9 @@
 //   npm run tiles -- check         compare the local folder with the release
 //   npm run tiles -- publish       upload what changed as a new release
 //   npm run tiles -- publish --dry-run
-import {spawnSync} from 'node:child_process'
+import {homedir} from 'node:os'
+import {promisify} from 'node:util'
+import {execFile,spawnSync} from 'node:child_process'
 import {createHash} from 'node:crypto'
 import {existsSync} from 'node:fs'
 import {glob,mkdir,readFile,rename,stat,writeFile} from 'node:fs/promises'
@@ -23,7 +25,7 @@ async function pool(items,n,work){
   await Promise.all(Array.from({length:n},async()=>{while(queue.length)await work(queue.shift())}))
 }
 /** Every file in the folder with its hash and size, in a fixed order. */
-async function local(){
+async function nodeInventory(){
   const names=[],out={}
   for await(const file of glob('**/*',{cwd:root}))
     if(!file.split(/[\\/]/).some(p=>p.startsWith('.'))&&(await stat(join(root,file))).isFile())names.push(file.replaceAll('\\','/'))
@@ -33,12 +35,56 @@ async function local(){
   for(const name of names)out[name]=found.get(name)
   return out
 }
+// TILTSHIFT_TILE_SCAN=node forces the portable path, rust makes native failures fatal.
+// Compile once per source revision outside the tile tree. Only the scanner
+// is cached. Every invocation still reads and hashes every visible file.
+const execute=promisify(execFile)
+async function nativeInventory(){
+  const source=fileURLToPath(new URL('./tile-scan.rs',import.meta.url))
+  const cache=join(process.env.RUNNER_TEMP||join(homedir(),'.cache'),'tiltshift-tools')
+  const binary=join(cache,'scan-'+process.platform+'-'+process.arch+'-'+sha(await readFile(source)))
+  const options={encoding:'utf8',maxBuffer:64*1024*1024}
+  if(!existsSync(binary)){
+    await mkdir(cache,{recursive:true,mode:0o700})
+    const start=performance.now(),temp=binary+'.'+process.pid
+    await execute('rustc',['--edition=2021','-C','opt-level=2',source,'-o',temp],options)
+    await rename(temp,binary)
+    if(process.env.GITHUB_ACTIONS)console.log('Compiled tile scanner in '+Math.round(performance.now()-start)+' ms')
+  }
+  const {stdout}=await execute(binary,[root],options)
+  const fields=stdout.split('\0')
+  if(fields.pop()!==''||fields.length%3)throw Error('Truncated tile inventory')
+  const rows=new Map()
+  for(let i=0;i<fields.length;i+=3){
+    const name=fields[i],hash=fields[i+1],size=Number(fields[i+2])
+    if(!name||!name.split('/').every(part=>part&&!part.startsWith('.'))||rows.has(name)||
+      !/^[0-9a-f]{64}$/.test(hash)||!Number.isSafeInteger(size)||size<0)throw Error('Invalid tile inventory')
+    rows.set(name,[hash,size])
+  }
+  return Object.fromEntries([...rows.keys()].sort().map(name=>[name,rows.get(name)]))
+}
+
+export async function local(mode=process.env.TILTSHIFT_TILE_SCAN){
+  const start=performance.now()
+  if(mode!=='node'&&['darwin','linux'].includes(process.platform)&&existsSync(root)){
+    try{
+      const files=await nativeInventory()
+      if(process.env.GITHUB_ACTIONS||mode==='rust')
+        console.log('Rust computed '+Object.keys(files).length+' file hashes in '+Math.round(performance.now()-start)+' ms')
+      return files
+    }catch(error){
+      if(mode==='rust')throw error
+      console.warn('Using Node for the full tile scan: '+error.message.split('\n')[0])
+    }
+  }
+  return nodeInventory()
+}
 async function fetched(url){
   for(let tries=1;;tries++){
     try{
       const response=await fetch(url,{signal:AbortSignal.timeout(60000)})
       if(response.ok)return Buffer.from(await response.arrayBuffer())
-      if(response.status===404||tries===4)throw Object.assign(Error(url+' returned HTTP '+response.status),{final:true})
+      if(response.status===404||tries===4)throw Object.assign(Error(url+' returned HTTP '+response.status),{final:true,status:response.status})
     }catch(error){if(error.final||tries===4)throw error}
     await new Promise(done=>setTimeout(done,500*2**tries))
   }
@@ -81,6 +127,9 @@ const prefix=(list,id,name)=>{
   const found=/^([a-z0-9-]+)\/city\.json$/.exec(name),data=found&&store(list,id,found[1])
   return data?`{"store":${JSON.stringify(data)},`:''
 }
+export function samePrefix(old,list,id,name){
+  return prefix(old,old.pin.id,name)===prefix(list,id,name)
+}
 const wrap=(data,head)=>head?Buffer.concat([Buffer.from(head),data.subarray(1)]):data
 const unwrap=(data,head)=>head&&data.subarray(0,Buffer.byteLength(head)).equals(Buffer.from(head))?
   Buffer.concat([Buffer.from('{'),data.subarray(Buffer.byteLength(head))]):data
@@ -102,18 +151,35 @@ export async function readPinned(found,name){
   if(sha(data)!==found.files[name][0])throw Error('Wrong contents for '+name)
   return data
 }
-async function differences(files,mode){
-  const have=await local()
+async function differences(mode){
+  const [found,have]=await Promise.all([release(),local()])
+  const {files}=found
   const required=mode==='--models'?Object.fromEntries(Object.entries(files).filter(([n])=>modelInput(n)||Object.hasOwn(have,n))):files
-  return compare(required,have)
+  return {...found,...compare(required,have)}
+}
+// A busy runner can get an isolated denial amid thousands of successful
+// public reads. Retry only those files once after the parallel downloads.
+// Never change hosts, credentials or the pinned digest on a retry.
+export async function pullFiles(names,limit,download){
+  const deferred=[]
+  await pool([...names],limit,async name=>{
+    try{await download(name)}catch(error){
+      if(error.status!==403||deferred.length>=3)throw error
+      deferred.push(name)
+    }
+  })
+  for(const name of deferred){
+    console.warn('Retrying a public tile after HTTP 403: '+name)
+    await download(name)
+  }
 }
 async function pull(mode){
-  const {pin,files,folders,packed,base}=await release(),{need,extra}=await differences(files,mode)
+  const {pin,files,folders,packed,base,need,extra}=await differences(mode)
   const list={files,folders,packed}
   const bytes=need.reduce((sum,n)=>sum+files[n][1],0)
   console.log(`Tiles ${pin.id} · ${need.length} of ${Object.keys(files).length} files to download · ${(bytes/1e6).toFixed(1)} MB`)
   let done=0
-  await pool(need,process.env.GITHUB_ACTIONS?12:48,async name=>{
+  await pullFiles(need,process.env.GITHUB_ACTIONS?12:48,async name=>{
     const data=await readPinned({base,pin,...list},name)
     const file=join(root,name),part=file+'.'+process.pid+'.part'
     await mkdir(dirname(file),{recursive:true})
@@ -126,7 +192,7 @@ async function pull(mode){
   console.log('Tiles are ready')
 }
 async function check(mode){
-  const {pin,files}=await release(),{need,extra}=await differences(files,mode)
+  const {pin,need,extra}=await differences(mode)
   if(need.length||extra.length)throw Error(`${need.length} missing or changed and ${extra.length} extra files compared with ${pin.id}`)
   console.log('Tiles match '+pin.id)
 }
@@ -174,7 +240,11 @@ async function publish(...flags){
   const index=JSON.stringify({version:2,folders,files,packed:FORMAT}),id=sha(index).slice(0,16),list=parse(index,id)
   // Prepare the folder first. Then a failed upload can simply run again.
   const stage=resolve('.cache/release',id),own=names.filter(n=>where(n)===null)
-  const same=own.filter(n=>!changed.includes(n)&&!/^[^/]+\/city\.json$/.test(n)),send=own.filter(n=>!same.includes(n))
+  // The pinned hash excludes the city storage prefix. Only server-copy a
+  // manifest if its relative addresses are also identical in this release.
+  const changedSet=new Set(changed)
+  const same=own.filter(n=>old&&!changedSet.has(n)&&samePrefix(old,list,id,n))
+  const copies=new Set(same),send=own.filter(n=>!copies.has(n))
   await pool(own,32,async n=>{
     const file=join(stage,n)
     await mkdir(dirname(file),{recursive:true})
