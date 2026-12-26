@@ -1,0 +1,96 @@
+{
+  "id": "monterrey-puntacero",
+  "name": "Monterrey",
+  "origin": [
+    -100.29037457,
+    25.67628253
+  ],
+  "scale": [
+    100390.51410330729,
+    110783.05532734672
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C26A3 (2026). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "puntacero",
+    "name": "Puntacero Life Plaza",
+    "center": [
+      -100.29040914,
+      25.67637457
+    ],
+    "zoom": 17.7,
+    "pitch": 57,
+    "bearing": 45,
+    "altitude": 56.0
+  },
+  "ground": [
+    [
+      -7.784,
+      -49.16
+    ],
+    [
+      12.389,
+      -50.217
+    ],
+    [
+      19.72,
+      70.565
+    ],
+    [
+      -17.229,
+      72.501
+    ],
+    [
+      -20.134,
+      17.077
+    ],
+    [
+      -15.225,
+      -7.714
+    ],
+    [
+      -9.595,
+      -34.044
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -6.507,
+        -47.725
+      ],
+      [
+        10.969,
+        -48.641
+      ],
+      [
+        18.144,
+        69.145
+      ],
+      [
+        -15.81,
+        70.925
+      ],
+      [
+        -18.636,
+        16.999
+      ],
+      [
+        -13.9,
+        -7.283
+      ],
+      [
+        -8.271,
+        -33.613
+      ]
+    ]
+  ]
+}
