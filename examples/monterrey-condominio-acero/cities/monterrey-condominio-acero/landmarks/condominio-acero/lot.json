@@ -1,0 +1,68 @@
+{
+  "id": "monterrey-condominio-acero",
+  "name": "Monterrey",
+  "origin": [
+    -100.31141696,
+    25.66578027
+  ],
+  "scale": [
+    100399.31091027879,
+    110782.89589731002
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C26A3 (2026), LiDAR 5 m G14C26A3 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    }
+  ],
+  "place": {
+    "id": "condominio-acero",
+    "name": "Condominio Acero",
+    "center": [
+      -100.31142657,
+      25.66578797
+    ],
+    "zoom": 18.59,
+    "pitch": 60,
+    "bearing": -24,
+    "altitude": 35
+  },
+  "ground": [
+    [
+      -28.296,
+      -17.894
+    ],
+    [
+      20.331,
+      -26.599
+    ],
+    [
+      28.508,
+      19.075
+    ],
+    [
+      -20.119,
+      27.78
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -27.238,
+        -17.372
+      ],
+      [
+        19.519,
+        -25.743
+      ],
+      [
+        27.432,
+        18.455
+      ],
+      [
+        -19.325,
+        26.825
+      ]
+    ]
+  ]
+}

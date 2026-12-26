@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "monterrey-basilica-del-roble/basilica-del-roble",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "The basilica, its projecting portico and east campanile form one church. Separate masks isolate the nave and bell tower. A 90 m length from apse to atrium and three interior spans of 5, 17 and 5 m agree with INEGI. The main roof reaches 23 to 25 m, about 12 m above the aisles. The 2007 LiDAR puts the tower about 23 m east of the origin, with a 55.9 m return and two more above 42 m. The upper open stages, cap and cross use the published 75 m total height. The change in grade is gradual, about 2 percent across the body. The west side entrance, pilasters, eight column portico, triple arches and clocks follow photographs. Some east and rear bays, the apse, roof color and pitch, connecting base and light levels are estimates. No lettering, mosaic images, crest or religious figures. Separate parish buildings east and north are excluded. No current usable vertical photograph was found in the INEGI or Commons search.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m block 1903900011690037 with 19sip 11143 Basílica de Nuestra Señora del Roble. 19e Benito Juárez segment 1903900010662100016 along the west side and 15 de Mayo segment 1903900010678800002 across the front.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 2973833, Basílica de Nuestra Señora del Roble de Monterrey AR on 15 de Mayo. A site locator east of the nave, used as an address check only.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.31468538, 25.67245719 WGS84. Within a 56 by 106 m window along Juárez, compare the 12, 14 and 21 m envelopes. The 90 m long high roof and transverse end beyond the side portal are distinct from the low building north of the apse. The slender clock tower is lost from the 2017 surface. Locate it using the older LiDAR.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Position the portico facing 15 de Mayo, the high longitudinal roof, east crossing arm and adjacent lower connector to the campanile. Check slope and keep the neighboring low structures outside.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.31468538, 25.67245719 WGS84. Within a 56 by 106 m window along Juárez, compare the 12, 14 and 21 m envelopes. The 90 m long high roof and transverse end beyond the side portal are distinct from the low building north of the apse. The slender clock tower is lost from the 2017 surface. Locate it using the older LiDAR.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Position the portico facing 15 de Mayo, the high longitudinal roof, east crossing arm and adjacent lower connector to the campanile. Check slope and keep the neighboring low structures outside.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.31468538, 25.67245719. Inspect 2007 samples in the 56 by 106 m site window and isolate the three returns over 42 m. Their local x values run from 22.3 to 27.2 m, y from 3.3 to 8.9 m. Three more shoulder returns above 22 m bound the south and west edges of the tower. The main roof reaches 23.9 m.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.31468538, 25.67245719. Inspect 2007 samples in the 56 by 106 m site window and isolate the three returns over 42 m. Their local x values run from 22.3 to 27.2 m, y from 3.3 to 8.9 m. Three more shoulder returns above 22 m bound the south and west edges of the tower. The main roof reaches 23.9 m.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.basilicadelroble.org/basilica-of-our-lady-of-roble/",
+      "use": "Basílica de Nuestra Señora del Roble, 2026. The portico, tower and church form one design. Published nave, aisle and central span measurements and photograph of the completed portico."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.posta.com.mx/nuevoleon/torre-del-roble-la-mas-alta-de-las-iglesias-en-mexico/v-vl1529212",
+      "use": "Cynthia Pardo, POSTA México, 2023. Reported 75 m campanile, clocks and belfry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://fermintellez.blogspot.com/2013/11/la-torre-de-la-basilica-del-roble.html",
+      "use": "Fermín Téllez, November 2013, La torre de la Basílica del Roble. History of the four 4.20 m clock faces and the seven tower stages. Later photos 109, 110 and 114 confirm tower, clock and pediment. The proposal drawing and linked maps were excluded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Basilica_Nuestra_Se%C3%B1ora_del_Roble_(Monterrey).jpg",
+      "use": "Enrique López-Tamayo Biosca from Ciudad de México, Mexico, 2011. Oblique view of the Juárez façade, pediment over the side entrance and the three open levels above the clock."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI, historical colour orthophoto G14C26A3, catalogued October 2007 with earlier dates in ancillary metadata. A narrow dark longitudinal roof east of Juárez, south of the Colegio Civil plaza area. The 2007 tower is poorly resolved. Visual check only."
+    }
+  ]
+}

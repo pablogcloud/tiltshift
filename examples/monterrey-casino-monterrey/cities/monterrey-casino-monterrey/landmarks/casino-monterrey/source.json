@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "id": "monterrey-casino-monterrey/casino-monterrey",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "The 1922 clubhouse on Plaza Zaragoza. Paired fluted columns frame three arches above a dark glazed marquee. A raised rear hall steps down to service roofs along Doctor Coss. An open terrace overlooks the cathedral.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "Monterrey 19m 1903900011756016, FID 78209. The west boundary follows 19e 209798 Juan Zuazua, the south 217536 José Mariano Abasolo, the east 209217 Doctor José María Coss. The cathedral occupies a different block south of Abasolo.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "CASINO MONTERREY, ID 6365297. Juan Zuazua 1049, José Mariano Abasolo and José María Morelos y Pavón. The directory point on Zuazua north of the portico identifies the address only. SIC lists 149.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.3095623, 25.66615905 WGS84. Fit a 58 × 82 m window centred on the lot, turned −97.6°. In the 2017 G14C26A3 surface minus terrain, the connected 7.3 m envelope is 52.8 by 73.0 m centred at local −0.1, 1.2. Compare the 17 to 18 m western terrace, the 20 m ballroom return, southeast service roof and 26.7 m high core against lower roofs facing Coss.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Front at local negative Y, on Zuazua. The shallow cut back beside the entry separates it from a lower annex on the north. Include the terrace and rear service volumes. The ground polygon includes the raised entry and curved canopy. The small lateral entry stair and service openings are interpretations. Numerical changes at roof level are less certain than the adjoining wall lines.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.3095623, 25.66615905 WGS84. Fit a 58 × 82 m window centred on the lot, turned −97.6°. In the 2017 G14C26A3 surface minus terrain, the connected 7.3 m envelope is 52.8 by 73.0 m centred at local −0.1, 1.2. Compare the 17 to 18 m western terrace, the 20 m ballroom return, southeast service roof and 26.7 m high core against lower roofs facing Coss.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Front at local negative Y, on Zuazua. The shallow cut back beside the entry separates it from a lower annex on the north. Include the terrace and rear service volumes. The ground polygon includes the raised entry and curved canopy. The small lateral entry stair and service openings are interpretations. Numerical changes at roof level are less certain than the adjoining wall lines.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.3095623, 25.66615905. 2007. Compare 5 m ground and surface in the same 58 × 82 m window. The high main hall and set-back north wing are present. The older southern service high point at local 18.9, −11.6 reaches 22.8 m. Later changes and thin walls remain unresolved.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.3095623, 25.66615905. 2007. Compare 5 m ground and surface in the same 58 × 82 m window. The high main hall and set-back north wing are present. The older southern service high point at local 18.9, −11.6 reaches 22.8 m. Later changes and thin walls remain unresolved.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.3095623, 25.66615905. Same 58 × 82 m window centred on the lot, turned −97.6°. Use numerical height with presence above 0.29. Compare the 7.3 m contour.",
+      "use": "A 49.8 × 67.1 m envelope centred on −0.4, 1.2 confirms the western street wall, rear service arms and deep notch to the north. The broad western height prediction of 33 m conflicts with primary elevations and the open terrace. No heights taken from that prediction.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=monumento_icahe&table_id=1496",
+      "use": "Secretaría de Cultura, SIC. Corner view, pale horizontal bands, upper openings and the lower terrace front. No linked map data used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://casinomonterrey.net/",
+      "use": "Club Casino Monterrey. Present west elevation by day and at night. Paired shafts, balusters, central curved glass and amber light in the tall arches."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://casinomonterrey.net/historia/",
+      "use": "Club Casino Monterrey. Distinguish the rebuilt 1922 structure from its predecessor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://casinomonterrey.net/terraza-para-bodas-y-eventos-en-monterrey/",
+      "use": "Club Casino Monterrey. Use of the open roof terrace and low ledge overlooking the cathedral."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Catedral_Metropolitina_desde_los_aires.jpg",
+      "use": "Al.vergara007, 2018. High oblique, rooftop use, setback of service levels, low terrace rail and separate cathedral frontage south of Abasolo."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI, historical colour orthophoto G14C26A3, catalogued October 2007 with earlier dates in ancillary metadata. Western hall, lower northern elbow, irregular services to the east and parking to the north. Visual check only."
+    }
+  ]
+}

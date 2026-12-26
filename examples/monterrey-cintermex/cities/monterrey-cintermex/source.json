@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "city": "monterrey-cintermex",
+  "checked": "2026-12-26",
+  "scope": "Single standalone lot for CINTERMEX, Monterrey, Nuevo León, Mexico. Estimate orientation, footprint, ridge location, separate southwest and southeast roofs, high clerestory and the eastern loading edge. The avenue runs just outside the west frontage. The 2019 A1 addition is accounted for separately.",
+  "datasets": {
+    "inegi-mg-19-2025": {
+      "name": "INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "19_nuevoleon.zip": "e0543ec80cdf6fb9741ffc23c77e88a84e7a3b2ce258b4c717ce0a9666f71ee9"
+      },
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only."
+    },
+    "inegi-denue-19-2026-11": {
+      "name": "INEGI, Directorio Estadístico Nacional de Unidades Económicas (DENUE), Nuevo León, noviembre 2026",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "denue_19_csv.zip": "c74f5cae5baa22ee8223c3a07dc5a761ba3e96f2c38e545b3e38c5e824f57d07"
+      },
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center."
+    },
+    "inegi-mds-g14c26a3": {
+      "name": "INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "794551174265_t.zip": "9454677b2e99eb2bb8f1d492b626964231729300fe569786bf42c300e4115c62"
+      },
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Estimate orientation, footprint, ridge location, separate southwest and southeast roofs, high clerestory and the eastern loading edge. The avenue runs just outside the west frontage. The 2019 A1 addition is accounted for separately."
+    },
+    "inegi-mdt-g14c26a3": {
+      "name": "INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "794551182963_t.zip": "8b9dba9283199a44b955524de9ac3bbbec6c3124063fda41fe1c617d0a2724b1"
+      },
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Estimate orientation, footprint, ridge location, separate southwest and southeast roofs, high clerestory and the eastern loading edge. The avenue runs just outside the west frontage. The 2019 A1 addition is accounted for separately."
+    },
+    "inegi-lidar-mds-g14c26a3": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "702825404901_as.zip": "5c2300a91a26d7d307fe4589209b1e8626e78c760467c02094dedecc05bc71d2"
+      },
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only."
+    },
+    "inegi-lidar-mdt-g14c26a3": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "702825404925_as.zip": "d560ab488b5adf3590c28cb094b471637b564e6688d6ac4eb0f4974e4dec6d02"
+      },
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only."
+    },
+    "open-buildings-temporal-8662c-2023": {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, Monterrey tile 8662c, 2023",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "sha256": {
+        "tile_in1W4gABjiE.tif": "8bf7411fed3369c6041b42a4383a7abdedeb9b82ae301fbab2f33e76cb0647d0"
+      },
+      "use": "Estimate the west outline including the 2019 A1 expansion and covered lobby where the 2017 surface shows open land. Cross-check the approximately 54 × 91 m extension against the interior measurement of 49.40 × 83 m reported by the operator. Use no modelled heights where historic survey elevations are available."
+    }
+  }
+}

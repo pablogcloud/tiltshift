@@ -1,0 +1,80 @@
+{
+  "id": "monterrey-liu-este",
+  "name": "San Pedro Garza García",
+  "origin": [
+    -100.3220747,
+    25.6428388
+  ],
+  "scale": [
+    100418.51522152744,
+    110782.5477972899
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C26A3 (2026). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    }
+  ],
+  "place": {
+    "id": "liu-este",
+    "name": "LIU East",
+    "center": [
+      -100.32213822,
+      25.64275524
+    ],
+    "zoom": 17.76,
+    "pitch": 60,
+    "bearing": 154,
+    "altitude": 82.64
+  },
+  "ground": [
+    [
+      -40.732,
+      -50.262
+    ],
+    [
+      -14.094,
+      -58.682
+    ],
+    [
+      -11.47,
+      -35.651
+    ],
+    [
+      26.197,
+      -39.942
+    ],
+    [
+      27.285,
+      -30.394
+    ],
+    [
+      32.895,
+      16.2
+    ],
+    [
+      -32.253,
+      24.156
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -36.109,
+        -12.342
+      ],
+      [
+        26.377,
+        -33.501
+      ],
+      [
+        31.938,
+        15.303
+      ],
+      [
+        -32.062,
+        23.179
+      ]
+    ]
+  ]
+}

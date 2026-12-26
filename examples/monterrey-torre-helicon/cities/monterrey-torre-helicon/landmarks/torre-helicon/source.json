@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "id": "monterrey-torre-helicon/torre-helicon",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Helicon Tower includes the glass office block, projecting terrace canopy and attached angular garage. The 2017 elevation pair resolves a 31 by 30 m shaft peaking near 155 m, on a much broader faceted footprint extending to the south. The highest return sits toward the south of the office slab. A lower broad canopy faces north. The CVU architectural height is 156.2 m. Management identifies 14 parking levels, 20 office levels and two terraces. The site slopes by several metres. The lot uses a level apron with parking access suggested at the low side. Deck seams, steelwork, lighting, canopy cantilevers and mechanical plant are estimates. Keep neighboring towers, branding and public streets out. No permitted vertical photograph was found in the San Pedro catalog, INEGI orthophoto records, project brochures or the Vidal and Helicon galleries. The terrace photographs show the canopy emerging from the tall illuminated spine. Roof plant and rear deck openings remain estimated.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 190190001044A002",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 8997737, Autofin Monterrey, Helicon, José Clemente Orozco 329. ID 6365190, Oracle de México, same block.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.3244118, 25.6446807 WGS84. Compare 11, 31 and 58 m cuts within 82 m of the high return. Select the approximately 31 m dark glass tower and the connected low diagonal base with two parking wings. Exclude the roof across the road to the northwest. At the 140 m cut the remaining slim east-west blade is 5–6 m south in local coordinates, separate from the lower canopy to the north.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Locate the office shaft and diagonal parking wings, estimate setbacks, and account for the change in terrain at the southwest frontage.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.3244118, 25.6446807 WGS84. Compare 11, 31 and 58 m cuts within 82 m of the high return. Select the approximately 31 m dark glass tower and the connected low diagonal base with two parking wings. Exclude the roof across the road to the northwest. At the 140 m cut the remaining slim east-west blade is 5–6 m south in local coordinates, separate from the lower canopy to the north.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Locate the office shaft and diagonal parking wings, estimate setbacks, and account for the change in terrain at the southwest frontage.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/wd/11384",
+      "use": "Council on Vertical Urbanism. Architectural height and year."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.lemancore.mx/helicon/",
+      "use": "Lemancore. Vidal Arquitectos design and description of illuminated terraces and levels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.helicontower.mx/",
+      "use": "Helicon Tower. Current address and operating site."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.helicontower.mx/wp/wp-content/uploads/stage-helicon-dron.jpg",
+      "use": "Helicon Tower, photographer unspecified, undated. Broad canopy is separated from the black glass volume. A patterned vertical screen rises above it."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.helicontower.mx/wp/wp-content/uploads/helicon-dron-03.jpg",
+      "use": "Helicon Tower, photographer unspecified, undated. Narrow screen depth, transparent edge railings, projecting terrace and curtain wall reflections."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.lemancore.mx/wpv2/wp-content/uploads/galeria-h1.jpg",
+      "use": "Lemancore, photographer unspecified, undated. Small white crown with two red obstruction lights. Main tower remains largely dark."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Helicon_Building_Monterrey.jpg",
+      "use": "Rick González via Wikimedia Commons, 2013-08-27. Alternating muted glass panes on the spine. A triangulated soffit below the cantilever and isolated lit floors give depth."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.skyscrapercenter.com/building/helicon_ext-overallviewcontext_(c)vidal_arquitectos.jpg",
+      "use": "Vidal Arquitectos via The Skyscraper Center, undated. Cool illumination through the high blade, sparse office lights and two red obstruction lights. Omit branding."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.skyscrapercenter.com/building/helicon_ext-buildingentry_(c)vidal_arquitectos.jpg",
+      "use": "Vidal Arquitectos via The Skyscraper Center, undated. A shallow canopy with a mirror soffit projects from the glass over a transparent double-height lobby."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.skyscrapercenter.com/building/helicon_ext-overallviewclose_(c)vidal_arquitectos.jpg",
+      "use": "Vidal Arquitectos via The Skyscraper Center, undated. Tapered checkerboard glass blade, dark slab with alternating horizontal bands, small projecting glass volume, and a cantilevered terrace canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.skyscrapercenter.com/building/helicon_ext-overallviewcontextfromsouth_(c)vidal_arquitectos.jpg",
+      "use": "Vidal Arquitectos via The Skyscraper Center, undated. Light diagonal garage wings punctured by slim slits and a green glazed service core. Tall support posts carry a cantilevered pale glass block and the office glazing above."
+    }
+  ]
+}

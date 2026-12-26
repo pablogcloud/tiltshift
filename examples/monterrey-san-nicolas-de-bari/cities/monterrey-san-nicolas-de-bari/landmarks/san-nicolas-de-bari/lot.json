@@ -1,0 +1,76 @@
+{
+  "id": "monterrey-san-nicolas-de-bari",
+  "name": "General Escobedo",
+  "origin": [
+    -100.32224141,
+    25.80832561
+  ],
+  "scale": [
+    100279.62616872582,
+    110785.06382739946
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C16D3 (2021), LiDAR 5 m G14C16D3 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    }
+  ],
+  "place": {
+    "id": "san-nicolas-de-bari",
+    "name": "Parroquia San Nicolás de Bari",
+    "center": [
+      -100.32225991,
+      25.80832362
+    ],
+    "zoom": 20.39,
+    "pitch": 61,
+    "bearing": 119,
+    "altitude": 2.15
+  },
+  "ground": [
+    [
+      -12.526,
+      13.954
+    ],
+    [
+      -15.683,
+      -10.029
+    ],
+    [
+      11.125,
+      -13.558
+    ],
+    [
+      14.283,
+      10.425
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -10.028,
+        12.244
+      ],
+      [
+        -12.762,
+        -8.527
+      ],
+      [
+        10.537,
+        -11.595
+      ],
+      [
+        12.965,
+        6.846
+      ],
+      [
+        11.884,
+        6.989
+      ],
+      [
+        12.191,
+        9.319
+      ]
+    ]
+  ]
+}

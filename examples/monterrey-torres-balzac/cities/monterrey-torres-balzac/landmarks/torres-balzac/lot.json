@@ -1,0 +1,128 @@
+{
+  "id": "monterrey-torres-balzac",
+  "name": "Monterrey",
+  "origin": [
+    -100.38911553,
+    25.6730961
+  ],
+  "scale": [
+    100393.18344751176,
+    110783.00695061982
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C25C3 (2021), MDS y MDT 1.5 m G14C25C4 (2021). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "torres-balzac",
+    "name": "Torres Balzac",
+    "center": [
+      -100.38914421,
+      25.6731037
+    ],
+    "zoom": 17.78,
+    "pitch": 63,
+    "bearing": -23,
+    "altitude": 59.3
+  },
+  "ground": [
+    [
+      -52.89,
+      -41.629
+    ],
+    [
+      -28.406,
+      -44.267
+    ],
+    [
+      -22.198,
+      -43.665
+    ],
+    [
+      -23.59,
+      -48.426
+    ],
+    [
+      26.224,
+      -62.992
+    ],
+    [
+      54.746,
+      34.543
+    ],
+    [
+      24.084,
+      44.666
+    ],
+    [
+      5.126,
+      49.24
+    ],
+    [
+      -29.523,
+      59.373
+    ],
+    [
+      -52.116,
+      -17.892
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -51.179,
+        -40.41
+      ],
+      [
+        -28.517,
+        -42.651
+      ],
+      [
+        -19.908,
+        -41.714
+      ],
+      [
+        -20.996,
+        -45.433
+      ],
+      [
+        22.58,
+        -58.176
+      ],
+      [
+        43.308,
+        12.71
+      ],
+      [
+        46.85,
+        13.493
+      ],
+      [
+        52.674,
+        33.409
+      ],
+      [
+        23.595,
+        42.923
+      ],
+      [
+        4.739,
+        47.562
+      ],
+      [
+        -27.952,
+        57.121
+      ],
+      [
+        -50.304,
+        -19.318
+      ]
+    ]
+  ]
+}

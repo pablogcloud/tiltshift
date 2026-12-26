@@ -1,0 +1,72 @@
+{
+  "id": "monterrey-guadalupe-carmen",
+  "name": "El Carmen",
+  "origin": [
+    -100.36353837,
+    25.93289873
+  ],
+  "scale": [
+    100174.52394021847,
+    110786.96549378724
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025 y DENUE nov. 2026. Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, Abasolo, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "guadalupe-carmen",
+    "name": "Parroquia de Nuestra Señora de Guadalupe de El Carmen",
+    "center": [
+      -100.36363333,
+      25.93289871
+    ],
+    "zoom": 19.65,
+    "pitch": 62.0,
+    "bearing": 56.0,
+    "altitude": 5.5
+  },
+  "ground": [
+    [
+      -23.706,
+      10.054
+    ],
+    [
+      -24.596,
+      -6.922
+    ],
+    [
+      17.047,
+      -9.105
+    ],
+    [
+      17.937,
+      7.872
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -16.4,
+        8.069
+      ],
+      [
+        -17.133,
+        -5.911
+      ],
+      [
+        16.122,
+        -7.654
+      ],
+      [
+        16.854,
+        6.327
+      ]
+    ]
+  ]
+}

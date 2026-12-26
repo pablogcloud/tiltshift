@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "city": "monterrey-antigua-presidencia-garcia",
+  "checked": "2026-12-26",
+  "scope": "Single standalone lot for Antigua Presidencia Municipal de García, García, Nuevo León, Mexico. The 1.5 m grid controls the roof level and north and south limits. The other two epochs separate this house from the attached row across 5 de Febrero and identify a long courtyard in the block. Use a slightly tapered envelope inset from the four street faces. The roughly 6.75 m high crest and roof profiles above the wall are architectural estimates. The older high central returns do not define a second storey.",
+  "datasets": {
+    "inegi-mg-19-2025": {
+      "name": "INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "19_nuevoleon.zip": "e0543ec80cdf6fb9741ffc23c77e88a84e7a3b2ce258b4c717ce0a9666f71ee9"
+      },
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only."
+    },
+    "inegi-denue-19-2026-11": {
+      "name": "INEGI, Directorio Estadístico Nacional de Unidades Económicas (DENUE), Nuevo León, noviembre 2026",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "denue_19_csv.zip": "c74f5cae5baa22ee8223c3a07dc5a761ba3e96f2c38e545b3e38c5e824f57d07"
+      },
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center."
+    },
+    "inegi-mds-g14c15d4": {
+      "name": "INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C15D4, edición 2021",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851264_t.zip",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C15D4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "889463851264_t.zip": "467bf09756f4b61702a6f084a704ea59cd41433b09191f7aa49626e8dc4b40cd"
+      },
+      "use": "Surface in the 1.5 m surface minus terrain comparison. The 1.5 m grid controls the roof level and north and south limits. The other two epochs separate this house from the attached row across 5 de Febrero and identify a long courtyard in the block. Use a slightly tapered envelope inset from the four street faces. The roughly 6.75 m high crest and roof profiles above the wall are architectural estimates. The older high central returns do not define a second storey."
+    },
+    "inegi-mdt-g14c15d4": {
+      "name": "INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C15D4, edición 2021",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852742_t.zip",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C15D4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "889463852742_t.zip": "0a5cb95c2699abf6a6b2e89bdd83856a3d541006977e045ec07bdb63bee87204"
+      },
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. The 1.5 m grid controls the roof level and north and south limits. The other two epochs separate this house from the attached row across 5 de Febrero and identify a long courtyard in the block. Use a slightly tapered envelope inset from the four street faces. The roughly 6.75 m high crest and roof profiles above the wall are architectural estimates. The older high central returns do not define a second storey."
+    },
+    "inegi-lidar-mds-g14c15d4": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C15D4, fuente 2007, edición 2011",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825397746_as.zip",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C15D4, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "702825397746_as.zip": "13016b904a10705b4a7777c8b27aec77f773de36b9782ec620a6f7c87d2c48c7"
+      },
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only."
+    },
+    "inegi-lidar-mdt-g14c15d4": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C15D4, fuente 2007, edición 2012",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825397760_as.zip",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C15D4, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "702825397760_as.zip": "52528bdceead9cac8c2b146958a0e8f5326d2ca15de2b347fb6f5b88f209d52c"
+      },
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only."
+    },
+    "open-buildings-temporal-8662c-2023-garcia": {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, Monterrey tile 8662c, 2023, García",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_Z-UqzrYVZyU.tif",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, García, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "sha256": {
+        "tile_Z-UqzrYVZyU.tif": "b9b2322e19ea90cb21acee9f5f9aa894840099da186e4fc15d075abb6343dbec"
+      },
+      "use": "Identify the single four-sided structure and open courtyard opposite the square. Use the INEGI pair for wall and roof levels. The 2023 numerical estimates have an effective resolution of about four metres and place the front a few metres forward of the block. No imagery used."
+    }
+  }
+}

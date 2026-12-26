@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "id": "monterrey-torre-helice/torre-helice",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Hélice San Jerónimo at 1104 San Jerónimo includes the 150 m tower, directly attached curved commercial frontage and garage with a tapering roof garden. Three tight masks leave the open forecourt, both adjacent hotels and Torre Miravalle out. The new tower is between the older masses and joins the north shops and south parking deck as one mixed-use structure. CVU gives 36 levels. ULMA reports six parking, two shopping, sixteen office and twelve hotel levels. The commercial marketing count includes mezzanines. No hotel operation or tenant branding is assumed. The owner reports a typical office floor of 984 m² and over 1,600 m² of open garden. The upper envelope is about 45 by 26 m over a roughly 51 by 35 m lower volume, including projections. The shaft is almost east-west. Estimate the garage junction, ramps, exact glazing bays and arcade curve. Vitro’s opposing high obliques show the flat roof with its small service enclosures and the two lower projecting glass shelves. The owner’s dusk and night obliques confirm a rear garden, canopy and two illuminated padel courts. No cleared straight-down photograph of the completed building was found in the INEGI catalog, MIDE or the supplier gallery. Estimate the hidden core and garden boundary to several metres.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1903900012769025",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 9497596, Administración Torre Hélice at San Jerónimo 1082. ID 12318381, Transplace at 1104, shares this frontage. Compare the older Holiday Inn Express, ID 6367260 at 1082, and Courtyard, ID 6368073 at 1012. These are avenue points.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.36501509, 25.67409421 WGS84. Within 120 m of the shaft identify the pre-existing 20 m hotel west of the future tower, the 42 m building to the northeast and separate 96 m slab east of it. Compare the gap between these returns. The low objects south of the future tower predate the roof garden.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Use the older buildings as independent limits and check the level ground inside the lot, about a metre across the shaft. Avoid the west hotel whose height estimate merges with the tower at a low 2023 cut. The eastern hotel and older office slab both remain outside.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.36501509, 25.67409421 WGS84. Within 120 m of the shaft identify the pre-existing 20 m hotel west of the future tower, the 42 m building to the northeast and separate 96 m slab east of it. Compare the gap between these returns. The low objects south of the future tower predate the roof garden.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Use the older buildings as independent limits and check the level ground inside the lot, about a metre across the shaft. Avoid the west hotel whose height estimate merges with the tower at a low 2023 cut. The eastern hotel and older office slab both remain outside.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.36501509, 25.67409421. Use a 484 m square at the northern frontage -100.36514452, 25.67480722. Select cells of height at least 68 m with presence at least 0.50 in the high component 79 m south. Transform the mean cell center from EPSG:32614 to WGS84. The long axis lies 0.6 degrees counterclockwise from east. Compare the 90 m and 96 m cuts. For the lower wings check 7 m and higher at presence 0.25 and 0.50, excluding the hotels present in 2017. Effective detail about 4 m.",
+      "use": "Adapt the 2023 numerical estimates to locate the upper shaft, its axis, the northern shops and the broad rear roof tapering to the southeast. The low-confidence south outline follows the presence cut and published area, with garden and court details inferred from independent obliques. The west hotel and adjoining east buildings are present in both years. The tower is new in the western gap. Use published building height because the numerical estimate clips. The garden, plaza and parking limits are approximate.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/helice/39651",
+      "use": "Council on Vertical Urbanism. Completed 2022, 150 m, 36 floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://projects.vitroglazings.com/torre-helice?lang=es",
+      "use": "Vitro Architectural Glass. U-Calli project at San Jerónimo 1104."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://projects.vitroglazings.com/project-assets/images/978/max_0248.jpg",
+      "use": "Vitro, photographer unspecified, undated. Substantial setback above a smaller pale projecting strip, adjoining low roofs, dark end core."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://projects.vitroglazings.com/project-assets/images/978/max_0251.jpg",
+      "use": "Vitro, photographer unspecified, undated. Flat rectangular roof with a small perimeter screen. A projecting intermediate setback has a separate flat roof."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://projects.vitroglazings.com/project-assets/images/978/max_0255.jpg",
+      "use": "Vitro, photographer unspecified, undated. Dark horizontal slit immediately below the upper blue projecting band and deep vertical slot in brown masonry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ulmaconstruction.com.mx/es-mx/proyectos/edificios-gran-altura-torres/torre-helice-monterrey-nuevo-leon",
+      "use": "ULMA Construction México. The contractor identifies 6 parking levels, 2 commercial, 16 office and 12 hotel levels. This is the structural program, with no assumption about hotel operation."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.helice-sj.com/",
+      "use": "U-Calli. Confirmed street number 1104, typical plate about 984 m² and over 1,600 m² of open roof garden including padel, a grassed area and shelter."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.axondigital.mx/clientes-agencia-marketing-digital/plaza-helice/",
+      "use": "Axón Digital. The leasing campaign includes mezzanines in its description of five commercial levels. Use the installed arcade, not the advertising illustrations, for the exterior."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ulmaconstruction.com.mx/es-mx/proyectos/edificios-gran-altura-torres/torre-helice-monterrey-nuevo-leon/@@images/316173e8-5305-4887-aa0d-6f893004a5db.jpeg",
+      "use": "ULMA Construction México, individual photographer unspecified, undated. The projecting rear podium belongs to the new tower. It slots between a low pink hotel on the west and the pre-existing red and white hotel and office buildings to the east. Use the later completed garden photographs for the finish."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://projects.vitroglazings.com/project-assets/images/978/max_0241.jpg",
+      "use": "Vitro Architectural Glass, photographer unspecified, undated. A curved light stone arcade rises directly off the forecourt, between a red hotel at its left and the older pink hotel at its right. The slender tower steps back above a dark slot, flanked by warm stone end walls."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://projects.vitroglazings.com/project-assets/images/978/torre%20h%C3%A9lice-vitro-noeditadas-6.jpg",
+      "use": "Vitro Architectural Glass, photographer unspecified, undated. The glass panels thicken below the setback. A pale pierced garage extends behind the shaft. There are two distinct shadows in the gap between the pair of stone fins."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.wixstatic.com/media/0d93fe_28b96a065e554769884321fa3ee2410a~mv2.jpg/v1/fill/w_503,h_254,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/DJI_0828-1%20(1).jpg",
+      "use": "Hélice San Jerónimo / U-Calli, individual photographer unspecified, undated. A curved tensile shelter stands above a lawn with a bright planted perimeter. A leasing banner is temporary."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.wixstatic.com/media/0d93fe_ffa2e957496b415bae8dd63c2dd1da0e~mv2.jpg/v1/fill/w_526,h_351,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/DJI_0044-1.jpg",
+      "use": "Hélice San Jerónimo / U-Calli, individual photographer unspecified, undated. From the south the two bright enclosed padel courts run down the east edge of a tapering garden roof. The offices above are sparsely lit, including a few broad bays at the garden level."
+    }
+  ]
+}

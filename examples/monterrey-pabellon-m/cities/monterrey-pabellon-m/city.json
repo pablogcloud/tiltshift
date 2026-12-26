@@ -1,0 +1,24 @@
+{
+  "id": "monterrey-pabellon-m",
+  "name": "Monterrey",
+  "origin": [
+    -100.31684908,
+    25.66566392
+  ],
+  "center": [
+    -100.31684908,
+    25.66566392
+  ],
+  "bounds": [
+    -512,
+    -512,
+    512,
+    512
+  ],
+  "sources": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C26A3 (2026). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    }
+  ]
+}

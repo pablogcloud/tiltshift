@@ -1,0 +1,24 @@
+{
+  "id": "monterrey-terminal-aeropuerto-del-norte",
+  "name": "General Zuazua",
+  "origin": [
+    -100.23834482,
+    25.8599102
+  ],
+  "center": [
+    -100.23834482,
+    25.8599102
+  ],
+  "bounds": [
+    -512,
+    -512,
+    512,
+    512
+  ],
+  "sources": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C16D2 (2021). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    }
+  ]
+}

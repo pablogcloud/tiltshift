@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "id": "monterrey-saqqara-ii/saqqara-ii",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Saqqara Residences 2, the completed western companion to the 2016 Foster + Partners and IAARQ design. CVU reports 150 m, 38 above-ground floors and 125 dwellings in each tower. The 2023 numerical envelope above 68 m is about 51 by 27 m at 0.50 presence and 56 by 32 m at 0.35. Model the fan and its open fins by analogy with the first tower’s measured envelope, facing north-northeast toward its own drop-off. Exclude the shared pool, drive, other buildings and new construction. The site is leveled at the entries. The precise supports, glazing breaks and lobby recesses are estimates. The newer EdeMX oblique confirms the paired fans, open roof grids, central service spines and two turnarounds. Grupo GEN shows the western structure in progress. IAARQ photographs show the eastern tower only and inform details shared by the pair. No cleared current vertical photograph emerged from the San Pedro public catalog or INEGI orthophoto listing. No verified night view, so limit lighting to a few apartments and the entrances.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1901900010257015",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 8812694, Saaqqara Residents, José Vasconcelos 154. The registered frontage belongs to the development and is north of both residential towers.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.35005806, 25.65197624 WGS84. Use the 110 m region at the second shaft. On the 2017 surface, the 150 m eastern fan centered at -100.3491568, 25.6517529 is complete. The later building lies in the former gap between it and a separate 119 m oblong return west-northwest. Both buildings are outside this lot.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Confirm neighboring structures and first tower envelope, about 57 by 36 m at the separated blades. Estimate ground variation across the former construction area, a few metres across the immediate footprint. Do not use 2017 data alone to place the second tower.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.35005806, 25.65197624 WGS84. Use the 110 m region at the second shaft. On the 2017 surface, the 150 m eastern fan centered at -100.3491568, 25.6517529 is complete. The later building lies in the former gap between it and a separate 119 m oblong return west-northwest. Both buildings are outside this lot.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Confirm neighboring structures and first tower envelope, about 57 by 36 m at the separated blades. Estimate ground variation across the former construction area, a few metres across the immediate footprint. Do not use 2017 data alone to place the second tower.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.35005806, 25.65197624. Use the 560 m square centered at the earlier tower at -100.3491568, 25.6517529. Select connected cells at height at least 68 m and presence at least 0.50. Find the fan immediately west of the eastern 2017 residence and east of the older oblong building. Transform the cell centers from EPSG:32614 to WGS84. The major axis is 24 degrees clockwise from east. Its estimate varies three degrees and its center by about two metres at presence 0.35. The response breaks into smaller parts above 0.52. Effective detail about 4 m and several metres of position uncertainty.",
+      "use": "Adapt the 2023 high return to estimate the center, complete envelope and orientation of the west tower under construction. The eastern tower control has a 6 m offset from INEGI. The independent INEGI control, current paired aerial, earlier construction photograph, entrance record and matching building statistics support this identification. The numerical height layer saturates and cannot establish the height. The opposing bearing directs the balconies toward the approach.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/saqqara-residences-2/20596",
+      "use": "Council on Vertical Urbanism. CVU distinguishes the 2025 second tower and reports its dimensions."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://iaarq.mx/en/portfolio-item/saqqara/",
+      "use": "IAARQ, executive architect with Foster + Partners. Phase one built in 2016. The architect distinguishes two residential towers from planned office and retail elements."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://grupogenmx.com/images/project-saqqara.w1080.webp",
+      "use": "Grupo GEN, photographer unspecified, undated. Reinforced concrete work by the already completed pale fan. The newer structure is unfinished in this view. Use to distinguish phases only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://i.ytimg.com/vi/MJx1m4rneMo/maxresdefault.jpg",
+      "use": "EdeMX, individual aerial photographer unspecified, undated. The newer tower stands to the right of the pool when viewed from the arrival court. The two completed fans are angled toward one another, each with a pale central blade, two outer balcony stacks and open upper ties. The drive is shared. The third structure remains unfinished in this view."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/saqqara-residences-1/20595",
+      "use": "Council on Vertical Urbanism. Companion tower at 150 m with 38 above-ground floors and 125 apartments, matching the newer western tower."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://i0.wp.com/iaarq.mx/wp-content/uploads/2021/01/02-Saqqara.jpg?fit=1920%2C1439&ssl=1",
+      "use": "IAARQ, photographer unspecified, undated. Earlier tower with open white roof blades and the pool on its west. The later tower now stands beyond that pool. Use the two-tower aerial for the current arrangement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://i0.wp.com/iaarq.mx/wp-content/uploads/2021/01/04-Saqqara-scaled.jpg?fit=1706%2C2560&ssl=1",
+      "use": "IAARQ, photographer unspecified, undated. The completed east tower has arc balconies above an open central vestibule. The later west tower repeats that motif in the current aerial. Use only as an architectural comparison."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://i0.wp.com/iaarq.mx/wp-content/uploads/2021/01/05-Saqqara-1.jpg?fit=1920%2C1280&ssl=1",
+      "use": "IAARQ, photographer unspecified, undated. The earlier sister tower has a circular entrance below pale fins. The western lobby details remain estimates."
+    }
+  ]
+}

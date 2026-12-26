@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "id": "monterrey-magma-towers/magma-towers",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Magma Towers includes the west and east slabs, their continuous two-storey retail base and the shared pool, bar and gym. The public name covers one project and no independent podium boundary is visible. Three local rings follow the west, middle and east of this connected structure. All nearby buildings keep their own models. GLR exterior and deck photographs support the sloping lobby cuts, faceted walls and shared pool. No complete clear overhead photograph was located. The 2017 elevation pair fixes both roof envelopes and lower returns. Hidden roof services and the exact garden, shop and pool layouts are approximate. Architectural heights follow CVU. No unverified antenna is included.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1901900010365025. Compare 19e 1901900010018900002 Frida Kahlo and 1901900010211200004, 1901900010211200003 and 1901900010211200002 Humberto Junco Voigt.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "IDs 9604259, 11550655, 3027705, 8997566, 9052142 and 11221227 at Av. Frida Kahlo 2222. Compare the storefronts against the 2015 municipal inspection. Exclude displaced points named Magma on other avenues.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.32477988, 25.64828725 WGS84. In a 226 m square around this midpoint, isolate the two long returns above 55 m and compare 40 and 78 m cuts. They center 80 m apart along a line 27.8 degrees clockwise from east. Inspect the continuous 6–11 m return. The long front wall follows the main 10 m high projection. Exclude detached and irregular returns to the south where GIM shows palms and parked cars.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Estimate centers, widths, shared lower footprint and terrace. GLR documents two towers. Ignore stereo fringes on the north sides below 40 m. Block grade slopes toward the main frontage, so the single SDK plane flattens a few metres of relief.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.32477988, 25.64828725 WGS84. In a 226 m square around this midpoint, isolate the two long returns above 55 m and compare 40 and 78 m cuts. They center 80 m apart along a line 27.8 degrees clockwise from east. Inspect the continuous 6–11 m return. The long front wall follows the main 10 m high projection. Exclude detached and irregular returns to the south where GIM shows palms and parked cars.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Estimate centers, widths, shared lower footprint and terrace. GLR documents two towers. Ignore stereo fringes on the north sides below 40 m. Block grade slopes toward the main frontage, so the single SDK plane flattens a few metres of relief.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.glrarquitectos.com/es/proyectos/magma-towers/",
+      "use": "GLR Arquitectos. The pair is a single development on a two-level podium with a common bar, gym and pool. Faceted faces and variable-depth balconies distinguish the towers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://prosperia.mx/nuestro-trabajo/magma-towers/",
+      "use": "Prosperia. Built in 2010–13. The 24 and 20 apartment levels start above shared shops and amenities. Construction area 38,450 m²."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://aplicativos.sanpedro.gob.mx/transparencia/actasSesiones/actaCabildo_11082015_DN7S16ASGX.pdf#page=48",
+      "use": "Municipio de San Pedro Garza García. The 29 July inspection confirms two units of Magma Towers at no. 2222 on the corner of Rufino Tamayo. Municipal spelling is Frida Khalo."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/magma-west-tower/17048",
+      "use": "Council on Vertical Urbanism. The western tower has 28 above-ground levels and reaches 104.9 m. The tip measurement of 107.5 m includes non-architectural elements."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/magma-east-tower/17049",
+      "use": "Council on Vertical Urbanism. The shorter eastern block has 24 above-ground levels and reaches 92 m."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://arquitecturapanamericana.com/magma-towers/",
+      "use": "Archivo BAQ and Gilberto L. Rodríguez. The joint terrace and the two towers form a single architectural project."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://glrarquitectos-website-prod-spaces-volume.sfo3.digitaloceanspaces.com/1913/conversions/Magma-2-gallery.webp",
+      "use": "GLR Arquitectos, photographer unspecified, undated. Slanted lower edges of the two façades expose triangular glass bays toward the central garden. The stone-clad retail floor has larger, regularly spaced openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://glrarquitectos-website-prod-spaces-volume.sfo3.digitaloceanspaces.com/1914/conversions/Magma-1-e1736882352462-gallery.webp",
+      "use": "GLR Arquitectos, photographer unspecified, undated. Few residential lights are visible after sunset. Vertical slots are scattered over the narrow ends. Warm linear accents mark the lower shops."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://glrarquitectos-website-prod-spaces-volume.sfo3.digitaloceanspaces.com/1916/conversions/Magma-4-e1736882385614-gallery.webp",
+      "use": "GLR Arquitectos, photographer unspecified, undated. The broad face bends at a shallow ridge. Slender slot windows alternate with square openings and dark projecting balconies. The roof creases at one side."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.skyscrapercenter.com/building/magmatowers_ex_overall_(c)glr_arquitectos.jpg",
+      "use": "GLR Arquitectos via Council on Vertical Urbanism, undated. Both monoliths show dense irregular balconies and windows on their broad faces. Dark narrow ends have far fewer openings. No prominent antenna visible."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://glrarquitectos-website-prod-spaces-volume.sfo3.digitaloceanspaces.com/1924/conversions/Magma-12-e1736882526798-gallery.webp",
+      "use": "GLR Arquitectos, photographer unspecified, undated. Steel roof with a timber soffit over the glazed amenity pavilion. Pool, transparent edge and planters on the shared terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://glrarquitectos-website-prod-spaces-volume.sfo3.digitaloceanspaces.com/1926/conversions/Magma-14-e1736882554609-gallery.webp",
+      "use": "GLR Arquitectos, photographer unspecified, undated. Dark counter and continuous wood lining beneath a thin overhanging roof."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://framerusercontent.com/images/iyq9Mxn1DWymHL3zaV3aL66an4.jpg?width=1500&height=2000",
+      "use": "GIM, photographer unspecified, undated. A continuous straight shopfront faces the access lane, with a lower canopy and a taller equipment enclosure at the west end. Rows of palms and parking are separate from the front wall."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://framerusercontent.com/images/azTGQ7MjI526aBcvN0f9T5exvc.jpg?width=2000&height=1333",
+      "use": "GIM, photographer unspecified, undated. Pool is raised above the patterned deck, with a blue overflow edge and central stair, a free-standing dark canopy and a glazed room behind. A separate apartment block stands across the rear street."
+    }
+  ]
+}

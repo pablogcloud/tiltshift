@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "city": "monterrey-torres-balzac",
+  "checked": "2026-12-26",
+  "scope": "Single standalone lot for Torres Balzac, Monterrey, Nuevo León, Mexico. Identify the western neighbor and its eastern edge at local x near −54 m. Its axis is close to 74° from east in the current horizontal frame. Compare the two older returns in the later survey. They agree within 1 m. Do not extend the platform over their driveway.",
+  "datasets": {
+    "inegi-mg-19-2025": {
+      "name": "INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "19_nuevoleon.zip": "e0543ec80cdf6fb9741ffc23c77e88a84e7a3b2ce258b4c717ce0a9666f71ee9"
+      },
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only."
+    },
+    "inegi-denue-19-2026-11": {
+      "name": "INEGI, Directorio Estadístico Nacional de Unidades Económicas (DENUE), Nuevo León, noviembre 2026",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "denue_19_csv.zip": "c74f5cae5baa22ee8223c3a07dc5a761ba3e96f2c38e545b3e38c5e824f57d07"
+      },
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center."
+    },
+    "inegi-mds-g14c25c3": {
+      "name": "INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C3, edición 2021",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851370_t.zip",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C3, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "889463851370_t.zip": "423662e561805b1f276454de1f9bd9f882baa1b7e5aca7d719993c305fca9a26"
+      },
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Identify the western neighbor and its eastern edge at local x near −54 m. Its axis is close to 74° from east in the current horizontal frame. Compare the two older returns in the later survey. They agree within 1 m. Do not extend the platform over their driveway."
+    },
+    "inegi-mdt-g14c25c3": {
+      "name": "INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C3, edición 2021",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852858_t.zip",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C3, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "889463852858_t.zip": "8f1d8f8d7e6325518a60d918152d7d0e53d9b3b6d876412dd9f92aacfb92e1bd"
+      },
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Identify the western neighbor and its eastern edge at local x near −54 m. Its axis is close to 74° from east in the current horizontal frame. Compare the two older returns in the later survey. They agree within 1 m. Do not extend the platform over their driveway."
+    },
+    "inegi-mds-g14c25c4": {
+      "name": "INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "889463851387_t.zip": "a74dd885d3ac317fc6c9d29abf7aa98229d84e94c44bd84a22e9a2199353b91a"
+      },
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Identify the western neighbor and its eastern edge at local x near −54 m. Its axis is close to 74° from east in the current horizontal frame. Compare the two older returns in the later survey. They agree within 1 m. Do not extend the platform over their driveway."
+    },
+    "inegi-mdt-g14c25c4": {
+      "name": "INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "889463852865_t.zip": "1b6891904cbcc60f6ac94e31ac2d14ee2336718db6123fe82edf9e7a68c7e463"
+      },
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Identify the western neighbor and its eastern edge at local x near −54 m. Its axis is close to 74° from east in the current horizontal frame. Compare the two older returns in the later survey. They agree within 1 m. Do not extend the platform over their driveway."
+    },
+    "open-buildings-temporal-8662c-2023": {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, Monterrey tile 8662c, 2023",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "sha256": {
+        "tile_in1W4gABjiE.tif": "8bf7411fed3369c6041b42a4383a7abdedeb9b82ae301fbab2f33e76cb0647d0"
+      },
+      "use": "Adapt the two numerical envelopes to a folded south block turning 17° away from the podium and a transverse north block. The western parking edge is near x −43 m in this orientation and the older neighbor is separate. Check the relative positions, the north and south wings and the continuous podium against the named floor areas and the older 2017 neighbors. The low eastern terrace has a weak return. Reconstruct it conservatively within the supported corner limits. The numerical heights are detection thresholds only."
+    }
+  }
+}

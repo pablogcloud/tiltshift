@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "id": "monterrey-cetec/cetec",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Centro de Tecnología Avanzada para la Producción, Tecnológico de Monterrey, Av. Eugenio Garza Sada 2501 Sur. Both inclined towers and the short link between them form one campus building. Excludes Rectoría, the library, adjacent classroom halls and detached paths. Officially 43 m, eleven floors and 30 degrees of inclination. An approximately 80 × 42 m oblique envelope at 22 m above ground is centered on the two separate 2007 high returns. Ground varies about 1 m. The shoulder at the southwest rises to its inner eastern edge. The northeast block reverses the slope. Floor bands, grille apertures, integration of the lower plinth and roof seams are estimates. No branding, works of art or named signs. No clear completed night view found in the campus collection.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m FID 86937, CVEGEO 1903900012010005, Campus Monterrey. The campus-wide point 19sip FID 11879 is not a building anchor.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.290965, 25.650442 WGS84. Within 65 m of the linked pair west of the new library, fit the joint 22–24 m contour, split the 40 m roof ridges and compare the east and west shoulder heights. Stereo observations 2 February 2017.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Fit the 43 m towers together from the high contours. The diagonal center-to-center axis and the nearly east–west roof slopes describe different directions. Use earlier survey to distinguish the wings and separate campus buildings.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.290965, 25.650442 WGS84. Within 65 m of the linked pair west of the new library, fit the joint 22–24 m contour, split the 40 m roof ridges and compare the east and west shoulder heights. Stereo observations 2 February 2017.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Fit the 43 m towers together from the high contours. The diagonal center-to-center axis and the nearly east–west roof slopes describe different directions. Use earlier survey to distinguish the wings and separate campus buildings.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.290965, 25.650442. Within 65 m isolate the two high blocks over 29 m. Midpoint agrees with the 2017 survey within 2 m. Their long horizontal sections follow the east–west campus grid, one southwest, the other northeast.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.290965, 25.650442. Within 65 m isolate the two high blocks over 29 m. Midpoint agrees with the 2017 survey within 2 m. Their long horizontal sections follow the east–west campus grid, one southwest, the other northeast.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tec.mx/es/monterrey?page=1",
+      "use": "Tecnológico de Monterrey. Official campus address. Only the text was consulted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://conecta.tec.mx/es/noticias/monterrey/arte-y-cultura/cetec-legado-del-arquitecto-oscar-bulnes-para-monterrey",
+      "use": "Tecnológico de Monterrey. Design by Óscar Bulnes, 1987–89, 11 levels at 43 m high and tilted 30° from vertical."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:ITESM_Campus_Monterrey_CETEC.jpg",
+      "use": "Creative Commons Monterrey, 2008-03-08. Paired leaning forms. Narrow cut through the center, punched pale panels on one and long blue glazing strips on the other."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Cetec_bancas.jpg",
+      "use": "Tecnológico de Monterrey, 2010-09-29. Fine pitch of the curtain wall and the change to blue ribbons alternating with pale spandrels at the base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:CETEC_@_ITESM_-_panoramio.jpg",
+      "use": "Hari Seldon, 17 August 2010 (original upload date). Solid narrow inclined wall faces the avenue. Broad pale metal lining returns over the top of the adjacent glazed end."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Panorama_ITESM.jpg",
+      "use": "Tecnológico de Monterrey, 2010-09-22. Northern approach with matching angles, inclined grille and green banked plinth."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Cetec.jpg",
+      "use": "Tecnológico de Monterrey, 2008-03-17. Flat horizontal floor rails cross the inclined outline above a clipped grass bank."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Vista_panor%C3%A1mica_del_Campus_Monterrey_(ITESM)_hacia_el_sur.jpg",
+      "use": "LordSpencer507, 2026-04-10. Pale opposing upper plane alongside a glazed end and the campus teaching blocks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Tecnol%C3%B3gico_de_Monterrey,_Campus_Monterrey.jpg",
+      "use": "Dzo22, 2024-11-06. Current towers visible behind and south of the administration building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI · Ortofoto Digital G14C26a3 Escala 1:10 000 con Resolución de 1 Metro (Color) · Oct-2007. Offset twin volumes beside the western campus edge with older lower buildings to the east. Qualitative observation only. No tracing or image measurements."
+    }
+  ]
+}

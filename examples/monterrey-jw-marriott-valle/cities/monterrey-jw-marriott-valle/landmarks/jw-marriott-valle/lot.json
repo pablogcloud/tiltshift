@@ -1,0 +1,96 @@
+{
+  "id": "monterrey-jw-marriott-valle",
+  "name": "San Pedro Garza García",
+  "origin": [
+    -100.35543235,
+    25.64969345
+  ],
+  "scale": [
+    100412.778875533,
+    110782.65178203139
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C25C4 (2021). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "jw-marriott-valle",
+    "name": "JW Marriott Hotel Monterrey Valle",
+    "center": [
+      -100.35546271,
+      25.64958916
+    ],
+    "zoom": 18.69,
+    "pitch": 56,
+    "bearing": 146,
+    "altitude": 15.08
+  },
+  "ground": [
+    [
+      -32.663,
+      -65.746
+    ],
+    [
+      24.894,
+      -65.143
+    ],
+    [
+      24.356,
+      -13.776
+    ],
+    [
+      31.095,
+      -13.705
+    ],
+    [
+      30.713,
+      22.823
+    ],
+    [
+      -33.734,
+      22.148
+    ],
+    [
+      -33.373,
+      -12.35
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -27.93,
+        -64.096
+      ],
+      [
+        21.517,
+        -63.578
+      ],
+      [
+        20.98,
+        -12.281
+      ],
+      [
+        26.929,
+        -12.219
+      ],
+      [
+        26.581,
+        21.08
+      ],
+      [
+        -30.616,
+        20.481
+      ],
+      [
+        -30.273,
+        -12.258
+      ]
+    ]
+  ]
+}

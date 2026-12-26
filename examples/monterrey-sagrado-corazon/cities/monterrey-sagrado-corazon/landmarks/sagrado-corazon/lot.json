@@ -1,0 +1,120 @@
+{
+  "id": "monterrey-sagrado-corazon",
+  "name": "Monterrey",
+  "origin": [
+    -100.30983856,
+    25.6733414
+  ],
+  "scale": [
+    100392.9779651878,
+    110783.01067463699
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C26A3 (2026), LiDAR 5 m G14C26A3 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "sagrado-corazon",
+    "name": "Templo del Sagrado Corazón de Jesús",
+    "center": [
+      -100.30986076,
+      25.67331694
+    ],
+    "zoom": 19.74,
+    "pitch": 66.0,
+    "bearing": -18.0,
+    "altitude": 7.8
+  },
+  "ground": [
+    [
+      -16.961,
+      -19.316
+    ],
+    [
+      -7.584,
+      -20.409
+    ],
+    [
+      -8.459,
+      -27.908
+    ],
+    [
+      2.477,
+      -29.183
+    ],
+    [
+      3.351,
+      -21.684
+    ],
+    [
+      6.222,
+      -22.019
+    ],
+    [
+      11.564,
+      23.801
+    ],
+    [
+      -5.411,
+      25.78
+    ],
+    [
+      -9.067,
+      -5.578
+    ],
+    [
+      -15.275,
+      -4.854
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -15.407,
+        -18.51
+      ],
+      [
+        -6.786,
+        -19.515
+      ],
+      [
+        -7.636,
+        -26.806
+      ],
+      [
+        1.502,
+        -27.872
+      ],
+      [
+        2.352,
+        -20.581
+      ],
+      [
+        5.372,
+        -20.933
+      ],
+      [
+        10.462,
+        22.721
+      ],
+      [
+        -4.318,
+        24.445
+      ],
+      [
+        -7.961,
+        -6.804
+      ],
+      [
+        -13.961,
+        -6.104
+      ]
+    ]
+  ]
+}

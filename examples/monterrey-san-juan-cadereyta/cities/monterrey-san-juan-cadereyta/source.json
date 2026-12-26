@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "city": "monterrey-san-juan-cadereyta",
+  "checked": "2026-12-26",
+  "scope": "Single standalone lot for Parroquia de San Juan Bautista de Cadereyta, Cadereyta Jiménez, Nuevo León, Mexico. A model centre at E46.25 N41.65 puts the front toward Mutualismo, at an angle of −96.57°. Follow the LiDAR peaks and the shared plan. The two surface dates differ by about 3–5 m at the front and 2–3 m at the crossing. The northern bell and southern clock stages have different details. Both tower peaks are estimated at about 31 m including crosses.",
+  "datasets": {
+    "inegi-mg-19-2025": {
+      "name": "INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "19_nuevoleon.zip": "e0543ec80cdf6fb9741ffc23c77e88a84e7a3b2ce258b4c717ce0a9666f71ee9"
+      },
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only."
+    },
+    "inegi-denue-19-2026-11": {
+      "name": "INEGI, Directorio Estadístico Nacional de Unidades Económicas (DENUE), Nuevo León, noviembre 2026",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "denue_19_csv.zip": "c74f5cae5baa22ee8223c3a07dc5a761ba3e96f2c38e545b3e38c5e824f57d07"
+      },
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center."
+    },
+    "inegi-lidar-mds-g14c27d1": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C27D1, fuente 2007, edición 2011",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825406264_as.zip",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C27D1, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "702825406264_as.zip": "19e939bbee23eca5147b99fe00f38f7e4587826077061744d367b826ca548c1d"
+      },
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only."
+    },
+    "inegi-lidar-mdt-g14c27d1": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C27D1, fuente 2007, edición 2012",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825406288_as.zip",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C27D1, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "702825406288_as.zip": "41236ab14a262d5486c94a9c98b0e7d22ecd4ba5354859548c6d3736c372f1e5"
+      },
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only."
+    },
+    "open-buildings-temporal-8662c-2023-cadereyta": {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, Monterrey tile 8662c, 2023, Cadereyta",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_QtKGAomnfe0.tif",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, Cadereyta, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "sha256": {
+        "tile_QtKGAomnfe0.tif": "28baeb3168a789ddd890b6ada88fb5ef67f3c6e78d2aaffa5e1e23b0250c5dfc"
+      },
+      "use": "Independent numerical check of alignment, volume boundaries and dome. Use the LiDAR distinction between the two towers. The smoothed height estimate misses the top of the narrow south clock tower. The returns at the south edge are lower than the 2007 peaks. E66.7 N28.9 still gives 8 m against 9.08 m in 2007, and E71.67 N29.51 falls below 1 m. The exact rear wall remains uncertain by a few metres. No imagery or basemap used."
+    }
+  }
+}

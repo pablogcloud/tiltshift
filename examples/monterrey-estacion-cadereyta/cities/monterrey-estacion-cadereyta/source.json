@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "city": "monterrey-estacion-cadereyta",
+  "checked": "2026-12-26",
+  "scope": "Single standalone lot for Antigua Estación Cadereyta, Cadereyta Jiménez, Nuevo León, Mexico. The official station point, 2007 LiDAR centre and 2023 numerical centre are within about 2.5 m of each other. Use a 32.6 × 11.3 m roof plus platform at -16.8 degrees. Both surfaces show the low canopy to the west, where the open transverse arch supports its roof. The survey does not resolve individual masonry units, chimney or the condition of each window.",
+  "datasets": {
+    "inegi-mg-19-2025": {
+      "name": "INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "19_nuevoleon.zip": "e0543ec80cdf6fb9741ffc23c77e88a84e7a3b2ce258b4c717ce0a9666f71ee9"
+      },
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only."
+    },
+    "inegi-topo-g14c27-2021": {
+      "name": "INEGI, Conjunto de Datos Vectoriales de Información Topográfica G14C27 (San Juan) Escala 1:50 000, 2021",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_50_000/889463855620_s.zip",
+      "credit": "Fuente: INEGI, Conjunto de Datos Vectoriales de Información Topográfica G14C27 (San Juan) Escala 1:50 000, 2021. Adapted by Tiltshift to identify historical rail sites. No endorsement.",
+      "sha256": {
+        "889463855620_s.zip": "128cf81e5f62a404ea129da767d1515b8fa20a7cd278aac4f7df941a5e1968c8"
+      },
+      "use": "Confirm the name and historic railway facility. Check the specific roof separately against numeric elevation data."
+    },
+    "inegi-lidar-mds-g14c27d1": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C27D1, fuente 2007, edición 2011",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825406264_as.zip",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C27D1, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "702825406264_as.zip": "19e939bbee23eca5147b99fe00f38f7e4587826077061744d367b826ca548c1d"
+      },
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only."
+    },
+    "inegi-lidar-mdt-g14c27d1": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C27D1, fuente 2007, edición 2012",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825406288_as.zip",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C27D1, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "702825406288_as.zip": "41236ab14a262d5486c94a9c98b0e7d22ecd4ba5354859548c6d3736c372f1e5"
+      },
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only."
+    },
+    "open-buildings-temporal-8662c-2023-cadereyta": {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, Monterrey tile 8662c, 2023, Cadereyta",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_QtKGAomnfe0.tif",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, Cadereyta, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "sha256": {
+        "tile_QtKGAomnfe0.tif": "28baeb3168a789ddd890b6ada88fb5ef67f3c6e78d2aaffa5e1e23b0250c5dfc"
+      },
+      "use": "An independent roof of about 31.2 × 10.8 m at -15.25 degrees, centred on -99.98920564, 25.60731002. Median height 4.5 m in the west quarter, 6 m in the centre and east. The effective 4 m resolution cannot establish individual door or arch details."
+    }
+  }
+}

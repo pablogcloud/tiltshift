@@ -1,0 +1,88 @@
+{
+  "id": "monterrey-torre-bh-lifework",
+  "name": "Monterrey",
+  "origin": [
+    -100.38584294,
+    25.67133285
+  ],
+  "scale": [
+    100394.6604285403,
+    110782.98018263122
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C25C4 (2021). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "torre-bh-lifework",
+    "name": "Torre BH Lifework",
+    "center": [
+      -100.3858115,
+      25.6714185
+    ],
+    "zoom": 17.5,
+    "pitch": 58.0,
+    "bearing": -32.0,
+    "altitude": 68.0
+  },
+  "ground": [
+    [
+      -27.502,
+      -15.512
+    ],
+    [
+      11.971,
+      -28.643
+    ],
+    [
+      25.923,
+      13.297
+    ],
+    [
+      24.025,
+      13.929
+    ],
+    [
+      33.526,
+      42.49
+    ],
+    [
+      -4.05,
+      54.99
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -26.997,
+        -15.259
+      ],
+      [
+        11.718,
+        -28.137
+      ],
+      [
+        25.354,
+        12.854
+      ],
+      [
+        23.456,
+        13.486
+      ],
+      [
+        32.988,
+        42.142
+      ],
+      [
+        -3.828,
+        54.389
+      ]
+    ]
+  ]
+}

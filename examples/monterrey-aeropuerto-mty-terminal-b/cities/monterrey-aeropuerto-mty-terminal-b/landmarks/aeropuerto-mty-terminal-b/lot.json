@@ -1,0 +1,68 @@
+{
+  "id": "monterrey-aeropuerto-mty-terminal-b",
+  "name": "Apodaca",
+  "origin": [
+    -100.11155253,
+    25.77462462
+  ],
+  "scale": [
+    100307.97834846753,
+    110784.5504977834
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C16E4 (2020). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    }
+  ],
+  "place": {
+    "id": "aeropuerto-mty-terminal-b",
+    "name": "Terminal B del Aeropuerto Internacional de Monterrey",
+    "center": [
+      -100.11156881,
+      25.77459174
+    ],
+    "zoom": 18.41,
+    "pitch": 68.5,
+    "bearing": 46,
+    "altitude": 4.53
+  },
+  "ground": [
+    [
+      -13.466,
+      -72.132
+    ],
+    [
+      60.013,
+      -53.197
+    ],
+    [
+      26.83,
+      75.576
+    ],
+    [
+      -46.65,
+      56.641
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -12.719,
+        -70.866
+      ],
+      [
+        58.746,
+        -52.45
+      ],
+      [
+        26.082,
+        74.309
+      ],
+      [
+        -45.383,
+        55.893
+      ]
+    ]
+  ]
+}

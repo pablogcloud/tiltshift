@@ -1,0 +1,88 @@
+{
+  "id": "monterrey-torre-alberi",
+  "name": "Monterrey",
+  "origin": [
+    -100.30556684,
+    25.61769563
+  ],
+  "scale": [
+    100439.54411666282,
+    110782.16654865973
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026. Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "torre-alberi",
+    "name": "Torre Alberi",
+    "center": [
+      -100.3055327,
+      25.61771423
+    ],
+    "zoom": 17.6,
+    "pitch": 58.0,
+    "bearing": -38.0,
+    "altitude": 60.0
+  },
+  "ground": [
+    [
+      -27.935,
+      -30.201
+    ],
+    [
+      24.179,
+      3.445
+    ],
+    [
+      51.45,
+      26.015
+    ],
+    [
+      40.428,
+      44.358
+    ],
+    [
+      11.029,
+      24.36
+    ],
+    [
+      -39.936,
+      -10.229
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -27.439,
+        -29.086
+      ],
+      [
+        23.819,
+        4.045
+      ],
+      [
+        50.233,
+        26.1
+      ],
+      [
+        39.932,
+        43.243
+      ],
+      [
+        11.39,
+        23.76
+      ],
+      [
+        -38.769,
+        -10.229
+      ]
+    ]
+  ]
+}

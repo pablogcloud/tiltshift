@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "id": "monterrey-centro-artes-nave-uno/centro-artes-nave-uno",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Centro de las Artes, Nave Uno in Parque Fundidora, Monterrey. The former Taller de Maquinaria houses Cineteca Nuevo León Alejandra Rangel Hinojosa and Fototeca de Nuevo León. The original frame is reported at 68 × 36 m. Estimate 70 × 37 m at the exterior, a 19.6 m apex and a 72 × 39 m roof. The west hall faces the other nave across the plaza. It has a clean northern edge. The adjacent Papalote entry is to its south. The agency photo of the companion hall shows the machinery by its west end, supporting this assignment. Ground varies by about a metre around these walls. Preserve the forecourt and separate buildings. The size of the glazed east projection, long-side doors, window spacing, unseen rear, clerestory divisions and lighting are estimates. No lettering, graphics or freestanding art.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m FID 84226, CVEGEO 1903900012716001. Confirm the park superblock only. The common visitor gate is unsuitable as a structural anchor.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.28438791, 25.67777313 WGS84. Within 51 m of the origin select the western of the two high gables in the arts complex. Fit a line through the transverse peaks over the central 60 m. At 16 m above grade the 74.5 × 12.5 m component is centered about one meter west of this point. Stereo observations from 2 February 2017.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Establish the axis at −17.5 degrees, the highest point at 19.4 m and the eaves near 10 m. Compare the observed 2017 ridge to the historical high point of 19.9 m. The center of the roof is about 99.5 m west along the ridge line from the other principal hall.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.28438791, 25.67777313 WGS84. Within 51 m of the origin select the western of the two high gables in the arts complex. Fit a line through the transverse peaks over the central 60 m. At 16 m above grade the 74.5 × 12.5 m component is centered about one meter west of this point. Stereo observations from 2 February 2017.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Establish the axis at −17.5 degrees, the highest point at 19.4 m and the eaves near 10 m. Compare the observed 2017 ridge to the historical high point of 19.9 m. The center of the roof is about 99.5 m west along the ridge line from the other principal hall.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.28438791, 25.67777313. Within 51 m, check the 13 and 16 m roof bands. Both are about 69 m long and a few metres east of the 2017 peaks. Use only for historical size, height and alignment.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.28438791, 25.67777313. Within 51 m, check the 13 and 16 m roof bands. Both are about 69 m long and a few metres east of the 2017 peaks. Use only for historical size, height and alignment.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.28438791, 25.67777313. Within 51 m inspect the contiguous roof at presence ≥ 0.45 and heights above 4 and 7 m. The western high hall is a clear rectangle with a lower detached return south of it.",
+      "use": "Confirm the center and estimate the 72 × 39 m eave outline. Compare to the published 68 × 36 m structural frame. Do not infer individual openings or grade from this product.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://conarte.org.mx/centro-de-las-artes/",
+      "use": "CONARTE Nuevo León. Cultural program in adapted industrial halls, galleries, film and photo archives, theater and generator building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://conarte.org.mx/2023/04/29/conarte-esta-de-fiesta/",
+      "use": "CONARTE Nuevo León. 25th anniversary in 2023 establishes 1998 opening of the Cineteca and Fototeca."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Cineteca_Nuevo_Le%C3%B3n.jpg",
+      "use": "ProtoplasmaKid, 2022-11-15. Gable, incised brick arches, small grouped windows, glazed entry projection and amber uplights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://es.scribd.com/document/6851045/Rizoma-5-Julio-Septiembre-2007",
+      "use": "Javier Sánchez García and Héctor Domínguez del Peral, July–September 2007. The architects identify separate matching industrial shells. Film and photo spaces in the former Taller de Maquinaria opened in 1998. The Taller de Fundición reuse project began in 1999."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://arquigeek.blogspot.com/2012/09/parque-fundidora-un-reciclaje.html",
+      "use": "Arquigeek, September 2012, project credited to Olinka Arquitectos. A 36 × 68 m original frame with a raised central aisle, steel structure on stone foundations and a side entrance near the middle of the long face. A second matching hall faces it across the path. Dimensions from text only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.parquefundidora.org/wp-content/uploads/2026/08/vista-aerea-parque-horno-3-naves-1024x682.jpg",
+      "use": "Parque Fundidora, gallery published August 2026. Two separate red roofs with raised central gables. The east hall has a high addition by its northwest corner. Lower and narrower buildings lie beyond the two halls to the south."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI · Ortofoto Digital G14C26a3 Escala 1:10 000 con Resolución de 1 Metro (Color) · Oct-2007. Two east–west halls facing one another. Both have raised center strips. An additional roof adjoins the northern side of the eastern hall. The southern row is detached. Historical overhead comparison only. Qualitative observation only. No tracing or image measurements."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://papalotemty.org.mx/preguntas-frecuentes/",
+      "use": "Papalote Museo del Niño Monterrey. Papalote adjoins the Cineteca, opposite Niños CONARTE and the wax museum. Use for identification only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://papalotemty.org.mx/wp-content/uploads/2025/05/Informe-Anual2024.pdf#page=4",
+      "use": "Papalote Museo del Niño Monterrey. The historic entrance building and planted skylight south of the industrial halls distinguish Papalote from the large neighboring Cineteca."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://conarte.org.mx/wp-content/uploads/2024/07/Fachada-Nave-Dos-Centro-de-las-Artes-2024_-840x560.jpg",
+      "use": "CONARTE Nuevo León, July 2024. The entrance facing the plaza has a glazed projection, with a wooden door under an arch on its left. A tall iron cylinder with a maintenance gallery rises beside the left aisle. Distinguishes this frontage from Nave Uno."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.elhorizonte.mx/estilodevida/arranca-encuentro-de-fotografia-2025-en-conarte/4034201504",
+      "use": "El Horizonte, 23 September 2025, photo uncredited. Three high recessed arches below a raked brick cornice. The lateral aisles have arched wooden doors, smaller windows and metal eave brackets. Corner banners identify this as the Cineteca."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.tusbuenasnoticias.com/noticias/arte-y-cultura/2024/11/08/38698-que-hacer-y-que-ver-en-la-cineteca-y-fototeca-en-monterrey",
+      "use": "Faviola Manjarrez for Tus Buenas Noticias, 8 November 2024, photo uncredited. Two narrow arched glass pairs at the side entrance, flanked by paired gridded windows. Steel piers and drainpipes divide the bays."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.mexicoescultura.com/recinto/67463/cineteca-nuevo-leon.html",
+      "use": "México es Cultura, Secretaría de Cultura, photographer uncredited. The narrow glazed clerestory returns to the end of the front gable. Side door surrounds and glazed central projection. Separate sculpture excluded."
+    }
+  ]
+}

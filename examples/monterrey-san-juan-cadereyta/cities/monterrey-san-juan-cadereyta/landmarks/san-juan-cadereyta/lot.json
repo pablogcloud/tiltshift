@@ -1,0 +1,144 @@
+{
+  "id": "monterrey-san-juan-cadereyta",
+  "name": "Cadereyta Jiménez",
+  "origin": [
+    -99.999813486,
+    25.590894078
+  ],
+  "scale": [
+    100461.93876503363,
+    110781.76045196944
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, LiDAR 5 m G14C27D1 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, Cadereyta, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "san-juan-cadereyta",
+    "name": "Parroquia de San Juan Bautista de Cadereyta",
+    "center": [
+      -99.99989778,
+      25.59092469
+    ],
+    "zoom": 19.405,
+    "pitch": 60,
+    "bearing": 66.2,
+    "altitude": 5.37
+  },
+  "ground": [
+    [
+      -40.604,
+      16.716
+    ],
+    [
+      -43.299,
+      -6.68
+    ],
+    [
+      -18.771,
+      -9.505
+    ],
+    [
+      -18.313,
+      -5.531
+    ],
+    [
+      -2.011,
+      -7.409
+    ],
+    [
+      -2.823,
+      -14.462
+    ],
+    [
+      23.284,
+      -17.469
+    ],
+    [
+      26.698,
+      12.175
+    ],
+    [
+      1.286,
+      15.102
+    ],
+    [
+      0.418,
+      7.562
+    ],
+    [
+      -16.58,
+      9.52
+    ],
+    [
+      -16.076,
+      13.891
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -23.478,
+        13.777
+      ],
+      [
+        -25.995,
+        -8.079
+      ],
+      [
+        -19.786,
+        -8.794
+      ],
+      [
+        -19.268,
+        -4.294
+      ],
+      [
+        -0.949,
+        -6.403
+      ],
+      [
+        -1.81,
+        -13.884
+      ],
+      [
+        12.704,
+        -15.556
+      ],
+      [
+        12.757,
+        -15.089
+      ],
+      [
+        22.761,
+        -16.241
+      ],
+      [
+        25.94,
+        11.357
+      ],
+      [
+        2.286,
+        14.081
+      ],
+      [
+        1.396,
+        6.352
+      ],
+      [
+        -17.787,
+        8.561
+      ],
+      [
+        -17.269,
+        13.062
+      ]
+    ]
+  ]
+}

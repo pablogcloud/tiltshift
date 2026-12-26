@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "id": "monterrey-equus-333/equus-333",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Equus 333 includes both reflective office towers, the 70 m steel canopy, the pale residential building and the continuous structural plaza below them. There is one common elevated structure with three shaft rings and three supporting slab sections, carrying the private internal arrival drive and southwest garage ramp while public Av. Ricardo Margáin Zozaya stays clear of the lot. All adjacent buildings and the natural ground beyond the slab keep their own geometry. No separate residence lot is needed. Aluvisa’s west and golf-course obliques and the Pladis site photographs show both rising office wings, roof enclosures, planted slab and residential pool. The residential entrance is separate from the connected office lobbies. The outer wall heights, garden beds, steel web and private ramp details are simplified. CVU supplies the architectural heights.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1901900010257015 and 19e 1901900010125800007, Ricardo Margáin Zozaya. Plaza Equus is a shared arrival level behind the boulevard.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "IDs 9238305, 11766022, 6851366 and 12298559 at Ricardo Margáin Zozaya 335 identify the Equus frontage. The boulevard points are outside the interior tower footprints.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.351208, 25.64966096 WGS84. In a 260 m square centered here, isolate the office pair and residential tower above 51 m. In a frame one degree clockwise from east their centers are near (-60,-25), (7,-5) and (74,30) m. Check 75 and 104 m for the crown steps. Compare the continuous absolute surface around 621–623 m with the higher 625.5 m shelf on the east and the terrain below.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Estimate the three curved tower footprints and the exposed shared structure. Office approaches sit near 622 m and the pool terrace near 626 m. Keep the inferred slab inside the supported returns, about 14,170 m² of the 17,000 m² reported by Pladis. Do not extend it into tree cover or assume that all buried parking must be masked.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.351208, 25.64966096 WGS84. In a 260 m square centered here, isolate the office pair and residential tower above 51 m. In a frame one degree clockwise from east their centers are near (-60,-25), (7,-5) and (74,30) m. Check 75 and 104 m for the crown steps. Compare the continuous absolute surface around 621–623 m with the higher 625.5 m shelf on the east and the terrain below.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Estimate the three curved tower footprints and the exposed shared structure. Office approaches sit near 622 m and the pool terrace near 626 m. Keep the inferred slab inside the supported returns, about 14,170 m² of the 17,000 m² reported by Pladis. Do not extend it into tree cover or assume that all buried parking must be masked.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.dudapaine.com/featured-projects/urban-living/equus33/",
+      "use": "Duda|Paine Architects. Completed in February 2016 on 6.2 acres. Two curving office buildings have a common glazed steel canopy and distinct lobbies. A third building contains apartments."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ipproyectos.com/proy_pa/equus.html",
+      "use": "IP Proyectos. The construction manager lists two office towers and one residential tower at Ricardo Margáin 335, Valle del Campestre, developed by Legado Construcciones."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pladis.com/project/plaza-equus-335/",
+      "use": "Pladis. A landscaped plaza serves all three towers. Of its 18,000 m², 17,000 m² are structural slab. Trees and a garden path mark the approach to the apartments."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/complex/3603",
+      "use": "Council on Vertical Urbanism. Two equal-height office towers share an address with a shorter residential tower."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://aluvisa.com/wp-content/uploads/2020/01/Equus-1.jpg",
+      "use": "Aluvisa, photographer unspecified, undated. Two office towers stand above a single curved entrance canopy. The pale tower with segmented vertical openings is separate, set back toward the trees."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://aluvisa.com/wp-content/uploads/2020/01/equus2.jpg",
+      "use": "Aluvisa, photographer unspecified, undated. Both office roofs have raised circular platforms between tall glass screens. The pool and garden terrace adjoin the residential building and are distinct from the office approach."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.skyscrapercenter.com/building/equus-333_paul-rivera-inc1.jpg",
+      "use": "Paul Rivera Inc. via Council on Vertical Urbanism, undated. The two reflective office towers have lower strip-glazed projections on their outer ends. The pale residential building faces away from the lobby court."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/equus-333-torre-1/32598",
+      "use": "Council on Vertical Urbanism. The first office tower is 112.1 m tall with 24 floors above ground."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/equus-333-torre-2/32216",
+      "use": "Council on Vertical Urbanism. The second office tower matches the height and floor count of the first."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://kineticagroup.com/equus-333-motor-lobby",
+      "use": "Kinetica. A 70 m metallic spine joins the two towers. Five hundred steel pipes form a light web suspended over the entrance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://aluvisa.com/proyecto/equus-333/",
+      "use": "Aluvisa. Unitized glass curtain walls by Aluvisa to a Duda|Paine design, fitted 2013–14."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.skyscrapercenter.com/building/equus-333_paul-rivera-inc5.jpg",
+      "use": "Paul Rivera Inc. via Council on Vertical Urbanism, undated. Deep blue strip windows project from the two outer ends of the paler reflective bodies. Both crowns rise over those bands."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.skyscrapercenter.com/building/equus-333_paul-rivera-inc4.jpg",
+      "use": "Paul Rivera Inc. via Council on Vertical Urbanism, undated. A luminous stone lobby and slender columns are visible below the overhang. Rows of horizontal sunshades turn around the side."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://kineticagroup.com/public/assets/images/06_Equus/02_final_Look/02_1057x1878_Equus_333_Duda_Paine_metallic_structure_steel_steel_metalwork_fabrication_metalworking_weldingmegastructure_complex_geometry_metallic_metal_building_Mexico_Final_Look.jpg",
+      "use": "Kinetica, photographer unspecified, undated. The shallow double curve is open between slender horizontal tubes and triangular side trusses. The lobby fronts behind it are rounded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://kineticagroup.com/public/assets/images/06_Equus/02_final_Look/01_1057x1878_Equus_333_Duda_Paine_metallic_structure_steel_steel_metalwork_fabrication_metalworking_weldingmegastructure_complex_geometry_metallic_metal_building_Mexico_Final_Look.jpg",
+      "use": "Kinetica, photographer unspecified, undated. Overhead truss meets the tower just over its cylindrical lobby columns. Fine vertical aluminum fins rise past the canopy line."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pladis.com/wp-content/uploads/2024/04/HERO.png",
+      "use": "Pladis, photographer unspecified, undated. The landscaped walk and office approach form a raised structure held behind a line of exposed concrete braces. The pool garden steps up at the opposite end."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pladis.com/wp-content/uploads/2024/04/10.png",
+      "use": "Pladis, photographer unspecified, undated. A curved arrival court sits between the stepped lawns, leading to two office lobbies below a common canopy and towards the pale residential building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pladis.com/wp-content/uploads/2024/04/3-4.png",
+      "use": "Pladis, photographer unspecified, undated. The golf-side slope supports a line of planted water basins in front of the office lobbies. The canopy spans the gap between them."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pladis.com/wp-content/uploads/2024/04/6.png",
+      "use": "Pladis, photographer unspecified, undated. Selected trees glow in the reflective pool against a bright stone lobby. The office glass remains dark except for its lit rooms."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/equus-333-torre-3/32599",
+      "use": "Council on Vertical Urbanism. The residential tower at number 335 has a height of 96.3 m and 24 above-ground floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.dudapaine.com/wp-content/uploads/2022/02/DPA_Equus_11.jpg",
+      "use": "Duda|Paine Architects, photographer unspecified, undated. A pool and landscaped terrace extend from the curved balcony face, with an independent entrance annex below and trees to the east."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.dudapaine.com/wp-content/uploads/2022/02/DPA_Equus_13-scaled.jpg",
+      "use": "Paul Rivera Inc. via Duda|Paine Architects, undated. The continuous glass balcony fronts curve around the south corner. Brown undersides contrast with the pale stone side."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.dudapaine.com/wp-content/uploads/2022/02/DPA_Equus_12-scaled.jpg",
+      "use": "Duda|Paine Architects, photographer unspecified, undated. A pair of narrow recessed window stacks breaks the stone wall into vertical bays, separated every few stories by heavy bands."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.dudapaine.com/wp-content/uploads/2022/11/EQUUS_41-scaled.jpg",
+      "use": "Paul Rivera Inc. via Duda|Paine Architects, undated. Deep entrance recess with tall glass, a slender dark steel canopy and a circular water feature in the court."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.dudapaine.com/wp-content/uploads/2022/11/IMG_0708-scaled.jpg",
+      "use": "Duda|Paine Architects, photographer unspecified, undated. A rounded side pool flows into a long rectangular section. Warm soffits contrast with green glass balcony fascias above the glazed amenity floor."
+    }
+  ]
+}

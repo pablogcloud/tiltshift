@@ -3478,5 +3478,529 @@
   "berlin-hauptbahnhof/berlin-hauptbahnhof": {
     "tiles": "https://tiles.tiltshiftmaps.com/examples/3e82b552/",
     "images": "0c80a8c74977cf13"
+  },
+  "monterrey-aceria-hylsa/aceria-hylsa": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/383c7691/",
+    "images": "6a273186a353ef96"
+  },
+  "monterrey-aeropuerto-mty-terminal-b/aeropuerto-mty-terminal-b": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/26c88297/",
+    "images": "724578b5b547ad54"
+  },
+  "monterrey-alterna-obispado/alterna-obispado": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/6eeb04cf/",
+    "images": "7eb1c5761666b9a1"
+  },
+  "monterrey-angeles-valle-oriente/angeles-valle-oriente": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/2f0e86c8/",
+    "images": "3e571f134ad50a6e"
+  },
+  "monterrey-antigua-presidencia-garcia/antigua-presidencia-garcia": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/54f3703e/",
+    "images": "e3c7d9bc35dbc90e"
+  },
+  "monterrey-antiguo-palacio-federal/antiguo-palacio-federal": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/f1cfeff1/",
+    "images": "389d1a76da3e5671"
+  },
+  "monterrey-antiguo-palacio-municipal/antiguo-palacio-municipal": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/919e0a43/",
+    "images": "5d280134512f356a"
+  },
+  "monterrey-arco-de-la-independencia/arco-de-la-independencia": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/078b7911/",
+    "images": "dfc7cce82260c815"
+  },
+  "monterrey-arena-borregos/arena-borregos": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/a6591d95/",
+    "images": "0e3a7c367571bab1"
+  },
+  "monterrey-arena-monterrey/arena-monterrey": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/3dcacc47/",
+    "images": "a541cc242aff0652"
+  },
+  "monterrey-auditorio-banamex/auditorio-banamex": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/f98227a8/",
+    "images": "5d66a0ef88826b29"
+  },
+  "monterrey-auditorio-luis-elizondo/auditorio-luis-elizondo": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/594fc7fd/",
+    "images": "e1ef6d775ea904f2"
+  },
+  "monterrey-auditorio-san-pedro/auditorio-san-pedro": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/da288e29/",
+    "images": "8cf72d0ffbef3214"
+  },
+  "monterrey-banco-mercantil/banco-mercantil": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/d3e583e5/",
+    "images": "c08e48a7ebe7b5c5"
+  },
+  "monterrey-barrio-w/barrio-w": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/2331c905/",
+    "images": "c48d1fa358a6b01a"
+  },
+  "monterrey-basilica-del-roble/basilica-del-roble": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/279b2115/",
+    "images": "0479a20fee39eb05"
+  },
+  "monterrey-bibliotec/bibliotec": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/06c7b6e0/",
+    "images": "9adcc299bf6f2ac4"
+  },
+  "monterrey-biblioteca-raul-rangel-frias/biblioteca-raul-rangel-frias": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/2ff42c47/",
+    "images": "1bc51c3fa7527b67"
+  },
+  "monterrey-casa-del-campesino/casa-del-campesino": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/59f67d85/",
+    "images": "4a2fdc75f3389df2"
+  },
+  "monterrey-casino-monterrey/casino-monterrey": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/629d8a98/",
+    "images": "c7f275616d1993d5"
+  },
+  "monterrey-catedral-metropolitana/catedral-metropolitana": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/1e2872ae/",
+    "images": "a239360225594e9b"
+  },
+  "monterrey-centro-artes-nave-dos/centro-artes-nave-dos": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/44da1d3c/",
+    "images": "493f1f2e26488b82"
+  },
+  "monterrey-centro-artes-nave-uno/centro-artes-nave-uno": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/e69568ce/",
+    "images": "daafce3e60e7e556"
+  },
+  "monterrey-centro-medico-ave/centro-medico-ave": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/22014851/",
+    "images": "3c28d2e14d0ebae7"
+  },
+  "monterrey-centro-roberto-garza-sada/centro-roberto-garza-sada": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/09fde0e2/",
+    "images": "e6c5f258c2c24232"
+  },
+  "monterrey-cerveceria-cuauhtemoc/cerveceria-cuauhtemoc": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/92826263/",
+    "images": "2ae754704228b879"
+  },
+  "monterrey-cetec/cetec": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/e31bf1e2/",
+    "images": "ea0114f840ac41bf"
+  },
+  "monterrey-cintermex/cintermex": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/663407de/",
+    "images": "90aec664b3e7970a"
+  },
+  "monterrey-colegio-civil/colegio-civil": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/5e66113b/",
+    "images": "41a6e3bbfd388dac"
+  },
+  "monterrey-condominio-acero/condominio-acero": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/17971ffc/",
+    "images": "60b341af7695e191"
+  },
+  "monterrey-condominio-atria/condominio-atria": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/767e6902/",
+    "images": "33d7e43f2aba842d"
+  },
+  "monterrey-condominio-monterrey/condominio-monterrey": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/4a450a91/",
+    "images": "2e97ce933423842e"
+  },
+  "monterrey-dana/dana": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/5023986f/",
+    "images": "81aea8e7cbe1770b"
+  },
+  "monterrey-dolores/dolores": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/894c3ac4/",
+    "images": "e4b01b3422fd5490"
+  },
+  "monterrey-edificio-latino/edificio-latino": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/4248edda/",
+    "images": "9e1a6fde5b1f2d75"
+  },
+  "monterrey-el-arbol/el-arbol": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/ef9a3658/",
+    "images": "a6f09ca49f6a15a2"
+  },
+  "monterrey-el-blanqueo/el-blanqueo": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/2c1b6e1b/",
+    "images": "9a2814623d4b9a51"
+  },
+  "monterrey-el-capitolio/el-capitolio": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/daa952bc/",
+    "images": "419b5bbdbd780750"
+  },
+  "monterrey-equus-333/equus-333": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/0986559b/",
+    "images": "dbc6bc2387ad18ae"
+  },
+  "monterrey-estacion-cadereyta/estacion-cadereyta": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/fb9ebbad/",
+    "images": "273f232e2df004b9"
+  },
+  "monterrey-estacion-del-golfo/estacion-del-golfo": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/7f53dfab/",
+    "images": "ed34d54f7834870c"
+  },
+  "monterrey-estacion-hidalgo/estacion-hidalgo": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/d35201c6/",
+    "images": "3c24f2df471b6023"
+  },
+  "monterrey-estacion-san-juan/estacion-san-juan": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/abcecc94/",
+    "images": "28b50d734029eaf0"
+  },
+  "monterrey-estadio-bbva/estadio-bbva": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/b5b1ec6c/",
+    "images": "6809e566e38c063d"
+  },
+  "monterrey-estadio-mobil-super/estadio-mobil-super": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/871f5be4/",
+    "images": "b5e30fb6bb750aa2"
+  },
+  "monterrey-estadio-universitario/estadio-universitario": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/00508c1a/",
+    "images": "85fbe6376022b39d"
+  },
+  "monterrey-estoa-udem/estoa-udem": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/ada4aec2/",
+    "images": "7fc0eccb15836d09"
+  },
+  "monterrey-gran-hotel-ancira/gran-hotel-ancira": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/88e8eca5/",
+    "images": "8438c2617199d7c1"
+  },
+  "monterrey-guadalupe-carmen/guadalupe-carmen": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/261963ab/",
+    "images": "c82e650d215fb5ba"
+  },
+  "monterrey-guadalupe-san-pedro/guadalupe-san-pedro": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/3aeab43d/",
+    "images": "a4e9ace3c6e28d9e"
+  },
+  "monterrey-horno-1/horno-1": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/5fdf4d2b/",
+    "images": "25461689c1a37ba0"
+  },
+  "monterrey-horno-3/horno-3": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/e9e8622b/",
+    "images": "c8d9c4b29280b723"
+  },
+  "monterrey-hospital-zambrano-hellion/hospital-zambrano-hellion": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/ce3f5c83/",
+    "images": "204a9cd0d5c6d2a6"
+  },
+  "monterrey-hotel-sheraton-ambassador/hotel-sheraton-ambassador": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/3f458a20/",
+    "images": "8e41e42a05fb5b8b"
+  },
+  "monterrey-jw-marriott-valle/jw-marriott-valle": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/dadfbdd7/",
+    "images": "09d7653f0526e2ac"
+  },
+  "monterrey-la-capital/la-capital": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/36e9842f/",
+    "images": "f5ffa3414bd7a374"
+  },
+  "monterrey-la-nube/la-nube": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/c7ac2323/",
+    "images": "0aa30beda0eaf639"
+  },
+  "monterrey-la-purisima/la-purisima": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/a0011e85/",
+    "images": "a95506793a6c9fc3"
+  },
+  "monterrey-las-fridas/las-fridas": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/91c13d42/",
+    "images": "d62e9338d1fd2454"
+  },
+  "monterrey-levana-oriente/levana-oriente": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/ba4ce389/",
+    "images": "a063824eb33bb3f9"
+  },
+  "monterrey-levana-poniente/levana-poniente": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/9fc48ef5/",
+    "images": "fa873054b05d1479"
+  },
+  "monterrey-liu-este/liu-este": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/7b49db72/",
+    "images": "8dfb92aefbdca24d"
+  },
+  "monterrey-liu-oeste/liu-oeste": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/2a01e0c9/",
+    "images": "1e035642fd9ec21f"
+  },
+  "monterrey-loreto-apodaca/loreto-apodaca": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/6ddeb969/",
+    "images": "1e1ed6b310987ae3"
+  },
+  "monterrey-los-arcangeles-iii/los-arcangeles-iii": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/61c15270/",
+    "images": "6252a54a7dabdd43"
+  },
+  "monterrey-lovft-valle-poniente/lovft-valle-poniente": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/c7449099/",
+    "images": "401e33963ea4d9a8"
+  },
+  "monterrey-magma-towers/magma-towers": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/5c903e2f/",
+    "images": "bcc213254606ffa2"
+  },
+  "monterrey-marco/marco": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/be903e7d/",
+    "images": "85e1487c6c695ad2"
+  },
+  "monterrey-metropolitan-i/metropolitan-i": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/907b6c25/",
+    "images": "7bff019e7c418e9f"
+  },
+  "monterrey-metropolitan-ii/metropolitan-ii": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/44e977c8/",
+    "images": "3e89fdaae4c4c0f6"
+  },
+  "monterrey-micropolis/micropolis": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/bd8dd256/",
+    "images": "c4486e1bd6e3d1f3"
+  },
+  "monterrey-museo-de-historia-mexicana/museo-de-historia-mexicana": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/450fe846/",
+    "images": "0f0351fa457d1bac"
+  },
+  "monterrey-museo-del-noreste/museo-del-noreste": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/26a456b0/",
+    "images": "13197cc4b7789d92"
+  },
+  "monterrey-museo-la-milarca/museo-la-milarca": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/0dd28cd7/",
+    "images": "ac9bbf87fdb717a8"
+  },
+  "monterrey-museo-vidrio/museo-vidrio": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/5f31cc37/",
+    "images": "a3afe9bebd3714c2"
+  },
+  "monterrey-nave-generadores/nave-generadores": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/b1dfbb77/",
+    "images": "d98b80cf541b3aea"
+  },
+  "monterrey-nave-lewis/nave-lewis": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/94304d26/",
+    "images": "575323aa44ace774"
+  },
+  "monterrey-pabellon-m/pabellon-m": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/20426024/",
+    "images": "6aebc18230462ff5"
+  },
+  "monterrey-pabellon-sopladores/pabellon-sopladores": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/76f8abb9/",
+    "images": "bc3d4d5cbc5b00d4"
+  },
+  "monterrey-palacio-de-gobierno/palacio-de-gobierno": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/7504ba1a/",
+    "images": "82c475dfe67c019d"
+  },
+  "monterrey-palacio-municipal/palacio-municipal": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/cdb2e279/",
+    "images": "a7f32c0f8dac549f"
+  },
+  "monterrey-palacio-municipal-escobedo/palacio-municipal-escobedo": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/c68e3075/",
+    "images": "d7101936f5248d7d"
+  },
+  "monterrey-palacio-municipal-guadalupe/palacio-municipal-guadalupe": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/ab71dafd/",
+    "images": "09490530a9160e1e"
+  },
+  "monterrey-perpetuo-socorro/perpetuo-socorro": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/24738e30/",
+    "images": "6d9e19d8645739ac"
+  },
+  "monterrey-planetario-alfa/planetario-alfa": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/16cbfc08/",
+    "images": "f601cfc6d9f8eb9a"
+  },
+  "monterrey-puntacero/puntacero": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/49e62fbe/",
+    "images": "86319a3ca1cc8823"
+  },
+  "monterrey-rectoria-tec/rectoria-tec": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/5a2345b8/",
+    "images": "ea5a6cd1c9b10d7b"
+  },
+  "monterrey-rectoria-uanl/rectoria-uanl": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/ee16c8a5/",
+    "images": "8ef5753f82362e89"
+  },
+  "monterrey-sagrado-corazon/sagrado-corazon": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/6f42e9f9/",
+    "images": "3290c28edd471f76"
+  },
+  "monterrey-salon-fama-beisbol/salon-fama-beisbol": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/4906f384/",
+    "images": "2375380c459887d0"
+  },
+  "monterrey-san-juan-cadereyta/san-juan-cadereyta": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/4e00aeb1/",
+    "images": "d19eda9b04f6f444"
+  },
+  "monterrey-san-juan-garcia/san-juan-garcia": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/fd78cf18/",
+    "images": "8d0d950cdb824813"
+  },
+  "monterrey-san-nicolas-de-bari/san-nicolas-de-bari": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/9e87c5f4/",
+    "images": "4a385ab5a7a3d613"
+  },
+  "monterrey-santo-cristo-garcia/santo-cristo-garcia": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/520856bf/",
+    "images": "0acb051cce3d900b"
+  },
+  "monterrey-santuario-de-fatima/santuario-de-fatima": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/38c49af7/",
+    "images": "c2c891602cc03e98"
+  },
+  "monterrey-saqqara-i/saqqara-i": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/05b5c880/",
+    "images": "6cfe76deacae0d1c"
+  },
+  "monterrey-saqqara-ii/saqqara-ii": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/0a379a0f/",
+    "images": "ecfa7e64b18f010f"
+  },
+  "monterrey-semillero-purisima/semillero-purisima": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/abb01bfb/",
+    "images": "2d4e3015d531160f"
+  },
+  "monterrey-senor-de-la-expiracion/senor-de-la-expiracion": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/aa22a79f/",
+    "images": "710abfd64d29f9fa"
+  },
+  "monterrey-terminal-aeropuerto-del-norte/terminal-aeropuerto-del-norte": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/e3d68ea2/",
+    "images": "4a930ebed4f9676a"
+  },
+  "monterrey-torre-411/torre-411": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/1d3d0ac7/",
+    "images": "0a526419277f3a57"
+  },
+  "monterrey-torre-alberi/torre-alberi": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/b3a9961f/",
+    "images": "9c8331bb2cce9e22"
+  },
+  "monterrey-torre-albia/torre-albia": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/20ba6e53/",
+    "images": "475afaf414e2288f"
+  },
+  "monterrey-torre-altreca/torre-altreca": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/6152800e/",
+    "images": "eedb6221091a4d3a"
+  },
+  "monterrey-torre-avalanz/torre-avalanz": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/adab10bd/",
+    "images": "ee409f5807e60de6"
+  },
+  "monterrey-torre-banorte-sur/torre-banorte-sur": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/7ecffbed/",
+    "images": "46f4ec51db720727"
+  },
+  "monterrey-torre-bh-lifework/torre-bh-lifework": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/dad4cfe3/",
+    "images": "e21c9734df200dd0"
+  },
+  "monterrey-torre-chroma/torre-chroma": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/98f4a6c3/",
+    "images": "893c03df1a77fa10"
+  },
+  "monterrey-torre-citica/torre-citica": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/74c211ea/",
+    "images": "82587acbc5883fd4"
+  },
+  "monterrey-torre-ciudadana/torre-ciudadana": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/aceb67a7/",
+    "images": "4a9edfa1093dfcfd"
+  },
+  "monterrey-torre-comercial-america/torre-comercial-america": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/0ff98be9/",
+    "images": "56f051482012b3b5"
+  },
+  "monterrey-torre-helice/torre-helice": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/d1f0c11a/",
+    "images": "da5701eecfa53ac1"
+  },
+  "monterrey-torre-helicon/torre-helicon": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/4a46cafd/",
+    "images": "5dcc3a0d6304d805"
+  },
+  "monterrey-torre-in/torre-in": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/d3f884b2/",
+    "images": "b50681648cf0cdf4"
+  },
+  "monterrey-torre-kima/torre-kima": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/aa95567a/",
+    "images": "a489637addd7dea6"
+  },
+  "monterrey-torre-koi/torre-koi": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/2deceef9/",
+    "images": "6785f592d6f58cc1"
+  },
+  "monterrey-torre-levant-dinastia/torre-levant-dinastia": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/2de13377/",
+    "images": "99d2b0ab43ac50c3"
+  },
+  "monterrey-torre-luzia/torre-luzia": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/2c022df5/",
+    "images": "39171ef2e125da7b"
+  },
+  "monterrey-torre-miravalle/torre-miravalle": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/bb9a76ee/",
+    "images": "5644b53032ce94a3"
+  },
+  "monterrey-torre-morada-i/torre-morada-i": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/4fd6c627/",
+    "images": "480e3af9cfbb19a3"
+  },
+  "monterrey-torre-morada-ii/torre-morada-ii": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/fb83484a/",
+    "images": "55e49c44ff97746a"
+  },
+  "monterrey-torre-mun/torre-mun": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/4a62b5f6/",
+    "images": "98dd3aa336e3065c"
+  },
+  "monterrey-torre-murano/torre-murano": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/c255db80/",
+    "images": "d9f9b64725924bc5"
+  },
+  "monterrey-torre-sofia/torre-sofia": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/4389fb0f/",
+    "images": "9ae94ae9367862b3"
+  },
+  "monterrey-torre-tanarah/torre-tanarah": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/999053b0/",
+    "images": "bc87cfec199dff45"
+  },
+  "monterrey-torre-vento/torre-vento": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/3d09e630/",
+    "images": "8a6e62cf35f986e1"
+  },
+  "monterrey-torre-vertice/torre-vertice": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/fb6f822d/",
+    "images": "b6c3d2502028b645"
+  },
+  "monterrey-torres-acacia/torres-acacia": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/6dadd54d/",
+    "images": "a94b232793abbe4c"
+  },
+  "monterrey-torres-balzac/torres-balzac": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/6d1709e7/",
+    "images": "d64b348ab3bcdea5"
+  },
+  "monterrey-trebol-park/trebol-park": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/03329cd6/",
+    "images": "e6d3e78b17d17e33"
+  },
+  "monterrey-west-valle-poniente/west-valle-poniente": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/7d5ded39/",
+    "images": "6182d6e417b26999"
   }
 }

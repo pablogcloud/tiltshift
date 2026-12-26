@@ -1,0 +1,136 @@
+{
+  "id": "monterrey-perpetuo-socorro",
+  "name": "Monterrey",
+  "origin": [
+    -100.31644932,
+    25.67763294
+  ],
+  "scale": [
+    100389.38274090427,
+    110783.07583072713
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C26A3 (2026), LiDAR 5 m G14C26A3 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "perpetuo-socorro",
+    "name": "Iglesia del Perpetuo Socorro",
+    "center": [
+      -100.31642778,
+      25.67759459
+    ],
+    "zoom": 19.4,
+    "pitch": 62.0,
+    "bearing": -114.0,
+    "altitude": 14.24
+  },
+  "ground": [
+    [
+      23.433,
+      -18.766
+    ],
+    [
+      26.824,
+      8.494
+    ],
+    [
+      -1.726,
+      12.045
+    ],
+    [
+      -1.665,
+      12.541
+    ],
+    [
+      -16.044,
+      14.33
+    ],
+    [
+      -16.807,
+      8.197
+    ],
+    [
+      -19.298,
+      8.507
+    ],
+    [
+      -23.693,
+      5.255
+    ],
+    [
+      -24.69,
+      -2.764
+    ],
+    [
+      -21.272,
+      -7.371
+    ],
+    [
+      -18.782,
+      -7.681
+    ],
+    [
+      -19.496,
+      -13.426
+    ]
+  ],
+  "replace": [
+    [
+      [
+        22.224,
+        -17.789
+      ],
+      [
+        25.403,
+        7.764
+      ],
+      [
+        -2.731,
+        11.263
+      ],
+      [
+        -2.649,
+        11.918
+      ],
+      [
+        -15.292,
+        13.491
+      ],
+      [
+        -16.052,
+        7.378
+      ],
+      [
+        -19.208,
+        7.77
+      ],
+      [
+        -22.725,
+        4.771
+      ],
+      [
+        -23.585,
+        -2.145
+      ],
+      [
+        -20.984,
+        -6.51
+      ],
+      [
+        -17.828,
+        -6.902
+      ],
+      [
+        -18.552,
+        -12.717
+      ]
+    ]
+  ]
+}
