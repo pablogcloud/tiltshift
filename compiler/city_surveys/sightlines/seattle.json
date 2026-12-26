@@ -1,0 +1,92 @@
+{
+  "amazon-spheres": {
+    "bearing": -93,
+    "pitch": 52,
+    "manifest": "b84e4e1d6e95e9a0227eb5c89ee9040ef55f59c305c0e7b05c3554ad49769c60",
+    "mesh": "f396dc9e645904b5572639306e1a356709ee65b7a59660e52d3f0d1622269c63"
+  },
+  "benaroya-hall": {
+    "bearing": -60,
+    "pitch": 51,
+    "manifest": "9a98e6c745eb4f089b001c9ed33c1197336da9e3bbd1d81129be7e977334fcb1",
+    "mesh": "02fe2dbb0abdfe5700fba25486334b8083ad2f0b513ddc86a2f66b8153e803e2"
+  },
+  "fifth-avenue-theatre": {
+    "bearing": -10,
+    "pitch": 54,
+    "manifest": "70532b08e5ccb7a7d781d6a34c54d22f9574732927d3aba150aa94c724e485aa",
+    "mesh": "f6057234c1474f8bca29bc1c4225444b7468aee544e88d4096a98d9269602a8f"
+  },
+  "first-methodist-sanctuary": {
+    "bearing": 161,
+    "pitch": 46,
+    "manifest": "3ba02c7403dd771ad13b562b2ceb7e1d96ce9f86c551ebb7dd89a940fa0a9f38",
+    "mesh": "54bee01348a719a3d927abf75c457b225df03ea178bcae11b9b2844c1ac95140"
+  },
+  "king-street-station": {
+    "bearing": -42,
+    "pitch": 52,
+    "manifest": "cee0730bddae4eb713c556fe8992c043df6957bab109b1f9f12f3bb5a8e366b3",
+    "mesh": "3adad235bf65cb36982029a3f8a6ee8cfc39f45794e6e6286b7c32e854a1c426"
+  },
+  "main-arcade": {
+    "bearing": -89,
+    "pitch": 52,
+    "manifest": "a1d359ac4946c1da7193d3ebe9bc9930f2e12dc00f03589efc49859e33c77811",
+    "mesh": "53f8ced65523344230da42bbe5ce3b24df58dea26eea80fbe8b24bfb455dd74b"
+  },
+  "monorail-station": {
+    "bearing": -67,
+    "pitch": 60,
+    "manifest": "ee4172f31fd516bfa78fcb9dc61a56a4de144c3424f8bf43c3e04c426cca1beb",
+    "mesh": "b114d6f358571eac258769261e8b67efbb6d8eabe0c035690c28bec9a32c6cfd"
+  },
+  "pacific-place": {
+    "bearing": 33,
+    "pitch": 56,
+    "manifest": "7f24d44be9b7ca25fb6db6fb3dc6ef6b76959f3f796f6e56540fd4b18ee57050",
+    "mesh": "5976aadec435082ea48140413187e17afc136d3f3535ab1b528963bdebcfab2a"
+  },
+  "rainier-square-tower": {
+    "bearing": 116,
+    "pitch": 52,
+    "manifest": "1b6c9de7aae7884de98fdfc28a7dab4da32c8778318dc28049be70d0dea333c1",
+    "mesh": "ff06f6c7dd9dff7dc9e7b44df5ef2431bcd93a2380d8e4f88ddc670a6abade6d"
+  },
+  "seattle-central-library": {
+    "bearing": 87,
+    "pitch": 54,
+    "manifest": "79f530ba7693838222958c328cb6f034959e8ac6ce70bd6e3a74550905894684",
+    "mesh": "958ff8f91d80ed904ecd95065dd1e5b24a8c559ec8f3ba6a5f65ad7ff6884fa1"
+  },
+  "seattle-seattle-convention-center-arch": {
+    "bearing": 106,
+    "pitch": 52,
+    "manifest": "80201915e55d3338d1678561248abc2a69d4022f8e84453a9a5135d7b724533f",
+    "mesh": "66a8baa597b7d911d65046dea2626a86eae9e51f905cf407d7fe45a132fd9fe2"
+  },
+  "seattle-seattle-paramount-theatre": {
+    "bearing": 143,
+    "pitch": 57,
+    "manifest": "a8439dea708f49339f5cd1241681e9a5bd252882f584f88fa796112cae5c374e",
+    "mesh": "99cd2bb807b6112f6ff4d8380eb1cc80884ab2dfc369ea465ff975269fbeb289"
+  },
+  "sorrento-hotel": {
+    "bearing": -93,
+    "pitch": 60,
+    "manifest": "8fb854c42a22f07ad95476f6a60ece9642aa34110df9d760deb4ac50555ac4e2",
+    "mesh": "f47fcbed2bf8060c240bb00c9ccc2b959ed93bd60fdfaa30cd30afa3ab9ce10a"
+  },
+  "the-martin": {
+    "bearing": -67,
+    "pitch": 48,
+    "manifest": "add0ce6af9af300b038140c329ae2ab82705d4ee72d8257bf821158ffbf00513",
+    "mesh": "89c7ca2e5b72b933df0021c1fac164b2d262f701239a833ee05737c06a701c20"
+  },
+  "town-hall": {
+    "bearing": 123,
+    "pitch": 49,
+    "manifest": "7f4c8f7aafd8ae3ddd38a299b8813ba53c26e0fdc7dd828df80b13a7fe971052",
+    "mesh": "a4408de32e3f87de86d7bddc87f713868006c0f1289afc5f00326c12291c1c6a"
+  }
+}

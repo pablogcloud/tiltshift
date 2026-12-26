@@ -32,6 +32,47 @@ def sha(path):
         return file_digest(f, "sha256").hexdigest()
 
 
+def survey_angles(survey):
+    """Only the listed, reviewed cameras need to clear a new neighboring roof."""
+    if not re.fullmatch("[a-z0-9]+(-[a-z0-9]+)*", survey):
+        raise ValueError("Invalid survey name")
+    path = CONFIG / "sightlines" / (survey + ".json")
+    if not path.is_file():
+        return {}
+    views = json.loads(path.read_bytes())
+    if not isinstance(views, dict):
+        raise ValueError("Expected a sightline register")
+    for key, view in views.items():
+        if (
+            not isinstance(view, dict)
+            or set(view) != {"manifest", "mesh", "bearing", "pitch"}
+            or not all(
+                isinstance(view[k], str) and re.fullmatch("[0-9a-f]{64}", view[k])
+                for k in ("manifest", "mesh")
+            )
+        ):
+            raise ValueError(f"Invalid sightline inputs for {key}")
+        if (
+            any(type(view[k]) not in (float, int) for k in ("bearing", "pitch"))
+            or not -180 <= view["bearing"] < 180
+            or not 0 <= view["pitch"] <= 65
+        ):
+            raise ValueError(f"Invalid sightline angles for {key}")
+    return views
+
+
+def survey_view(model, views, files, folder):
+    """A revised source camera or mesh always keeps its own authored view."""
+    view = views.get(model["id"])
+    if (
+        view is None
+        or files[folder + "/city.json"] != view["manifest"]
+        or files[folder + "/" + model["file"]] != view["mesh"]
+    ):
+        return model
+    return dict(model, bearing=view["bearing"], pitch=view["pitch"])
+
+
 def config_for(name):
     if not re.fullmatch("[a-z0-9]+(-[a-z0-9]+)*", name):
         raise ValueError("Invalid city id")
@@ -171,6 +212,7 @@ def regions(city, assets):
     index = json.loads((assets / "assets.json").read_text())
     if index["survey"] != city.key:
         raise ValueError("Wrong asset directory")
+    views = survey_angles(city.key)
     lots = {r["lot"]["id"]: r["lot"] for r in index["lots"]}
     if len(lots) != len(index["lots"]) or {lot["name"].split(",")[0] for lot in lots.values()} != set(
         city.config["lots"]
@@ -227,7 +269,7 @@ def regions(city, assets):
                     if target.exists():
                         raise ValueError("Conflicting mesh " + model[field])
                     shutil.copyfile(path, target)
-            yield model, data["attribution"]
+            yield survey_view(model, views, index["files"], folder), data["attribution"]
 
 
 def landmark_masks(models, combine=False):
