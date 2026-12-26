@@ -8,8 +8,10 @@ import {gunzipSync,gzipSync} from 'node:zlib';
 import {FORMAT,packer} from '../../scripts/pack.mjs';
 import {source} from '../modules.mjs';
 import {Kernel,binary,city,difference,typescript} from './compare.mjs';
-import {randomTile,randomTerrain,rng} from './random.mjs';
+import {runPool} from './pool.mjs';
+import {randomTile,rng} from './random.mjs';
 
+const codecWorker=new URL('./worker.mjs',import.meta.url);
 const pack=await packer(),exact=b=>b.buffer.slice(b.byteOffset,b.byteOffset+b.length);
 const cities=readdirSync('tiles').filter(c=>c!=='earth'&&existsSync(`tiles/${c}/city.json`));
 // Fault injection and worker tests need a city with pavement tiles.
@@ -18,42 +20,29 @@ assert.ok(fixture);
 
 // ALL=1 goes through every tile instead of every fiftieth.
 test('packed tiles of every city draw the same mesh and are much smaller',{timeout:1800000},async()=>{
-  const kernel=await Kernel.load(binary),step=process.env.ALL?1:50;
-  let before=0,after=0,kept=0;
+  const step=process.env.ALL?1:50;
+  const jobs=[];
   for(const id of cities) {
-    const {terrain,ways,masks,levels}=city(id);
-    kernel.city(terrain,ways);
+    const {levels}=city(id);
     for(const level of levels) {
       const files=readdirSync(`tiles/${id}/${level}`).filter(f=>f.endsWith('.bkt')).sort();
-      for(let i=0;i<files.length;i+=step) {
-        const file=readFileSync(`tiles/${id}/${level}/${files[i]}`),small=pack(file),at=`${id}/${level}/${files[i]}`;
-        before+=file.length;after+=(small??file).length;
-        if(!small){kept++;continue;}
-        const shapes=masks(level,files[i]),got=kernel.tile(exact(small),shapes);
-        assert.ok(got,at);
-        const want=typescript(exact(Buffer.from(gunzipSync(file))),shapes,terrain,ways);
-        assert.equal(difference(want,got),undefined,at);
-      }
+      for(let i=0;i<files.length;i+=step)jobs.push({id,level,file:files[i]});
     }
   }
+  const results=await runPool(codecWorker,jobs,{task:'packed-cities'});
+  let before=0,after=0,kept=0,traps=0;
+  for(const r of results){before+=r.before;after+=r.after;kept+=r.kept;traps+=r.traps;}
   assert.ok(after<before*.65,`${after} of ${before} bytes`);
   assert.ok(kept<10,kept+' kept');
-  assert.equal(kernel.traps,0);
+  assert.equal(traps,0);
 });
 
 test('random tiles survive packing, whatever they hold',async()=>{
-  const kernel=await Kernel.load(binary);
-  let packed=0;
-  for(let seed=0;seed<+(process.env.FUZZ||300);seed++) {
-    const {data,masks,ways}=randomTile(seed),terrain=randomTerrain(seed>>4);
-    // pack() itself compares the decoded bytes with the original.
-    const small=pack(gzipSync(new Uint8Array(data),{level:1}));
-    if(!small)continue;
-    packed++;
-    kernel.city(terrain,ways);
-    assert.equal(difference(kernel.tile(data,masks),kernel.tile(exact(small),masks)),undefined,'seed '+seed);
-  }
-  assert.ok(packed>150,packed+' packed');
+  const count=+(process.env.FUZZ||300);
+  const seeds=Array.from({length:count},(_,seed)=>seed);
+  const results=await runPool(codecWorker,seeds,{task:'packed-fuzz'});
+  const packed=results.reduce((sum,r)=>sum+r.packed,0);
+  assert.ok(packed>Math.floor(count/2),packed+' packed');
 });
 
 test('a tile that stops the encoder does not spoil the next one',()=>{

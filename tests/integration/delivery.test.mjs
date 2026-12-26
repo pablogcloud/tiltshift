@@ -6,7 +6,7 @@ import {mkdtemp,readFile,writeFile,rm} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {brotliDecompressSync,gunzipSync} from 'node:zlib';
-import {server} from '../scripts/serve.mjs';
+import {server} from '../../scripts/serve.mjs';
 
 test('serve the right representation after a build, an overlay, a range or a revalidation',async t=>{
   const overlay=await mkdtemp(join(tmpdir(),'tiltshift-delivery-'));

@@ -8,7 +8,7 @@ import {tmpdir} from 'node:os'
 import {join,resolve} from 'node:path'
 import {promisify} from 'node:util'
 import {build} from 'esbuild'
-import {address} from '../scripts/site.mjs'
+import {address} from '../../scripts/site.mjs'
 
 const run=promisify(execFile),script=resolve('scripts/tiles.mjs')
 async function setup(t){

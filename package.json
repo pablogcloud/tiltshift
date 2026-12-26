@@ -64,7 +64,8 @@
     "tiles.json"
   ],
   "scripts": {
-    "build": "node scripts/build.mjs && tsc --emitDeclarationOnly",
+    "build": "node scripts/build.mjs --types",
+    "build:fast": "node scripts/build.mjs --no-delivery",
     "start": "npm run build && node scripts/serve.mjs",
     "serve": "node scripts/serve.mjs",
     "model": "node scripts/model.mjs",
@@ -75,6 +76,8 @@
     "work": "node scripts/work.mjs",
     "preview": "node scripts/preview.mjs",
     "test": "npm run build && node --test tests/*.test.mjs tests/codec/*.test.mjs tests/loading/*.test.mjs",
+    "test:fast": "npm run build:fast && FUZZ=20 node --test tests/*.test.mjs tests/codec/*.test.mjs tests/loading/*.test.mjs",
+    "test:integration": "node --test tests/integration/*.test.mjs",
     "test:browser": "node tests/refinement.mjs && node tests/retention.mjs && node tests/continuity.mjs",
     "test:mobile": "node tests/mobile.mjs",
     "wasm": "node scripts/wasm.mjs",

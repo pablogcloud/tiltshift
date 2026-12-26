@@ -4,7 +4,7 @@ import {execFileSync} from 'node:child_process'
 import {cpSync,mkdirSync,mkdtempSync,rmSync,writeFileSync,readFileSync} from 'node:fs'
 import {resolve,join} from 'node:path'
 import {tmpdir} from 'node:os'
-import {branchArea,describe,owner,violations} from '../scripts/areas.mjs'
+import {branchArea,describe,owner,violations} from '../../scripts/areas.mjs'
 
 test('object and city ownership is precise, including untracked sources and outputs',()=>{
   const area='object/new-york/flatiron'
