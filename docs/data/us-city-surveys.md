@@ -39,7 +39,7 @@ For USGS data, horizontal coordinates are converted from Web Mercator using a lo
 
 List selected IDs from `regions` in `vegetationRegions`, as in [Ann Arbor](../../compiler/city_surveys/ann-arbor.json). Stage a fresh asset directory. The staging command verifies both tree detail levels and the original source ledgers against the release in `tiles.json`. Set `TILTSHIFT_OUT` to an existing tile directory to reuse matching files. The output keeps the regional credits, release ID and lidar and road source records.
 
-The original tree positions were inferred from local peaks in a 2 m surface grid. The compiler transfers positions through longitude and latitude, keeping each tree’s class, height, seed, variant and original zoom membership. It leaves 2.1 m around municipal footprints and landmark masks, and 3.2 m around authored stems and earlier regions’ trees. Region order resolves overlaps. The source receipt counts blocked and overlapping trees. Without `vegetationRegions`, the adapter skips this import.
+The original tree positions were inferred from local peaks in a 2 m surface grid. The compiler transfers positions through longitude and latitude, keeping each tree’s class, height, seed, variant and original zoom membership. It leaves 2.1 m around municipal footprints and landmark masks, and 3.2 m around authored stems and earlier regions’ trees. Region order resolves overlaps. A region that only lends landmarks through `regionLandmarks` brings the trees within 1 km of them. The source receipt counts blocked and overlapping trees. Without `vegetationRegions`, the adapter skips this import.
 
 ## Keep landmark roofs visible
 
