@@ -54,6 +54,16 @@ class Wires(unittest.TestCase):
 
 
 class Facades(unittest.TestCase):
+    def test_room_window_occupancy_is_sparse_and_stable(self):
+        from art import glass, room_window, window
+        color = "536772"
+        centers = [(bay * 4, 12, floor * 3.5) for floor in range(25) for bay in range(40)]
+        panes = {center: room_window(color, *center) for center in centers}
+        self.assertEqual(set(panes.values()), {window(color), glass(color)})
+        fraction = sum(tint == window(color) for tint in panes.values()) / len(panes)
+        self.assertTrue(.10 < fraction < .22)
+        self.assertEqual(panes, {center: room_window(color, *center) for center in reversed(centers)})
+
     def test_terraces_keep_their_silhouette(self):
         from art import Model, rectangle, curtain, metal
         from architecture import arcade, facade, mechanical
