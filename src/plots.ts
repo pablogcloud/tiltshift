@@ -18,6 +18,34 @@ export function plotID(r:Region) {
   return 2**50+(h>>>0);
 }
 
+/** The id of a building replaced jointly by several nearby lots, the same in every tile. */
+export function poolID(lots:readonly Region[]) {
+  const key=[...new Set(lots.map(r=>r.id))].sort().join('+');
+  let h=2166136261;
+  for(let i=0;i<key.length;i++)h=Math.imul(h^key.charCodeAt(i),16777619);
+  // Separate band from single-lot plotID (2**50), and still exact in a double.
+  return 2**51+(h>>>0);
+}
+
+export interface LotArea {lot:Region;id:number;footprints:Point[][]}
+
+/** The plot or pool id that replaces one building outline, or undefined.
+ * Single-lot matches keep their own plotID; otherwise nearby lots that each
+ * cover part of the outline are pooled in a shared local metre frame. */
+export function replacedBy(outline:LngLat[],near:readonly LotArea[]):number|undefined {
+  const hits:LotArea[]=[];
+  for(const a of near){
+    const part=share(outline.map(p=>local(a.lot,p)),a.footprints);
+    if(part>=replaced)return a.id;
+    if(part>0)hits.push(a);
+  }
+  if(hits.length<2)return;
+  hits.sort((a,b)=>a.lot.id<b.lot.id?-1:a.lot.id>b.lot.id?1:0);
+  const anchor=hits[0].lot;
+  const pooled=hits.flatMap(a=>a.lot.replace!.map(r=>r.map(p=>local(anchor,p))));
+  if(share(outline.map(p=>local(anchor,p)),pooled)>=replaced)return poolID(hits.map(a=>a.lot));
+}
+
 const mercator=([lng,lat]:LngLat):Point=>
   [(lng+180)/360,.5-Math.log(Math.tan(Math.PI/4+lat*Math.PI/360))/(2*Math.PI)];
 const geographic=(x:number,y:number):LngLat=>[x*360-180,Math.atan(Math.sinh(Math.PI*(1-2*y)))*180/Math.PI];
@@ -168,15 +196,33 @@ function encode(shapes:Ring[][]) {
 
 /** The same tile, with the buildings that each lot replaces set apart. */
 export function split(tile:ArrayBuffer,x:number,y:number,lots:Region[]):ArrayBuffer {
-  const areas=lots.map(lot=>({lot,id:plotID(lot),footprints:lot.replace!.map(ring=>ring.map(p=>local(lot,p)))}));
+  const prepared=lots.flatMap(lot=>{
+    if(!lot.replace?.length)return [];
+    const points=lot.replace.flat().map(mercator);
+    if(!points.length)return [];
+    const footprints=lot.replace.map(ring=>ring.map(p=>local(lot,p)));
+    return [{lot,id:plotID(lot),footprints,
+      minX:Math.min(...points.map(p=>p[0])),maxX:Math.max(...points.map(p=>p[0])),
+      minY:Math.min(...points.map(p=>p[1])),maxY:Math.max(...points.map(p=>p[1]))}];
+  });
   const layer=(body:Uint8Array)=>{
     const fields:ReturnType<Reader['field']>[]=[];
     for(const r=new Reader(body);r.more;)fields.push(r.field());
     if(new TextDecoder().decode(fields.find(f=>f.id===1)?.body)!=='building')return;
-    const size=(fields.find(f=>f.id===5)?.value??4096)*2**detail;
-    const at=size/2**detail;
-    const owner=([ring]:Ring[])=>areas.find(({lot,footprints})=>
-      share(ring.map(([u,v])=>local(lot,geographic((x*at+u)/size,(y*at+v)/size))),footprints)>=replaced)?.id;
+    const extent=fields.find(f=>f.id===5)?.value??4096,size=extent*2**detail;
+    const areas=prepared.map(a=>({...a,
+      minU:a.minX*size-x*extent-1,maxU:a.maxX*size-x*extent+1,
+      minV:a.minY*size-y*extent-1,maxV:a.maxY*size-y*extent+1}));
+    const owner=([ring]:Ring[])=>{
+      let minU=Infinity,maxU=-Infinity,minV=Infinity,maxV=-Infinity;
+      for(const [u,v] of ring){
+        if(u<minU)minU=u;if(u>maxU)maxU=u;
+        if(v<minV)minV=v;if(v>maxV)maxV=v;
+      }
+      const near=areas.filter(a=>a.minU<=maxU&&a.maxU>=minU&&a.minV<=maxV&&a.maxV>=minV);
+      if(!near.length)return;
+      return replacedBy(ring.map(([u,v])=>geographic((x*extent+u)/size,(y*extent+v)/size)),near);
+    };
     return join(fields.flatMap(f=>{
       if(f.id!==2)return [f.raw];
       const parts:ReturnType<Reader['field']>[]=[];

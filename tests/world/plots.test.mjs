@@ -4,7 +4,7 @@ import {PbfReader,PbfWriter} from 'pbf';
 import {VectorTile} from '@mapbox/vector-tile';
 import {source} from '../modules.mjs';
 
-const {split,plotID}=await source('src/plots.ts');
+const {split,plotID,poolID}=await source('src/plots.ts');
 const {lotRegion}=await source('src/lot.ts');
 
 const n=2**14,at=[2.36,48.857],scale=[73300,111200];
@@ -78,4 +78,32 @@ test('everything else in the tile keeps its bytes',()=>{
 test('a damaged tile is reported',()=>{
   const raw=tile(layer('building',[{id:40,rings:[house,far]}]));
   assert.throws(()=>split(raw.slice(0,-3),x,y,[home('home',0)]),/tile/);
+});
+
+test('adjacent lots collectively replace a shared podium while leaving neighbors intact',()=>{
+  const tower=(id,dx,halfW)=>lotRegion({id,name:id,origin:[at[0]+dx/scale[0],at[1]],scale,attribution:[],
+    place:{id,name:id,center:at,zoom:20,pitch:60,bearing:0,altitude:0},
+    ground:[[-halfW,-20],[halfW,-20],[halfW,20],[-halfW,20]],
+    replace:[[[-halfW,-19],[halfW,-19],[halfW,19],[-halfW,19]]]});
+  // Shared 120 m x 40 m podium: each 15 m wide tower covers ~12.5% alone, ~25% for two, ~37.5% together.
+  const podium=box(-60,-20,60,20);
+  // Neighboring building grazing the north edge (combined overlap < 5%).
+  const neighbor=box(-60,17,60,57);
+  const t1=tower('metro-1',-42.5,7.5),t2=tower('metro-2',-2.5,7.5),t3=tower('metro-3',37.5,7.5);
+  const raw=tile(layer('building',[{id:40,rings:[podium,neighbor,far]}]));
+
+  // One or two towers alone stay below the 30% threshold.
+  assert.deepEqual(new Uint8Array(split(raw,x,y,[t1])),new Uint8Array(raw));
+  assert.deepEqual(new Uint8Array(split(raw,x,y,[t1,t2])),new Uint8Array(raw));
+
+  // All three together cover > 30%, moving only the shared podium to a deterministic poolID.
+  const found=read(split(raw,x,y,[t1,t2,t3]));
+  const expectedPool=poolID([t1,t2,t3]);
+  assert.equal(expectedPool,poolID([t3,t1,t2]),'poolID is independent of lot order');
+  assert.ok(Number.isSafeInteger(expectedPool));
+  assert.ok(![t1,t2,t3].map(plotID).includes(expectedPool),'poolID is distinct from single-lot plotIDs');
+  assert.deepEqual(found.map(f=>f.id),[40,expectedPool]);
+  assert.deepEqual(found[0].rings,[neighbor,far]);
+  assert.deepEqual(found[1].rings,[podium]);
+  assert.ok(found.every(f=>f.properties.render_height===12));
 });

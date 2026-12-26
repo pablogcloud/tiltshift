@@ -4,7 +4,7 @@ import {surveyReplaces} from './survey-infill';
 import type {Batch} from './gl/scene';
 import {ease,mix,toLocal} from './camera';
 import {darkLabels,labelInk,labelDepthLimit} from './labels/type';
-import {plotID} from './plots';
+import {plotID,replacedBy} from './plots';
 import {driveway,replaced,share,type Drive} from './access';
 import {coverCredit,coverIndex,hasCover} from './cover';
 import {coverageAt,local,rootURL,solidAt,survey,type Region} from './catalog';
@@ -332,6 +332,46 @@ const buildingZoom:CalculateTileZoomFunction=(zoom,along,height,center)=>{
   // Don't flatten towers at the center when z14 heights are available.
   return Math.max(zoom>=14&&distance<=1.3*center?14:13,detail);
 };
+export interface BuildingFeature {id:number;rings:LngLat[][]}
+
+/** Building feature IDs collectively replaced across two or more active lots.
+ * A feature ID can appear in several clipped tiles; keep it visible if any
+ * loaded fragment is not covered across the active lots. */
+export function pooledReplacements(lots:readonly Region[],buildings:readonly BuildingFeature[]):number[] {
+  const areas=lots.flatMap(lot=>{
+    if(!lot.replace?.length)return [];
+    const footprints=lot.replace.map(ring=>ring.map(p=>local(lot,p)));
+    let minLng=Infinity,maxLng=-Infinity,minLat=Infinity,maxLat=-Infinity;
+    for(const ring of lot.replace)for(const [lng,lat] of ring){
+      if(lng<minLng)minLng=lng;if(lng>maxLng)maxLng=lng;
+      if(lat<minLat)minLat=lat;if(lat>maxLat)maxLat=lat;
+    }
+    if(minLng===Infinity)return [];
+    return [{lot,id:plotID(lot),footprints,
+      minLng:minLng-1e-7,maxLng:maxLng+1e-7,minLat:minLat-1e-7,maxLat:maxLat+1e-7,crosses:maxLng-minLng>180}];
+  });
+  if(areas.length<2)return [];
+  const covered=(ring:LngLat[])=>{
+    let minLng=Infinity,maxLng=-Infinity,minLat=Infinity,maxLat=-Infinity;
+    for(const [lng,lat] of ring){
+      if(lng<minLng)minLng=lng;if(lng>maxLng)maxLng=lng;
+      if(lat<minLat)minLat=lat;if(lat>maxLat)maxLat=lat;
+    }
+    if(minLng===Infinity)return false;
+    const ringCrosses=maxLng-minLng>180;
+    const near=areas.filter(a=>a.minLat<=maxLat&&a.maxLat>=minLat&&
+      (a.crosses||ringCrosses||(a.minLng<=maxLng&&a.maxLng>=minLng)));
+    return near.length>0&&replacedBy(ring,near)!==undefined;
+  };
+  const matched=new Set<number>(),unmatched=new Set<number>();
+  for(const b of buildings){
+    if(unmatched.has(b.id))continue;
+    if(b.rings.length&&b.rings.every(covered))matched.add(b.id);
+    else unmatched.add(b.id);
+  }
+  return [...matched].filter(id=>!unmatched.has(id));
+}
+
 /** Only the stock style is managed. Nothing mutates a caller's style. */
 export function bindWorld(map:Host,layer:TiltshiftLayer,source:WorldSource,labels=true,_tiles?:string,cover?:string) {
   const layers=planetLayers();
@@ -544,8 +584,12 @@ export function bindWorld(map:Host,layer:TiltshiftLayer,source:WorldSource,label
     return {drives:found,hidden:[...new Set(footprints.length?[plotID(region),...hidden]:[])],done:found.every(d=>d.properties.joined)};
   };
   let lastBatches:readonly Batch[]=[],infillIds:number[]=[],tilesChanged=true;
+  let lastPoolLots:readonly Region[]=[],pooledIds:number[]=[],poolTilesChanged=true;
   const changed=(event:{sourceId?:string;sourceDataType?:string;tile?:unknown})=>{
-    if(event.sourceId===planet&&(event.tile||event.sourceDataType==='content'))tilesChanged=true;
+    if(event.sourceId===planet&&(event.tile||event.sourceDataType==='content')){
+      tilesChanged=true;
+      poolTilesChanged=true;
+    }
   };
   map.on('sourcedata',changed);
   const replacements=()=>{
@@ -574,25 +618,35 @@ export function bindWorld(map:Host,layer:TiltshiftLayer,source:WorldSource,label
     // Its own id can hide a building before anybody looks at the tiles.
     for(const r of sites)if(!fits.has(r))fits.set(r,{drives:[],hidden:r.replace?[plotID(r)]:[]});
     const open=near?sites.filter(r=>!fits.get(r)!.done&&map.getBounds().contains(r.origin)):[];
+    let houses:BuildingFeature[]|undefined;
+    const buildings=()=>houses??=map.querySourceFeatures(planet,{sourceLayer:'building'}).flatMap(({id,geometry:g})=>
+      typeof id!=='number'?[]:[{id,rings:(g.type==='Polygon'?[g.coordinates[0]]:
+        g.type==='MultiPolygon'?g.coordinates.map(p=>p[0]):[]) as LngLat[][]}]);
     // A new lot gets its first look also when the map has come to rest.
     if(now<nextLook&&soon===undefined&&open.some(r=>fits.get(r)!.done===undefined))
       soon=window.setTimeout(()=>{soon=undefined;map.triggerRepaint();},nextLook-now);
     if(open.length&&now>=nextLook&&map.isSourceLoaded(planet)){
       nextLook=performance.now()+500;
-      let ways:LngLat[][]|undefined,houses:{id:number;rings:LngLat[][]}[]|undefined;
+      let ways:LngLat[][]|undefined;
       const streets=()=>ways??=map.querySourceFeatures(planet,{sourceLayer:'transportation',
         filter:['all',types(...driven),['!',['in',['get','brunnel'],['literal',['tunnel','bridge']]]]]}).flatMap(({geometry:g})=>
         (g.type==='LineString'?[g.coordinates]:g.type==='MultiLineString'?g.coordinates:[]) as LngLat[][]);
-      const buildings=()=>houses??=map.querySourceFeatures(planet,{sourceLayer:'building'}).flatMap(({id,geometry:g})=>
-        typeof id!=='number'?[]:[{id,rings:(g.type==='Polygon'?[g.coordinates[0]]:
-          g.type==='MultiPolygon'?g.coordinates.map(p=>p[0]):[]) as LngLat[][]}]);
       for(const r of open)fits.set(r,look(r,streets,buildings));
+    }
+    const replacing=near?sites.filter(r=>r.replace?.length):[];
+    if(replacing.length<2){
+      lastPoolLots=[];pooledIds=[];
+    }else if(poolTilesChanged||replacing.length!==lastPoolLots.length||replacing.some((r,i)=>r!==lastPoolLots[i])){
+      poolTilesChanged=false;
+      lastPoolLots=replacing;
+      pooledIds=pooledReplacements(replacing,buildings());
     }
     // The new filter reaches the tiles in the next frame. Wait until they
     // have dropped the old building, then let its neighbors cover the lot.
     for(const r of apart)if(!near||!sites.includes(r))apart.delete(r);
     if(fresh)fresh=false;
-    else if(near&&sites.some(r=>fits.has(r)&&!apart.has(r))&&map.isSourceLoaded(planet))
+    else if(near&&sites.some(r=>fits.has(r)&&!apart.has(r))&&map.isSourceLoaded(planet)&&
+        pooledIds.every(id=>without.includes(id)))
       for(const r of sites)if(fits.get(r)?.hidden.every(id=>without.includes(id)))apart.add(r);
     layer.setWorldDepth(r=>apart.has(r));
     const found=sites.flatMap(r=>fits.get(r)??[]);
@@ -602,7 +656,7 @@ export function bindWorld(map:Host,layer:TiltshiftLayer,source:WorldSource,label
       drawn=paved;
       map.getSource<GeoJSONSource>(drives)?.setData({type:'FeatureCollection',features:found.flatMap(f=>f.drives)});
     }
-    const hidden=[...new Set([...found.flatMap(f=>f.hidden),...(near?replacements():[])])].sort((a,b)=>a-b);
+    const hidden=[...new Set([...found.flatMap(f=>f.hidden),...pooledIds,...(near?replacements():[])])].sort((a,b)=>a-b);
     if(hidden.join()===without.join())return;
     without=hidden;fresh=true;
     for(const entry of layers)if('source-layer' in entry&&entry['source-layer']==='building'){
