@@ -1,0 +1,32 @@
+{
+  "id": "monterrey",
+  "name": "Monterrey",
+  "origin": [-100.296, 25.693],
+  "bounds": [-30720, -30720, 32768, 32768],
+  "survey": "mty",
+  "center": [-100.3095, 25.6695],
+  "credit": {
+    "name": "Fuente: INEGI · Google Research Open Buildings (CC BY 4.0) · ESA WorldCover 2021 (CC BY 4.0)",
+    "href": "https://www.inegi.org.mx/inegi/terminos.html"
+  },
+  "terrainStep": 32,
+  "sources": [
+    {
+      "name": "INEGI · CEM 3.0, MDE 1.5 m / LiDAR 5 m, Marco Geoestadístico 2025, DENUE, RNC 2025",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research · Open Buildings v3 & Temporal v1 2023 (CC BY 4.0)",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (CC BY 4.0)",
+      "href": "https://doi.org/10.5281/zenodo.7254221"
+    }
+  ],
+  "overviewCenters": [
+    [-100.3095, 25.6695],
+    [-100.3467, 25.6716],
+    [-100.3802, 25.6681]
+  ]
+}
