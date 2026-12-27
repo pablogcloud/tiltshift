@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "city": "bangkok-iconsiam",
+  "checked": "2026-12-27",
+  "scope": "Single plaza lot for the ICONSIAM mall, its river pavilion and two residential towers, 299 Charoen Nakhon Road, Khlong San, Bangkok.",
+  "datasets": {
+    "open-buildings-30f": {
+      "name": "Google Research, Open Buildings v3, 30f",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/30f_buildings.csv.gz",
+      "credit": "Google Research, Open Buildings v3, tile 30f (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/",
+      "sha256": {
+        "30f_buildings.csv.gz": "1d291e29c2c79e39c653a5e6c66a68e3af3945e617951a0924fcea958196a724"
+      },
+      "use": "Position, bearing and outline of the ICONSIAM mall from footprint 7P52PGG5+PW3Q (confidence 0.8669), and position and bearing of the northern tower from 7P52PGH6+5C39 (confidence 0.8245)."
+    },
+    "open-buildings-temporal-30e2c-2023-bangkok": {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, Bangkok tile 30e2c, 2023",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/30e2c_2023_06_30/tile_wHHmRWWfT5c.tif",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 30e2c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "sha256": {
+        "tile_wHHmRWWfT5c.tif": "f3f92b8c477e50162488eb925f8bc16a3c4bc7e4d64bd36c8187816ed6733575"
+      },
+      "use": "Approximate extent and height of the mall's tall block and rear wing, and the approximate position and bearing of the southern tower."
+    }
+  }
+}
