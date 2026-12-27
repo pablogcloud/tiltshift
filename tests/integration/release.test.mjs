@@ -274,3 +274,21 @@ test('the site reads whole files from the folder that has them',()=>{
   assert.equal(go("(base='/tiles/')=>base"),"(base='https://t/p/new/')=>base")
   assert.equal(go(`tiles: <s>'/tiles/'</s>`),`tiles: <s>'/tiles/'</s>`)
 })
+
+test('a sparse model scan verifies every present file without compiling a scanner',async t=>{
+  const {dir,call,source,put,extra}=await setup(t)
+  await call(source,'publish')
+  const copy=join(dir,'sparse')
+  extra.RUNNER_TEMP=join(dir,'runner')
+  extra.GITHUB_ACTIONS='true'
+  extra.TILTSHIFT_TILE_SCAN='node'
+  await call(copy,'pull','--models')
+  delete extra.TILTSHIFT_TILE_SCAN
+  const {stdout}=await call(copy,'check','--models')
+  assert.doesNotMatch(stdout,/Compiled tile scanner/)
+  await put(copy,'boston/3/1_-4.bkt','wrong survey')
+  await assert.rejects(call(copy,'check','--models'),/1 missing or changed/)
+  await put(copy,'boston/3/1_-4.bkt','tile 1')
+  await put(copy,'boston/landmarks/fenway.bkm','wrong model')
+  await assert.rejects(call(copy,'check','--models'),/1 missing or changed/)
+})

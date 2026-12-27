@@ -37,7 +37,8 @@ test('the opening pair recovers every place in menu order and the complete serve
     assert.deepEqual(waiting.map(c=>c.id).sort(),[...large].filter(c=>c!==id).sort())
     for(const other of waiting){
       assert.deepEqual(other.places,[])
-      other.places=await read(other.later)
+      assert.equal(other.later,true)
+      other.places=await read(near.later[other.id])
       delete other.later
     }
     assert.deepEqual(catalog,original)
@@ -51,4 +52,11 @@ test('a missing or differently described landmark leaves the original files in c
   assert.equal(openingPair(catalog,{id,landmarks:[{...place,name:'Station'}]}),undefined)
   assert.ok(openingPair(catalog,{id,landmarks:[{...place,height:40}]}))
   assert.deepEqual(catalog.cities[0].places,[place])
+})
+
+test('changing a deferred list keeps the opening bytes for unrelated cities',()=>{
+  const place={id:'a',name:'A'},city={id:'one',landmarks:[place]}
+  const pair=name=>openingPair({cities:[{id:'one',places:[place]},{id:'two',places:[{name}]}]},city,{two:'/start/'+name+'.json'})
+  assert.equal(JSON.stringify(pair('old')),JSON.stringify(pair('new')))
+  assert.deepEqual(pair('new').catalog.cities[1],{id:'two',places:[],later:true})
 })

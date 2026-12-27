@@ -7,7 +7,7 @@ let files,ready
 const directory='/tiles/catalog.json'
 // The deployed site has copies of the opening files at its own address. They
 // share the connection of the page instead of waiting for the tile host's.
-const {files:near={},host,pairs={}}=typeof __NEAR__==='undefined'?{}:__NEAR__
+const {files:near={},host,pairs={},later={}}=typeof __NEAR__==='undefined'?{}:__NEAR__
 // A release can send the known city's manifest and catalog together.
 // Menu order need not match model order. Reconstitute the original two
 // responses for the SDK. Other large cities only say where their places are.
@@ -15,6 +15,12 @@ async function unpack(response,id){
   if(!response)return
   const {catalog,city,fields}=await response.json()
   if(city.version!==1||city.id!==id||catalog.version!==1)return
+  // The page pins deferred lists once for all cities. Keep accepting older
+  // bundles with inline paths. Incomplete indexes fall back to the full files.
+  for(const c of catalog.cities)if(c.later===true){
+    if(!Object.hasOwn(later,c.id)||!later[c.id])return
+    c.later=later[c.id]
+  }
   const region=catalog.cities.find(c=>c.id===id)
   region.places=region.places.map(i=>Object.fromEntries(fields.map(key=>[key,city.landmarks[i][key]])))
   return {catalog,city}
