@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "id": "monterrey/jw-marriott-valle",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "The JW Marriott at Roble 670 includes the north bar, shorter return on the east of the pool, the cantilevered ballroom level and only the supporting retail and service volumes beneath it. Arboleda shops outside this extent, the offices on Roble 660 and the taller DANA condominium south of the internal podium keep their own identities. The San Pedro hotel schedule distinguishes the eight northern room levels and the five facing the pool, with floor 13 omitted. Estimate the roof heights at 51.7 and 39.9 m. Ground bays are an interpretation of a mixed retail and hotel building. The statistical Arboleda corridor cuts across the current condominium. Compare the two actual elevations and street access separately. The elevated pool photograph confirms the inside corner and mechanical screen. Municipal file JAFG-SDU-442/2024 p. 57 lists 1,218.94 m² on the top floor, 2,244.06 m² at paired levels and 4,526.89 m² on N5. The modeled plates give 1,218, 2,246 and 4,515 m² respectively. Estimate pool dimensions, roof equipment and the exact limits of the common spaces below.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1901900010384018 and 1901900010384019. Check 19e 1901900010182000001 Roble and 1901900010275600001 Paseo Encinos. The private Arboleda subdivision, 1901900010297200001, passes through finished buildings.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "Contrast 12289231, the shared Parque Oriente access on Paseo Encinos, and 12316005 in the laterally separate Cytrus offices at Roble 660. They distinguish the Arboleda development and its older western frontage. Neither is the hotel. Fibra Inn confirms the hotel at Avenida del Roble 670.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.35543235, 25.64969345 WGS84. Examine 120 m from the selected high center. The earlier western gallery reaches a 633 m terrace, above 620 to 621 m street grade on Roble. The southern area at around 610 to 615 m is a deep construction cut, before the hotel opened. Confirm the edge of this cut against the later eastern wing.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. The older gallery under the western end and the eastern cut constrain the location of the new high slab. A low service volume predates the hotel. Use finished street grade for the podium, not the depression. Exclude the neighboring Arboleda buildings and the open driveway to the east.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.35543235, 25.64969345 WGS84. Examine 120 m from the selected high center. The earlier western gallery reaches a 633 m terrace, above 620 to 621 m street grade on Roble. The southern area at around 610 to 615 m is a deep construction cut, before the hotel opened. Confirm the edge of this cut against the later eastern wing.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. The older gallery under the western end and the eastern cut constrain the location of the new high slab. A low service volume predates the hotel. Use finished street grade for the podium, not the depression. Exclude the neighboring Arboleda buildings and the open driveway to the east.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.35543235, 25.64969345. Use a 620 m square at −100.35533363, 25.64879163. Select the component about 100 m north at height at least 43 m and presence 0.50. Transform the mean projected pixel center from EPSG:32614 to WGS84. Compare the joined L at 34 m with presence 0.50 and the lower podium at 10 m with presence 0.56. Arithmetic areas are 1,239.5, 2,268 and 4,480.5 m². The effective detail is about 4 m.",
+      "use": "The 43 m threshold identifies the long north slab at 0.6 degrees counterclockwise from east. The return runs south from the eastern end. Adapt the corresponding contours to the three municipal floor areas. Check the older western retail terrace, Roble frontage and the adjacent DANA center independently. Use the relative numerical heights and room counts to estimate the two roof levels. The lower retail edges are less well resolved.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.marriott.com/es/hotels/mtyjw-jw-marriott-hotel-monterrey-valle/overview/",
+      "use": "Marriott International. Hotel name at Roble 670, outdoor swimming pool, hotel and restaurant operations."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://fibrainn.mx/assets/docs/reporte-anual-2021-vf_626c403b6399b.pdf#page=192",
+      "use": "Fibra Inn. 250 rooms, street address and opening on 3 May 2021."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://transparencia.sanpedro.gob.mx/documentosTransparenciaLinks/5306/600anexo_45150_34149.pdf#page=57",
+      "use": "San Pedro Garza García, Secretaría de Desarrollo Urbano, 2024-03-04. Hotel area table. Shared lower floors below the level 5 covered area of 4,526.89 m². N6 has 1,721.19 m² outdoors and about 2,246 m² indoors. Both wings continue through 10. The last three floors run to 14, omitting 13. The high roof is 1,218.94 m², the lower roof 1,087.87 m²."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://transparencia.sanpedro.gob.mx/documentosTransparenciaLinks/5306/600anexo_45154_34165.pdf#page=119",
+      "use": "San Pedro Garza García, Secretaría de Desarrollo Urbano, 2024-03-04. The 22,316.95 m² hotel component is distinct from DANA, Mentha, Cytrus and other commercial units within the Arboleda property."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://vitrocanceles.com.mx/portfolio/jw-marriot-cdmx/",
+      "use": "Vitrocanceles. OPD Arquitectos, Fibra Inn, completed in 2021. Clear and solar-control gray glass."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://vitrocanceles.com.mx/wp-content/uploads/2026/11/JWMarriot_01.jpg",
+      "use": "Vitrocanceles, photographer not specified, undated. The lower return has five room levels on a paved pool deck. White planters and dark cabanas line the water. The roof screen covers the lower wing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://vitrocanceles.com.mx/wp-content/uploads/2026/11/JWMarriot_02.jpg",
+      "use": "Vitrocanceles, photographer not specified, undated. Dark vertical shade fins break the glazing into paired hotel room windows. Slim metallic bands run across the long elevation."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://vitrocanceles.com.mx/wp-content/uploads/2026/11/JWMarriot_04.jpg",
+      "use": "Vitrocanceles, photographer not specified, undated. Warm bands turn off at the corner. The taller lobby projects above a low restaurant canopy and a bright ground storey."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://vitrocanceles.com.mx/wp-content/uploads/2026/11/JWMarriot_05.jpg",
+      "use": "Vitrocanceles, photographer not specified, undated. The cantilevered glass hall over a recessed stone support, eight rows of rooms and the shorter strip lights on the east are visible."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.odg.com.mx/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Ffef7udrdl2no%2F5ddw8GxEDVbzy9OXNggtB5%2F22bd812b3a826aa21f8f6f48275442cd%2FCaptura_de_pantalla_2026-01-14_a_la_s__9.33.45%C3%A2__a.m..png&w=3840&q=100",
+      "use": "ONE Development Group, photographer not specified, undated. A short dark return with a blank end faces the taller apartment building and sits above the perimeter shops."
+    }
+  ]
+}
