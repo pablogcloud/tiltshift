@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/bush-terminal-piers-park",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "The walkable waterfront of Bush Terminal Piers Park at 43rd Street, Sunset Park: the north and south pier walks, the esplanade and curved path joining them, their stone banks, the dike between the tide ponds and the detached breakwater. NYC Parks lists the place as Bush Terminal Park. It replaces no building. Measured from city survey records: outlines of both walks, the curved path, most of the esplanade, the shoreline, inner pond and breakwater. Ground heights come from the pack's USGS terrain. Estimated: the north walk is drawn 1.7 to 1.9 m above sea level against a surveyed deck elevation of 1.56 m, so that it clears the map's shore and meets the esplanade. Stone bank heights, the width of the western stone apron and the height of the stones by the south walk are judged by eye. So are the esplanade's width and line north of the north walk, where the path survey stops. Rails (1.1 m), lamps (4.7 m), benches, fences, reeds, saplings, sand patches, pavement cracks and colors are estimated from photos, as are their positions. Stones are larger and fewer than the real ones. Left out: sports fields, the restroom building, the woodland, the shore south of the south walk, Pier 6, signs and lettering. Those stay as the map draws them. Photos dated December 2025 show the north walk open and unfenced. Visitor reviews mention construction at the main 43rd Street entrance, which was not confirmed. The Parks Properties dataset returned no record at the site and the NYC Parks page could not be opened. The compressed size is above the usual target because about 1,080 individual stones line the banks.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-roadbed",
+      "record": "source_id 19350009181",
+      "use": "Outlines of the two pier walks, the curved path and the esplanade.",
+      "url": "https://data.cityofnewyork.us/d/i36f-5ih7",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 19281000201 and 19282000234",
+      "use": "Outer edge of the north walk's stone bank, its 5.12 ft deck elevation, and the low stone edge on the northern shore.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-shore",
+      "record": "source_id 19390000017 and 19390000026",
+      "use": "Shoreline around both walks, the tide pond inlet and the detached breakwater.",
+      "url": "https://data.cityofnewyork.us/d/59xk-wagz",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-water",
+      "record": "source_id 19261000039",
+      "use": "Outline of the inner tide pond.",
+      "url": "https://data.cityofnewyork.us/d/pjs3-c3z5",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3425827, Bush Terminal Park Public Restroom",
+      "use": "Confirms the park at this site. The building itself is left to the map.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-dem",
+      "record": "n41w075 tile, city terrain grid at 128 m knots around the site",
+      "use": "Ground heights under the paths and stone banks.",
+      "url": "https://data.usgs.gov/datacatalog/data/USGS%3A3a81321b-c153-416f-98b7-cc8e5f0e17c3",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC 2024 orthophoto, viewed by eye only: gray walks between pale stone banks, square end of the north walk, dike between the ponds, detached breakwater, pale rail and darker asphalt strip on the south walk, tan reeds, lamps and benches."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Bush_Terminal_Park_104.jpg",
+      "terms": "reference-only",
+      "use": "December 2025: cracked asphalt north walk without railings, stone banks, dry grasses and a few saplings."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Bush_Terminal_Park_080.jpg",
+      "terms": "reference-only",
+      "use": "October 2025: disc-topped lamps on the lawn side of the curved path and a slatted fence along the woods."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Bush_Terminal_Park_072.jpg",
+      "terms": "reference-only",
+      "use": "October 2025: gray-green balustrade with a broad pale cap beside the stones."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Bush_Terminal_Park_113.jpg",
+      "terms": "reference-only",
+      "use": "March 2026: low stone bank and the wooded shore behind it."
+    },
+    {
+      "kind": "reference",
+      "url": "https://hiddenwatersblog.wordpress.com/2018/12/04/bushpark/",
+      "terms": "reference-only",
+      "use": "South walk with stones rising beside it, wire fence and reeds by the ponds, and the history of the two walks."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nycgovparks.org/parks/bush-terminal-park",
+      "terms": "reference-only",
+      "use": "Search summary only, the page itself was blocked: park name, 43rd Street entrance and esplanade past the tide ponds."
+    }
+  ]
+}
