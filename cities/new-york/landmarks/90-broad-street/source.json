@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/90-broad-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of 90 Broad Street, the former Stone & Webster Building by Cross & Cross, between Bridge and Stone streets. Measured from NYC Open Data: site and outline (corners simplified within about 0.1 m), setback outlines and roof heights of 62.1, 80.8 and 91.1 m, dormer blocks at 69 to 73 m, central projections at about 87 m, the 94.3 m northwest roof house and the 98.1 m penthouse. The footprint record gives 97.4 m. PLUTO lists 24 floors while listings say 25. Estimated by eye: storey spacing, window and portal positions and sizes, cornice depths, parapets, corner palmettes, the Broad Street canopy, bare flagpoles, the small house north of the penthouse and the cooling plant. Stone Street is assumed to repeat the Bridge Street bays. Party wall windows beside the adjoining hotel are omitted. Colors and night rooms are illustrative. Carved ornament is reduced to blank blocks and plain fans, and the building numerals, flags and tenant signs are left out.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 816298, BIN 1000025",
+      "use": "Placement, outline, street orientation and 97.4 m roof height cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000100016",
+      "use": "90 Broad Street address, 24 floors, one building and 1930 construction year",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 816298, new-york/3/-4_-8/33",
+      "use": "Setback outlines and roof heights, dormer blocks, penthouse and removal position",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "New York City 2024 orthoimagery, inspected at zoom 20. Shows terraces on Bridge, Broad and Stone streets, a flush west side, tan roof pavers, a pale central penthouse, a ribbed northwest roof house and three cooling fans in a row south of the penthouse."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:New_York_-_New_York_City_-_NARA_-_68145720.jpg",
+      "use": "1936 oblique view. Five and three storey setbacks, 11 and 10 windows across them, dormer blocks and corner ornaments."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:New_York_-_New_York_City_-_NARA_-_68145718_cutout.jpg",
+      "use": "1936 view of the west side. Ten, eight and six windows across the three stages."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:FRONT_STREET_ELEVATIONS,_DETAIL_OF_BLOCK_SEEN_IN_NY-6064-2,_SHOWING_Nos._24-32._-_Front_and_Whitehall_Streets_Study,_Bounded_by_Front_and_Whitehall_Streets,_New_York,_New_York_HABS_NY,31-NEYO,123-3.tif",
+      "use": "Bridge and Broad street setbacks, bracketed cornice, palmettes and dormer window counts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2025/09/Alan-Friedman-90-Broad-Street-credit-Swig-Equities.jpg",
+      "use": "Broad and Bridge street window rhythm, three storey portals, bronze canopy, granite base and stone color."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2026/08/Oliver-Petrovic-Story-Langston-90-Broad-St-credit-Propertyshark.jpg",
+      "use": "Recent street view published August 2026. Portals, canopy, spandrel panels and bare flagpoles."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Water_St_Coenties_Slip_td_(2018-08-09)_10_-_40_Water_Street.jpg",
+      "use": "2018 view of the setbacks, dormers and corner ornaments still in place."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/Cross_%26_Cross",
+      "use": "Stone & Webster Building name, architect and 1931 date."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkbefore.com/place.php?building=20648",
+      "use": "Name, address, 25 floors and 1932 completion as an alternate date."
+    }
+  ]
+}
