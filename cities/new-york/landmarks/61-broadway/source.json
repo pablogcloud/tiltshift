@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/61-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of the Adams Express Building, 61 Broadway (also 57-61 Broadway and 33-41 Trinity Place), BIN 1000808. Measured from city data: perimeter simplified to four corners, 8.7 m court roof, 133.7 m cornice, 136.1 m main deck, bulkhead plans and 138.1 to 146.5 m tops, and cooling cell positions. The footprint height is 443.16 ft (135.1 m). The survey puts the western deck at 136.8 m, drawn level with the main deck here. Counted from photographs: 28 regular window rows and the window groups on the streets and southern wings. PLUTO lists 33 floors and published histories 32. Estimated: 3.8 m storeys, window sizes, court return and north wall bays, 0.95 m cornice projection, base divisions, 137 m parapet, small roof equipment, skylights, chimney, mast, finishes and lighting. Broadway shaft lights 74 of 448 windows at both detail levels. Lettering, tenant logos, the address panel text and the branded flag are omitted. Three bare flagpoles remain.",
+  "sources": [
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York 2024 orthoimagery (published 2025, exact flight date not stated). Straight-down view compared by eye: court open to Exchange Alley, pale cornice on three streets and around the court, no cornice on the north, three cooling cells beside the court, stepped northern bulkheads, skylights, pipes and railing supports. The 2022 set was fetched but not inspected."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/Adams_Express_Building",
+      "use": "Facts only: Adams Express Building name, 61 Broadway, 57-61 Broadway and 33-41 Trinity Place frontages, Francis Kimball, 32 stories, 1912-1914 and the planned residential conversion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://old.skyscraper.org/EXHIBITIONS/WOOLWORTH/nw_adams.php",
+      "use": "Facts only: straight rise from the lot lines, white terra cotta and copper cornice. 1913 construction photograph: open court, window groups on both southern wings and court returns."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2011/09/1914-adams-express-buildling-61.html",
+      "use": "Facts only: 32 floors, glazed brick shaft, terra cotta trim and entrance history."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Adams_Express_Building_002.JPG",
+      "use": "Upper facade: grouped windows, paired copper brackets, attic colonettes, parapet and railing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Adams_Express_Building_001.JPG",
+      "use": "Trinity Place and western wing: four grouped bays plus one single window, three southern bays and lower cornices."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Adams_Express_Building_005.JPG",
+      "use": "Broadway base: four tall bronze bays, two entrances, fifth-floor surrounds, flagpoles and stone joints. Lettering, logos and the branded flag omitted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Adams_Express_Building_panoramic.jpg",
+      "use": "Broadway: 28 regular window rows above the second lower cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:New_York_City_View_from_Freedom_Tower_2016-04-21_19.22.23_-_Flickr_id_26917244913.jpg",
+      "use": "Yellow northern party wall, its sparse window groups and tall rooftop bulkhead."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_2025_119.jpg",
+      "use": "Recent condition: green cornice, pale parapet and unchanged silhouette in 2025."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 165701, BIN 1000808",
+      "use": "Exact perimeter, simplified to its corners, street orientation, 1913 year and 443.16 ft (135.1 m) roof height cross-check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000210001",
+      "use": "61 Broadway address, year 1913 and 33 floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 165701",
+      "use": "Ten matched roof faces: court, wings, 133.7 m cornice, 136.1 m deck, bulkheads and 146.5 m summit, plus replacement anchor, from new-york/3/-4_-7/16.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-cooling",
+      "record": "source_id 1212001782, BIN 1000808",
+      "use": "Position and plan extent of the three rooftop cooling cells.",
+      "url": "https://data.cityofnewyork.us/d/x748-37q7",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
