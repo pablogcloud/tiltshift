@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/pier-17",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original geometry for the 2018 Pier 17 building, its rooftop and its pier deck. The Tin Building, Pier 16, ships and seasonal event structures are left out. Measured inputs: the NYC footprint (BIN 1090548) sets the outline, orientation and river-end slot, about 102.6 by 59.5 m, with local ground at 12 ft and the roof 68 ft (20.73 m) above it. The hydrography structure records set the pier edge, its open water slot and an upper building elevation of 89.35 ft. Less local ground that gives 23.6 m, used here for the top of the open steel roof frame. Published facts: four storeys, two-storey pavilions under a two-storey glass box, 20 ft glass lightboxes and 32 by 20 ft sliding doors. The door width supports 17 bays on the long sides. Estimated by eye: soffit height, depth of the city entrance recess, window and channel glass proportions, door positions, pavilion plans, rooftop equipment (6 m above the roof, 26.7 m overall), shades, stage platform, stair head, furniture, stepped seating, swings, piles, lamps and the narrow crossing at the slot. The survey footprint does not show the city entrance recess. It is visible in the 2024 orthophoto. The finished deck is a thin surface at one level over the map's pier, so the real drop to the water is not modelled. The channel glass has a restrained neutral glow at night in place of the programmable colours. All sign lettering and logos are omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1090548, DOITT ID 1288410",
+      "use": "Building outline, local ground elevation and surveyed roof height",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "Source IDs 21280000031 and 21280000018",
+      "use": "Pier deck outline and elevation, river slot and upper survey elevation",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYS ITS Geospatial Services orthoimagery, spring 2024. Straight-down view of the roof: mechanical enclosure with two fans, tan hall roofs with a glazed strip, paired shades, dark event platform, long white shades, corner stair head, city recess and river slot. Also the timber stands, swings and crossing on the deck. Visual comparison only, no tracing or pixel measurement."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.architecturalrecord.com/articles/13275-pier-17-at-south-street-seaport-by-shop-architects",
+      "terms": "reference-only",
+      "use": "Four storeys, two-storey pavilions, corrugated zinc and jatoba, 32 by 20 ft sliding glass doors, channel glass upper floors and atrium skylight."
+    },
+    {
+      "kind": "reference",
+      "url": "https://metropolismag.com/projects/shop-architects-pier-17-glass-facade/",
+      "terms": "reference-only",
+      "use": "20 ft channel glass lightboxes alternating with windows, flat roof and night lighting."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.6sqft.com/pier-17-owner-proposes-glass-rooftop-addition-for-year-round-concerts/",
+      "terms": "reference-only",
+      "use": "Open-air roof and reported 77 ft building height."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commercialobserver.com/2025/09/rooftop-pier-17-cancels-conversion-year-round-venue/",
+      "terms": "reference-only",
+      "use": "The proposed rooftop enclosure was cancelled in 2025, so the roof stays open."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.archdaily.com/899651/pier-17-shop-architects",
+      "terms": "reference-only",
+      "use": "Published views of all river sides, facade rhythm, column spacing, deck furniture, stepped seating and slot rails."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Pier_17_Exterior_003.jpg",
+      "terms": "reference-only",
+      "use": "Paired windows, channel glass boxes, raised doors, roof frame and tie rods in April 2022."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Pier_17_Exterior_009.jpg",
+      "terms": "reference-only",
+      "use": "Glazed recess, returns with louvers and wood soffit in January 2023."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_Skyline_November_2022_008.jpg",
+      "terms": "reference-only",
+      "use": "River elevation with four bays on each side of the glazed slot and the rooftop enclosure."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:ARM_Cuauht%C3%A9moc_at_Pier_17_in_NYC_-_May_2025.jpg",
+      "terms": "reference-only",
+      "use": "Timber deck, yellow stair side and rail in May 2025."
+    }
+  ]
+}
