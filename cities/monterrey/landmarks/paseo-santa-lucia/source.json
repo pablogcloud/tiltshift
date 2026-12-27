@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "id": "monterrey/paseo-santa-lucia",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "One horizontal water plane at the provisional 519 m terrain anchor plus 0.12 m, with a masonry support at the baseball hall and draped walks. The canal follows the 2025 outline with a 42 cm survey gap closed. A 2.75 m terrace above the anchor meets the hall. The wall, walk widths, lights and span profiles are estimates. The ten surveyed crossings here exclude the separate road, rail and island studies. Omit lamp positions at the museum stair, island approaches, terminal deck and viaduct. Original local city study, dependent on the linked terrain.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19sia 10720 and 12660. 19sil 7722, 7802, 7721, 7724, 7725, 7726, 7785, 7800, 7704, 7803.",
+      "use": "Surveyed water rings and structural end points of the selected crossings.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-topo-g14c26-2021",
+      "record": "G14C26 canal_a 8546998.",
+      "use": "Cross-check the earlier reach without doubling the water.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_50_000/889463855613_s.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Conjunto de Datos Vectoriales de Información Topográfica G14C26 (Monterrey) Escala 1:50 000, 2021. Adapted by Tiltshift for regional map context. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3S, western basin through the terminal. Northeast plinth of Salón de la Fama near -100.29618533, 25.67270381.",
+      "use": "Check the full reach, terrace curvature and approximate range of water elevations. The retaining face follows the existing hall survey.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.parquefundidora.org/",
+      "use": "Operator imagery for waterside finishes, low walls and navigation."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.3museos.com/renta-de-espacios/",
+      "use": "Western end and the separate overhead museum connection."
+    }
+  ]
+}
