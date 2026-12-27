@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "id": "monterrey/torre-banorte-sur",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Torre Banorte del Sur corporate complex at Av. Revolución 3000 adjacent to Nuevo Sur in southern Monterrey. A 15-level stepped pyramidal corporate tower rising from 16 m north and southeast operational podium wings, clad in warm institutional stone spandrels, recessed ribbon glazing, and subtle crimson fascia trim. INEGI 1.5 m DSM G14C26A3 and G14C26A4 measure the 65.8 m summit and successive setback tiers (25 m, 45 m, 55 m, 62 m cuts) on flat ground east of Calle Cannes. Mullion pitch, portico trim, and night office lighting are architectural estimates.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "1903900012025043 · corporate parcel at Av. Revolución 3000 bounded on the southwest by Calle Cannes (23 m) and La Audiencia (23 m).",
+      "use": "Verify parcel limits and keep lot footprint clear of southwest residential streets.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 6507954 (BANORTE TORRE DEL SUR, REVOLUCIÓN 3000, EDIFICIO BANORTE) and ID 6508008 (BANCO MERCANTIL DEL NORTE, NUEVA TORRE BANORTE, REVOLUCIÓN 3000).",
+      "use": "Verify Torre Banorte del Sur identity and Av. Revolución 3000 address.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.277519, 25.652310 WGS84. Max height 65.82 m on western side of tower.",
+      "use": "Verify 65.8 m summit height across the western sheet edge.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.277519, 25.652310 WGS84. Median bare earth 520.7 m (range 1.5 m).",
+      "use": "Bare-earth baseline on sheet G14C26A3.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a4",
+      "record": "G14C26A4 MDS · -100.277519, 25.652310 WGS84. Stepped pyramidal massing: 25 m cut 46.9 m by 42.0 m, 45 m cut 39.6 m by 34.9 m, 55 m cut 29.6 m by 26.5 m, 62 m summit 21.0 m by 19.5 m, max 65.68 m; 15-16 m north and southeast corporate podium wings.",
+      "use": "Extract stepped setback tiers, summit crown, and podium wings.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174272_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A4, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a4",
+      "record": "G14C26A4 MDT · -100.277519, 25.652310 WGS84. Median bare earth 520.4 m.",
+      "use": "Bare-earth baseline on sheet G14C26A4.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182970_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A4, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "tile_in1W4gABjiE.tif (2023-06-30) · -100.277511, 25.652312 WGS84. Presence 0.98, continued massing.",
+      "use": "Verify building continuity in June 2023.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mrp.com.mx/",
+      "use": "Mexico Retail Properties (MRP) asset profile for Torre Banorte Sur at Av. Revolución 3000 (15 main corporate levels, 44,109 m2 gross building area)."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://arquine.com/",
+      "use": "Arquine architectural documentation of the Banorte Revolución corporate complex on Av. Revolución and Av. Ricardo Covarrubias."
+    }
+  ]
+}
