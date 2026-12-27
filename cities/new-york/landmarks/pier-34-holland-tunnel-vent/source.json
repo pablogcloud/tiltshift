@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/pier-34-holland-tunnel-vent",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 34 in Hudson River Park: the Holland Tunnel's four-story New York river ventilation building, its timber-edged platform and the two narrow decks to the Manhattan bulkhead. Measured: the deck outline, tower base (14.7 by 32.6 m) and orientation come from the city hydrography survey. The building record gives a 129 ft (39.3 m) roof height, used for the top of the brown stack screens. The National Register gives 107 ft (32.6 m) above the deck, used for the lower central roof, since photos show the corner stacks rising well above it. That reading is an interpretation. The surveyed deck is about 2.4 m above datum but is drawn at 1.5 m to meet the map's flat shore, and the tower heights are counted from it. Estimated by eye from photos and the overhead view: brick heights, ledges, louver and window sizes, ribs, stack plans, flared foot, roof slope and equipment, rails, fences, lamps, benches, pile caps, trailer, cabinets and floodlights. The east face is assumed to match the west, based on a distant 1992 photo. Night lighting is estimated, and the old pile stubs are illustrative in position. The bare flagpole follows the May 2026 photo. The notice panel is blank and no lettering is modeled. The masks remove the generated tower and deck, plus mapped tunnel roads drawn on the water inside the pier loop. The same roads farther west in the river and on the esplanade belong to the base map and are left alone.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12280000131.0 and 12280000044.0",
+      "use": "Deck loop and tower-base outlines, position, orientation and 7.83 ft deck elevation.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1088954",
+      "use": "Tower outline cross-check, 129 ft roof height and the replacement mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/93001619_text",
+      "use": "National Register text: identity as the New York River Ventilation Building, four stories, buff brick, 50 by 106 ft plan, 107 ft above the pier deck."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "use": "NYS/NYC 2024 orthophoto, exact day not listed. Opened and checked two fingers, the bent shore end of the south one, four corner stacks with one covered at the northwest, green sloping side roofs, central roof frame, gates and the red trailer. Visual check only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2018/MapServer",
+      "use": "2018 orthophoto, exact day not listed. Same roof layout and trailer in clearer light. Visual check only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:2026-05-03_Hudson_River_-_234.jpg",
+      "use": "South and west faces in May 2026: louver bays, windows, brown stack screens, ledge floodlights, flared concrete base, timber fender, fence, notice panel and bare flagpole."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Holland_Tunnel_ventilation_building,_Pier_34,_Manhattan,_New_York_City,_20231001_1022_0815.jpg",
+      "use": "General proportions, stack arrangement and platform lamps in 2023."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Holland_Tunnel_ventilation_tower_03_(9443487238).jpg",
+      "use": "North and west faces and their window and louver pattern."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Hudson_River_Park_td_(2018-06-09)_18_-_Holland_Tunnel_Pier_34.jpg",
+      "use": "South finger: white lamps, benches, rails, concrete pile caps and old piles between the fingers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Hudson_River_Park_td_(2018-06-09)_13_-_Holland_Tunnel_Pier_34.jpg",
+      "use": "North finger: tall curved lamps, rails and pile caps."
+    }
+  ]
+}
