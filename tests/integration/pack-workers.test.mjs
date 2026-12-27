@@ -16,7 +16,7 @@ test('model-only batches need neither esbuild nor the survey modules',async t=>{
   const dir=await mkdtemp(join(tmpdir(),'model-packer-'))
   t.after(()=>rm(dir,{recursive:true,force:true}))
   for(const path of ['scripts','wasm'])await mkdir(join(dir,path))
-  for(const path of ['scripts/pack.mjs','wasm/pack.wasm','wasm/models.wasm'])await copyFile(path,join(dir,path))
+  for(const path of ['scripts/pack.mjs','scripts/landmark-gzip.mjs','wasm/pack.wasm','wasm/models.wasm'])await copyFile(path,join(dir,path))
   const {pack}=await import(pathToFileURL(join(dir,'scripts/pack.mjs')))
   const input=await readFile('tiles/'+file),expected=(await packer())(input,true)
   assert.ok(expected)

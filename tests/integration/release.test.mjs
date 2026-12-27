@@ -8,6 +8,8 @@ import {tmpdir} from 'node:os'
 import {join,resolve} from 'node:path'
 import {promisify} from 'node:util'
 import {build} from 'esbuild'
+import {gunzipSync} from 'node:zlib'
+import {parse,served} from '../../scripts/tiles.mjs'
 import {address} from '../../scripts/site.mjs'
 
 const run=promisify(execFile),script=resolve('scripts/tiles.mjs')
@@ -174,7 +176,7 @@ test('every tile gets a packed copy, once per format',async t=>{
   assert.equal((await pin()).id,last,'nothing changed')
 })
 
-test('every landmark gets a packed copy, once per format and apart from tiles',async t=>{
+for(const previous of [undefined,1,2])test('landmark migration from '+(previous?'BL0'+previous:'gzip')+' changes only the model copies',async t=>{
   const {bucket,url,call,pin,put,source,log,dir}=await setup(t)
   const read=path=>readFile(join(bucket,path)),l=()=>log.filter(l=>l.file.startsWith('l/')).map(l=>l.file).sort()
   const k=()=>log.filter(l=>l.file.startsWith('k/')).length
@@ -188,32 +190,49 @@ test('every landmark gets a packed copy, once per format and apart from tiles',a
   await put(source,'boston/'+model,real)
   await call(source,'publish')
   const first=(await pin()).id,index=JSON.parse(await read(`p/${first}.json`))
-  assert.deepEqual([index.packed,index.models],[1,1])
-  assert.deepEqual(l(),[`l/1/${first}/boston/landmarks/fenway-park-small.bkm`,`l/1/${first}/boston/landmarks/fenway.bkm`])
-  const small=await read(`l/1/${first}/boston/${model}`)
-  assert.ok(small.subarray(0,4).equals(Buffer.from('BL01'))&&small.length<real.length*.75)
-  assert.equal(String(await read(`l/1/${first}/boston/landmarks/fenway.bkm`)),'ballpark','a file that does not pack keeps its bytes')
+  assert.deepEqual([index.packed,index.models],[1,3])
+  assert.deepEqual(l(),[`l/3/${first}/boston/landmarks/fenway-park-small.bkm`,`l/3/${first}/boston/landmarks/fenway.bkm`])
+  const small=await read(`l/3/${first}/boston/${model}`)
+  assert.ok(small.subarray(0,4).equals(Buffer.from('BL03'))&&small.length<real.length*.75)
+  assert.equal(String(await read(`l/3/${first}/boston/landmarks/fenway.bkm`)),'ballpark','a file that does not pack keeps its bytes')
 
-  // The same release as it was before packed landmarks existed.
-  const plain=JSON.stringify({...index,models:undefined}),old=createHash('sha256').update(plain).digest('hex'),before=old.slice(0,16)
-  const strip=text=>text.replace(/,"models":\{[^}]*\}/,'').replaceAll(first,before)
-  for(const {file} of [...log])if(file.startsWith(`p/${first}/`)){
-    const data=await read(file)
-    await put(bucket,file.replace(first,before),file.endsWith('city.json')?strip(String(data)):data)
+  // Recreate the previous release at immutable addresses. The plain model
+  // and its tiles never change when the smaller representation changes.
+  const plain=JSON.stringify({...index,models:previous}),old=createHash('sha256').update(plain).digest('hex'),before=old.slice(0,16)
+  const oldPin={...await pin(),id:before,index:old}
+  const prior={pin:oldPin,...parse(plain,before)}
+  for(const name of Object.keys(index.files)){
+    const data=await readFile(join(source,name))
+    await put(bucket,`p/${before}/${name}`,served(prior,name,data))
   }
   await put(bucket,`p/${before}.json`,plain)
-  const lock=join(dir,'tiles.json'),earlier=JSON.stringify({...await pin(),id:before,index:old})
+  const lock=join(dir,'tiles.json'),earlier=JSON.stringify(oldPin)
   await writeFile(lock,earlier)
-  assert.equal((await look(before,model)).small,undefined,'a new SDK with an older release')
+  let legacy
+  const legacyPath=`l/${previous}/${before}/boston/${model}`
+  if(previous){
+    const encoder=new WebAssembly.Instance(new WebAssembly.Module(await readFile('wasm/pack.wasm'))).exports
+    const raw=gunzipSync(real),at=encoder.reserve(raw.length)
+    new Uint8Array(encoder.memory.buffer,at,raw.length).set(raw)
+    const size=previous===1?encoder.pack_model():encoder.pack_model_v2()
+    legacy=Buffer.from(new Uint8Array(encoder.memory.buffer,encoder.result(),size))
+    assert.equal(legacy.toString('ascii',0,4),'BL0'+previous)
+    await put(bucket,legacyPath,legacy)
+  }
+  assert.equal((await look(before,model)).small,previous?url+legacyPath:undefined,'a new SDK with an older release')
   await call(join(dir,'copy'));await call(join(dir,'copy'),'check')
 
   // A release of models alone packs all of them once. Tiles stay out of it.
   log.length=0
   await call(source,'publish','--models')
   const next=(await pin()).id
-  assert.deepEqual(l(),[`l/1/${before}/boston/landmarks/fenway-park-small.bkm`,`l/1/${before}/boston/landmarks/fenway.bkm`],'under the folder of the original')
+  assert.deepEqual(l(),[`l/3/${before}/boston/landmarks/fenway-park-small.bkm`,`l/3/${before}/boston/landmarks/fenway.bkm`],'under the folder of the original')
   assert.equal(k(),0)
-  assert.equal((await look(next,model)).small,`${url}l/1/${before}/boston/${model}`)
+  const current=await look(next,model)
+  assert.equal(current.small,`${url}l/3/${before}/boston/${model}`)
+  assert.equal(current.plain,`${url}p/${before}/boston/${model}`)
+  assert.deepEqual(await read(`l/3/${before}/boston/${model}`),small)
+  if(previous)assert.deepEqual(await read(legacyPath),legacy,'BL0'+previous+' was never overwritten')
   await call(join(dir,'copy'));await call(join(dir,'copy'),'check')
 
   // Rename one, change another. Only those are packed.
@@ -224,10 +243,10 @@ test('every landmark gets a packed copy, once per format and apart from tiles',a
   await put(source,'boston/'+model,await readFile('tiles/boston/landmarks/fenway-park.bkm'))
   await call(source,'publish','--models','--allow-removals')
   const last=(await pin()).id
-  assert.deepEqual(l(),[`l/1/${last}/boston/landmarks/fenway-park-small.bkm`,`l/1/${last}/boston/landmarks/park.bkm`])
+  assert.deepEqual(l(),[`l/3/${last}/boston/landmarks/fenway-park-small.bkm`,`l/3/${last}/boston/landmarks/park.bkm`])
   assert.equal(k(),0)
   const {city,root,small:at}=await look(last,model)
-  assert.equal(at,`${url}l/1/${last}/boston/${model}`)
+  assert.equal(at,`${url}l/3/${last}/boston/${model}`)
   assert.ok((await fetch(at)).ok)
   assert.equal(packedURL(city,root,'3/0_-4.bkt'),`${url}k/1/${before}/boston/3/0_-4.bkt`,'tiles as before')
   // BL01 through BL03 have known readers. Future formats must still fall back.

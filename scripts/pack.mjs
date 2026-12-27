@@ -2,6 +2,7 @@
 // formats are in docs/codec/packed.md and packed-models.md. Every result is
 // decoded again with the module that ships and compared with the original
 // before anyone can use it.
+import {retainGzip} from './landmark-gzip.mjs'
 import {readFileSync} from 'node:fs'
 import {availableParallelism} from 'node:os'
 import {fileURLToPath} from 'node:url'
@@ -11,7 +12,7 @@ import {Worker,parentPort,workerData} from 'node:worker_threads'
 /** Part of every address. A new model or prior needs the next number and a
  * new magic word, since a file only decodes with the prior that made it.
  * MODELS is the one for landmarks, which change on their own. */
-export const FORMAT=1,MODELS=1
+export const FORMAT=1,MODELS=3
 export const tiled=name=>/^[a-z0-9-]+\/([0-3]|paint)\/-?\d+_-?\d+\.bkt$/.test(name)
 
 export const modeled=name=>/^[a-z0-9-]+\/landmarks\/[a-z0-9-]+\.bkm$/.test(name)
@@ -51,10 +52,11 @@ async function openPacker({encoder,reader,decoder,wire}){
     return p
   }
   const work=(data,model)=>{
+    if(model&&retainGzip(data))return
     const plain=gunzipSync(data)
     const raw=model?plain:new Uint8Array(unpackTile(plain.buffer.slice(plain.byteOffset,plain.byteOffset+plain.length)))
     place(enc,raw)
-    const size=model?enc.pack_model():enc.pack()
+    const size=model?enc.pack_model_v3():enc.pack()
     if(!size||size>=data.length)return
     // Own exactly these bytes. A worker can transfer them without detaching
     // the encoder memory or sharing a slab with the next result.
