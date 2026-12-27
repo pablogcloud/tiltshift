@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/52-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of 52 Broadway (52-56 Broadway, formerly the Exchange Court Building and Chemical Bank Building), shown as reclad in 1980-82. Measured inputs are the NYC footprint and nine rounded CityGML roof levels: 53.3 and 56.8 m south setbacks, 75.4, 76.0 and 76.2 m terraces, the 81.3 m main roof and the 85.4 m penthouse. The footprint table gives a separate roof height of 79.2 m and PLUTO lists 19 floors, while Wikipedia gives 67.5 m and 20 floors. The survey levels are used. Estimates: 17 window bands at 3.92 m spacing, panel and column spacing, the 5 m base, storefronts, south setback windows, colors, lit rooms, and the size, height and exact position of the cooling tower, two-fan cooler, water tank (top 87.9 m) and small roof fittings. Signs are left blank.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1000814, DOITT 527010",
+      "use": "Site outline, position and roof height cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000220028",
+      "use": "52 Broadway address, 19 floors and original 1897 construction year",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 527010, new-york/3/-4_-8/71",
+      "use": "Nine survey roof levels, setbacks, penthouse outline and representative point for removal",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/Latest/MapServer/export?bbox=-74.01285,40.70605,-74.01170,40.70693&bboxSR=4326&imageSR=2263&size=1100,1100&format=jpg&f=image",
+      "use": "Overhead photo, NYS ITS Geospatial Services, 2024 layer with 2022 as a cross-check, exact capture day not given. Lower terrace along Exchange Place, stepped south side, long light well, central four-fan cooling tower beside a round water tank, two-fan cooler toward Broadway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Manhattan_-_1_Wall_Street_-_20190929154752.jpg",
+      "use": "2019 view of the Broadway and Exchange Place faces. Window bands, metal panels, upper setback with small windows and dark louver near the roof."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Buildings_in_FiDi,_Manhattan.jpg",
+      "use": "Exchange Place face. Silver panels, flush dark glass bands, vertical joints and columned base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:The_King's_College,_New_York_City.jpg",
+      "use": "Broadway corner at number 56. Round steel columns, overhanging panel fascia, framed entrance and blank sign position."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/52_Broadway",
+      "use": "Former names, 1898 completion, 1980-82 replacement of the facade by Emery Roth & Sons, and differing height and floor count."
+    }
+  ]
+}
