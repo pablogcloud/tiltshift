@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/pier-35",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 35, the public eco-park at the north end of the East River Waterfront Esplanade, beside the Pier 36 sanitation shed. Designed by SHoP Architects and Ken Smith Workshop, open since 2019. No building is replaced and the shed stays as survey geometry. Measured: pier outline, bulkhead and basin come from city shoreline and pier records. May 2017 lidar, flown during construction, gives the deck at 2.05 m NAVD88, the footbridge and screen-side walk positions, the sloping basin floor, and the foundation wall under the screen from y=40 to y=-8, whose top climbs from about 0.7 to 3.6 m above the deck. Its rear line and the shed wall set the plan position of the screen. Estimated: the finished screen is newer than the lidar. Its greatest height is the published 35 ft (10.7 m) above the deck, drawn 11.5 m above local ground. The rising top profile, 13 pleats, canopy corners and lift, beds, lawns, porch, tiers, stair, swings, column, seats, tables, railings, vines, trees, rocks, fender spacing, colors and night lighting are judged by eye from photographs and proportioned to the surveyed deck and shed. The deck is drawn 0.8 m above the map's ground instead of about 2.4 m above the river because the map's shore is flatter than the real one. Short ramps meet the esplanade and the Pier 36 apron. Expanded-metal mesh is drawn as opaque pale facets. The canopy corners are set by simple proportions of surveyed lines (half the deck width, the shed's south face, and halfway from that face to the deck edge), so their plan position is approximate. Signs and lettering are left out.",
+  "sources": [
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC 2024 orthophoto: footbridge, basin, planted banks, six beds, four tables, river-rail seats, porch tiers, the two folded canopy planes and the gap beside the Pier 36 shed."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.shoparc.com/projects/pier-35/",
+      "terms": "reference-only",
+      "use": "Identity, 28,000 sq ft size, angled expanded-metal wall with vines, and photos of the pleats, porch swings, steel column, tiers and weathering-steel panels."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.aiany.org/architecture/featured-projects/view/pier-35/",
+      "terms": "reference-only",
+      "use": "Screen height up to 35 ft and length over 300 ft, 2019 completion, and an oblique photo of the complete pier."
+    },
+    {
+      "kind": "reference",
+      "url": "https://interiordesign.net/projects/eco-park-and-urban-beach-pier-35-opens-to-the-public-in-manhattan/",
+      "terms": "reference-only",
+      "use": "Planting, rear framing, precast tidal habitat and warm night lighting of the screen."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.architecturalrecord.com/articles/14187-pier-35-by-shop-architects-and-ken-smith-workshop",
+      "terms": "reference-only",
+      "use": "Folded triangular screens, footbridge, boulders, lifted canopy corner, four swings and wood steps."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-shore",
+      "record": "source_id 21390000002",
+      "use": "Pier edge, bulkhead and tidal basin outline.",
+      "url": "https://data.cityofnewyork.us/d/59xk-wagz",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 21282000030",
+      "use": "Pier 35 deck edge and rounded river corner.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1078939",
+      "use": "Outline of the neighboring Pier 36 shed, kept clear and used to position the screen.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-lidar",
+      "record": "20170504_985197 and 20170504_987197",
+      "use": "Deck elevation, bridge and basin levels, and the screen foundation wall in May 2017.",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/index.html",
+      "terms": "NOAA-9306",
+      "termsUrl": "https://www.fisheries.noaa.gov/inport/item/64728"
+    }
+  ]
+}
