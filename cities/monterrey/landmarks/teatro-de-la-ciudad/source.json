@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "id": "monterrey/teatro-de-la-ciudad",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Original procedural study of the Teatro de la Ciudad main stage, tall fly tower, west lobby and performance courtyard beneath the open red steel frame. The main and experimental auditoria are enclosed by the same public envelope. A lower outdoor venue uses measured 2007 ground returns under the frame. Local terrain only. Subgrade access and service openings are provisional.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m block 1903900011690032 FID 73294. 19e Juan Zuazua FID 217376 1903900010625800021, Doctor José María Coss FID 216636 1903900010678700020 and Mariano Matamoros FID 205445 1903900010815000015. Axes are statistical only. Multiple street levels prevent a conventional placement.",
+      "use": "Check the host block and its relationship to the named street axes. Statistical references only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "DENUE 2918698. Teatro de la Ciudad on Juan Zuazua. This listing is near the administrative buildings north of the actual auditorium. It identifies the complex only.",
+      "use": "Check the establishment name and street. The establishment pin is excluded from the fitted center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS at [-100.30899246, 25.66900948] WGS84. Turn a 120 m square near the southern end of the Coss and Zuazua block by −10°. 2017 surface minus terrain. The broad mass is roughly 65 × 76 m. The upper stage volume over 22.1 m is about 25.4 × 34.8 m near (12.7, −16.4). The roof of the hall is near absolute Z 548–549 m and the stage house peaks near 560 m. Compare the lower Coss side with the raised western gallery. On the plaza side the 2017 surface bridges the steel frame. Through-frame 2007 LiDAR samples distinguish the sunken outdoor theatre. Keep the entrance below a continuous deep beam, not a solid wall.",
+      "use": "Surface in the 1.5 m roof-to-ground comparison. Use the southern stage and hall returns and the plaza facing projection. Distinguish the separate library tower to the north. The roof truss and entrance form an open space. Lower access, steps and outdoor circulation are provisional pending a multi-level street survey. The 4 m ground grid cannot reproduce underground access or vertical retaining walls.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m at [-100.30899246, 25.66900948]. October 2007. Inspect MDS and MDT separately in the same axes from X −40 to +40 and Y −50 to +50 m. The top at (4.6, −21.7) reaches 31.8 m above terrain. The older DTM is lower under the western plaza and southern street. Its surface elevations support the higher plaza and fly tower. Do not carry a filtered lower road elevation to the entrance. For the lower open theatre, select surface returns 527.8–533.5 m in local X −26…−7 and Y 16.5…32 m. Take median X and Z in four bands split at −21, −16.4 and −11.6 m. Interpolate these elevated-to-depressed returns along X. Use only where below the 2017 DTM and blend from rectangle [−24,13.5,−3,35] to zero correction at [−30,7.5,4,41]. No measured step count or individual doors inferred.",
+      "use": "Surface for a historical check of the footprint and underlying slope in the 2007 LiDAR grid. The measured lower 2007 MDS samples under the red open frame also constrain the local terrain. See the documented selection.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT at [-100.30899246, 25.66900948] WGS84. Turn a 120 m square near the southern end of the Coss and Zuazua block by −10°. 2017 surface minus terrain. The broad mass is roughly 65 × 76 m. The upper stage volume over 22.1 m is about 25.4 × 34.8 m near (12.7, −16.4). The roof of the hall is near absolute Z 548–549 m and the stage house peaks near 560 m. Compare the lower Coss side with the raised western gallery. On the plaza side the 2017 surface bridges the steel frame. Through-frame 2007 LiDAR samples distinguish the sunken outdoor theatre. Keep the entrance below a continuous deep beam, not a solid wall.",
+      "use": "Bare earth in the 1.5 m roof-to-ground comparison. Use the southern stage and hall returns and the plaza facing projection. Distinguish the separate library tower to the north. The roof truss and entrance form an open space. Lower access, steps and outdoor circulation are provisional pending a multi-level street survey. The 4 m ground grid cannot reproduce underground access or vertical retaining walls. Sample the local terrain at 4 m intervals.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m at [-100.30899246, 25.66900948]. October 2007. Inspect MDS and MDT separately in the same axes from X −40 to +40 and Y −50 to +50 m. The top at (4.6, −21.7) reaches 31.8 m above terrain. The older DTM is lower under the western plaza and southern street. Its surface elevations support the higher plaza and fly tower. Do not carry a filtered lower road elevation to the entrance. For the lower open theatre, select surface returns 527.8–533.5 m in local X −26…−7 and Y 16.5…32 m. Take median X and Z in four bands split at −21, −16.4 and −11.6 m. Interpolate these elevated-to-depressed returns along X. Use only where below the 2017 DTM and blend from rectangle [−24,13.5,−3,35] to zero correction at [−30,7.5,4,41]. No measured step count or individual doors inferred.",
+      "use": "Bare earth for a historical check of the footprint and underlying slope in the 2007 LiDAR grid.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "8662c_2023_06_30/tile_in1W4gABjiE.tif, EPSG:32614, bands 2 and 3, around [-100.30899246, 25.66900948]. Same 120 m window and −10° rotation as above. For presence above 0.29 check the mass at height 22.1 m and the maximum. The southeast top is approximately 23.9 × 32.1 m centered on (9.2, −15.4) and reaches 31.0 m.",
+      "use": "Use the 2023 numerical presence and height estimates to check the location and relative height of the fly tower. Do not infer the courtyard roof or low pavement from this layer.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "url": "https://conarte.org.mx/teatro-de-la-ciudad/",
+      "use": "CONARTE. Identity, operation and function of the complex.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=teatro&table_id=377",
+      "use": "SIC. Main theatre, stage grid, entrance portal, concrete gallery and red truss. Appearance and project facts.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Teatro_de_la_Ciudad_-_panoramio.jpg",
+      "use": "Appearance of the entrance truss and rear wall of the court.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=teatro&table_id=717",
+      "use": "SIC. Experimental theatre in the same complex.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=teatro&table_id=367",
+      "use": "SIC. Outdoor tiled stage and published 18 m proscenium. Fit inside the measured open court without using event diagrams as geographic data.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://subasta.nl.gob.mx/docs/2_1189.pdf#page=23",
+      "use": "State production document pp. 20–23. Coss address and identity of the spaces including Forito Santa Lucía. Not a source for measurements or geometry.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.hcnl.gob.mx/trabajo_legislativo/pdf/lxxv/DD%2073%20LXXV%20SO.pdf#page=126",
+      "use": "Macroplaza subgrade circulation context. No exact road elevations or individual street alignment inferred.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://conarte.org.mx/wp-content/uploads/2019/11/Acta-de-la-II-Reuni%C3%B3n.pdf#page=3",
+      "use": "Relationship of the three structural levels beside the stage, including the lower street. No survey elevations inferred.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://conarte.org.mx/2019/08/18/encantan-con-las-canciones-de-francisco-gabilondo-soler-cri-cri/",
+      "use": "Outdoor stage tile, dark rear entry, concrete screen and side stairs. No photo content copied.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://conarte.org.mx/2025/12/09/llevan-con-sus-danzas-a-descubrir-el-alma-de-mexico/",
+      "use": "Side gallery and red handrail of the outdoor stage.",
+      "terms": "reference-only"
+    }
+  ]
+}
