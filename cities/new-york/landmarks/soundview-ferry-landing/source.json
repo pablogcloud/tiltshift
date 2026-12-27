@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "id": "new-york/soundview-ferry-landing",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Soundview (Clason Point) NYC Ferry landing in Clason Point Park, Bronx, opened in August 2018. Measured: the outline and position of the pier (about 60.5 by 6.1 m), the gangway (23.5 m) and the barge (26.3 by 10.4 m), and the 2.19 m deck elevation, all from the city hydrography structure survey. Estimated from photos, the overhead view and published figures for the standard NYC Ferry landing: barge deck at 1.75 m, canopy height, rise and overhang, pile sizes, heights and positions, pile bents under the pier, railings, lamps, gate, banner masts, the paved shore apron, ramps, benches, wind screens, colors and night lighting. The highest points are the banner masts at about 7.7 m and the mooring piles at 7.4 m above the river, both estimated. Banners, the information board and gate posts are blank. The apron slopes about 2 m down to the lawn because the map's shore is lower than the surveyed deck. Left out: docked ferries, the derelict pile rows to the west, the neighboring boat ramp and the shore rocks. The model replaces no building. It hides only the survey's flat deck for this landing and loose furniture on it.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "Feature code 2800, status New, source_id 0.0, 723 sq m polygon centered near -73.84884, 40.80450",
+      "use": "Plan outline of the pier, gangway and barge, and the 7.19 ft deck elevation.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC 2024 orthophoto (exact flight date not stated on the tiles): one straight concrete pier, angled gangway, barge with a white six-bay scalloped canopy, ramps at both short ends, piles at the barge corners, two freestanding piles and lamps along the west rail."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Bike_against_fence,_Soundview_ferry_terminal.jpg",
+      "terms": "reference-only",
+      "use": "Galvanized mesh railing, black lantern post, gate portal with two banner masts, information board, white truss gangway, black piles and arched canopy edge."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.ferry.nyc/blog/nyc-ferry-launches-new-soundview-route/",
+      "terms": "reference-only",
+      "use": "Landing opened August 15, 2018. Photo shows bow-in boarding at the end of the barge, black piles, a fender collar and the grey hull."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/article/2021/06/floating-ferry-landings-help-solve-nyc-transit-travails",
+      "terms": "reference-only",
+      "use": "Typical NYC Ferry system: 35 by 90 ft steel barge, aluminum gangway, six to eight piles of 30 to 36 in., collars and tension canopies."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/List_of_NYC_Ferry_stops",
+      "terms": "reference-only",
+      "use": "Location in Clason Point Park, opening year and listing as a current stop."
+    }
+  ]
+}
