@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "id": "monterrey/el-capitolio",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Edificio El Capitolio (Torres Monte Capitolio) on Calle Monte Capitolio 236/242, Fuentes del Valle, San Pedro Garza García, completed in 1997 by Maiz Mier. A postmodernist residential landmark with two staggered offset wings joined by a central elevator core on a steep hillside. The INEGI 1.5 m MDS/MDT comparison measures 708.5 m absolute crown elevation (64.2 m above uphill terrain and 82.4 m above the downhill street base) with a 13 m architectural step between the east and west wings, corroborated by the 77.5 m June 2023 Temporal estimate. Published sources cite 110 m including 7 subterranean/hillside parking levels; the standalone flat lot models the exposed 78.0 m crown (75.0 m east wing, 62.0 m west wing). Precast concrete cladding, window bands, balconies and night lighting are architectural adaptations.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m block 1901900010079046 (233,815 m²). 19e axis Calle Monte Capitolio (id 01219, 52.4 m south, bearing +5.0° CCW from east).",
+      "use": "Check block 1901900010079046 and the +5.0 degree bearing of Calle Monte Capitolio. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.352974, 25.664457 WGS84. Staggered Z-plan footprint spanning ~30 x 19 m; central core peak 708.5 m abs (64.2 m above uphill grade, 82.4 m above downhill ring 626.1 m), east wing 707 m abs, west wing 694 m abs.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Measure the staggered Z-plan tower footprint, 708.5 m absolute crown elevation (13 m step between east and west wings), and 64.2 m uphill / 82.4 m downhill relief.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.352974, 25.664457 WGS84. Terrain slopes from 646.2 m uphill to 626.1 m downhill within 40 m of the tower.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Confirm the steep Fuentes del Valle slope (626–647 m across the site) and use a flat standalone lot datum.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Peak 77.5 m at presence 0.88 centered at -100.35301, 25.66447.",
+      "use": "Confirm building persistence and 77.5 m height estimate at presence 0.88 in June 2023.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://es.wikipedia.org/wiki/Edificio_El_Capitolio_(Monterrey)",
+      "use": "Wikipedia reference. Postmodernist residential tower built 1996–1997 by Maiz Mier on Calle Monte Capitolio, Fuentes del Valle; reinforced concrete, aluminum and glass facade, 28 residential floors and 7 underground parking levels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://skyscraperpage.com/",
+      "use": "SkyscraperPage building record for Edificio El Capitolio, Calle Monte Capitolio 236/242, San Pedro Garza García."
+    }
+  ]
+}
