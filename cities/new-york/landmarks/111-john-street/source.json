@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/111-john-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "111 John Street, built 1929 as the Indemnity (Insurance) Building by Buchman & Kahn. Measured from NYC Open Data: footprint, six setback roofs at 24.8, 39.8, 52.4, 73.6, 87.6 and 94.4 m, John Street shoulders at 46.9 and 81 m, mechanical roofs at 98.4, 101.3 and 104.0 m, and both cooling tower positions. City survey roofs were moved 0.93 m north to match the footprint. The north corner of the surveyed 101.3 m roof is left as open deck because the 2024 orthophoto shows no structure there. Estimated from photos or by design: storey spacing, bay counts and widths, ribbed brick, spandrels, colors, parapets, ledge heights, storefront layout, cooling tower heights and night lighting. No clear photo of the Cliff Street base, the John Street entrance or the lot-line wall was found, so those are simplified guesses. Signs are blank.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001167, DOITT 554844",
+      "use": "Exact lot outline, 1929 construction year and 340.94 ft roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000750030",
+      "use": "111 John Street address, 26 floors and 1929 year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 554844, new-york 3/-3_-7/44, 17 roof faces",
+      "use": "Setback outlines and roof elevations from the packed CityGML survey, shifted 0.93 m north to match the footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-cooling",
+      "record": "Source IDs 1212001707 and 1212001708, BIN 1001167",
+      "use": "Position, size and rotation of both roof cooling towers.",
+      "url": "https://data.cityofnewyork.us/d/x748-37q7",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "use": "New York State 2024 orthophoto (NYS ITS GIS), centered on 40.70779, -74.00555. Exact capture day not stated. Stepped terraces on John and Pearl, straight lot-line edge, open deck at the north end, two fan cooling towers on either side of a narrow mechanical core, parking lot to the east. Viewed only, not traced or measured."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:2024-05-20_14_18_39_View_northwest_along_John_Street_at_Water_Street_in_Manhattan,_New_York_City,_New_York.jpg",
+      "use": "Building on the right. Pearl Street bay and storey counts, setback order, stone base with two broad openings, banded third floor, ribbed tan brick, fretted spandrels and steel rooftop tower."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Manhattan_November_2024_041.jpg",
+      "use": "John and Pearl corner: paired and single windows, ribbed corner piers, fretted spandrels, fluted pier tops."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Manhattan_November_2024_042.jpg",
+      "use": "Upper Pearl Street setbacks, four-window rows, roof screen and ladder."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Jul_2026_29.jpg",
+      "use": "Building on the right, July 2026. Stepped Cliff and John corner, pavilions and current exterior condition."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.metro-manhattan.com/buildings/111-john-street/",
+      "use": "Text only: architect Buchman & Kahn, 1929, current office use, freight entrance on Pearl Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/111-john-street/11952",
+      "use": "Search summary only, page itself was blocked: 1929 completion, 104.9 m height and Insurance Building alias."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/html/records/pdf/govpub/23582parkfinalpdf.pdf",
+      "use": "Search summary of the landmarks report: Indemnity Building name, 1928-29 date and Ely Jacques Kahn attribution."
+    }
+  ]
+}
