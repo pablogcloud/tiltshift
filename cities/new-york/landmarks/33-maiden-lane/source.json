@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/33-maiden-lane",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original interpretation of 33 Maiden Lane, also called Two Federal Reserve Plaza. The tax lot lists it as 56 Nassau Street. Measured from city data are the outline, seven turret centres and 3.15 m radii, and the roof tiers at 107.4, 111.2, 114.6 and 119.2 m. The footprint table gives 118.1 m for its roof field. The 13.1 m arcade comes from a published 43 ft figure. The 3.89 m storey pitch follows from 24 counted window rows between the arcade and roof terrace. Window widths, John Street bay order, the east return, parapet openings, crenels, masts, shopfronts, arches, rooftop machinery, colours and occupancy are estimates. Rear walls are left plain because no clear view was found. Signs, public art and interior fittings are omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001109, DOITT 108179",
+      "use": "Exact outline, turret centres and radii, year 1986 and 387.57 ft roof cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000670023",
+      "use": "56 Nassau Street lot address, 27 floors, one building and year 1986",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 108179, tile 3/-3_-7 building 18",
+      "use": "Roof faces for turrets, terrace strip, main roof and penthouse, plus placement anchor and mask",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer/export?bbox=-74.00925,40.70855,-74.00772,40.70971&bboxSR=4326&imageSR=2263&size=1300,1300&format=png&f=image",
+      "use": "New York State 2024 orthophoto, exact capture day not checked. Seven pale turret roofs, ties across the open parapet strip, two round tanks, fan units, condenser banks and the plain eastern penthouse. Viewed only, without tracing or measuring."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2018/MapServer/export?bbox=-74.00925,40.70855,-74.00772,40.70971&bboxSR=4326&imageSR=2263&size=1300,1300&format=png&f=image",
+      "use": "New York State 2018 orthophoto. Same roof arrangement in different light, with small units near John Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.apa-ny.com/commercial-office-complex_commercial",
+      "use": "43 ft arcade, seven full-height 20 ft turrets, buff brick, dark brown spandrels, limestone trim and the open parapet in a corner view."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:33_Maiden_Lane.jpg",
+      "use": "Street arcade with stone columns and beams, solid turret bases, tall arch and shopfront."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:33_Maiden_Lane_001.jpg",
+      "use": "Turret window spacing, pale lintels and shallow crenels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:33_Maiden_Lane_003.jpg",
+      "use": "Single and paired window strips, dark spandrels and parapet openings on Nassau Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:33_Maiden_Lane_004.jpg",
+      "use": "Maiden Lane bay order and the separate lowest row of square windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:ViewFromCupola.jpg",
+      "use": "John Street elevation, 24 office rows plus the parapet level, and rooftop skyline."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://apops.mas.org/pops/m010006/",
+      "use": "Two Federal Reserve Plaza name, full Nassau Street blockfront and covered public passage."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.wikidata.org/wiki/Q126896257",
+      "use": "33 Maiden Lane address and 2 Federal Reserve Plaza alias."
+    }
+  ]
+}
