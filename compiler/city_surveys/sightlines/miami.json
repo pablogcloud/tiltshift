@@ -1,0 +1,26 @@
+{
+  "500-brickell-west": {
+    "bearing": -156,
+    "pitch": 51,
+    "manifest": "41f77e3e440c1ece1c8af4cee4f394b6b5f7d820224d08527c0e91aee4e9aa3b",
+    "mesh": "a24aa24fef48baf72c5062a64f937dd29b74618c604eb3bf26d861f3e9b864c0"
+  },
+  "miami-1450-brickell": {
+    "bearing": -18,
+    "pitch": 60,
+    "manifest": "ce616355c6e2fbb05b99760fa95e5d1e5ec056f451b6cf371eaa3e3ce04d80dd",
+    "mesh": "1b8d03431cf06b22fd01ae39f6118c1fae380e6471746fdff552b6fee7ec7536"
+  },
+  "miami-the-club-at-brickell-bay": {
+    "bearing": -15,
+    "pitch": 42,
+    "manifest": "5f522755db0099f6140bcad24881dff4a6089f2c276c9b609762c832bfbd49a6",
+    "mesh": "9dd62e4cbbb0dddb370e5646f909997aeecb713b1d7529f8acc1ae103d414f7a"
+  },
+  "miami-the-emerald-at-brickell": {
+    "bearing": -158,
+    "pitch": 40,
+    "manifest": "43417d80ad60005cd09c07e73dd36c567abf9b01d4f64f3db62898d640c4ec74",
+    "mesh": "82f85cb7b2d36536eba64ca9747e2e3f3720d8682a33bea9a2b198dfa88624ad"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "monterrey-torre-vento",
+  "name": "Monterrey",
+  "origin": [
+    -100.30390688,
+    25.61859988
+  ],
+  "scale": [
+    100438.78816731457,
+    110782.18025520879
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026. Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "torre-vento",
+    "name": "Torre Vento",
+    "center": [
+      -100.30401427,
+      25.6185524
+    ],
+    "zoom": 17.6,
+    "pitch": 58.0,
+    "bearing": -35.0,
+    "altitude": 58.0
+  },
+  "ground": [
+    [
+      -63.848,
+      -43.602
+    ],
+    [
+      33.222,
+      3.742
+    ],
+    [
+      23.578,
+      23.516
+    ],
+    [
+      -73.492,
+      -23.828
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -63.256,
+        -42.534
+      ],
+      [
+        32.016,
+        3.933
+      ],
+      [
+        22.942,
+        22.538
+      ],
+      [
+        -72.33,
+        -23.929
+      ]
+    ]
+  ]
+}

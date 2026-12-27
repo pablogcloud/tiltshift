@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "monterrey-torre-in/torre-in",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Torre IN by NEST in Colonia Santa María, Monterrey, completed in 2016. A stepped residential slab aligned at +8.5° from east: a taller western tier (39.5 × 17.6 m) rising to 110.0 m architectural height (2017 INEGI 1.5 m MDS maximum 105.3 m; published 110 m, 31 floors by Edificios de México, 27 residential levels by NEST), a stepped-down eastern tier (11.0 × 15.6 m) at 82.4 m, and a recessed northern terrace step (83 m), accented by signature crimson-red vertical edge stripes, crisp white horizontal balcony slabs and a pale concrete west end-wall with paired slot windows. The separate WorkIN office building ~25 m to the south stays out of this lot. Exact ground-level parking access, northern facade bay divisions, rooftop equipment and night lighting are estimates. No licensed vertical orthophoto was available; massing is grounded in the post-completion February 2017 INEGI 1.5 m MDS/MDT and verified against NEST dusk and night photographs.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m block 1903900011826009 bounded by 19e axes 234127 Rogelio Cantú Gómez (~96 m west), 231780 Díaz Ordaz (~97 m north) and 243262 Antonio L. Rodríguez (~98 m south).",
+      "use": "Check block 1903900011826009 between Boulevard Antonio L. Rodríguez, Rogelio Cantú Gómez and Díaz Ordaz. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "11741271 Prinova México, Boulevard Antonio L. Rodríguez 1888 (~78 m south near WorkIN; negative control confirming the shared street address does not locate the residential shaft).",
+      "use": "Context and negative-control check for Boulevard Antonio L. Rodríguez 1888 (record 11741271 sits ~78 m south near the separate WorkIN office building and does not locate the residential shaft).",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.3793314, 25.67059778 WGS84 (February 2017 observation). Surface minus terrain extracts the 50.4 × 21.8 m stepped slab (PCA bearing +8.7° above 95 m), western roof median 102.8 m (max 105.3 m), eastern step median 82.4 m, northern step median 80.9 m, and 25.0 m clear gap to the southern office building.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison (February 2017 observation, post-2016 completion). Locates the stepped residential slab, eastern and northern setbacks, 105.3 m roof maximum and 25 m separation from the southern WorkIN office building.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.3793314, 25.67059778 WGS84 (February 2017 observation). Bare-earth median 597.2 m (1.0 m local span).",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison (597.2 m median elevation, 1.0 m local span).",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Above 55 m and presence ≥0.50: 54.5 × 24.2 m upper footprint at +8.7°; confirms ~19–25 m separation from the southern WorkIN office component.",
+      "use": "Cross-check the +8.4° to +8.7° shaft bearing, 54.5 × 24.2 m upper envelope and continued separation (~19–25 m) from the southern office building in June 2023. Numeric survey estimates only.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nest.com.mx/proyecto/in",
+      "use": "NEST Monterrey official project page. Confirms completed residential status ('Finalizado'), 27 residential levels, amenities and separate WorkIN office building in front."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.edemx.com/site/edificios-de-monterrey/",
+      "use": "Edificios de Monterrey registry. Lists Torre IN at 110 m, 31 floors, completed 2016."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.ctfassets.net/pdlb5p6go5he/7dnE1s6g1UVICFv7TGWLi3/36a051ada98cfb809343101a062365cc/1_Principal.jpg",
+      "use": "NEST dusk southern elevation. Confirms the stepped two-tier silhouette (taller west wing, stepped-down east wing), bold crimson-red vertical edge stripes on both tiers, pale horizontal slab bands and dark glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.ctfassets.net/pdlb5p6go5he/7FgkZxrrRhDNCk8j1lfVFO/6e18aa029fc1f494db0ed1c75e7d3a72/1_cuadrado_2.jpg",
+      "use": "NEST night southwest perspective. Confirms the pale-grey framed west end-wall with paired horizontal slot windows, warm illuminated ground-floor lobby entrance, red corner roofline accents and sparse warm residential lighting."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.ctfassets.net/pdlb5p6go5he/6k6Ee6GfHsyQrWkR44CWnb/18258e2e960560ab9ddc9e4aeec15fc6/1_slideshow_1.jpg",
+      "use": "NEST outdoor grill pergola and amenity terrace photograph. Confirms wood-decked and grey-concrete open terrace amenities."
+    }
+  ]
+}

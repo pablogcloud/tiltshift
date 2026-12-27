@@ -1,0 +1,68 @@
+{
+  "id": "monterrey-colegio-civil",
+  "name": "Monterrey",
+  "origin": [
+    -100.31594636,
+    25.6741636
+  ],
+  "scale": [
+    100392.28921323808,
+    110783.0231570377
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C26A3 (2026), LiDAR 5 m G14C26A3 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    }
+  ],
+  "place": {
+    "id": "colegio-civil",
+    "name": "Colegio Civil Centro Cultural Universitario",
+    "center": [
+      -100.31590037,
+      25.67415639
+    ],
+    "zoom": 18.88,
+    "pitch": 60.0,
+    "bearing": -105.0,
+    "altitude": 3.62
+  },
+  "ground": [
+    [
+      24.975,
+      -46.45
+    ],
+    [
+      35.448,
+      38.84
+    ],
+    [
+      -23.4,
+      46.065
+    ],
+    [
+      -33.873,
+      -39.224
+    ]
+  ],
+  "replace": [
+    [
+      [
+        22.635,
+        -44.994
+      ],
+      [
+        32.848,
+        38.181
+      ],
+      [
+        -22.288,
+        44.951
+      ],
+      [
+        -32.501,
+        -38.224
+      ]
+    ]
+  ]
+}

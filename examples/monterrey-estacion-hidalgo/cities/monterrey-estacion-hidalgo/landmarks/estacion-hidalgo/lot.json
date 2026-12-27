@@ -1,0 +1,100 @@
+{
+  "id": "monterrey-estacion-hidalgo",
+  "name": "Hidalgo",
+  "origin": [
+    -100.4530753,
+    25.97625467
+  ],
+  "scale": [
+    100137.83364073408,
+    110787.6288824247
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, Información Topográfica 1:50 000 G14C15 (2021), LiDAR 5 m G14C15B2 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, Hidalgo, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "estacion-hidalgo",
+    "name": "Estación Hidalgo",
+    "center": [
+      -100.4530729,
+      25.9762705
+    ],
+    "zoom": 20.99,
+    "pitch": 66,
+    "bearing": -157,
+    "altitude": 2.0
+  },
+  "ground": [
+    [
+      -8.159,
+      7.885
+    ],
+    [
+      1.896,
+      -11.187
+    ],
+    [
+      8.902,
+      -7.493
+    ],
+    [
+      -0.794,
+      10.897
+    ],
+    [
+      -2.131,
+      12.126
+    ],
+    [
+      -3.838,
+      11.225
+    ],
+    [
+      -3.4,
+      10.394
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -6.874,
+        7.409
+      ],
+      [
+        2.23,
+        -9.858
+      ],
+      [
+        6.83,
+        -7.433
+      ],
+      [
+        3.346,
+        -0.825
+      ],
+      [
+        4.031,
+        -0.463
+      ],
+      [
+        2.879,
+        1.722
+      ],
+      [
+        2.194,
+        1.36
+      ],
+      [
+        -2.274,
+        9.834
+      ]
+    ]
+  ]
+}

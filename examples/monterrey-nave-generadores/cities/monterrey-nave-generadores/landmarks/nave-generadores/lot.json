@@ -1,0 +1,184 @@
+{
+  "id": "monterrey-nave-generadores",
+  "name": "Monterrey",
+  "origin": [
+    -100.28131794,
+    25.67656588
+  ],
+  "scale": [
+    100390.27671962052,
+    110783.0596294073
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, MDS y MDT 1.5 m G14C26A3 (2026), LiDAR 5 m G14C26A3 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "nave-generadores",
+    "name": "Naves Generadores y Mitsubishi",
+    "center": [
+      -100.28137801,
+      25.67656993
+    ],
+    "zoom": 19.11,
+    "pitch": 57,
+    "bearing": 30,
+    "altitude": 2.1
+  },
+  "ground": [
+    [
+      -41.02,
+      -20.479
+    ],
+    [
+      -40.236,
+      -21.961
+    ],
+    [
+      -38.632,
+      -22.451
+    ],
+    [
+      5.438,
+      -18.246
+    ],
+    [
+      6.95,
+      -16.414
+    ],
+    [
+      6.372,
+      -10.352
+    ],
+    [
+      28.372,
+      -8.253
+    ],
+    [
+      28.275,
+      -7.237
+    ],
+    [
+      43.805,
+      -5.756
+    ],
+    [
+      41.522,
+      18.166
+    ],
+    [
+      23.882,
+      16.483
+    ],
+    [
+      24.216,
+      12.989
+    ],
+    [
+      4.326,
+      11.091
+    ],
+    [
+      3.814,
+      16.457
+    ],
+    [
+      1.895,
+      18.042
+    ],
+    [
+      -42.095,
+      13.845
+    ],
+    [
+      -43.577,
+      13.06
+    ],
+    [
+      -44.067,
+      11.456
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -40.063,
+        -20.196
+      ],
+      [
+        -39.561,
+        -21.143
+      ],
+      [
+        -38.536,
+        -21.457
+      ],
+      [
+        4.936,
+        -17.309
+      ],
+      [
+        5.936,
+        -16.099
+      ],
+      [
+        5.303,
+        -9.469
+      ],
+      [
+        27.303,
+        -7.37
+      ],
+      [
+        27.207,
+        -6.355
+      ],
+      [
+        42.736,
+        -4.873
+      ],
+      [
+        40.64,
+        17.097
+      ],
+      [
+        24.951,
+        15.6
+      ],
+      [
+        25.284,
+        12.106
+      ],
+      [
+        3.444,
+        10.022
+      ],
+      [
+        2.878,
+        15.955
+      ],
+      [
+        1.58,
+        17.027
+      ],
+      [
+        -41.813,
+        12.887
+      ],
+      [
+        -42.76,
+        12.385
+      ],
+      [
+        -43.074,
+        11.36
+      ]
+    ]
+  ]
+}

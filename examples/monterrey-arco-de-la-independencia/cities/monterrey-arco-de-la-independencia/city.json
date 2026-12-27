@@ -1,0 +1,24 @@
+{
+  "id": "monterrey-arco-de-la-independencia",
+  "name": "Monterrey",
+  "origin": [
+    -100.3180326,
+    25.6844598
+  ],
+  "center": [
+    -100.3180326,
+    25.6844598
+  ],
+  "bounds": [
+    -512,
+    -512,
+    512,
+    512
+  ],
+  "sources": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, MDS y MDT 1.5 m G14C26A3 (2026). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    }
+  ]
+}

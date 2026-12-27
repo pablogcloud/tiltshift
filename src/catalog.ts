@@ -15,7 +15,8 @@ export interface Region extends Pick<CityManifest,'id'|'name'|'home'|'scale'|'or
   access?:Access[];
   /** Footprints of a single lot that stand in for world buildings. */
   replace?:LngLat[][];
-  coverage:{width:number;height:number;values:string};
+  /** Optional occupancy marks real 2×2 groups of coverage cells before edge padding. */
+  coverage:{width:number;height:number;values:string;occupied?:string};
 }
 export interface Catalog {version:1; cities:Region[]}
 export const rootURL=(base='/tiles/')=>base.replace(/\/?$/,'/');
@@ -40,8 +41,9 @@ export async function loadCatalog(root?:string,signal?:AbortSignal,initial?:Init
   const doc:Catalog=await (await get(base+'catalog.json',signal,initial)).json();
   if(doc.version!==1||!Array.isArray(doc.cities))throw Error('Unsupported city catalog');
   for(const c of doc.cities){
-    const {width,height,values}=c.coverage;
-    if(!/^[a-z0-9-]+$/.test(c.id)||atob(values).length!==width*height)
+    const {width,height,values,occupied}=c.coverage;
+    if(!/^[a-z0-9-]+$/.test(c.id)||atob(values).length!==width*height||
+      (occupied!==undefined&&(width%2||height%2||atob(occupied).length!==Math.ceil(width*height/32))))
       throw Error('Invalid region '+c.id);
     if(initial?.has(base+c.id+'/city.json'))arrivals.set(c,initial);
   }
@@ -90,7 +92,7 @@ const cell=256,range=12*cell,fadeInset=2*cell,margin=50;
 // or a blend made for whole neighborhoods swallows the entire site.
 const unit=(r:Region)=>Math.min(1,(r.bounds[2]-r.bounds[0])/r.coverage.width/cell);
 export const compact=(r:Region)=>unit(r)<.25;
-const fields=new WeakMap<Region,{raw:string;depth:Uint8Array<ArrayBuffer>}>();
+const fields=new WeakMap<Region,{raw:string;depth:Uint8Array<ArrayBuffer>;occupied?:string}>();
 function distances(r:Region){
   const cached=fields.get(r);
   if(cached)return cached;
@@ -131,7 +133,7 @@ function distances(r:Region){
         if(depth[k])depth[k]=Math.max(depth[k],Math.round(floor*clamp(3-Math.hypot(i-u,j-v),0,1)));
       }
   }
-  const out={raw,depth};
+  const out={raw,depth,occupied:r.coverage.occupied&&atob(r.coverage.occupied)};
   fields.set(r,out);
   return out;
 }
@@ -161,6 +163,9 @@ export function coverageBand(zoom:number,r?:Region):Point {
 // at city scale. Let the host supply its streets and shoreline until closer.
 export function groundMix(zoom:number,r?:Region) {
   if(!r||compact(r))return 1;
+  // An explicit building-only survey has no streets, parks or water.
+  // Keep the host ground visible even at maximum survey coverage.
+  if(r.surveyContext===true)return 0;
   const [w,s,e,n]=r.bounds;
   return Math.max(e-w,n-s)<=9*cell?ease(clamp((zoom-14)/2,0,1)):1;
 }
@@ -204,6 +209,16 @@ export function solidFootprint(r:Region,corners:Point[],limit:number) {
   return true;
 }
 
+/** Whether a survey hides a whole map tile at this zoom and closer in. The
+ * wider outline leaves room for roofs that lean across the tile's edge. */
+export function hidesTile(r:Region,{z,x,y}:{z:number;x:number;y:number},zoom:number,pad=1/32) {
+  const n=2**z;
+  const at=(u:number,v:number)=>local(r,[u/n*360-180,Math.atan(Math.sinh(Math.PI*(1-2*v/n)))/rad]);
+  const corners=[at(x-pad,y+1+pad),at(x+1+pad,y+1+pad),at(x+1+pad,y-pad),at(x-pad,y-pad)];
+  const limit=solidAt(zoom,r);
+  return corners.every(([u,v])=>coverageAt(r,u,v)>=limit)&&solidFootprint(r,corners,limit);
+}
+
 /** The surveyed rectangle of a lot. The probes below are far enough apart
  * to miss it, so compare it with the outline of the view instead. */
 const lots=new WeakMap<Region,Point[]>();
@@ -237,6 +252,50 @@ function meets(a:Point[],b:Point[]){
   return true;
 }
 
+/** The ground position and height of the camera, in metres of the region. */
+function eyeOver(map:Host,r:Region):{at:Point;height:number} {
+  const center=map.getCenter().toArray(),[x,y]=local(r,center);
+  const mpp=40075016.69*Math.cos(center[1]*rad)/512/2**map.getZoom();
+  const distance=mpp*map.getCanvas().clientHeight*.5/Math.tan(map.getVerticalFieldOfView()*rad*.5);
+  const pitch=map.getPitch()*rad,bearing=map.getBearing()*rad,back=distance*Math.sin(pitch);
+  return {at:[x-back*Math.sin(bearing),y-back*Math.cos(bearing)],height:distance*Math.cos(pitch)};
+}
+
+/** Where a building of the lot's height can stand and still be in the view.
+ * Close to a tower, its base drops below the screen while its upper floors
+ * fill it. At a given height, the view covers the same outline on the ground
+ * drawn in towards the camera. */
+function standing(outline:Point[],r:Region,eye:ReturnType<typeof eyeOver>):Point[] {
+  // A lot has no height in the catalog. Its shot aims at the middle of a
+  // tower, and somewhat lower on a building with a spire or a dome.
+  const height=Math.max(0,...r.places.map(p=>p.altitude))*2+30;
+  const k=clamp(height/eye.height,0,1);
+  const points=[...outline,...outline.map((p):Point=>[mix(p[0],eye.at[0],k),mix(p[1],eye.at[1],k)])]
+    .sort((a,b)=>a[0]-b[0]||a[1]-b[1]);
+  const half=(list:Point[])=>{
+    const side:Point[]=[];
+    for(const p of list){
+      for(let n=side.length;n>1;n--){
+        const [a,b]=[side[n-2],side[n-1]];
+        if((b[0]-a[0])*(p[1]-a[1])-(b[1]-a[1])*(p[0]-a[0])>0)break;
+        side.pop();
+      }
+      side.push(p);
+    }
+    return side.slice(0,-1);
+  };
+  return [...half(points),...half(points.reverse())];
+}
+
+function hasRoofs(r:Region,x:number,y:number){
+  const bits=distances(r).occupied;
+  if(!bits)return false;
+  const [w,s,e,n]=r.bounds;
+  const cols=r.coverage.width/2,rows=r.coverage.height/2;
+  const k=Math.floor((y-s)/(n-s)*rows)*cols+Math.floor((x-w)/(e-w)*cols);
+  return !!(bits.charCodeAt(k>>3)&(1<<(k&7)));
+}
+
 /** A very small directory lets us reject a city before requesting any of it.
  * Check the whole frustum, so the opposite bank can enter first during a pan. */
 export function survey(map:Host,cities:Region[],inset=0) {
@@ -249,6 +308,8 @@ export function survey(map:Host,cities:Region[],inset=0) {
   const reach=Math.min(100000,Math.hypot(w,h)*mpp*6);
   let probes:LngLat[]|undefined;
   let edge:{region:Region;full:boolean}|undefined;
+  let partial:Region|undefined,best=0;
+  let fringe:Region|undefined;
   for(const r of cities) {
     const [x,y]=local(r,ll),[l,b,u,t]=r.bounds;
     if(x<l-reach||y<b-reach||x>u+reach||y>t+reach)continue;
@@ -266,12 +327,28 @@ export function survey(map:Host,cities:Region[],inset=0) {
     const outline=[0,2,8,6].map(i=>local(r,probes![i]));
     // The basemap's own buildings also start at this zoom.
     const small=compact(r);
-    const found=small?zoom>=12&&meets(lot(r),outline):max>0;
+    const found=small?zoom>=12&&meets(lot(r),standing(outline,r,eyeOver(map,r))):max>0;
     if(!found)continue;
     const scene={region:r,full:min>=limit&&zoom>=11.7&&solidFootprint(r,outline,limit)};
     // A stadium on the horizon can enter the view before downtown. Keep
     // it as a fallback while looking for coverage at the camera center.
-    if(zoom<12||cities.length===1||scene.full||coverageAt(r,x,y)>0)return scene;
+    // Adjacent building surveys overlap along their fading margins.
+    // Prefer the stronger center sample, regardless of catalog order.
+    const center=coverageAt(r,x,y);
+    if(!small&&r.surveyContext===true&&center>0){
+      const score=center+(hasRoofs(r,x,y)?1:0);
+      if(score>best){partial=r;best=score;}
+      continue;
+    }
+    // Across a municipal boundary the previous city's fade can extend
+    // over an entire venue. Keep that edge unless a survey has actual
+    // roofs here and is opaque at this zoom. Solid city ground still wins.
+    if(!small&&zoom>=12&&center>0&&center<coverageBand(zoom,r)[1]){
+      fringe??=r;
+      continue;
+    }
+    if((partial||fringe)&&small)continue;
+    if(zoom<12||cities.length===1||scene.full||center>0)return scene;
     if(small){
       // All visible lots share a scene. Leave room for the streets between
       // them so dragging across a block does not switch scenes at each wall.
@@ -281,7 +358,8 @@ export function survey(map:Host,cities:Region[],inset=0) {
     }
     edge??=scene;
   }
-  return edge;
+  if(fringe&&(!partial||best<1+coverageBand(zoom,partial)[1]))return {region:fringe,full:false};
+  return partial?{region:partial,full:false}:edge;
 }
 
 /** The lots in view and just outside it, nearest first. */
@@ -293,12 +371,13 @@ export function lotsNear(map:Host,cities:Region[]) {
   for(const region of cities){
     if(!compact(region))continue;
     const [x0,y0]=local(region,center),outline=corners.map(p=>local(region,p)),[l,b,r,t]=region.bounds;
-    const reach=1.6*Math.max(...outline.map(p=>Math.hypot(p[0]-x0,p[1]-y0)))+Math.hypot(r-l,t-b);
+    const eye=eyeOver(map,region);
+    const reach=1.6*Math.max(...[...outline,eye.at].map(p=>Math.hypot(p[0]-x0,p[1]-y0)))+Math.hypot(r-l,t-b);
     if(Math.hypot(x0,y0)>reach)continue;
     const box=lot(region);
     const [x,y]=[0,1].map(k=>outline.reduce((sum,p)=>sum+p[k]/4,0));
     const wide=outline.map(([a,b]):Point=>[a+.3*(a-x),b+.3*(b-y)]);
-    if(meets(box,wide))found.push({region,seen:meets(box,outline),distance:Math.hypot(x0,y0)});
+    if(meets(box,standing(wide,region,eye)))found.push({region,seen:meets(box,standing(outline,region,eye)),distance:Math.hypot(x0,y0)});
   }
   return found.sort((a,b)=>a.distance-b.distance);
 }

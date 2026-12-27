@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "id": "monterrey-dolores/dolores",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "The older of the two churches. Two capped open turrets flank a warm stone front. Three short vaults lead to an eight-sided drum, paneled cupola and lantern.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "Monterrey 19m 190390001153A001 FID 80584. The churches front Juan Nepomuceno Méndez on the east, 19e 211560, perpendicular to 19e 214141 Ruperto Martínez on the south. 19sip 11144 says Nuestra Señora de los Dolores but falls on the larger building. Identify the two structures separately.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "OFICINAS DEL TEMPLOS DOLORES Y PERPETUO SOCORRO DE MONTERREY, ID 2919669, Ruperto Martínez 333, between José Mariano Jiménez and Juan Nepomuceno Méndez. Shared administrative point on the south. No centroid or dimension derived from this office location.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.3164786, 25.67740583 WGS84. Compare the two parallel east-facing naves in the FID 80584 block. Use an 18 × 52 m window around this origin turned 82.91 degrees for the narrower southern church. At 20.8 m the 2017 surface minus terrain isolates a 12 × 8.4 m crossing at local −1, 7.6 and a 27.7 m highest point. The vault to its east is 14–15 m high. Clip to the shared block and split at the shoulders of this southern ridge. The west end rolls below 10 m around local y=20. The narrower nave walls lie inside the small tower and transept shoulders. The Ruperto block edge limits the southern return at x=−6.8.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Keep the smaller church and its southern street door separate from the taller, independent Perpetuo Socorro church about 25 m north. The forecourt and narrow belfries follow the visible articulation of the facade. Belfry tips, lantern and rear termination are approximate. The western end rises out of attached lower roofs. Even 2007 returns just behind the crossing still read 6 to 9 m. A low map roof joins the plain lower rear masonry, below the windows. Keep that roof.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.3164786, 25.67740583 WGS84. Compare the two parallel east-facing naves in the FID 80584 block. Use an 18 × 52 m window around this origin turned 82.91 degrees for the narrower southern church. At 20.8 m the 2017 surface minus terrain isolates a 12 × 8.4 m crossing at local −1, 7.6 and a 27.7 m highest point. The vault to its east is 14–15 m high. Clip to the shared block and split at the shoulders of this southern ridge. The west end rolls below 10 m around local y=20. The narrower nave walls lie inside the small tower and transept shoulders. The Ruperto block edge limits the southern return at x=−6.8.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Keep the smaller church and its southern street door separate from the taller, independent Perpetuo Socorro church about 25 m north. The forecourt and narrow belfries follow the visible articulation of the facade. Belfry tips, lantern and rear termination are approximate. The western end rises out of attached lower roofs. Even 2007 returns just behind the crossing still read 6 to 9 m. A low map roof joins the plain lower rear masonry, below the windows. Keep that roof.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.3164786, 25.67740583. 2007. In the same 18 × 52 m window the nave reaches 12–16 m. A crossing at −1, 6 reaches 26 m, with an adjacent 25 m return at 4, 6. The 36 m sample at 8, −22 belongs to the separate northern temple and is excluded.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.3164786, 25.67740583. 2007. In the same 18 × 52 m window the nave reaches 12–16 m. A crossing at −1, 6 reaches 26 m, with an adjacent 25 m return at 4, 6. The 36 m sample at 8, −22 belongs to the separate northern temple and is excluded.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.3164786, 25.67740583. Same 18 × 52 m window, numerical heights with presence > 0.29. Split off the higher northern nave and compare the 10 m and 16 m contours.",
+      "use": "A narrower 2023 ridge along the south street confirms the independent roof. The local high at −0.5, 11.5 reaches 20.8 m. Lower estimated heights in the 4 m field do not resolve either small bell turret. Retain the mutually consistent 2007 and 2017 crossing heights.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=monumento_icahe&table_id=1506",
+      "use": "Secretaría de Cultura, SIC. Corner photograph, three vaults, masonry and brick, paired open turrets, eight-panel crossing dome and south door. No linked map data used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.arquidiocesismty.org/parroquia-info.php?id=244",
+      "use": "Archdiocese of Monterrey. Shared institutional identity only. No linked map used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.multimediostv.com/telediario/local/restauracion-del-templo-dolores-costo.html",
+      "use": "Multimedios. Restoration of the three vaults, choir, arches and crossing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI, historical colour orthophoto G14C26A3, catalogued October 2007 with earlier dates in ancillary metadata. Southern, shorter vaulted church and its clearly separate crossing beside the larger temple to the north. Visual check only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nuevoleon.travel/templo-dolores-y-perpetuo-socorro/",
+      "use": "Secretaría de Turismo de Nuevo León. Elevated view identifies neighboring east fronts. Use paired turrets and ochre on the left, stepped front towers, pale clerestory and raised dome on the right. No map data."
+    }
+  ]
+}

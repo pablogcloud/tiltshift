@@ -1,0 +1,108 @@
+{
+  "id": "monterrey-palacio-municipal-escobedo",
+  "name": "General Escobedo",
+  "origin": [
+    -100.32265683,
+    25.80791801
+  ],
+  "scale": [
+    100279.96928394961,
+    110785.05761599884
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C16D3 (2021), LiDAR 5 m G14C16D3 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    }
+  ],
+  "place": {
+    "id": "palacio-municipal-escobedo",
+    "name": "Palacio Municipal de General Escobedo",
+    "center": [
+      -100.32266126,
+      25.80794592
+    ],
+    "zoom": 19.55,
+    "pitch": 65.0,
+    "bearing": -151.0,
+    "altitude": 2.1
+  },
+  "ground": [
+    [
+      25.19,
+      15.99
+    ],
+    [
+      6.564,
+      18.608
+    ],
+    [
+      6.674,
+      19.39
+    ],
+    [
+      -1.08,
+      20.48
+    ],
+    [
+      -1.19,
+      19.697
+    ],
+    [
+      -18.906,
+      22.187
+    ],
+    [
+      -23.859,
+      -13.056
+    ],
+    [
+      20.237,
+      -19.254
+    ]
+  ],
+  "replace": [
+    [
+      [
+        23.76,
+        14.363
+      ],
+      [
+        -18.584,
+        20.314
+      ],
+      [
+        -23.143,
+        -12.127
+      ],
+      [
+        -7.576,
+        -14.315
+      ],
+      [
+        -6.218,
+        -4.65
+      ],
+      [
+        7.101,
+        -6.522
+      ],
+      [
+        5.743,
+        -16.187
+      ],
+      [
+        18.399,
+        -17.965
+      ],
+      [
+        20.045,
+        -6.251
+      ],
+      [
+        20.847,
+        -6.363
+      ]
+    ]
+  ]
+}

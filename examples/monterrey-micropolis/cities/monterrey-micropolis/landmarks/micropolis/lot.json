@@ -1,0 +1,104 @@
+{
+  "id": "monterrey-micropolis",
+  "name": "Monterrey",
+  "origin": [
+    -100.2826375,
+    25.63395331
+  ],
+  "scale": [
+    100425.94895004072,
+    110782.41303471592
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C26A3 (2026). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "micropolis",
+    "name": "Micrópolis",
+    "center": [
+      -100.28246237,
+      25.63400328
+    ],
+    "zoom": 17.75,
+    "pitch": 57,
+    "bearing": 218,
+    "altitude": 48.0
+  },
+  "ground": [
+    [
+      -25.539,
+      19.434
+    ],
+    [
+      3.261,
+      -30.449
+    ],
+    [
+      24.739,
+      -18.049
+    ],
+    [
+      16.539,
+      -3.846
+    ],
+    [
+      20.089,
+      -1.796
+    ],
+    [
+      30.489,
+      -19.809
+    ],
+    [
+      64.178,
+      -0.359
+    ],
+    [
+      33.178,
+      53.334
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -23.353,
+        18.849
+      ],
+      [
+        3.847,
+        -28.263
+      ],
+      [
+        22.553,
+        -17.463
+      ],
+      [
+        15.853,
+        -5.858
+      ],
+      [
+        22.088,
+        -2.258
+      ],
+      [
+        30.988,
+        -17.674
+      ],
+      [
+        61.992,
+        0.226
+      ],
+      [
+        32.592,
+        51.149
+      ]
+    ]
+  ]
+}

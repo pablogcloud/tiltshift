@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "id": "monterrey-arena-borregos/arena-borregos",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Original Tec gym and assembly hall. Four intersecting curved roofs, diagonal edge ribs, tall entrance glazing facing east, low central doors, tiered side walls and a linked lower west return. A service-road proximity warning remains for the compact surveyed lot. Review the entrance and the rear in integration. The fitted curvature is generalized toward the roof edges. Wall setbacks, support feet, rear service details and light levels are estimates. Only the landed supports, perimeter and entrance canopy are part of this lot. Preserve the 2023 plaza, campus paths and tree belt. Omit writing, public art and adjacent buildings. No reliable dedicated night photographs were located. The 2017 terrain beneath the main roof varies by roughly 1.4 m.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m FID 86937 CVEGEO 1903900012010005, 19e Luis Elizondo FIDs 205505 and 236678, Junco de la Vega FIDs 205506 and 235845. Check the separate eastern campus edge and the corner approach. The nearby auditorium is across the intersection in another block.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.28737601, 25.65063962 WGS84. Inspect the two opposed pairs of high returns in a 90 m search. With x 87.48 degrees north of east, fit the surface in a central 48 m square as z = c + a max(x²,y²) − b min(x²,y²) using robust least squares. The joint fit gives datum 547.28 m, a 0.0028, b 0.0179 and median residual 0.17 m.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Locate the meeting of the four shells, their principal axes and the shape of a typical section. At the outer edge check the 10–14 m returns in both directions for the longer arch crowns, lower corner supports and the separate 8–10 m rear service strip.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.28737601, 25.65063962 WGS84. Inspect the two opposed pairs of high returns in a 90 m search. With x 87.48 degrees north of east, fit the surface in a central 48 m square as z = c + a max(x²,y²) − b min(x²,y²) using robust least squares. The joint fit gives datum 547.28 m, a 0.0028, b 0.0179 and median residual 0.17 m.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Locate the meeting of the four shells, their principal axes and the shape of a typical section. At the outer edge check the 10–14 m returns in both directions for the longer arch crowns, lower corner supports and the separate 8–10 m rear service strip.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.28737601, 25.65063962. Fit the same two-coefficient saddle to the central 48 m of the 2007 surface. At about 3 m from the newer center, the historical result is −2.21 degrees from east and 0.26 m median absolute residual. Check both opposed pairs and rear connection.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.28737601, 25.65063962. Fit the same two-coefficient saddle to the central 48 m of the 2007 surface. At about 3 m from the newer center, the historical result is −2.21 degrees from east and 0.26 m median absolute residual. Check both opposed pairs and rear connection.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tec.mx/es/borregos/monterrey",
+      "use": "Tecnológico de Monterrey · photographs uncredited. The arena entrance sits under a deep white arched edge, with dark glass, narrow concrete posts, projecting slim awning and centered doors. Inside, opposite clerestory, dark end panels and stands beneath curving white vaults. Distinguish Wellness Center and the football stadium. Exclude all lettering and insignia."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ecotono.mx/proyectos/nodo-cultural-tec-de-monterrey/",
+      "use": "ECOTONO · Oswaldo Zurita Zaragoza, Paulina Quintero Gaxiola and Rodolfo Galaviz Tovar · photographs uncredited. The completed overhead photograph shows the arena at the western end of the outdoor connection. Broad curved side shells, intersecting corner ribs, an eastern entrance apron and a separate low return at the back. No image measurements."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tec.mx/sites/default/files/2023-06/2023.06.01%20Inauguran%20en%20distritotec%20el%20Nodo%20Cultural%20-%20Plaza%20Arena%20Borregos,%20espacio%20vibrante%20que%20impulsara%CC%81%20expresiones%20arti%CC%81sticas%20y%20culturales.pdf",
+      "use": "Tecnológico de Monterrey · 1 June 2023. Confirms the Junco de la Vega and Luis Elizondo corner and a separate renewed open plaza. Exclude public art and the adjoining road."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tec.mx/sites/default/files/repositorio/Nosotros/legados-que-trascienden-2025.pdf#page=31",
+      "use": "Tecnológico de Monterrey · 2025. The institution dates the gym opening to 1965 and identifies it with today’s arena. This does not independently date the existing shell."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.fondoeditorialnl.gob.mx/pdfs/industrializaciontomo2.pdf#page=154",
+      "use": "Ricardo Elizondo Elizondo · Fondo Editorial de Nuevo León, PDF page 154. The campus history records a four-point reinforced concrete gym enclosure under construction in 1964. This distinguishing form rules out the smaller gable-roofed gym in the archive."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI. The old aerial shows four curved lobes sharing diagonal edges, opposed end faces and a low rectangular structure on the west side. Qualitative observation only. No tracing or image measurements."
+    }
+  ]
+}

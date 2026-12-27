@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "id": "monterrey-torre-luzia/torre-luzia",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Torre Luzía by FTA Design Studio (Fernando Teruya) at Calle Washington 1414 Ote. directly fronting Paseo Santa Lucía in Centro, Monterrey. A completed 26-story (~88 m) mixed-use residential tower comprising a six-story podium—with riverwalk retail openings, warm-grey concrete canal-side balconies, horizontal silver perforated-metal parking screens on the west and north flanks, and an elevated amenity terrace—supporting a sleek 20-story east-west slab distinguished by its two-tone split facade transitioning from crisp off-white concrete on the west half to deep charcoal-grey on the east half, with recessed twin end-wall balcony stacks. Site bounds, orientation and height come from June 2023 Open Buildings Temporal cross-checked against INEGI Marco Geoestadístico 2025, DENUE 2026 and 2017 INEGI 1.5 m MDS/MDT, keeping strict clearance from neighboring La Capital to the west and the Paseo Santa Lucía canal promenade to the south. Rooftop furnishings and night lighting are estimates.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m block 1903900011703045; 19e axes Washington (09553, −5.6° from east) north and pedestrian link (14257) west separating block 1903900011703021 (La Capital); Paseo Santa Lucía promenade block 1903900011703046 south.",
+      "use": "Check block 1903900011703045, Washington bearing (−5° from east) and strict separation from block 1903900011703021 (La Capital), Av. Félix U. Gómez (east) and the Paseo Santa Lucía promenade and canal (block 1903900011703046 south). Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "9433090 Farmacias Benavides (cc=TORRE LUZIA) and 11593596 Bendito Café at 1414 on the Paseo Santa Lucía edge of block 1903900011703045.",
+      "use": "Confirm building identity and Washington 1414 Ote. / Paseo Santa Lucía frontage (9433090 cc=TORRE LUZIA and 11593596 Bendito Café at 1414 on the canal frontage of block 1903900011703045). Establishment points are not surveyed centers.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.298925, 25.672815 WGS84 (February 2017 observation). Confirms open site prior to Torre Luzía construction.",
+      "use": "Historical February 2017 surface prior to Torre Luzía construction, confirming empty block 1903900011703045 immediately east of La Capital.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.298925, 25.672815 WGS84 (February 2017 observation).",
+      "use": "Bare-earth grade reference across block 1903900011703045 (519.8–522.1 m elevation).",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, EPSG:32614. Above 70 m: -100.298914, 25.672763, 59.8 × 20.6 m at −6.8°, p90 86.5 m, max 88.0 m; podium extends north to Washington inside block 1903900011703045.",
+      "use": "Adapted the CC BY 4.0 numeric estimates to place the 57 × 19 m east-west residential slab (-100.298914, 25.672763, −6.8° from east, p90 86.5 m, max 88.0 m) and its six-story riverwalk podium inside block 1903900011703045.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://fernando-teruya.com/portfolio/mixed-use/torre-luzia/",
+      "use": "FTA Design Studio (Fernando Teruya) project record for Torre Luzía on Paseo Santa Lucía, Monterrey."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://fernando-teruya.com/wordpress/wp-content/uploads/2023/12/IMG_1773.jpg",
+      "use": "FTA Design Studio completed photograph from Paseo Santa Lucía canal looking east toward Av. Félix U. Gómez Metro viaduct, showing La Capital immediately west, Torre Luzía's six-story stepped podium with glass terrace railing, and the 20-story white-to-charcoal residential slab with recessed twin end-wall balconies."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://fernando-teruya.com/wordpress/wp-content/uploads/2023/12/IMG_1769.jpg",
+      "use": "FTA Design Studio canal-front elevation confirming the white western half, mid-grey transition bays, dark charcoal eastern half, warm champagne-cream balcony accents and ground-level retail promenade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://fernando-teruya.com/wordpress/wp-content/uploads/2023/12/IMG_1751.jpg",
+      "use": "FTA Design Studio podium detail photograph showing the horizontal silver perforated-metal ventilation screen bands wrapping the parking levels."
+    }
+  ]
+}

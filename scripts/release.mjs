@@ -316,7 +316,11 @@ async function main(){
     for(const [city,id] of models)await node('scripts/model.mjs','add',city,id)
     await processLots(lots,process.env.BULK_REVIEW_ARCHIVE?4:1,compile)
     review=reviewText(await rows(models,lots))
-    // A lot was rendered on the live map while it was built.
+    // The bulk archive restores share cards, but the PR review uses the lot camera.
+    if(made && process.env.BULK_REVIEW_ARCHIVE && !models.length){
+      const {project,city,id}=lots[0]
+      await run(lotEnv(project),process.execPath,'scripts/model.mjs','shots',city,id)
+    }
     const local=dry||made
     // In isolated builds tiles.json stays pinned (dry-run). The gallery and
     // review use separate outputs. Never overlap a real upload with review.

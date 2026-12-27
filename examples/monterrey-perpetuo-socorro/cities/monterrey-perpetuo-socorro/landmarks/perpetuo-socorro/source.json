@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "id": "monterrey-perpetuo-socorro/perpetuo-socorro",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "The taller of two parallel churches at Méndez. A twin-towered entrance faces east. Paired windows and stone balustrades step up from the aisles to the clerestory. The raised octagonal crossing carries a blue-grey dome.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "Monterrey 19m 190390001153A001 FID 80584. The churches front Juan Nepomuceno Méndez on the east, 19e 211560, perpendicular to 19e 214141 Ruperto Martínez on the south. 19sip 11144 says Nuestra Señora de los Dolores but falls on the larger building. Identify the two structures separately.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "OFICINAS DEL TEMPLOS DOLORES Y PERPETUO SOCORRO DE MONTERREY, ID 2919669, Ruperto Martínez 333, between José Mariano Jiménez and Juan Nepomuceno Méndez. Shared administrative point on the south. No centroid or dimension derived from this office location.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.31644932, 25.67763294 WGS84. Study the taller of the two parallel east-facing churches. Turn a 32 × 56 m window by 82.91 degrees around this origin. In the 2017 surface minus terrain the 17.6 m mass is 31.5 × 46.5 m and the nave is generally 22–24 m high. That surface smooths the towers and severely underestimates the dome. Compare the 2007 LiDAR and 2023 predicted heights independently. At local x=12.1 on the north, the older side samples still show a 15 m aisle at y=−15. By x=15–17 it has dropped to the lower neighbouring service strip. Border between the aisle and this strip estimated from all three epochs.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Locate the two separate bell towers, triple nave and crossing from the independent high returns. Use the older measured heights for towers and a dome near the span of the two estimates. Interpret the decorative finials. Exclude the shorter southern church and administrative rooms.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.31644932, 25.67763294 WGS84. Study the taller of the two parallel east-facing churches. Turn a 32 × 56 m window by 82.91 degrees around this origin. In the 2017 surface minus terrain the 17.6 m mass is 31.5 × 46.5 m and the nave is generally 22–24 m high. That surface smooths the towers and severely underestimates the dome. Compare the 2007 LiDAR and 2023 predicted heights independently. At local x=12.1 on the north, the older side samples still show a 15 m aisle at y=−15. By x=15–17 it has dropped to the lower neighbouring service strip. Border between the aisle and this strip estimated from all three epochs.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Locate the two separate bell towers, triple nave and crossing from the independent high returns. Use the older measured heights for towers and a dome near the span of the two estimates. Interpret the decorative finials. Exclude the shorter southern church and administrative rooms.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.31644932, 25.67763294. 2007. The 32 × 56 m window shows towers at −12, −22 and 4, −22, with 37–38 m returns. The north tower reaches 38.3 m. The crossing around −1, 8 exceeds 36 m. Profile the 22–24 m nave north of the lower southern building.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.31644932, 25.67763294. 2007. The 32 × 56 m window shows towers at −12, −22 and 4, −22, with 37–38 m returns. The north tower reaches 38.3 m. The crossing around −1, 8 exceeds 36 m. Profile the 22–24 m nave north of the lower southern building.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.31644932, 25.67763294. Same 32 × 56 m window and 82.91 degree orientation, presence > 0.29. Compare the 11.2 m ridge and the separated returns above 23.7 m.",
+      "use": "The 2023 main mass measures 27.5 × 49.7 m centred on −2, −0.8. Two east tower peaks at roughly −11 and 7 m across the facade reach 32 m. Crossing peak 43.0 m at −1.5, 12.5. The 4 m field supports the tower spacing and dome position but is less reliable for vertical details.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=monumento_icahe&table_id=1518",
+      "use": "Secretaría de Cultura, SIC. Three aisles, paired windows, balustrades, pierced drum and shallow eight-sided dome. Corner photograph also shows the stepped towers and transept window. No linked map data used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=monumento_icahe&table_id=1506",
+      "use": "Secretaría de Cultura, SIC. The adjoining tower and small rose window are visible behind the shorter Dolores church. No linked map data used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.arquidiocesismty.org/parroquia-info.php?id=244",
+      "use": "Archdiocese of Monterrey. Shared institutional identity only. No linked map used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI, historical colour orthophoto G14C26A3, catalogued October 2007 with earlier dates in ancillary metadata. Independent larger domed church north of the lower historic temple. Visual check only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nuevoleon.travel/templo-dolores-y-perpetuo-socorro/",
+      "use": "Secretaría de Turismo de Nuevo León. Elevated view identifies neighboring east fronts. Use paired turrets and ochre on the left, stepped front towers, pale clerestory and raised dome on the right. No map data."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://abcnoticias.mx/local/2025/2/13/iglesia-celebrara-su-75-aniversario-de-su-construccion-en-monterrey-237037.html",
+      "use": "ABC Noticias, 13 February 2025. First stone laid in 1950. Sculpted figures and inscriptions omitted."
+    }
+  ]
+}

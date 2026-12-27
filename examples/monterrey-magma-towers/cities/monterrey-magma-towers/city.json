@@ -1,0 +1,24 @@
+{
+  "id": "monterrey-magma-towers",
+  "name": "San Pedro Garza García",
+  "origin": [
+    -100.32477988,
+    25.64828725
+  ],
+  "center": [
+    -100.32477988,
+    25.64828725
+  ],
+  "bounds": [
+    -512,
+    -512,
+    512,
+    512
+  ],
+  "sources": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C26A3 (2026). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    }
+  ]
+}

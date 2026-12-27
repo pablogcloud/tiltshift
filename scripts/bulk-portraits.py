@@ -19,7 +19,8 @@ def inputs(models):
     models = sorted(models)
     if not models or len(set(models)) != len(models):
         raise ValueError("Expected unique city/model pairs")
-    files = {Path("tiles.json"), Path("tests/engine.mjs"), Path("tests/website/portraits.mjs")}
+    files = {Path("tiles.json"), Path("tests/engine.mjs"), Path("tests/website/portraits.mjs"),
+             Path("tests/website/studio.mjs")}
     renderer = Path(".cache/model-review-site")
     for name in ("render.html", "tiltshift.js", "worker.js", "webgpu.js", "mesh.bin"):
         files.add(renderer / name)

@@ -1,0 +1,24 @@
+{
+  "id": "monterrey-aeropuerto-mty-terminal-b",
+  "name": "Apodaca",
+  "origin": [
+    -100.11155253,
+    25.77462462
+  ],
+  "center": [
+    -100.11155253,
+    25.77462462
+  ],
+  "bounds": [
+    -512,
+    -512,
+    512,
+    512
+  ],
+  "sources": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C16E4 (2020). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    }
+  ]
+}

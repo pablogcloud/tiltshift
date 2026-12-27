@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "monterrey-estacion-san-juan/estacion-san-juan",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Estación de San Juan in the municipality of Cadereyta Jiménez. Complete surviving stone depot and open waiting shelter under the same pitched sheet roof. Include the two-window projecting office, full loading bank and freestanding canopy supports. The 2021 station land is distinct from the roof. This is not Cadereyta station farther northwest. Two numerical dates and the 2008 visual check distinguish the high tree from the roof. Nameboard, opening spacing, exact steps, platform depth, rear door arrangement, corrosion and restrained night light are artistic estimates. The opposite wall and current night view could not be verified. There is no evidence for a completed museum conversion or a surviving separate cattle pen.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m FID 15605, CVEGEO 1900901220068007. The station is at the edge of this block, south of 19sip 2525, Cancha de Fútbol. 19e 35729 Escobedo and 42826 are across the rail corridor and more than 27 m from the lot. No street axis was used as the station position.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-topo-g14c27-2021",
+      "record": "INEGI G14C27, 2021, EPSG:6369. conjunto_de_datos/est_ferrocarril_a.shp FID 0, identifica 7581642, San Juan, Definida, Fuera de uso. This is the railway yard polygon, not the building outline. via_ferrea_l.shp FID 15, identifica 7580405, Definida, En operación. Local track tangent and clearance only. Distinct from Cadereyta station 7581644.",
+      "use": "Confirm the name and historic railway facility. Check the specific roof separately against numeric elevation data.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_50_000/889463855620_s.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Conjunto de Datos Vectoriales de Información Topográfica G14C27 (San Juan) Escala 1:50 000, 2021. Adapted by Tiltshift to identify historical rail sites. No endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c27e3",
+      "record": "G14C27E3 MDS 5 m · -99.83854357, 25.54539039. 2008. Use the center of G14C27 station polygon FID 0 at −99.83849108, 25.54538327. Rotate east and north into the −42° rail frame. Fit a rectangular pitched roof to surface minus terrain within X −20 to +36 and Y ±14 m using soft edges of 0.94 m and robust residuals. The older surface gives 33.87 × 12.30 m at −45.23°, centered at −99.83854344, 25.54539311. A detached 8.78 m peak at X −23.8, Y −5.1 is outside the named site and absent in 2023. Including that peak lengthens the estimate to 43.64 m. The shelter end inside the site still has returns between 5.25 and 6.51 m. Grade samples under the site span about 0.39 m.",
+      "use": "Surface for the independent 2008 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825406509_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C27E3, fuente 2008, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c27e3",
+      "record": "G14C27E3 MDT 5 m · -99.83854357, 25.54539039. 2008. Use the center of G14C27 station polygon FID 0 at −99.83849108, 25.54538327. Rotate east and north into the −42° rail frame. Fit a rectangular pitched roof to surface minus terrain within X −20 to +36 and Y ±14 m using soft edges of 0.94 m and robust residuals. The older surface gives 33.87 × 12.30 m at −45.23°, centered at −99.83854344, 25.54539311. A detached 8.78 m peak at X −23.8, Y −5.1 is outside the named site and absent in 2023. Including that peak lengthens the estimate to 43.64 m. The shelter end inside the site still has returns between 5.25 and 6.51 m. Grade samples under the site span about 0.39 m.",
+      "use": "Bare earth for the independent 2008 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825406523_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C27E3, fuente 2008, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-86634-2023-san-juan",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 86634_2023_06_30, tile_U0qSIrXxmhA.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -99.83854357, 25.54539039. 86634_2023_06_30/tile_U0qSIrXxmhA.tif, bands 2–3. From −99.83849108, 25.54538327 use X ±36 and Y ±14 m in the −42° local frame, presence at least 0.29 and a soft 0.49 m edge for the same fitted pitched roof. The 2023 estimates give 32.34 × 12.30 m at −40.35°, center −99.83854370, 25.54538767. Peak estimate 7 m, median 5.5–6 m under the roof. No second building appears in the station polygon.",
+      "use": "Independent estimate of extant roof, alignment, occupied ends and general height. The approximately 4 m resolution does not determine individual posts or openings. No image or basemap used in the fit.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/86634_2023_06_30/tile_U0qSIrXxmhA.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 86634, San Juan, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=fnme&table_id=264",
+      "use": "Secretaría de Cultura, Catálogo Nacional de Estaciones Ferroviarias, San Juan, M-0465. Cites INAH 190091230005 for circa 1916–19 construction. The 1889 date is for land acquisition. Identifies a freight dock, storage and a separate siding. No map data used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/images/142942",
+      "use": "Secretaría de Cultura, Centro Nacional para la Preservación del Patrimonio Cultural Ferrocarrilero. Track-facing photograph of the SAN JUAN nameboard. A pair of slim windows projects under the long rust-red sheet roof. Deep shelter at left with slender posts and a timber brace, dark wood doors, square-cut masonry, steps and elevated freight dock at right. Historical appearance only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463306085",
+      "use": "INEGI, historical colour orthophoto G14C27E3, April 2008. Red pitched roof with a tree by its northwestern end. Smaller separate tree in the open yard to the east. The track is on the southwest platform side. Visual check only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.hcnl.gob.mx/sala_de_prensa/2010/06/apoyan_creacion_del_museo_de_beisbol_y_el_ferrocarril.php",
+      "use": "H. Congreso de Nuevo León, June 2010. A railway and baseball museum was proposed for San Juan. The proposal is not evidence of a completed conversion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.hcnl.gob.mx/trabajo_legislativo/pdf/debates/1752.pdf#page=13",
+      "use": "H. Congreso de Nuevo León, Diario de Debates. Distinguishes the settlement at the station from Rancho Viejo across the bridge."
+    }
+  ]
+}

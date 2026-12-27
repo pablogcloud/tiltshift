@@ -1,0 +1,24 @@
+{
+  "id": "monterrey-antiguo-palacio-federal",
+  "name": "Monterrey",
+  "origin": [
+    -100.30909686,
+    25.67368495
+  ],
+  "center": [
+    -100.30909686,
+    25.67368495
+  ],
+  "bounds": [
+    -512,
+    -512,
+    512,
+    512
+  ],
+  "sources": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C26A3 (2026), LiDAR 5 m G14C26A3 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    }
+  ]
+}

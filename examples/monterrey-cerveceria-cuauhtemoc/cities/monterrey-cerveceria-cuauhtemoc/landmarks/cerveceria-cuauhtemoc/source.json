@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "id": "monterrey-cerveceria-cuauhtemoc/cerveceria-cuauhtemoc",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Cervecería Cuauhtémoc at Av. Alfonso Reyes Norte 2202 in Monterrey. Besides the front range facing the gardens, the stepped return, adjoining tanks, rear tower, connected production halls and lower western wing are included. Excludes the garden, overhead conveyors, detached warehouses, bottling halls across the internal lane, roads and rail facilities. An approximately 74 × 45 m front range falls to the east return. The rear tower and western bays extend the building to roughly 171 × 89 m. The roof break west of the principal hall is clear in the 2017 elevation data. The 46 m southern peak in the 2007 survey matches the 2017 lantern position within 2 m. Exterior grade varies about 1 m. Estimated window spacing, ivy, 4.55 m flagstaff, chimneys, tank dimensions and roof fixtures. The number and exact depths of the lower industrial roof bays are approximate. The older overhead confirms the structure beside the silos. No reliable recent overhead or night view was available. No lettering or art.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m FID 77871, CVEGEO 1903900011224018, west side of Alfonso Reyes between José María Luis Mora and General Anaya",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 6235104, brewery premises, and ID 6228419, company offices, Av. Alfonso Reyes 2202. Use plant address only. Both points are outside the historic range.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a1",
+      "record": "G14C26A1 MDS · -100.317916, 25.69419 WGS84. Within 130 m of the anchor, identify the east–west 16–18 m production halls ending at the west roof break, the 23 m contour on the garden side, two discrete 38 m peaks above the brew house and the adjoining 12–13 m bank of tanks. The service lane and detached warehouse are excluded. Stereo observations 2 February 2017.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Estimate the entire historic brew house, stepped return and its connected north and west wings. The 2007 LiDAR separately confirms the southern high point and the wings. Exclude warehouses beyond the distinct lower roof breaks.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174241_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A1, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a1",
+      "record": "G14C26A1 MDT · -100.317916, 25.69419 WGS84. Within 130 m of the anchor, identify the east–west 16–18 m production halls ending at the west roof break, the 23 m contour on the garden side, two discrete 38 m peaks above the brew house and the adjoining 12–13 m bank of tanks. The service lane and detached warehouse are excluded. Stereo observations 2 February 2017.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Estimate the entire historic brew house, stepped return and its connected north and west wings. The 2007 LiDAR separately confirms the southern high point and the wings. Exclude warehouses beyond the distinct lower roof breaks.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182949_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A1, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a1",
+      "record": "G14C26A1 MDS 5 m · -100.317916, 25.69419. Within 130 m compare the 14 m and 16 m contours over the attached wings and over the T-shaped high block to identify roof breaks. The isolated 46 m peak on the southern facade is distinct from the 37 m high return to the north.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404826_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A1, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a1",
+      "record": "G14C26A1 MDT 5 m · -100.317916, 25.69419. Within 130 m compare the 14 m and 16 m contours over the attached wings and over the T-shaped high block to identify roof breaks. The isolated 46 m peak on the southern facade is distinct from the 37 m high return to the north.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404840_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A1, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.gob.mx/ficha.php?table=monumento_icahe&table_id=1535",
+      "use": "Secretaría de Cultura · Sistema de Información Cultural. The main range reached its familiar appearance around 1910 under the design of engineer Schneider. Use history and address only. No map used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.heinekenmexico.com/storage/app/uploads/public/659/751/46a/65975146ae644177469477.jpg",
+      "use": "HEINEKEN México · photographer and capture date unspecified. Stepped end facing the avenue. Four tall blind arches, lower three-arch return, lantern above the front, production tanks beyond the lower section."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.heinekenmexico.com/heineken-mexico",
+      "use": "HEINEKEN México. Corporate history from the brewery’s foundation in Monterrey."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.heinekenmexico.com/aviso-de-privacidad",
+      "use": "HEINEKEN México. Alfonso Reyes Norte street number for company offices."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cienciauanl.uanl.mx/la-cerveceria-cuauhtemoc-y-la-industrializacion-del-noreste-mexicano/",
+      "use": "Ciencia UANL. Regional significance, industrial history and relationship to local educational institutions."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:CERVECERIA_CUAUHT%C3%89MOC_1.jpg",
+      "use": "LABNL Lab Cultural Ciudadano, 2021-02-22. Historic volume, central square tower, short wing, ivy and roof tanks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:CERVECERIA_CUAUHT%C3%89MOC_2.jpg",
+      "use": "LABNL Lab Cultural Ciudadano, 2021-02-22. Red domed lantern with narrow arches above a white balustrade, grouped round windows and stone bands."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Cerveceria.cuahotemoc.monterrey.ncs.jpg",
+      "use": "Taken by User:Spangineer, on 29 November 2004. Blind arches and thick pilaster strips on the return wall."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305439",
+      "use": "INEGI · Ortofoto Digital G14C26a1 Escala 1:10 000 con Resolución de 1 Metro (Color) · Oct-2007. Compact stepped roof between the wooded garden and a group of white fermentation tanks on the west side of the avenue. Older machinery may have changed. Qualitative observation only. No tracing or image measurements."
+    }
+  ]
+}

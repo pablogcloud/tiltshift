@@ -15,7 +15,7 @@ class BulkPortraits(unittest.TestCase):
             self.addCleanup(os.chdir, before)
             os.chdir(tmp)
             for path in ("tiles.json", "tests/engine.mjs", "tests/website/portraits.mjs",
-                         "tiles/test/city.json", "tiles/test/landmarks/tower.bkm",
+                         "tests/website/studio.mjs", "tiles/test/city.json", "tiles/test/landmarks/tower.bkm",
                          "tiles/test/landmarks/tower/source.json"):
                 p = Path(path)
                 p.parent.mkdir(parents=True, exist_ok=True)
@@ -42,7 +42,7 @@ class BulkPortraits(unittest.TestCase):
             self.assertTrue(MODULE["restore"](archive, dest, models))
             self.assertEqual((dest / "test/tower-night.webp").read_bytes(),
                              (cards / "tower-night.webp").read_bytes())
-            for path in (renderer / "worker.js", Path("tiles/test/landmarks/tower.bkm")):
+            for path in (Path("tests/website/studio.mjs"), renderer / "worker.js", Path("tiles/test/landmarks/tower.bkm")):
                 previous = path.read_bytes()
                 path.write_bytes(b"changed")
                 with self.assertRaisesRegex(ValueError, "differ"):

@@ -1,0 +1,24 @@
+{
+  "id": "century-city-center",
+  "name": "Los Angeles",
+  "origin": [
+    -118.416203605,
+    34.059606109
+  ],
+  "center": [
+    -118.416203605,
+    34.059606109
+  ],
+  "bounds": [
+    -512,
+    -512,
+    512,
+    512
+  ],
+  "sources": [
+    {
+      "name": "USGS 3DEP",
+      "href": "https://www.usgs.gov/3d-elevation-program"
+    }
+  ]
+}

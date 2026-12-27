@@ -1,0 +1,128 @@
+{
+  "id": "monterrey-el-arbol",
+  "name": "San Pedro Garza García",
+  "origin": [
+    -100.35480928,
+    25.64709136
+  ],
+  "scale": [
+    100414.95661570107,
+    110782.61230607265
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C25C4 (2021). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "el-arbol",
+    "name": "El Árbol",
+    "center": [
+      -100.35481952,
+      25.64707194
+    ],
+    "zoom": 18.06,
+    "pitch": 54,
+    "bearing": 37,
+    "altitude": 65.31
+  },
+  "ground": [
+    [
+      -22.525,
+      -38.778
+    ],
+    [
+      5.643,
+      -38.483
+    ],
+    [
+      5.484,
+      -23.244
+    ],
+    [
+      14.903,
+      -23.145
+    ],
+    [
+      17.547,
+      -17.807
+    ],
+    [
+      17.177,
+      17.591
+    ],
+    [
+      13.954,
+      22.657
+    ],
+    [
+      -14.085,
+      22.364
+    ],
+    [
+      -17.291,
+      18.18
+    ],
+    [
+      -16.964,
+      -13.088
+    ],
+    [
+      -22.794,
+      -13.149
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -20.912,
+        -37.121
+      ],
+      [
+        3.986,
+        -36.86
+      ],
+      [
+        3.827,
+        -21.661
+      ],
+      [
+        13.866,
+        -21.556
+      ],
+      [
+        15.982,
+        -17.334
+      ],
+      [
+        15.624,
+        16.865
+      ],
+      [
+        13.08,
+        21.038
+      ],
+      [
+        -13.318,
+        20.762
+      ],
+      [
+        -15.695,
+        17.537
+      ],
+      [
+        -15.358,
+        -14.592
+      ],
+      [
+        -21.148,
+        -14.652
+      ]
+    ]
+  ]
+}

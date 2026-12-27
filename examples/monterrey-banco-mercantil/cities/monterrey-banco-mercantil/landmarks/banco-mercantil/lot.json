@@ -1,0 +1,124 @@
+{
+  "id": "monterrey-banco-mercantil",
+  "name": "Monterrey",
+  "origin": [
+    -100.31101188,
+    25.66732767
+  ],
+  "scale": [
+    100398.01500277019,
+    110782.91938472522
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C26A3 (2026), LiDAR 5 m G14C26A3 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "banco-mercantil",
+    "name": "Antiguo Banco Mercantil de Monterrey",
+    "center": [
+      -100.3110066,
+      25.66730724
+    ],
+    "zoom": 19.83,
+    "pitch": 61,
+    "bearing": -37,
+    "altitude": 6.9
+  },
+  "ground": [
+    [
+      -15.895,
+      -18.413
+    ],
+    [
+      0.826,
+      -21.482
+    ],
+    [
+      3.89,
+      -21.739
+    ],
+    [
+      5.681,
+      -21.285
+    ],
+    [
+      7.447,
+      -20.247
+    ],
+    [
+      9.302,
+      -18.229
+    ],
+    [
+      10.822,
+      -15.763
+    ],
+    [
+      17.166,
+      18.8
+    ],
+    [
+      -5.309,
+      22.925
+    ],
+    [
+      -7.008,
+      13.67
+    ],
+    [
+      -9.909,
+      14.202
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -14.801,
+        -17.546
+      ],
+      [
+        0.966,
+        -20.44
+      ],
+      [
+        3.669,
+        -20.336
+      ],
+      [
+        6.141,
+        -19.387
+      ],
+      [
+        8.078,
+        -17.364
+      ],
+      [
+        9.183,
+        -14.892
+      ],
+      [
+        15.243,
+        18.126
+      ],
+      [
+        -4.34,
+        21.72
+      ],
+      [
+        -6.028,
+        12.524
+      ],
+      [
+        -9.176,
+        13.102
+      ]
+    ]
+  ]
+}

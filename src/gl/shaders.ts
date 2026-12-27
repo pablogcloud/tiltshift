@@ -2,6 +2,10 @@ import { historyShader } from './history';
 import { facades } from './facades';
 import { shoreShader, waterMark, waterShader } from './water';
 
+// Reserve the first nonzero byte for model paving on a building-only survey.
+// It still receives native lines, but stays visible over the host ground.
+export const pavingMark='1./255.';
+
 // WebGL 2. Surfaces, walls, small objects and independently contributed models
 // share one vertex layout, one light rig and a predictable number of passes.
 export const vertex = `#version 300 es
@@ -287,6 +291,7 @@ uniform highp sampler2D mirrorImage;
 uniform highp sampler2D coverImage;
 uniform highp sampler2D foliage;
 uniform bool hasCover;
+uniform bool surveyPaving;
 uniform float mpp;
 uniform float cssFocal;
 uniform bool shadows;
@@ -731,7 +736,7 @@ vec4 surfaceColor(vec3 v) {
       base=mix(base,vec3(.81,.941,.98),.07+.21*sky+.14*shine*shine);
       base*=.853+.11*sky+.056*band+near*(.06*shade+.088*(1.-panel));
       glaze=.27+.11*shine;
-      emissive=rooms(grid,197.,true,near,panel,.89)*(.659+.23*shine);
+      emissive=rooms(grid,197.,true,near,panel,.89,false)*(.659+.23*shine);
     }
     if(k==78 && abs(n.z)<.22) {
       // At a distance the massing is all we stream. Recreate the rhythm
@@ -804,6 +809,8 @@ vec4 surfaceColor(vec3 v) {
   if (k==3||k==4||k==5||k==87) shadeColor=vec3(.135,.381,.502);
   if (road || k==20 || k==22 || k==24 || k==25 || k==26) shadeColor=vec3(.28,.328,.433);
   vec3 dark=(base*shadeColor+vec3(.012,.022,.064))*(.772+lit*.325+max(0.,n.z)*.109)*ao;
+  if((k>=96 || (k>=32 && k<40)) && abs(n.z)<.5)
+    dark=.92*(dark+base*lit*vec3(.014,.020,.031));
   dark+=glaze*spec*vec3(.23,.411,.717);
   if(road)dark*=1.-.29*smoothstep(.31,2.93,mpp);
   vec3 c=mix(day,dark,smoothstep(.0,.958,nightMix));
@@ -836,6 +843,7 @@ vec4 surfaceColor(vec3 v) {
   // on paths and elevated roads without painting the walls in front.
   bool receiver=(k<32||deck||k==93||k==95)&&n.z>.52;
   float alpha=receiver&&reflectance>=0.?0.:1.;
+  if(surveyPaving&&k>=32&&alpha==0.)alpha=${pavingMark};
   if(pane)alpha=.133+.355*pow(max(0.,1.-abs(dot(n,v))),2.7);
   return vec4(c,alpha);
 }
@@ -852,7 +860,7 @@ void main(){
   vec2 edge=min(P.xy-bounds.xy,bounds.zw-P.xy);
   float dissolve=1.-smoothstep(0.,min(1200.,max(84.,mpp*68.)),min(edge.x,edge.y));
   vec3 fog=farEnd>0.?skyColor(-v,horizon,sun,night):horizon;
-  color=vec4(mix(surface.rgb,fog,max(mist,dissolve)),surface.a);
+  color=vec4(mix(surface.rgb,fog,max(mist*.5,dissolve)),surface.a);
 }`;
 
 /** The same city for full day or full night, without distant sky or replaced

@@ -12,7 +12,7 @@ const lot=x=>lotRegion({id:'lot-'+x,origin:[x/scale[0],0],scale,ground,replace:[
   place:{id:'tower-'+x,name:'Tower',center:[x/scale[0],0],zoom:18,pitch:55,bearing:0,altitude:25}});
 function host(lng=0,zoom=18,roll=0){
   const center={lng,lat:0,toArray:()=>[lng,0]};
-  return {getCenter:()=>center,getZoom:()=>zoom,getRoll:()=>roll,
+  return {getCenter:()=>center,getZoom:()=>zoom,getRoll:()=>roll,getPitch:()=>0,getBearing:()=>0,getVerticalFieldOfView:()=>35,
     getCanvas:()=>({clientWidth:400,clientHeight:800}),
     unproject:([x,y])=>({toArray:()=>[lng+(x-200)/1e6,(400-y)/1e6]})};
 }

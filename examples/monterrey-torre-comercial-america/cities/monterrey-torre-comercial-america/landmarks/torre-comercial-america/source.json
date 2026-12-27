@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "monterrey-torre-comercial-america/torre-comercial-america",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "The former ING building at number 111 has a dark façade set in a pale frame with a jointed crown. Include the octagonal-edged high-rise and its own southern podium. Keep the taller Avalanz, rear block and roadway separate. A 2017 INEGI cut above 73 m shows a roughly 33 m square envelope with a peak near 125 m. The larger lower deck measures roughly 53 by 42 m here. Use the CVU architectural height of 128 m. Terrain varies about four metres in the local area, approximated by a level plinth. Recesses, upper arches, base entrances, screens and lighting are estimates. Omit all signs. No suitable vertical photograph was located in the San Pedro municipal data portal, INEGI orthophoto listings, Commons or design galleries. The IP Proyectos aerials show the adjoining towers, stepped crown and amber outline lighting. Unseen mechanical spaces are estimated.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1901900010399041",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 12301236, C&B Carbo Desarrollo, Condominio Torre Comercial América, Batallón San Patricio 111. ID 9322110 confirms that address.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.3330386, 25.6483874 WGS84. At this point compare the low return at 11 m with the clipped square above 16 and 73 m, within 74 m. Separate the building from the taller narrower Avalanz west-northwest and exclude the rear building past the narrow transverse gap.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Position the tower at the front of the stepped podium. Estimate the axis and extent of the terrace, chamfered corners and crown.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.3330386, 25.6483874 WGS84. At this point compare the low return at 11 m with the clipped square above 16 and 73 m, within 74 m. Separate the building from the taller narrower Avalanz west-northwest and exclude the rear building past the narrow transverse gap.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Position the tower at the front of the stepped podium. Estimate the axis and extent of the terrace, chamfered corners and crown.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.3330386, 25.6483874 WGS84. At this point compare the low return at 11 m with the clipped square above 16 and 73 m, within 74 m. Separate the building from the taller narrower Avalanz west-northwest and exclude the rear building past the narrow transverse gap.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Position the tower at the front of the stepped podium. Estimate the axis and extent of the terrace, chamfered corners and crown.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.3330386, 25.6483874 WGS84. At this point compare the low return at 11 m with the clipped square above 16 and 73 m, within 74 m. Separate the building from the taller narrower Avalanz west-northwest and exclude the rear building past the narrow transverse gap.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Position the tower at the front of the stepped podium. Estimate the axis and extent of the terrace, chamfered corners and crown.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/torre-commercial-america/4558",
+      "use": "Council on Vertical Urbanism. Alternate names, architectural height, address and completion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ipproyectos.com/proy_ea/torrecomercial.html",
+      "use": "IP Proyectos. Jorge Loyzaga design with granite, glass and aluminum envelope."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ipproyectos.com/imgs/ea/ea_comercialamerica2.jpg",
+      "use": "IP Proyectos, individual photographer unspecified, undated. Central slotted glass panel, granite horizontal bands, stepped base arcade and a segmented arched crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ipproyectos.com/imgs/ea/ea_dataflux2.jpg",
+      "use": "IP Proyectos, individual photographer unspecified, undated. Street relationship, end façades, stepped parking wing and crown profiles of both buildings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ipproyectos.com/imgs/ea/ea_dataflux5.jpg",
+      "use": "IP Proyectos, individual photographer unspecified, undated. Saturated blue truss bays and blue-washed lower piers on Avalanz. Warm colonnade and attic illumination on its neighbor. Occupied rooms mostly dark."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:CNCI_y_CA.jpg",
+      "use": "Héctor Martínez (fotografía de) via Wikimedia Commons, 2007-10-27. Differentiate the dark glass tower held between pale concrete walls from the strip-glazed tower capped by arches. Three open X-braced galleries are visible on Avalanz."
+    }
+  ]
+}

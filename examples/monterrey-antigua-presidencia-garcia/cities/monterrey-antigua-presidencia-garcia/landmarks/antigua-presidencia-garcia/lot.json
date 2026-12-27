@@ -1,0 +1,104 @@
+{
+  "id": "monterrey-antigua-presidencia-garcia",
+  "name": "García",
+  "origin": [
+    -100.594689584,
+    25.811163239
+  ],
+  "scale": [
+    100277.23732931542,
+    110785.10707187394
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C15D4 (2021), LiDAR 5 m G14C15D4 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, García, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "antigua-presidencia-garcia",
+    "name": "Antigua Presidencia Municipal de García",
+    "center": [
+      -100.59467154,
+      25.81120426
+    ],
+    "zoom": 20.19,
+    "pitch": 58,
+    "bearing": 151,
+    "altitude": 2.08
+  },
+  "ground": [
+    [
+      13.298,
+      19.533
+    ],
+    [
+      5.476,
+      18.227
+    ],
+    [
+      5.38,
+      18.839
+    ],
+    [
+      1.389,
+      18.214
+    ],
+    [
+      1.485,
+      17.602
+    ],
+    [
+      -10.808,
+      15.758
+    ],
+    [
+      -9.106,
+      -15.728
+    ],
+    [
+      11.494,
+      -15.164
+    ]
+  ],
+  "replace": [
+    [
+      [
+        12.8,
+        18.898
+      ],
+      [
+        5.42,
+        17.742
+      ],
+      [
+        5.27,
+        18.701
+      ],
+      [
+        1.536,
+        18.116
+      ],
+      [
+        1.686,
+        17.157
+      ],
+      [
+        -10.15,
+        15.304
+      ],
+      [
+        -8.668,
+        -15.164
+      ],
+      [
+        10.79,
+        -14.738
+      ]
+    ]
+  ]
+}

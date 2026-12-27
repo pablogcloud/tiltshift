@@ -5,9 +5,11 @@ import vm from 'node:vm';
 import {gunzipSync,gzipSync} from 'node:zlib';
 import {bytes,source} from '../modules.mjs';
 import {Kernel,binary,city,decodeModel,decodeOverview,difference,narrow,same,sameModel,sameOverview,typescript} from './compare.mjs';
+import {runPool} from './pool.mjs';
 import {randomModel,randomOverview,randomTerrain,randomTile,rng} from './random.mjs';
 import {binaries,compile,compiler,record} from '../../scripts/wasm.mjs';
 
+const codecWorker=new URL('./worker.mjs',import.meta.url);
 const {unpackTile}=await source('src/wire.ts');
 const {shareCorners}=await source('src/mesh.ts');
 const cities=readdirSync('tiles').filter(c=>c!=='earth'&&existsSync(`tiles/${c}/city.json`));
@@ -15,54 +17,46 @@ const cities=readdirSync('tiles').filter(c=>c!=='earth'&&existsSync(`tiles/${c}/
 const fixture=cities.find(id=>existsSync(`tiles/${id}/paint`));
 assert.ok(fixture);
 /** The largest tile of a level, then more spread over the sizes. */
-function sample(id,level,n) {
+function sampleNames(id,level,n) {
   const dir=`tiles/${id}/${level}/`;
   const files=readdirSync(dir).filter(f=>f.endsWith('.bkt')).map(f=>[f,statSync(dir+f).size]).sort((a,b)=>b[1]-a[1]);
-  return [...new Set(Array.from({length:n},(_,i)=>files[Math.floor(i/n*files.length)][0]))].map(f=>[f,bytes(dir+f)]);
+  return [...new Set(Array.from({length:n},(_,i)=>files[Math.floor(i/n*files.length)][0]))];
+}
+function sample(id,level,n) {
+  const dir=`tiles/${id}/${level}/`;
+  return sampleNames(id,level,n).map(f=>[f,bytes(dir+f)]);
 }
 
 test('real files of every city are identical in both decoders',async()=>{
-  const kernel=await Kernel.load(binary);
+  const jobs=[];
   for(const id of cities) {
-    const {terrain,ways,masks,models,levels}=city(id);
-    kernel.city(terrain,ways);
-    sameOverview(kernel,bytes(`tiles/${id}/overview.bka`));
-    for(const {file,position} of models)sameModel(kernel,bytes(`tiles/${id}/${file}`),position,terrain);
-    for(const level of levels)for(const [file,data] of sample(id,level,6)) {
-      try {same(kernel,data,masks(level,file),terrain,ways);}
-      catch(e) {e.message=`${id}/${level}/${file} ${e.message}`;throw e;}
-    }
+    const {models,levels}=city(id);
+    jobs.push({id,kind:'overview'});
+    for(const {file,position} of models)jobs.push({id,kind:'model',file,position});
+    for(const level of levels)for(const file of sampleNames(id,level,6))jobs.push({id,kind:'tile',level,file});
   }
-  assert.equal(kernel.traps,0);
+  const results=await runPool(codecWorker,jobs,{task:'wasm-cities'});
+  assert.equal(results.reduce((sum,r)=>sum+r.traps,0),0);
 });
 
 test('random tiles agree with every command, mask, terrain and replaced road',async()=>{
-  const kernel=await Kernel.load(binary);
-  let decoded=0,declined=0,terrain;
-  for(let seed=0;seed<+(process.env.FUZZ||300);seed++) {
-    if(seed%16===0)terrain=randomTerrain(seed>>4);
-    const {data,masks,ways}=randomTile(seed);
-    kernel.city(terrain,ways);
-    try {if(same(kernel,data,masks,terrain,ways,()=>declined++))decoded++;}
-    catch(e) {e.message=`seed ${seed} ${e.message}`;throw e;}
-  }
-  assert.ok(decoded>200&&declined<decoded/20,declined+' declined');
-  assert.equal(kernel.traps,0);
+  const count=+(process.env.FUZZ||300);
+  const seeds=Array.from({length:count},(_,seed)=>seed);
+  const results=await runPool(codecWorker,seeds,{task:'wasm-random-tiles'});
+  let decoded=0,declined=0,traps=0;
+  for(const r of results){decoded+=r.decoded;declined+=r.declined;traps+=r.traps;}
+  assert.ok(decoded>Math.floor(count*2/3)&&declined<=Math.floor(decoded/20),declined+' declined');
+  assert.equal(traps,0);
 });
 
 test('random models and overviews agree with every material and list',async()=>{
-  const kernel=await Kernel.load(binary);
-  let decoded=0,declined=0,terrain;
-  for(let seed=0;seed<+(process.env.FUZZ||300);seed++) {
-    if(seed%16===0){terrain=randomTerrain(seed>>4);kernel.city(terrain,[]);}
-    const {data,position}=randomModel(seed),decline=()=>declined++;
-    try {
-      if(sameModel(kernel,data,position,terrain,decline))decoded++;
-      if(sameOverview(kernel,randomOverview(seed),decline))decoded++;
-    } catch(e) {e.message=`seed ${seed} ${e.message}`;throw e;}
-  }
-  assert.ok(decoded>400&&declined<decoded/10,`${decoded} decoded, ${declined} declined`);
-  assert.equal(kernel.traps,0);
+  const count=+(process.env.FUZZ||300);
+  const seeds=Array.from({length:count},(_,seed)=>seed);
+  const results=await runPool(codecWorker,seeds,{task:'wasm-random-models'});
+  let decoded=0,declined=0,traps=0;
+  for(const r of results){decoded+=r.decoded;declined+=r.declined;traps+=r.traps;}
+  assert.ok(decoded>Math.floor(count*4/3)&&declined<=Math.floor(decoded/10),`${decoded} decoded, ${declined} declined`);
+  assert.equal(traps,0);
 });
 
 /** Cut short, or with a few wrong bytes, mostly near the start. */
@@ -134,81 +128,14 @@ test('a mask with a layer from a newer city is left to TypeScript',async()=>{
   assert.ok(kernel.tile(data));
 });
 
-/** Run the built worker in a context of its own. The first file goes ahead,
- * and the others follow once `settled` says how the module fared. */
-async function worker(globals,code,[setup,first,...rest],settled) {
-  const replies=[];
-  let wake;
-  const self={postMessage(data){replies.push(data);wake?.();}};
-  const context=vm.createContext({self,Blob,Response,DecompressionStream,TextDecoder,...globals});
-  vm.runInContext(readFileSync('dist/worker.js','utf8'),context);
-  const until=async n=>{while(replies.length<n)await new Promise(done=>wake=done);};
-  self.onmessage({data:setup});self.onmessage({data:first});
-  await until(1);
-  if(code)self.onmessage({data:{code}});
-  await settled;
-  await new Promise(done=>setTimeout(done,20));
-  for(const data of rest)self.onmessage({data});
-  await until(rest.length+1);
-  return replies;
-}
 test('the worker draws the same map with, without and before the module',async()=>{
-  const {terrain,ways,masks,models}=city(fixture);
-  const jobs=['0','2','3','paint'].map((level,i)=>{
-    const [[file,data]]=sample(fixture,level,1);
-    return {id:i+1,data,masks:masks(level,file),want:typescript(data,masks(level,file),terrain,ways)};
-  });
-  const {file,position}=models[0],model=bytes(`tiles/${fixture}/${file}`),overview=bytes(`tiles/${fixture}/overview.bka`);
-  jobs.push({id:5,data:model,position,want:decodeModel(model,position,terrain)});
-  jobs.push({id:6,data:overview,overview:true,want:decodeOverview(overview)});
-  for(const job of jobs.slice(-2)){
-    narrow(job.want);
-    if(job.position)shareCorners(job.want);
-  }
-  const code='https://example.test/mesh.bin';
-  const messages=[{grid:terrain,ways:[...ways]},...jobs.map(({want,...job})=>job),{id:9,data:new Uint8Array([31,1,2]).buffer},{id:10,data:new ArrayBuffer(12)}];
-  const {compile:real}=WebAssembly,zipped=readFileSync('dist/mesh.bin');
-  /** Runs the worker and says how often the module was fetched and used. */
-  async function run({answer=()=>new Response(zipped),compile=real,wasm=true,send=code}={}) {
-    let fetched=0,built=0,done;
-    const settled=new Promise(ok=>done=ok);
-    class Instance extends WebAssembly.Instance {
-      get exports() {
-        const e=super.exports,wrap=name=>(...args)=>{built++;return e[name](...args);};
-        done();
-        return {...e,decode:wrap('decode'),overview:wrap('overview'),model:wrap('model')};
-      }
-    }
-    const globals={WebAssembly:wasm?{Instance,compile:c=>real(c).then(()=>compile(c)).catch(e=>{done();throw e;})}:undefined,
-      async fetch(url) {
-        assert.equal(url,code);fetched++;
-        try {const reply=await answer();if(!reply.ok)done();return reply;} catch(e) {done();throw e;}
-      }};
-    if(!wasm||!send)done();
-    return {replies:await worker(globals,send,messages,settled),fetched:()=>fetched,built:()=>built};
-  }
-  const runs={
-    module:await run(),
-    plain:await run({answer:()=>new Response(binary)}),
-    missing:await run({wasm:false}),
-    blocked:await run({async compile(){throw new WebAssembly.CompileError('blocked by CSP');}}),
-    absent:await run({answer:()=>new Response('Not found',{status:404})}),
-    page:await run({answer:()=>new Response('<!doctype html>')}),
-    offline:await run({async answer(){throw new TypeError('Failed to fetch');}}),
-    unknown:await run({send:''}),
-  };
-  const sorted=a=>[...a].sort((x,y)=>x.id-y.id),errors=r=>sorted(r.replies).slice(-2).map(m=>m.error);
-  for(const [name,result] of Object.entries(runs)) {
-    // The first file goes ahead of the module. Five good ones and one bad
-    // one reach it, and the other bad one can't be unzipped.
-    assert.equal(result.built(),['module','plain'].includes(name)?6:0,name);
-    assert.equal(result.fetched(),['missing','blocked','unknown'].includes(name)?0:1,name);
-    // Arrays from another context have constructors of their own.
-    for(const {id,want} of jobs)
-      assert.equal(difference(structuredClone(want),structuredClone(result.replies.find(m=>m.id===id).mesh)),undefined,name);
-    assert.deepEqual(errors(result),errors(runs.missing));
-  }
-  assert.match(errors(runs.module)[1],/Unsupported tile version/);
+  const tileFiles=['0','2','3','paint'].map(level=>({level,file:sampleNames(fixture,level,1)[0]}));
+  const names=['module','plain','missing','blocked','absent','page','offline','unknown'];
+  const chunks=await runPool(codecWorker,names,{task:'wasm-worker-runs',fixture,tileFiles},8);
+  const runs=Object.fromEntries(chunks.flat().map(r=>[r.name,r.errors]));
+  for(const [name,errors] of Object.entries(runs))
+    assert.deepEqual(errors,runs.missing,name);
+  assert.match(runs.module[1],/Unsupported tile version/);
 });
 test('the module is fetched after the first tile, once nothing is on the wire',async()=>{
   const {Stream}=await source('src/stream.ts'),sent=[],wire=[],{Worker:before,fetch:real}=globalThis;
@@ -239,11 +166,15 @@ test('the module is fetched after the first tile, once nothing is on the wire',a
 });
 test('the SDK points at the module beside it, and the package ships it',()=>{
   const {files,exports}=JSON.parse(readFileSync('package.json','utf8'));
-  assert.ok(files.includes('dist/mesh.bin')&&exports['./mesh.bin']==='./dist/mesh.bin');
+  for(const name of ['mesh','models']){
+    assert.ok(files.includes(`dist/${name}.bin`)&&exports[`./${name}.bin`]===`./dist/${name}.bin`);
+    assert.ok(readFileSync(`dist/instant/${name}.bin`).equals(readFileSync(`dist/${name}.bin`)));
+  }
+  assert.ok(gunzipSync(readFileSync('dist/models.bin')).equals(readFileSync('wasm/models.wasm')));
   assert.ok(gunzipSync(readFileSync('dist/mesh.bin')).equals(binary));
   for(const name of ['map','tiltshift']) {
     // Bundlers look for this exact form.
-    assert.match(readFileSync(`dist/${name}.js`,'utf8'),/new URL\("\.\/mesh\.bin",import\.meta\.url\)/);
+    for(const file of ['mesh','models'])assert.ok(readFileSync(`dist/${name}.js`,'utf8').includes(`new URL("./${file}.bin",import.meta.url)`));
   }
   for(const name of ['map','tiltshift','worker'])assert.match(readFileSync(`dist/${name}.js`,'utf8'),/Copyright \(c\) \d+, Mapbox/);
 });

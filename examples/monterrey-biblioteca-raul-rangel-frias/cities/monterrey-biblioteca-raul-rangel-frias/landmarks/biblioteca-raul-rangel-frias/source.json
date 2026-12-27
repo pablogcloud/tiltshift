@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "id": "monterrey-biblioteca-raul-rangel-frias/biblioteca-raul-rangel-frias",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Biblioteca Universitaria Raúl Rangel Frías in Parque Niños Héroes, Monterrey. The 1994 complex includes the cut brick cylinder, concrete stack, two descending ends, auditorium wing, round annex and attached exhibition portico. The main roof is about 30 m high and 54 m across. The brick stair descends over 60 m toward the lake. The portal has an estimated height of 13 m. A 2011 lake view shows a passage below the stair. The nearly level terrain strip at x −52 to −42 m supports the approximate location. The clearance of 4.15 m, entrance bays, curved skylight, details of the auditorium roofs, final stair at the water, lighting and window spacing are estimates. The rigid lot keeps the two storeys of the base and a level gallery, omitting minor ground changes. Park paths, Metro, water, signs and public art are excluded. A historical overhead confirms the separated roof elements. No dependable nighttime exterior was found in the UANL archive or the architect’s portfolio.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m FID 74398, CVEGEO 1903900010688025, Parque Niños Héroes. 19sip FID 11562 represents the Metro station 131 m from the center of the library.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 6369005, Librería Universitaria Magna, Av. Alfonso Reyes. The record lists 400, the university lists 4000. Use only the street and site identity, as the store point is about 174 m from the library center.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a1",
+      "record": "G14C26A1 MDS · -100.31287475, 25.71617495 WGS84. Within 140 m, select the roughly cylindrical 27–30 m high principal library between the former velodrome and the lake. In axes turned 24° counterclockwise from east, examine the slope at y −30 m from x −66 to x 0, the wing at (−23,−50) and rotunda at (45,−9). Compare the entrance along an axis 24° clockwise from east. Stereo source 2 February 2017.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Fit the main volume, south staircase, gallery wings and summit. The central return rises to 33.4 m and the slope goes from 1 m at its toe to 29 m. The grade varies by about 1 m near the library and drops approximately 1.5 m toward the entrance.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174241_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A1, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a1",
+      "record": "G14C26A1 MDT · -100.31287475, 25.71617495 WGS84. Within 140 m, select the roughly cylindrical 27–30 m high principal library between the former velodrome and the lake. In axes turned 24° counterclockwise from east, examine the slope at y −30 m from x −66 to x 0, the wing at (−23,−50) and rotunda at (45,−9). Compare the entrance along an axis 24° clockwise from east. Stereo source 2 February 2017.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Fit the main volume, south staircase, gallery wings and summit. The central return rises to 33.4 m and the slope goes from 1 m at its toe to 29 m. The grade varies by about 1 m near the library and drops approximately 1.5 m toward the entrance.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182949_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A1, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a1",
+      "record": "G14C26A1 MDS 5 m · -100.31287475, 25.71617495. Within 140 m compare the 30–35 m block with the 2017 summit and confirm the scattered 5–11 m returns along the southeast exhibition portico. The terminal return is about 11.4 m at (122,6) in axes 24° clockwise from east.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404826_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A1, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a1",
+      "record": "G14C26A1 MDT 5 m · -100.31287475, 25.71617495. Within 140 m compare the 30–35 m block with the 2017 summit and confirm the scattered 5–11 m returns along the southeast exhibition portico. The terminal return is about 11.4 m at (122,6) in axes 24° clockwise from east.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404840_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A1, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.31287475, 25.71617495. Within 140 m at 0.45 presence and over 5 m identify the high center, separate south wing, east circular return and gallery bays. In the portico frame 24° clockwise from east, check bay centers near x 64, 78, 92 and 105 m.",
+      "use": "Confirm the center within 2 m and the lower wings. Use the weaker 0.14 presence only where corroborated by both INEGI surveys, including the gate near (120,6) with a 12.5 m estimate. Reject the 39.5 m estimated central peak because it exceeds both INEGI heights.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sillares.uanl.mx/index.php/s/about/contact",
+      "use": "UANL · Centro de Estudios Humanísticos. Library street number and municipality."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://rac.db.uanl.mx/id/eprint/71/1/La%20construcci%C3%B3n%20de%20la%20Biblioteca%20Ra%C3%BAl%20Rangel%20Fr%C3%ADas.pdf#page=2",
+      "use": "UANL. Design-stage parcel and level count."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.dgb.uanl.mx/mod/downloads/biblios10/biblios-a6-no22.pdf#page=1",
+      "use": "UANL. Public opening date of 25 September 1995 distinct from earlier official ceremony."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.legorreta.mx/en/proyecto-biblioteca-central-de-monterrey",
+      "use": "Legorreta with Chávez & Vigil Arquitectos, photographs Lourdes Legorreta. A concrete cube within a broken brick screen. Reading galleries run under a glazed roof slot. The architect gives 200,000 ft² on eight levels. The entrance tower has a through opening, the round hall a shallow dome, and the lake stair meets a second sloping end. Avoid the collection count as the English and Spanish summaries differ."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.legorreta.mx/es/proyecto-biblioteca-central-de-monterrey",
+      "use": "Legorreta con Chávez & Vigil Arquitectos. Administración, auditorio and the exhibition portico to the avenue form one two-storey base. The cube contains four platforms at different levels. Use the Spanish account for the room relationships."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://burrfuanl.blogspot.com/2012/11/algo-de-historia.html",
+      "use": "BURRF student blog, November 2012, photo uncredited. The concrete rotunda has square lights and a shallow dome. Red-brown square hoods stand out over the brick drum. Upper slot windows are narrower."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://burrfuanl.blogspot.com/2012/11/biblioteca-universitaria-raul-rangel.html",
+      "use": "BURRF student blog, November 2012, photo uncredited. Independent exterior confirms the warm brick drum above the cool concrete base. No signage reproduced."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.dgb.uanl.mx/index.php?mod=burrf",
+      "use": "UANL Dirección de Bibliotecas. Public service from 25 September 1995 and current library identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305439",
+      "use": "INEGI · Ortofoto Digital G14C26a1 Escala 1:10 000 con Resolución de 1 Metro (Color) · Oct-2007. The cylinder frames an offset cube with a curved glazed strip. A broad stair descends toward the lake, a domed projection faces east and the gallery runs between the building and the avenue. The velodrome is to the north. Qualitative observation only. No tracing or image measurements."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://laciudadaponiente.blogspot.com/2011/12/cumbres-de-acultzingo.html",
+      "use": "Demian, La Ciudad a Poniente, 29 December 2011. An opening crosses the low end of the brick stair. Small slot groups flank it. Purple columns break the horizontal reveal on the concrete auditorium. The upper arch shares its wall with projecting square hoods. Use only the relevant exterior, 100_6932.JPG."
+    }
+  ]
+}

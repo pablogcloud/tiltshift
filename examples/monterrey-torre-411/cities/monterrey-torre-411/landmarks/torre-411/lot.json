@@ -1,0 +1,104 @@
+{
+  "id": "monterrey-torre-411",
+  "name": "Monterrey",
+  "origin": [
+    -100.32310593,
+    25.66641812
+  ],
+  "scale": [
+    100398.77673624504,
+    110782.90557887647
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C26A3 (2026). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "torre-411",
+    "name": "Torre 411",
+    "center": [
+      -100.32308911,
+      25.66644226
+    ],
+    "zoom": 18.32,
+    "pitch": 59,
+    "bearing": 40,
+    "altitude": 51.21
+  },
+  "ground": [
+    [
+      -37.979,
+      -10.045
+    ],
+    [
+      -21.477,
+      -13.298
+    ],
+    [
+      -21.744,
+      -14.652
+    ],
+    [
+      14.558,
+      -21.807
+    ],
+    [
+      14.825,
+      -20.453
+    ],
+    [
+      31.327,
+      -23.705
+    ],
+    [
+      38.235,
+      11.34
+    ],
+    [
+      -31.072,
+      25.001
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -36.632,
+        -9.414
+      ],
+      [
+        -20.306,
+        -12.632
+      ],
+      [
+        -20.466,
+        -13.446
+      ],
+      [
+        13.834,
+        -20.207
+      ],
+      [
+        13.994,
+        -19.392
+      ],
+      [
+        30.32,
+        -22.61
+      ],
+      [
+        36.787,
+        10.199
+      ],
+      [
+        -30.165,
+        23.395
+      ]
+    ]
+  ]
+}

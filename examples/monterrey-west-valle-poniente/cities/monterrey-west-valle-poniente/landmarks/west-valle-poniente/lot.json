@@ -1,0 +1,104 @@
+{
+  "id": "monterrey-west-valle-poniente",
+  "name": "Santa Catarina",
+  "origin": [
+    -100.4422879,
+    25.65979114
+  ],
+  "scale": [
+    100404.32596280522,
+    110782.80500015736
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C25C3 (2021). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, West, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "west-valle-poniente",
+    "name": "WEST Valle Poniente",
+    "center": [
+      -100.44235042,
+      25.65980853
+    ],
+    "zoom": 18.36,
+    "pitch": 55,
+    "bearing": 99,
+    "altitude": 35.59
+  },
+  "ground": [
+    [
+      -46.64,
+      45.161
+    ],
+    [
+      -31.963,
+      -28.699
+    ],
+    [
+      -16.227,
+      -25.153
+    ],
+    [
+      -10.102,
+      -48.282
+    ],
+    [
+      -4.48,
+      -50.623
+    ],
+    [
+      27.186,
+      -43.487
+    ],
+    [
+      7.584,
+      48.36
+    ],
+    [
+      0.128,
+      55.701
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -43.952,
+        43.604
+      ],
+      [
+        -30.369,
+        -26.126
+      ],
+      [
+        -14.536,
+        -22.558
+      ],
+      [
+        -8.348,
+        -46.062
+      ],
+      [
+        -4.862,
+        -48.475
+      ],
+      [
+        24.531,
+        -41.851
+      ],
+      [
+        5.572,
+        47.282
+      ],
+      [
+        -0.589,
+        53.376
+      ]
+    ]
+  ]
+}
