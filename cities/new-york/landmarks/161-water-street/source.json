@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/161-water-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "161 Water Street, also called WSA or the Water Street Associates Building, formerly 175 Water Street, National Westminster Bank and AIG headquarters. Completed 1983, standing and in office use in 2026. MEASURED: NYC footprint corners, both exposed bows and ground position. The buried capsule edge comes from the city roof faces, shifted about 0.9 m to agree with the footprint. City roof levels 114.0 and 114.6 m for the brick wings, 118.5 m for the recessed deck and 123.3 m for the plant room. Footprint roof height 407 ft (124.05 m) sets the glass screen. The model makes both wing decks 114.0 m. ESTIMATED: 27 window bands at 3.83 m, 0.9 m parapets, 8.8 m arcade soffit, column count and spacing, lobby glazing, punched base windows, bay widths, occupied rooms, colors and all rooftop equipment, tank and bracing positions, placed by eye. The temporary street shed, 2020 Gensler proposal, signs, flagpoles, trees and plaza are left out. Near 10,452 compiled triangles, distant about 2,400.",
+  "sources": [
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "use": "NYS ITS Geospatial Services natural color orthophoto, spring 2024, opened around the site. Glass capsule with pale rim and white bracing, central plant deck, two round tanks at the northeast end, three visible fans, and terracotta colored wing roofs at opposite corners. Visual check only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/Latest/MapServer",
+      "use": "NYS ITS latest composite (2022 to 2025), opened to confirm the same roof layout. Exact capture date at this site not established. Visual check only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:161_Water_Street_(55313998723).jpg",
+      "use": "Photo by Ajay Suresh, May 2026. Current brick and window bands, blue glass bow rising above both wings, solid brick base with punched openings on Front Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/Category:175_Water_Street",
+      "use": "Several street views opened. Two glazing rows per storey on the bow, window wrapping at wing corners, top brick fascia."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://apops.mas.org/pops/m010041/",
+      "use": "Block bounds, architect Fox & Fowle, two-storey covered arcade and massive columns on Water Street. Historic photo shows the recessed curved lobby and brick soffit edge."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/161_Water_Street",
+      "use": "Current name, former address, completion and ownership history."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2020/09/downtown-1980s-office-tower-gets-a-fresh-look/",
+      "use": "Unbuilt 2020 proposal, checked so that its arcade enclosure and added floors were not modeled."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 637829, BIN 1001137",
+      "use": "Exact street outline, placement, replacement mask and 407 ft roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 637829, roof faces in new-york/3/-3_-8/81",
+      "use": "Capsule edge between the wings and roof levels.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000717501",
+      "use": "Confirm lot address 175 Water Street, 30 floors, one building and year 1983.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
