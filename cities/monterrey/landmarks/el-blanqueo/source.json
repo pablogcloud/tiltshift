@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "monterrey/el-blanqueo",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "A former textile bleaching hall now serving as the industrial museum of Santa Catarina. Long white masonry, deeply set ironwork and projecting timber lintels and rain spouts sit below a tapering chimney with an exposed warm ceramic flue. The low block is approximately 45 by 17 m. The 5 m historical returns cannot resolve the narrow crown. Its final height, hidden rear openings, parapet, window spacing and sparse night lighting are estimates. The movable exhibits, modern sculptures, signs and perimeter landscaping are excluded.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "Block 19m 1904800010329039. Parallel streets Monte Blanco 19e 1904800010040100001 and Monte Rosa 1904800010092100002. The building is oblique to both. Monte Aconcagua 1904800010169600005 closes the western end of the block.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 3013720 Museo El Blanqueo, Monte Blanco 325. Confirms museum and main approach. Its establishment pin is on the street edge.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c3",
+      "record": "G14C25C3 MDS · -100.44123038, 25.6659383 WGS84. Compare the isolated low mass between Monte Blanco and Monte Rosa inside ±34 m east-west and ±17 m crosswise in the rotated frame. At 151 degrees the 3.8 to 4.5 m above-ground component is 46 to 49 m long, with an approximately 17 m-wide central plateau. The long roof mostly returns 5 to 6 m. Median elevation about 659 m.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Fit the single hall to the 4.5 m component, narrowing the blurred shoulders at either end. The roof slab is close to 5.4 m, consistent with the 2007 LiDAR. A separate high return near the rear edge and the visual sources inform the approximate tower. The model ground excludes paths and the perimeter fence.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851370_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C3, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c3",
+      "record": "G14C25C3 MDT · -100.44123038, 25.6659383 WGS84. Compare the isolated low mass between Monte Blanco and Monte Rosa inside ±34 m east-west and ±17 m crosswise in the rotated frame. At 151 degrees the 3.8 to 4.5 m above-ground component is 46 to 49 m long, with an approximately 17 m-wide central plateau. The long roof mostly returns 5 to 6 m. Median elevation about 659 m.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Fit the single hall to the 4.5 m component, narrowing the blurred shoulders at either end. The roof slab is close to 5.4 m, consistent with the 2007 LiDAR. A separate high return near the rear edge and the visual sources inform the approximate tower. The model ground excludes paths and the perimeter fence.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852858_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C3, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c25c3",
+      "record": "G14C25C3 MDS 5 m · -100.44123038, 25.6659383. Check the area within ±30 m of the model origin in the 151 degree frame. The elongated 2007 group of 4 to 6 m roof returns agrees with the 2017 hall, with a local maximum 7.8 m at about x −7.2, y 7.5 m at the rear wall. Use it as an approximate position for the prism, not an observation of the narrow terminal.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404260_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C25C3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c25c3",
+      "record": "G14C25C3 MDT 5 m · -100.44123038, 25.6659383. Check the area within ±30 m of the model origin in the 151 degree frame. The elongated 2007 group of 4 to 6 m roof returns agrees with the 2017 hall, with a local maximum 7.8 m at about x −7.2, y 7.5 m at the rear wall. Use it as an approximate position for the prism, not an observation of the narrow terminal.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404284_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C25C3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=monumento_icahe&table_id=1552",
+      "use": "Secretaría de Cultura, SIC. Oblique exterior and monument record. Single long white hall, two recessed doors with long projecting lintels, windows and rain outlets, stepped roofline, broad barred end bays and tapering tower. No linked map data used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=607",
+      "use": "Secretaría de Cultura. Historic role as a bleaching hall, restoration and opening as a museum in 2000. No map data used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.tripstory.mx/museo-industrial-el-blanqueo-2.png",
+      "use": "Tripstory, view from outside the enclosure. Gridded openings, brown outer flue and separate garden fence."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.posta.com.mx/nuevo-leon/el-museo-escondido-en-santa-catarina-que-antes-era-una-fabrica-de-textiles/vl2050328",
+      "use": "POSTA, 2025 gallery views. Timber lintels, gridded tall sash windows and exposed joists."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305156",
+      "use": "INEGI historical colour orthophoto G14C25C3, May 2007. Oblique freestanding hall in the open block. Qualitative visual check only. No tracing or dimensions."
+    }
+  ]
+}
