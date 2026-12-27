@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "id": "monterrey/antiguo-palacio-municipal",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Former city hall and current Museo Metropolitano on Zaragoza. The east front faces Plaza Zaragoza. A robust rectangular fit gives a roughly 43 by 48 m roof in the 2017 stereo surface and 43 by 49 m in the 2007 LiDAR. The latter also shows a recessed center. The two centers differ by 1.8 m, the independent 2025 statistical block by up to 4.1 m. The lot uses the mean of all three centers and a conservative 38 by 44 m arcade on the narrow block. The 10–11 m eaves, seven end arches and nine on each side, ochre piers and wrought iron reflect the surveys and exterior references. The raised center, finials, court proportions, roof fittings, central passage and lighting are estimates. Historical INEGI G14C26A3 orthophoto cataloged in October 2007, ancillary dates vary. No lettering or heraldic relief.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1903900011741028 and 19e bounding streets Ignacio Zaragoza, Hidalgo, Corregidora and Sor Juana Inés de la Cruz",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 2918472, Museo Metropolitano de Monterrey, Ignacio Zaragoza between Miguel Hidalgo and Corregidora",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.31131271, 25.66625361 WGS84. Fit the isolated roof within 27 by 30 m of the center on each axis. Compare returns to a rectangular plateau near 10.4 m, excluding the central court. Check at 5 to 9.25 m above ground. Long axis 80.5 degrees from east.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Estimate the nearly rectangular envelope, upper cornice and plaza-facing orientation. Compare bare ground along all four edges.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.31131271, 25.66625361 WGS84. Fit the isolated roof within 27 by 30 m of the center on each axis. Compare returns to a rectangular plateau near 10.4 m, excluding the central court. Check at 5 to 9.25 m above ground. Long axis 80.5 degrees from east.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Estimate the nearly rectangular envelope, upper cornice and plaza-facing orientation. Compare bare ground along all four edges.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.31131271, 25.66625361. 2007 observations, ITRF92 UTM 14N. Compare returns within 27 m by 30 m along the local axes. The central recess is distinct from the roughly 10 m eaves.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.31131271, 25.66625361. 2007 observations, ITRF92 UTM 14N. Compare returns within 27 m by 30 m along the local axes. The central recess is distinct from the roughly 10 m eaves.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=monumento_icahe&table_id=1529",
+      "use": "Secretaría de Cultura. Nineteenth-century phases, arcades and principal elevation. Historical text only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?disciplina=&table=museo&table_id=616",
+      "use": "Secretaría de Cultura. Current museum, wall materials and roof construction. No map content used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Museo_Metropolitano_de_Monterrey.JPG",
+      "use": "Brendablue77. Seven round arches, tall doors, finials, cornice and an iron balcony across the east front."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:MuseoMetMonterrey02.JPG",
+      "use": "Thelmadatter, 2013. Corner view confirms the return arcade, recessed walkway, base courses, ochre surrounds and roof balustrade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI historical color orthophoto G14C26A3, catalog flight October 2007. Pale perimeter roof and recessed court west of Plaza Zaragoza. Capture dates in ancillary metadata vary. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.informador.mx/Ideas/Museo-Metropolitano-de-Monterrey-20110619-0223.html",
+      "use": "Vicente García Remus, 2011. Nine and seven bays, squared piers, Doric capitals, balconies and central opening."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.monterrey.gob.mx/pdf/actas/152009.pdf#page=30",
+      "use": "Municipality of Monterrey, 2009. Interior courtyard and upper cloister."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://fermintellez.blogspot.com/2009/05/recorridos-culturales-palacios-regios.html",
+      "use": "Fermín Téllez, 2009. Museum courtyard and upper gallery used for architectural context only."
+    }
+  ]
+}
