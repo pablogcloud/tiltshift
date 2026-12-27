@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "monterrey/palacio-municipal-guadalupe",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Palacio Municipal de Guadalupe, now partly the Museo de Ciudad Guadalupe. Its 1901 frontage has twin windows under curved pediments, a now-glazed four-column portico, a raised plinth and a formal stair. The glazing is suggested by slim joints over the recessed bays. It includes the attached 1975 municipal offices behind the historic rooms. The planned courtyard was never built. The annex rear fenestration, setbacks, side details, roof equipment and lighting are generalized. Freestanding public clock, neighboring schools and church, lettering, emblems and public art excluded.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m block 190260001029A012. 19e Miguel Hidalgo y Costilla 1902600010545200021 and Licenciado Francisco de Barbadillo 1902600010544400001. 19sip 7918 Palacio de Gobierno lies inside the taller component. The school behind it, 19sip 7340, is separate.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 8830456 Museo Maestro Israel Cavazos Garza at Miguel Hidalgo y Costilla, same block. Address check only. Its shared administrative point over 100 m west is rejected as the position of the palace.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a4",
+      "record": "G14C26A4 MDS · -100.25998977, 25.67732942 WGS84. At 90.22 degrees take ±23 by ±29 m about 19sip 7918 and the plaza. A lower roof about 8 m high from y −16 to −5 sits ahead of the raised 13 m component. At 9 m the annex fits roughly 40 by 27 m and steps back on the south side. End the window before the continuous lower school roofs.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Center the documented 36 m frontage on the plaza. The published 20 by 5 m portico and two 8 by 5 m rooms form the first bay. The plinth projects in front of them. Include the attached three-storey annex up to the high roof break corroborated by LiDAR. Keep the public clock, church and school separate. Relief within the footprint is under a metre.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174272_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A4, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a4",
+      "record": "G14C26A4 MDT · -100.25998977, 25.67732942 WGS84. At 90.22 degrees take ±23 by ±29 m about 19sip 7918 and the plaza. A lower roof about 8 m high from y −16 to −5 sits ahead of the raised 13 m component. At 9 m the annex fits roughly 40 by 27 m and steps back on the south side. End the window before the continuous lower school roofs.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Center the documented 36 m frontage on the plaza. The published 20 by 5 m portico and two 8 by 5 m rooms form the first bay. The plinth projects in front of them. Include the attached three-storey annex up to the high roof break corroborated by LiDAR. Keep the public clock, church and school separate. Relief within the footprint is under a metre.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182970_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A4, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a4",
+      "record": "G14C26A4 MDS 5 m · -100.25998977, 25.67732942. Compare ±24 by ±28 m at 90.22 degrees in the 2007 LiDAR. The front band around y −15 m is about 8 m high. A separate rise to 12 or 13 m near y 0 supports the location of the attached office block. The older grid under-resolves its northwestern corner.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404949_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A4, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a4",
+      "record": "G14C26A4 MDT 5 m · -100.25998977, 25.67732942. Compare ±24 by ±28 m at 90.22 degrees in the 2007 LiDAR. The front band around y −15 m is about 8 m high. A separate rise to 12 or 13 m near y 0 supports the location of the attached office block. The older grid under-resolves its northwestern corner.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404963_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A4, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cienciauanl.uanl.mx/francisco-beltran-de-la-ingenieria-militar-y-civil-a-la-arquitectura/",
+      "use": "Ciencia UANL. Archival dimensions of the built front, four-column portico, paired windows and three-storey municipal addition opened in 1975. Published photograph shows balustrade, raised dark stone stair, four free columns and central bell."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://guadalupe.gob.mx/puntos_turisticos/museo-de-ciudad-guadalupe-mtro-israel-cavazos-garza",
+      "use": "Municipio de Guadalupe. Official museum view shows the current glazed porch, four blush stone columns, deep gray steps, white balustrades and the tall, flat-roofed addition behind."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://x.com/Cristina_Diaz_S/status/1100416691824181248",
+      "use": "Cristina Díaz Salazar, 2019. The independent civic clock stands between the parish and the left pavilion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://rutafamiliar.com/plaza-de-guadalupe/",
+      "use": "Ruta Familiar. Plaza-side relationship of the portico to the freestanding clock and the distinct twin-towered church."
+    }
+  ]
+}
