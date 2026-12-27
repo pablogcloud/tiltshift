@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/the-lara",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "The Lara, a 30-storey rental tower completed in 2012-2013 at 113 Nassau Street (retail alias 111 Nassau Street). Measured: the base follows the exact city footprint. USGS survey points set the 17.2 m rear terrace, 21.7 m Nassau Street terrace, 99.3 m main roof, 112.2 m bulkhead, 116.3 m tank enclosure, 119.3 m tank top, the tower limits, projecting centre bays and repeated floor levels. The city entry of 335 ft uses a 26 ft ground elevation, lower than the 36-38 ft entries of adjoining buildings. The main roof agrees with the 323 ft in the building permits. Estimated: bay counts, balcony rake, window sizes, brick and metal colors, the largely hidden northeast lot wall, alley openings, planters, furniture and equipment details. Reports give seven balcony floors. Survey returns suggest seven or eight levels and the model uses eight balcony slabs. All sign lettering and terrace artwork are omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1089790, DOITT 1264525, OBJECTID 64211",
+      "use": "Exact lot outline of the base, position, bearing and replacement mask. Year 2012. Recorded roof height 335 ft above a 26 ft ground entry, or 361 ft elevation.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000900017",
+      "use": "Check 113 NASSAU STREET, 30 floors, one building and year 2012.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-cooling",
+      "record": "source_id 1212001856.0, BIN 1089790",
+      "use": "Position and plan size of the rooftop cooling tower.",
+      "url": "https://data.cityofnewyork.us/d/x748-37q7",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT nodes to depth 11, points within 25 m of -74.00731489, 40.71087932, relative to class 2 ground at 11.1 m",
+      "use": "Tower limits, terrace, slab, main roof, bulkhead, tank enclosure and tank elevations.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/financial-district/the-lara-113-nassau-street/review/51731",
+      "terms": "reference-only",
+      "use": "Name, SLCE Architects, 30 floors, five commercial floors, setback above the street wall, projecting centre and four raked corner balconies on seven floors."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/financial-district/the-lara-113-nassau-street/51731",
+      "terms": "reference-only",
+      "use": "Visual check of the glass front, side windows, top frame, masonry bulkhead and rear terrace. No tracing or measurement."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tribecacitizen.com/tag/113-nassau/",
+      "terms": "reference-only",
+      "use": "2014 street photo and 2012 rendering. Grey brick piers, light metal spandrels, northeast entry canopy. Lettering omitted."
+    },
+    {
+      "kind": "reference",
+      "url": "https://data.cityofnewyork.us/d/ic3t-wcy2",
+      "terms": "reference-only",
+      "use": "Department of Buildings filings for BIN 1089790, new building job 104735912. 30 floors and 323 ft, used only as a cross-check."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto, inspected with the 2018, 2020 and 2022 editions of the same publisher. Pale front and rear roof strips, a three-part masonry crown, round tan tank in the middle, one-fan cooling tower to the southwest, dark equipment well to the northeast and a lower rear terrace. No tracing or pixel measurement."
+    }
+  ]
+}
