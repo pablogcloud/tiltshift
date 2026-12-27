@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "id": "new-york/79th-street-boat-basin-docks",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "The docks of the 79th Street Boat Basin, a city marina in Riverside Park at West 79th Street and the Hudson River, as they stand in December 2026: closed since November 2021, empty of boats, with the old structures still in place and demolition not begun. The planned concrete docks, wave screen and new dockhouse are not shown because they have not been built. Scope is the docks only. The dockhouse block keeps its generated building, and the Rotunda, promenade and park are untouched. No building is replaced. Measured: plan outlines of the fixed A and C piers, the floating docks, the finger docks and the dockhouse platform follow the city pier survey, simplified to straight runs. The survey records one deck elevation, about 1.64 m, for the whole group. Fixed decks are drawn at 1.5 m, and the inner run of C pier slopes to meet the map's promenade, whose ground is lower and flatter than the real one. Estimated by eye from the 2024 city aerial and 2021 agency photos: which surveyed finger docks are missing, all loose or displaced floats including the long one off the south end of the outer arm, guide pile and icebreaker positions, counts and heights, floating deck heights, plank rhythm and gaps, wave screen boards, railings, lamps and their night lighting on the open A pier, ramps, power pedestals, stored mooring balls and stacked timber. Floats may have shifted since the aerial. Overhead comparison used the NYC 2024 orthophoto, viewed only, with nothing traced or measured from it. The map's park lawn runs under the docks, so narrow cuts along each dock remove it and flat water fills them. Signs and lettering are left out. The close version is slightly over the 17,000 byte guide because the group is about 200 m long, with 64 separate docks and floats and over 100 separate piles.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 13280000115 (two parts) and 13280000030",
+      "use": "Plan outlines of the fixed piers, floating docks, finger docks and the dockhouse platform, and recorded deck elevation.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 13280000115 (two parts) and 13280000030",
+      "use": "Plan outlines of the fixed piers, floating docks, finger docks and dockhouse platform, and recorded deck and roof elevations.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, City of New York 2024 orthophoto (exact capture day not stated by the service). No boats; fixed A pier intact with lamps along its south side; C pier with debris on its north head and buoys on the outer arm; floating docks still in place with several finger docks missing or adrift; free-standing guide piles; dark hipped dockhouse roof; pile clusters north of A pier."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nyc.gov/assets/manhattancb7/downloads/pdf/Boat-Basin-Agency-Presentation-To-CB7-Parks-Environemnt-Committee-6-21-21.pdf",
+      "terms": "reference-only",
+      "use": "NYC Parks and EDC presentation, June 2021. Which piers are fixed, floating or damaged, A pier rebuilt in 2016, timber wave screen under the outer arm, timber guide piles, truss gangway, icebreakers, and the white dockhouse with a low dark roof."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.westsiderag.com/2026/12/16/upper-west-side-boat-basin-project-needs-more-money",
+      "terms": "reference-only",
+      "use": "Condition in December 2026: marina closed and empty of boats, demolition of the old docks not begun, no dredging or construction, A dock open to the public."
+    },
+    {
+      "kind": "reference",
+      "url": "https://dec.ny.gov/news/environmental-notice-bulletin/2026-10-07/seqr/manhattan-79th-street-boat-basin-reconstruction-project",
+      "terms": "reference-only",
+      "use": "Closed since November 2021 because of substantial deterioration. Reconstruction still at environmental review in October 2026."
+    },
+    {
+      "kind": "reference",
+      "url": "https://edc.nyc/project/79th-street-boat-basin",
+      "terms": "reference-only",
+      "use": "Identity, and existing timber docks and timber guide piles that the project will replace."
+    }
+  ]
+}
