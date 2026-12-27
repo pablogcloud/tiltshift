@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "id": "new-york/pier-81",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 81 at West 41st Street, the private-event pier between the Pier 79 ferry terminal and Circle Line's Pier 83. The model supplies the whole pier: deck, long north gallery, entrance house, corner pavilion, south service building, covered float, timber landing, lights and terrace. It masks the map's plain pier slab and replaces no building. Vessels, cars, boat gangways and the small boat on the entrance roof are left out. Measured from city survey outlines: deck about 220 by 23 m, gallery 114 by 4.4 m, its 10.6 by 10.7 m west room, entrance house 29.8 by 9.1 m, float 27 by 6.5 m and landing 21 by 4.5 m. Measured from 2013 survey returns, above the real deck at 2.1 m: gallery and house roofs 3.35 m, pavilion platform 5.5 m, screen 8 to 8.9 m, side masts 14 m, center mast 16.9 m, light poles about 11.3 m with arms near 9 m, service roof 3 to 3.4 m, and the outlines of the pavilion screen and service building. The deck is drawn level at 1.4 m because the map's shore is lower than the real one. Heights above the deck are kept. Estimated: wall colors, doors, windows, gallery posts and rear wall, screen lattice, roof equipment shapes, pile spacing, parking lines, tables, planters, rail, float level and roof height, gangway slopes and night lighting. No clear permitted ground-level photo of the current facades was found. The masts and light poles are measured from 2013 and their present flags are unconfirmed, so no flags are drawn. The pavilion screen is a blank panel in its frame. All sign lettering, logos and artwork are left out.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12280000117.0, 12280000094.0 and 12280000127.0",
+      "use": "Plan outlines of the deck, gallery, entrance house, corner pavilion, covered float and timber landing.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity returns to octree depth 9 inside the Pier 81 outline",
+      "use": "Heights of the deck, roofs, pavilion and masts, plus positions of the light poles and south service building.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1011070005, 465 12 Avenue",
+      "use": "Confirms the pier lot and its city parks ownership.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, City of New York 2024 orthophoto, levels 17, 18 and 20. Dark gallery roof along the north edge, full-width room at its west end, entrance house with a half-round awning, open square pavilion, pale south service building, covered float with two gangways, timber landing, blue walkway, tables with planters, parking bays and light poles. The long white south canopy seen in about 2009 is gone."
+    },
+    {
+      "kind": "reference",
+      "url": "https://web.archive.org/web/20211017122225/https://wirednewyork.com/piers/pier81/",
+      "terms": "reference-only",
+      "use": "Two photos, 2005 and about 2009: position between Pier 79 and Pier 83, dark steel screen around the open pavilion, dark gallery roof, corner pile clusters and tall poles."
+    },
+    {
+      "kind": "reference",
+      "url": "https://pier81nyc.com/",
+      "terms": "reference-only",
+      "use": "Pier 81 at West 41st Street and 12th Avenue, in use as dockage for large private-event vessels, with parking on the pier."
+    }
+  ]
+}
