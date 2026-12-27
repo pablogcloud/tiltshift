@@ -1,3 +1,4 @@
+import {permitted,indexBlocks,verifyBlock,type Block,type BlockCity} from './tiles/blocks';
 import {usesSurveyInfill} from './survey-context';
 import {trailingCars} from './tiles/consist';
 import type {Camera} from './camera';
@@ -60,6 +61,10 @@ export interface Head extends Map<string,{data:Promise<ArrayBuffer|undefined>;co
 }
 
 export class Stream {
+  private blocks=new Map<string,Block>();
+  private blocksAllowed=false;
+  private dense=false;
+  private unavailable=new Set<Block>();
   private predictor=new Predictor();
   private pace=new Pace();
   /** Models sent beyond the usual limit, and how many of them are done. */
@@ -144,8 +149,21 @@ export class Stream {
   get backed(){return this.resident.has('overview');}
   constructor(readonly renderer:Engine, readonly city:CityManifest, private root:string,
     private invalidate:()=>void,private error:(e:Error)=>void,workerURL?:string|URL,overview?:ArrayBuffer,private preview?:Head) {
+    if((city as BlockCity).managedBlocks){
+      void permitted(city.id).then(ok=>{
+        if(ok&&!this.dead){
+          this.blocksAllowed=true;
+          this.refreshBlocks();
+          this.invalidate();
+        }
+      });
+    }else{
+      this.blocksAllowed=true;
+      this.refreshBlocks();
+    }
     // A preview is gone before a second decoder would pay for itself.
     if(preview)this.module=this.reader=undefined;
+
     for(const [key,{data,controller}] of preview??[])this.ahead.set(key,{controller,patience:8000,done:data.then(bytes=>{
       if(!bytes||this.dead&&!this.lent)return;
       if(key.startsWith('m/'))this.received.models+=bytes.byteLength;
@@ -300,8 +318,16 @@ export class Stream {
     // Leave the in-flight requests alone. Landmarks have their own switch.
     for(const job of this.queue)if(job.cell&&!job.landmark)job.url=this.tile(job.key);
   }
+  private refreshBlocks(){
+    if(!this.blocksAllowed)return;
+    const packed=this.modelPacks&&!this.preview;
+    this.blocks=!packed&&!this.preview&&(this.city as BlockCity).siteBlocks?new Map():indexBlocks(this.city,packed);
+  }
   private usePackedModels(enabled:boolean){
-    this.modelPacks=enabled;
+    if(this.modelPacks!==enabled){
+      this.modelPacks=enabled;
+      if(!this.preview)this.refreshBlocks();
+    }
     for(const job of this.queue)if(job.landmark)job.url=this.landmark(job.key.slice(2));
   }
   /** After a few unusable packed files, put the queue back on plain ones. A
@@ -335,9 +361,44 @@ export class Stream {
     this.failed.add(key);
     this.error(new Error('Tiltshift '+key+' – '+message));
   }
+  private startBlock(block:Block,background=false){
+    const controller=new AbortController();
+    const done=(async()=>{
+      const path=(this.city as BlockCity).siteBlocks?'/start/'+block.hash+'.bin':
+        new URL('blocks/'+block.hash+'.bin',new URL(this.root,document.baseURI));
+      const response=await fetch(path,{
+        signal:controller.signal,priority:background?'low':'auto'});
+      if(!response.ok)throw Error('Missing block');
+      const data=await response.arrayBuffer();
+      this.received.models+=data.byteLength;
+      await verifyBlock(block,data);
+      if(controller.signal.aborted||this.dead&&!this.lent)return;
+      let at=0;
+      for(const [i,key] of block.keys.entries()){
+        const end=at+block.sizes[i];
+        if(!this.cache.has(key))this.cache.remember(key,data.slice(at,end));
+        at=end;
+      }
+    })().catch(()=>{this.unavailable.add(block);}).finally(()=>{
+      clearTimeout(timeout);
+      for(const key of block.keys)if(this.ahead.get(key)?.controller===controller)this.ahead.delete(key);
+    });
+    const timeout=setTimeout(()=>controller.abort(),4000);
+    for(const key of block.keys)this.ahead.set(key,{controller,done,patience:4100});
+    return done;
+  }
   private async fetch(req:Pending) {
     const {job,controller,id}=req;
     try {
+      const block=this.dense&&!req.plain&&job.landmark&&this.parallel===undefined&&!this.transit&&this.blocks.get(job.key);
+      if(block&&this.unavailable.size<2&&!this.unavailable.has(block)&&!this.cache.has(job.key)&&!this.shared(job.key)&&
+        !block.keys.some(key=>this.ahead.has(key))){
+        let demand=0;
+        for(const [i,key] of block.keys.entries())
+          if(this.wanted.has(key)&&!this.resident.has(key)&&!this.cache.has(key)&&!this.shared(key)&&
+             (key===job.key||!this.busy.has(key)))demand+=block.sizes[i];
+        if(demand>=block.bytes*.95)this.startBlock(block);
+      }
       const early=this.ahead.get(job.key)??(this.cache.has(job.key)?undefined:this.shared(job.key));
       if(early){
         // One that began just before the connection dropped must not hold
@@ -510,6 +571,11 @@ export class Stream {
         if(!extra)usual++;
         if(job.cell&&!job.key.startsWith('paint/'))ground=true;
       }
+      // Siblings share one transfer. Leave them queued until the cache fills.
+      if(this.blocks.size&&this.ahead.has(this.queue[0].key)&&this.blocks.has(this.queue[0].key)){
+        const next=this.queue.findIndex(j=>!this.ahead.has(j.key));
+        if(next>0)this.queue.unshift(this.queue.splice(next,1)[0]);
+      }
       const extra=usual>=parallel;
       if(extra&&(ground||!this.queue[0].landmark||this.busy.size>=models))break;
       if(this.transit){
@@ -607,7 +673,8 @@ export class Stream {
     if(!this.needs(key))return pair;
     const distance=Math.hypot(x-c.target[0],y-c.target[1])/Math.max(m.radius,150,c.mpp*420);
     const priority=(distance<1.8&&pp>35?-4:pp>33?.9:4.5)+distance*.24-Math.min(2,pp/220);
-    this.queue.push({key,url:this.landmark(file),priority:key===this.preview?.focus?-98:priority+penalty,position:m.position,landmark:m.id,
+    const edge=this.dense&&this.blocks.has(key)&&file===m.overview&&priority>=0?Math.min(2,distance*.65):0;
+    this.queue.push({key,url:this.landmark(file),priority:key===this.preview?.focus?-98:priority+penalty+edge,position:m.position,landmark:m.id,
       roofHeight:!m.motion&&m.height>=45&&(m.group==='tower'||m.group==='building')?m.height:undefined,
       site:this.city.grounds&&{level:groundAt(this.city.relief,x,y)}});
     return pair;
@@ -636,7 +703,22 @@ export class Stream {
     // Use the incoming view, never the renderer's previous light. Without
     // that angle, keep the original square just as for reflected views.
     const trim=small&&(c.sunAltitude??0)>=30;
-    this.models=shownModels(c,trim).map(m=>this.model(m,c,small));
+    const visible=shownModels(c,trim);
+    // Leave a close-up or a sparse opening on its original schedule.
+    this.dense=visible.length>=2*manyModels;
+    this.models=visible.map(m=>this.model(m,c,small));
+    // A dense overview pays for the decoder. Start it alongside the first
+    // streets, without holding any individual request for WebAssembly.
+    if(this.blocksAllowed&&this.dense&&this.reader&&!moving&&!this.transit&&!this.paused&&(this.city as BlockCity).packedBlocks?.length&&
+       this.city.store?.models?.format===3&&this.queue.length>=manyModels){
+      let waiting=0;
+      for(const [key,alt] of this.models)if(alt&&this.wanted.has(key)&&!this.cache.has(key)&&
+        !this.resident.has(key)&&modelURL(this.city,this.root,key.slice(2))&&++waiting===manyModels){
+        this.worker.postMessage({models:this.reader});
+        this.reader=undefined;
+        break;
+      }
+    }
     for(const {file,at,level} of grounds??[])this.add({key:'g/'+file,priority:-100,site:{at,level}});
     this.overlays.clear();
     for(const cell of this.cells)this.request(cell,c);
@@ -695,6 +777,19 @@ export class Stream {
     if(this.pending){this.wander(c,budget);return;}
     if(document.hidden||!this.pace.roomy||(navigator as Navigator&{connection?:{saveData?:boolean}}).connection?.saveData)return;
     let left=budget===mobile?256000:1000000;
+    // One small adjacent block, charged to the same idle allowance as streets.
+    if((this.city as BlockCity).prefetchBlocks&&this.blocks.size&&budget!==mobile&&c.view.zoom<=16&&this.pace.window>=8){
+      const distance=(b:Block)=>Math.hypot(b.x-c.target[0],b.y-c.target[1]);
+      const candidate=[...new Set(this.blocks.values())].filter(b=>b.bytes<=48000&&
+        distance(b)<Math.max(c.width,c.height)*c.mpp&&!this.unavailable.has(b)&&
+        b.keys.every(k=>!this.wanted.has(k)&&!this.cache.has(k)&&!this.ahead.has(k)&&!this.resident.has(k)))
+        .sort((a,b)=>distance(a)-distance(b))[0];
+      if(candidate){
+        left-=candidate.bytes;
+        await this.startBlock(candidate,true);
+      }
+    }
+    if(!current()||this.pending)return;
     const list=around(c,budget);
     const next=async():Promise<void>=>{
       while(current()&&!this.pending&&left>0){
