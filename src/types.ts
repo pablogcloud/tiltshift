@@ -79,6 +79,8 @@ export interface Mask {
   layers: ('building' | 'tree' | 'furniture' | CutLayer)[];
 }
 export interface CityManifest {
+  /** Pinned OpenMapTiles revision reconciled into every survey tile level. */
+  buildingGrid?:string;
   /** Supplement a partial building survey with world footprints. */
   surveyContext?:boolean;
   version: number;
