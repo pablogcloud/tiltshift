@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "new-york/brooklyn-bridge-park-pier-2",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Brooklyn Bridge Park Pier 2 at Furman Street: the recreation pier with its cut-open cargo shed, turf field, courts, roller rink, landward bridges and boat float. Measured from city survey data: the pier outline with both bridges, gangway and float; the 160.6 by 88.2 m shed outline and its orientation; the 33 ft (10.06 m) roof height. Deck height: the footprint record gives 9 ft (2.74 m) ground elevation and the pier record 6.25 ft (1.9 m). The model uses 2.74 m because the map's water rises to about 2.1 m beside the pier. The outer ends of both bridges slope down to the map's lower shore. Counted or judged by eye from photos: five gabled bays, 26 structural frames, which parts of the roof remain, the slot between the third and fourth bays, and the bare frame at the river end and the southeast corner. Estimated: eave height and roof pitch, columns and trusses, skylight width, floodlights rising to about 12.8 m above the deck, railings, piles, benches, gangway slope and all colors. Three open and two covered basketball courts are placed from the overhead view and photos at standard court size. The rink uses a published 180 by 75 ft size. The placement of the handball walls, orange restroom block, swings, fitness frames, pickleball courts and picnic tables under the roofs is approximate, and the shuffleboard courts are not drawn. The steel mesh screens, all signs and the painted pier name are left out. The separate kiosk on the park uplands, neighboring piers and shore stay with the map. Overhead comparison: a straight-down preview matches the 2024 orthophoto in the roof cutouts, five gables, turf, three open courts, three tables in the southeast corner, bridges and float.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 19280000053.0",
+      "use": "Pier deck outline with its two landward bridges, gangway and float. Its 6.25 ft deck elevation was compared with the footprint record.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3423335",
+      "use": "Shed outline, orientation, 33 ft roof height and 9 ft ground elevation used for the deck.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC 2024 orthophoto (exact flight date not stated): remaining and removed roof bays, ridge skylights, slot between two bays, turf, three open courts, floodlights, corner tables, both bridges and the boat float."
+    },
+    {
+      "kind": "reference",
+      "url": "https://mathisonarchitects.com/projects/pier-2",
+      "terms": "reference-only",
+      "use": "Retained steel frame, gabled metal roof with translucent ridge panels, concrete column bases, floodlight shape, orange block, rink boards and court colors in the architect's photos."
+    },
+    {
+      "kind": "reference",
+      "url": "https://brooklynbridgepark.org/press-releases/bbp-opens-second-major-active-recreation-pier-and-pier-4-beach/",
+      "terms": "reference-only",
+      "use": "2014 facilities list, reused shed frame with new roof and skylights, perimeter promenade and timber piles."
+    },
+    {
+      "kind": "reference",
+      "url": "https://brooklynbridgepark.org/places-to-see/pier-2/",
+      "terms": "reference-only",
+      "use": "Pier listed as open, with current activities and the orange restroom building."
+    },
+    {
+      "kind": "reference",
+      "url": "https://brooklynbridgepark.org/?p=19719",
+      "terms": "reference-only",
+      "use": "Roller rink size of 180 by 75 ft with hockey boards."
+    },
+    {
+      "kind": "reference",
+      "url": "https://brooklynbridgepark.org/press-releases/pickleball-courts-coming-to-brooklyn-bridge-park/",
+      "terms": "reference-only",
+      "use": "Three pickleball courts replaced the bocce courts in 2022."
+    }
+  ]
+}
