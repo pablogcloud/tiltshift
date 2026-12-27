@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "id": "monterrey/casa-del-campesino",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Original procedural interpretation of the historic compound with three separate open courts on a long, slightly stepped site. The outer edges, covered strips and lower and upper volumes follow the numerical surface surveys. The north-west corner, courtyard colors, stone base, cornices, pilasters, iron guards and gallery arches are designed by hand. The northeast return is an estimate of a shared or attached high roof. Rear openings, service connections, roof partitions and the night scene are interpretive. No murals, texts, school identity, exterior artwork, plans or textures have been copied. Check the current interior joins and historic monument permissions before any distribution.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m 1903900011756003, west end. 19e Mina 1903900010680100007, Abasolo 1903900010678500004, Padre Raymundo Jardón to the south. The west side follows Mina. The 89 m block depth helps discriminate the strip of three courts from other roofs.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 3033969. Museo Estatal de Culturas Populares, José Mariano Abasolo 1024. School 9625312 at 1030 is 8 m from that directory point. Use these only for address checks. No internal property subdivision is claimed.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.3065913, 25.66518759 WGS84. Within 62 m of origin in axes rotated −7.7° from east. Above 3 m, fit the long edge at Mina, plus outer north and south roofs. A robust four-sided fit to 2017 gives 39.7 by 89.6 m, axis −7.5°. West rooms have a 5.7 m median, north 5.9 m. The NE corner has a compact 9.3 m median high area. The south return narrows. Use three depressions for courtyard voids, with care for trees.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Estimate the full connected three-court building at Abasolo, Mina and Jardón. Exclude the open ground and separate offices to the east. This is a single building study regardless of allocation between institutions.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.3065913, 25.66518759 WGS84. Within 62 m of origin in axes rotated −7.7° from east. Above 3 m, fit the long edge at Mina, plus outer north and south roofs. A robust four-sided fit to 2017 gives 39.7 by 89.6 m, axis −7.5°. West rooms have a 5.7 m median, north 5.9 m. The NE corner has a compact 9.3 m median high area. The south return narrows. Use three depressions for courtyard voids, with care for trees.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Estimate the full connected three-court building at Abasolo, Mina and Jardón. Exclude the open ground and separate offices to the east. This is a single building study regardless of allocation between institutions.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.3065913, 25.66518759. Fit the long outer shell above the local ground layer. Independent 5 m surface estimate 39.5 by 86 m, northwest and west rooms in place, restored south and interior partitions less certain. The center is about 1.7 m from the paired 2017 estimate.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.3065913, 25.66518759. Fit the long outer shell above the local ground layer. Independent 5 m surface estimate 39.5 by 86 m, northwest and west rooms in place, restored south and interior partitions less certain. The center is about 1.7 m from the paired 2017 estimate.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.3065913, 25.66518759. Within 60 m of the origin at the south-east corner of Abasolo and Mina. Combine the greater than 0.5 presence band with returns above 3 m. A fit to the entire strip gives 43.3 by 87.3 m, with about 0.4 m center difference from the 2017 fit. Use only as a low-resolution check at about 4 m effective resolution.",
+      "use": "Independently check three open courts and the narrower back wing. Presence and height estimates inform the openings. The data tend to overestimate the west roof. Retain the observed 2017 main roof levels.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://conarte.org.mx/museo-estatal-culturas-populares/",
+      "use": "CONARTE, Museo Estatal de Culturas Populares. Use the current public-facing photograph for the white Abasolo panels, red Mina elevation, high dark grilles and rubble base. No sign or image is reproduced."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://conarte.org.mx/2026/06/16/inicia-nueva-etapa-el-museo-estatal-de-culturas-populares-con-la-exposicion-nuevo-leon-entre-montanas-y-memorias/",
+      "use": "CONARTE, June 2026. Reopening. Courtyard colors and high beamed gran crujía with an exposed central pier and columns. Check against the restorer’s views. No displays or art."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.restaurika.com/arquitectura",
+      "use": "Restaurika. See Patio norte de la antigua casa del gobernador. Restored salmon walls, dark wooden windows, tall white passage arch and stone course. The exposed ashlar is a work-stage view."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.iccaua.com/PDFs/ICCAUA2025/Bookchapter_Heritage/N1_ICCAUA2025EN0237_Melissa.pdf#page=7",
+      "use": "Godínez De León, Cruz Chaffardet and Gámez López, 2025, DOI 10.38027/N1ICCAUA2025EN0237, fig. 6 and table 1. Compare the low single-storey typology, rhythm of the three courtyards, arches, ironwork and plaster. No tracing of the illustration or plan."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=monumento_icahe&table_id=1504",
+      "use": "Secretaría de Cultura, SIC monument 1504. Historic hospital and former school."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?disciplina=&table=museo&table_id=613",
+      "use": "Secretaría de Cultura, SIC 613. Current institution in the former Casa del Campesino."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cienciauanl.uanl.mx/la-casa-como-patrimonio/",
+      "use": "Universidad Autónoma de Nuevo León, Ciencia UANL. Historical uses by the museum and agrarian organization. The museum is only one occupant."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://obras.expansion.mx/arquitectura/2013/08/31/la-casa-del-campesino-cuatro-siglos-despues",
+      "use": "Lourdes Flores, Obras, August 2013. South-west corner pre-repair condition, and 2007 and 2010 interventions. Do not restore a historic ruin or copy wall art."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://diariooficial.gob.mx/abrirPDF.php?anio=2005&archivo=24022005-MAT.pdf&repo=repositorio%2F#page=6",
+      "use": "Federal agreement, 24 February 2005. Monument record INAH 083/04 and plan PM-70-06-126-001. Identify the historic public property, not the limits of individual tenancies. Rights review pending."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI historical color orthophoto G14C26A3, 2007. Visual check only for different roof strips and large areas of tree cover. No coordinates, measurements, tracing or imagery retained in the model."
+    }
+  ]
+}
