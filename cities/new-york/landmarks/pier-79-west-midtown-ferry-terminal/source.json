@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/pier-79-west-midtown-ferry-terminal",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 79, the West Midtown Ferry Terminal at 451 Twelfth Avenue and West 39th Street: plaza, two-story glass hall, curved glass entrance halls, upper promenade, two covered gangways and the ferry floats. City records join the hall and the two brick Lincoln Tunnel vent towers in one building, so the model replaces that record and supplies the towers too. It also replaces the separate roof record over the floats.\n\nMeasured: hall, tower, deck, float and gangway outlines from city surveys. Heights and positions from 2017 lidar, in metres above NAVD 88: plaza 2.5 to 2.9, promenade 6.6, screens 11.4, hall roof 12.9, rear wing 11, glass entrance crests 16.2, roof plant 16.4, tower roofs 42 and parapets 46.2. Float canopy falls from 6 to 5 and gangway roofs rise from 4.8 to 6.1. The glass entrances follow a quarter ellipse that matches the laser returns.\n\nAdjusted: the map's shore is lower and flatter than the survey. Heights move down 2.12 m to meet the mapped sidewalk, which puts the tower parapets 44.1 m above the model origin. The float decks sit about 0.9 m high relative to the rest to clear the mapped river. The city survey draws the Lincoln Tunnel tube as a road across the river and this pier, so a road mask removes that false surface from the pier west to the end of the drawn strip.\n\nEstimated from photos and by eye: glass joints, screen pattern, louver count and size, brick ribs and corner steps, railings, canopy posts, bow ramps, fender piles, doors, planting, benches, cycle stands, colors, lit panes and lamps. The two inner mooring piles are placed by eye from the 2024 overhead view, since the 2017 lidar has only the outer two. Seven slips are reported, and the five ramp positions along the long float follow the lidar. Left out: ferries, all signs, lettering and banners, small roof antennas.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1086242, BIN 1012262",
+      "use": "Combined outline of the terminal hall, glass entrance halls and vent towers. Replaces 3/-2_4/16.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1106852, BIN 1088426",
+      "use": "Outline of the roof over the ferry floats. Replaces 3/-2_4/17.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12280000136",
+      "use": "Pier deck, float and gangway outlines.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006650019",
+      "use": "Address 451 12 Avenue, 2004 construction, two floors and city ownership of the terminal lot.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-lidar",
+      "record": "NOAA Digital Coast 9306, 20170504_982215.copc.laz, EPSG:6347 within 170 m of 584050, 4512640",
+      "use": "Heights of plaza, floats, gangways, promenade, screens, hall, glass vaults, roof plant, towers and piles, with their positions. 2017 survey, unsuitable for critical use.",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/index.html",
+      "terms": "NOAA-9306",
+      "termsUrl": "https://www.fisheries.noaa.gov/inport/item/64728"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYS ITS orthoimagery, spring 2024. Long flat roof with a line of five air handlers, two brick shafts with open roof wells, two glass vaults, three canopy sections, two gangways, end floats, four mooring piles and two oval lawns. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:West_Midtown_Ferry_Terminal_from_the_water.jpg",
+      "terms": "reference-only",
+      "use": "River front. Glass joints, louvered screens and their gaps, roof plant, northwest balcony, fender piles and tower louvers."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:West_Midtown_Ferry_term_jeh.jpg",
+      "terms": "reference-only",
+      "use": "South side. Curved glass hall, white panels, south stair and lift screens, sidewalk masts and crown of the brick tower."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:West_Midtown_Ferry_Term_snow_jeh.jpg",
+      "terms": "reference-only",
+      "use": "Glass bay count, joints, door frames, mound and roof rail at one end."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:W39th_St_ferry_terminal_jeh.JPG",
+      "terms": "reference-only",
+      "use": "View from the river for overall proportion and color."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:NYWW_bow_loading_WMFT_jeh.jpg",
+      "terms": "reference-only",
+      "use": "Bow ramp frame, float railing and canopy posts."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/West_Midtown_Ferry_Terminal",
+      "terms": "reference-only",
+      "use": "Identity, 2005 reconstruction, current operators and number of slips."
+    },
+    {
+      "kind": "reference",
+      "url": "https://archinect.com/people/project/17303045/west-midtown-ferry-terminal-new-york/17890973",
+      "terms": "reference-only",
+      "use": "Written description of the glass hall, elevated walk and position around the Lincoln Tunnel towers, with an interior photo. Drawings on that page were not used."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.marinelink.com/amp/news/terminal-contract-senesco306872",
+      "terms": "reference-only",
+      "use": "Three main passenger floats of 104 by 35 feet."
+    }
+  ]
+}
