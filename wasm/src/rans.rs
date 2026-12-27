@@ -140,7 +140,7 @@ pub mod enc {
                 } else {
                     let f = f as u32;
                     if (x as u64) >= (f as u64) << 17 { w.push(x as u16); x >>= 16; }
-                    x = (x / f) << 15 | (x % f + a as u32);
+                    x = advance(x, f, a as u32);
                 }
             }
             w.push(x as u16);
@@ -148,6 +148,26 @@ pub mod enc {
             w.iter().rev().flat_map(|v| v.to_le_bytes()).collect()
         }
     }
+    /// (x / f) * 32768 + x % f + a, using just the quotient.
+    /// Renormalizing first gives a 17-bit quotient and a + x % f < 32768.
+    /// All terms are nonnegative, so the intermediates fit in u32 too.
+    #[inline(always)]
+    fn advance(x: u32, f: u32, a: u32) -> u32 {
+        x + (x / f) * (32768 - f) + a
+    }
+
+    #[test]
+    fn one_quotient_matches_divide_and_remainder_at_every_frequency() {
+        for f in 1..=32768u32 {
+            let last = (((f as u64) << 17) - 1) as u32;
+            for x in [0, 1, f - 1, f, f + 1, last - f, last - 1, last] {
+                for a in [0, 32768 - f] {
+                    assert_eq!(advance(x, f, a), ((x / f) << 15) | (x % f + a));
+                }
+            }
+        }
+    }
+
     impl<'a> Io for Enc<'a> {
         const DEC: bool = false;
         fn sym(&mut self, c: usize, s: usize) -> usize {

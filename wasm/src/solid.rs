@@ -64,8 +64,8 @@ pub(crate) fn family(context: usize) -> usize {
 /// paired distribution, with ties in original instruction order.
 #[cfg(feature = "enc")]
 #[inline]
-fn instruction<I: Io>(
-    io: &I, [a, b]: [usize; 2], optimize: bool, choices: core::ops::Range<usize>,
+fn instruction<const CLOSE: bool, I: Io>(
+    io: &I, [a, b]: [usize; 2], optimize: bool,
     matches: impl Fn(usize) -> bool,
 ) -> Option<usize> {
     let (models, map) = io.models();
@@ -73,18 +73,18 @@ fn instruction<I: Io>(
     // Only read the two boundaries of each matching symbol. Keep the
     // per-context rounding of pair::mean.
     let at = |i: usize| if i == 16 { 32768 } else { ((a[i] >> 1) + (b[i] >> 1)) as u32 };
-    let mut best = None;
-    let mut weight = 0;
-    for s in choices {
-        if !matches(s) { continue; }
-        if !optimize { return Some(s); }
+    let (mut best, mut weight) = (None, 0);
+    visit::<CLOSE>(|s| {
+        if !matches(s) { return false; }
+        if !optimize { best = Some(s); return true; }
         let frequency = at(s + 1) - at(s);
         if frequency > weight {
             best = Some(s);
             weight = frequency;
-            if weight >= 16384 { break; }
+            if weight >= 16384 { return true; }
         }
-    }
+        false
+    });
     best
 }
 
@@ -540,7 +540,7 @@ impl Solids {
                 let b = AXIS2 + ((k * 4 + role) * 16 + self.ids[k]) * 16 + hit * 2 + twin.is_some() as usize;
                 #[cfg(feature = "enc")]
                 let s = if I::DEC { 0 } else {
-                    instruction(io, [a, b], self.optimize, 0..15, |s| to != not && known(s) == Some(to)).unwrap_or(15)
+                    instruction::<false, _>(io, [a, b], self.optimize, |s| to != not && known(s) == Some(to)).unwrap_or(15)
                 };
                 #[cfg(not(feature = "enc"))]
                 let s = 0;
@@ -609,7 +609,7 @@ impl Solids {
     fn choose<I: Io>(
         &self, io: &I, pair: [usize; 2], k: usize, v: i16, base: i16, close: &[Option<i16>; 11],
     ) -> (usize, usize) {
-        if let Some(how) = instruction(io, pair, self.optimize, 5..16, |s| close[s - 5] == Some(v)) {
+        if let Some(how) = instruction::<true, _>(io, pair, self.optimize, |s| close[s - 5] == Some(v)) {
             return (how, 0);
         }
         let e = v.wrapping_sub(base);
@@ -753,4 +753,32 @@ fn signed_distance_search_preserves_the_first_rank() {
     assert_eq!(values.search::<true>(i16::MIN), Some(9));
     assert_eq!(values.search::<true>(i16::MAX), Some(10));
     assert_eq!(values.search::<true>(16), None);
+}
+
+/// Constant operands let the encoder resolve each match arm at build time.
+/// Axis instructions are 0..15 and nearby alternatives are 5..16. Visit in
+/// the original order and stop as soon as no other candidate can win.
+#[cfg(feature = "enc")]
+#[inline(always)]
+fn visit<const CLOSE: bool>(mut offer: impl FnMut(usize) -> bool) {
+    macro_rules! check {
+        ($($s:literal),+) => { $(if offer($s) { return; })+ };
+    }
+    if !CLOSE { check!(0, 1, 2, 3, 4); }
+    check!(5, 6, 7, 8, 9, 10, 11, 12, 13, 14);
+    if CLOSE { offer(15); }
+}
+
+#[cfg(all(test, feature = "enc"))]
+#[test]
+fn visit_keeps_instruction_order_and_stops_at_the_winner() {
+    for end in 0..=16 {
+        let mut axis = Vec::new();
+        visit::<false>(|s| { axis.push(s); s == end });
+        assert_eq!(axis, (0..15.min(end + 1)).collect::<Vec<_>>());
+        let mut close = Vec::new();
+        visit::<true>(|s| { close.push(s); s == end });
+        let limit = if end < 5 { 16 } else { 16.min(end + 1) };
+        assert_eq!(close, (5..limit).collect::<Vec<_>>());
+    }
 }
