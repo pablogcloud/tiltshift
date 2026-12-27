@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "id": "monterrey/torre-ciudadana",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "The tall administrative tower at Plaza Cívica stands apart from the much lower curved Pabellón Ciudadano. Include the pale side walls, bowed south façade and high bridge only. INEGI’s 2017 elevation pair resolves a narrow 58 m upper lintel at about 177 m and a separate curved roof near 159 m. The lower combined return is approximately 62 m across and 30 m deep, nearly level around the base, rotated about seven degrees clockwise from east. CVU and the national cultural directory agree on 180 m total. They count 36 and 34 floors respectively. The number of façade bands, precise front curve, side slots, entrance recesses, plant and occasional colored lighting are interpretations. Omit insignia and lettering. No licensed current vertical photograph was found in MIDE Monterrey, INEGI orthophoto listings, Commons or the specialist galleries. Street images identify the opening and the bowed façade. The upper surface and terrain comparison separates the two roof levels. Hidden roof equipment is approximate.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1903900012720015",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 12324583, OXXO sucursal Pabellón Ciudadano, Washington 2000, adjacent public services complex. Confirms the block only.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.2922564, 25.6757058 WGS84. Consider the 88 m window at this point and isolate the western high lintel over 82 m. Compare the narrower separate curved return immediately south at 20 and 80 m, and the connected outer footprint at 7 m. The lower northeast pavilion is independent.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Locate the rectangular concrete frame and curved south projection. Estimate the footprint, front direction and height change between the lintel and glazed roof.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.2922564, 25.6757058 WGS84. Consider the 88 m window at this point and isolate the western high lintel over 82 m. Compare the narrower separate curved return immediately south at 20 and 80 m, and the connected outer footprint at 7 m. The lower northeast pavilion is independent.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Locate the rectangular concrete frame and curved south projection. Estimate the footprint, front direction and height change between the lintel and glazed roof.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/id/2337",
+      "use": "Council on Vertical Urbanism. Year, 180 m building height, public address and 36 above-ground floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mexicoescultura.com/recinto/66951/torre-administrativa-de-nuevo-leon.html",
+      "use": "México es Cultura. Official cultural directory confirms alternate name, 180 m and completion in 2010."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.edemx.com/site/wp-content/uploads/2020/03/1435CGPaCa.jpg",
+      "use": "Irazu F, 2011, Edificios de México, undated. Broad face with curved pale floor edges and a shadowed rectangular opening above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Torre_Ciudadana.jpg",
+      "use": "Omartiz95 via Wikimedia Commons, 2013-01-10. Pale side walls framing a bowed blue-glass wall. A large air gap separates the highest glazing and the roof lintel."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Torre_Administrativa_de_Monterrey.jpg",
+      "use": "Rick González via Wikimedia Commons, 2015-06-10. Tall vertical inset on the end wall, blue-green ribbons, and a broad dark soffit across the opening."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Tcmty5.jpg",
+      "use": "Mty98 via Wikimedia Commons, 2013-07-24. The projecting curved upper wall sits beside the tall slotted end pier."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.skyscrapercenter.com/building/miguel-betancourt-r_180.jpg",
+      "use": "Miguel Betancourt R. via The Skyscraper Center, undated. In this lighting scheme pink uplight washes the pale side walls and the bowed face. The upper opening stays dark."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.skyscrapercenter.com/building/miguel-betancourt-r_1172.jpg",
+      "use": "Miguel Betancourt R. via The Skyscraper Center, undated. A vertical slit remains dark on the end frame even under strong uplight."
+    }
+  ]
+}
