@@ -30,3 +30,31 @@ A survey holds a copy of each landmark from the time it was compiled. After a la
 ## Before a city goes live
 
 Read its page in `docs/data/`. Some pages, such as [Mumbai](../data/mumbai.md) and [Ho Chi Minh City](../data/ho-chi-minh-city.md), name local rules on publishing map data. A maintainer decides on those before the upload. Look closely at the landmarks, too. Small detections can fill a courtyard, and `landmarkCourts` removes the ones you name.
+
+## Philadelphia building grid
+
+The Philadelphia release uses an unpacked, enriched survey, a pinned z14 source
+and the existing city's immutable address. The registry is the source of truth
+for place links and camera settings. Keep the input folder outside the checkout.
+The single-region publisher compares the manifest and menu with the current
+version, retains the public landmark files, updates the compressed byte counts
+and reads the uploaded files back before replacing the registry entry.
+
+Generate the ordinary building archive with the compiler's Python environment.
+It includes a GeoJSON view and the building commands at each detail level.
+Keep the zip and delivery URL out of the repository. Upload the archive to R2
+under a fresh unlisted key and verify the download against the local digest.
+Keep the receipt with the release records. Respond to data requests with the
+free URL for that release. Anyone with the link can download and redistribute
+the database under ODbL. The separate landmark meshes are excluded.
+
+```sh
+python3 scripts/building-export.py "$PACK/philadelphia" "$ARCHIVE"
+node scripts/enrich-survey.mjs "$PACK" philadelphia "$CURRENT_URL" --dry-run
+node scripts/enrich-survey.mjs "$PACK" philadelphia "$CURRENT_URL" --publish
+```
+
+Review the registry diff before release. Only Philadelphia's address, coverage
+and attribution should change. Roll back by restoring its previous registry
+entry through the normal release queue. Keep both immutable packs and the
+archive available to old clients.
