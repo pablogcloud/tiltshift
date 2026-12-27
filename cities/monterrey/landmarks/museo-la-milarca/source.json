@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "id": "monterrey/museo-la-milarca",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Museo La Milarca, Eugenio Garza Lagüera 400, San Pedro Garza García. One museum arranged around an open court. Four small masks for the principal range and southeast entrance, southern and western galleries with their connectors, and the separate octagonal pavilion. The longer hall is about 35 × 16 m, with a 14.5 m ridge. Omit the collection, garden sculpture, detached pool arch, outlying low shed, paths and park. Architectural estimates include the west service roof, connecting wings, doors, roof slopes, turret heights and exterior lighting. No recent vertical found in the state or municipal orthophoto catalog, OpenAerialMap, Commons or the museum publications. INEGI aerials predate construction. The 2024 and 2025 obliques show both sides of the completed roof. Private study only. A state heritage declaration dated 24 September 2025 names the museum. The scope of arts. 35 to 39 requires rights review before distribution.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m FID 38201, CVEGEO 190190001044A005. Check the Rufino Tamayo and Eugenio Garza Lagüera intersection with street segments 19e FIDs 105034 and 105156.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.32727878, 25.64426358 WGS84. Within 46 m compare the surface and bare terrain across the park block before the museum was constructed. Stereo observation dated 2 February 2017.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Verify absence of the modern structure before 2018 and the approximately 1.6 m natural slope across the main gallery locations. The flat lot represents the finished court.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.32727878, 25.64426358 WGS84. Within 46 m compare the surface and bare terrain across the park block before the museum was constructed. Stereo observation dated 2 February 2017.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Verify absence of the modern structure before 2018 and the approximately 1.6 m natural slope across the main gallery locations. The flat lot represents the finished court.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.32727878, 25.64426358. Within 48 m, identify the principal roof at 9–12 m and lower wings at 5–8 m above 0.45 presence. Test weak returns north of the court at 3 m and 0.2 presence and the low western wing near 0.35.",
+      "use": "Use the 35 × 16 m long roof and the 20 × 10 m south return to fit the center and east–west axis. Use the summit over 14 m as a height estimate. Lower wings and the tiny octagon have substantially less reliable dimensions.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://museolamilarca.mx/planea-tu-visita/",
+      "use": "Museo La Milarca. Confirms Eugenio Garza Lagüera between María Izquierdo and Rufino Tamayo."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=2536",
+      "use": "Secretaría de Cultura · Sistema de Información Cultural. 2018–23 construction and July 2024 inauguration. Text only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://minio-spgg-api.sanpedro.gob.mx/spgg/files/d34be8ab-cc5c-4b82-9655-6ed8efda76f0.pdf#page=34",
+      "use": "Municipio de San Pedro Garza García. Municipal allocation area within Parque Rufino Tamayo. No cadastral plan copied."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://museolamilarca.mx/acerca/",
+      "use": "Museo La Milarca. 2018 to late 2023. Four principal halls and service rooms in a cast concrete building, with clay tiles, salvaged doors and stone arches. Exclude the older private house."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sisopfe.sanpedro.gob.mx/pages/detalle.aspx?idObra=199",
+      "use": "Secretaría de Obras Públicas de San Pedro Garza García. Municipal project record names four halls by their roofs. Address in the block bounded by Rufino Tamayo, Eugenio Garza Lagüera and María Izquierdo. No map used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.jornada.com.mx/2024/02/20/cultura/a03n1cul",
+      "use": "La Jornada, 20 February 2024. The reported 35 m length of the long ceiling agrees with the main east–west return. Mentions a pond, an exterior garden and separate rooms."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://revistacampuscultural.tec.mx/sites/g/files/vgjovo1461/files/revista-campus-cultural-150.pdf#page=19",
+      "use": "Revista Campus Cultural, August 2024, text by María de Alba, photos by Secretaría de Cultura de Nuevo León. Oblique view from the garden shows the tall north window, low rectangular reveal, paired upper lights, white pilasters, red tiles, flat west service wing and freestanding octagonal pavilion. Courtyard lights at dusk and warmer lights at its pointed windows. The freestanding garden arch, pool, sculpture and interiors are excluded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blob.elporvenir.mx/pdf/ElPorvenirpdf2025-09-25.pdf#page=17",
+      "use": "El Porvenir, César López, 25 September 2025, image uncredited. Completed southeast oblique shows a conical entrance pavilion with upper window groups, a connecting pitched corridor, projecting stair, roof shoulders and a broad flue at the polygonal end."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.posta.com.mx/entretenimiento/visitamos-la-milarca-sabes-de-que-se-trata-lo-conoces-aqui-te-decimos/v-vl1598256",
+      "use": "POSTA México, July 2024, image uncredited. Entrance toward the eastern lawn. Shallow tile canopy, dark paired doors, stone tracery and amber gutters on the flanking windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://playersoflife.com/monterrey/museo-la-milarca-abre-puertas-asi-se-vivio-la-inauguracion/",
+      "use": "Players of Life, July 2024, image uncredited. The entrance turret has three high narrow windows over the projecting door canopy and a pair on the adjacent facet."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://patronatodmuseosdsanpedro.com/archivos/Actas_Y_Minutas/Consejo_Directivo/2021_3a_Sesion_Ordinaria.pdf#page=92",
+      "use": "Patronato de Museos de San Pedro, 24 March 2021, report by PMP. Construction views show the detached octagonal pavilion, hip roof over the ceramic hall, central Gothic opening, paired upper windows and the lower hall near the court."
+    }
+  ]
+}
