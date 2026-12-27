@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "id": "monterrey/torre-murano",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Torre Murano at Dr. Juan de Dios Treviño 205 in San Jerónimo, Monterrey, designed by Vidal Arquitectos and completed in 2009. A 26-level contemporary residential loft tower with warm pale-stone precast floor bands, cantilevered glass-railed balconies, vertical corner piers, and a two-level southern parking and amenity podium with pool terrace. INEGI 1.5 m DSM G14C25C4 on flat terrain (1.2 m grade range) measures 95.0 m peak height (94.4 m p95) on a cardinal 34.5 m by 19.5 m shaft above a 6.6 m south podium. Exact balcony rhythm, pool deck fittings, and night lighting are architectural estimates.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "1903900011629002 · San Jerónimo block bounded on the north by Dr. Juan de Dios Treviño (37 m) and west by Dr. Jesús María González (49 m).",
+      "use": "Verify block containment and road clearances.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 10251117 (ADMINISTRACION TORRE MURANO, DOCTOR JUAN DE DIOS TREVIÑO 205, SAN JERÓNIMO).",
+      "use": "Verify Torre Murano identity and street address.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.354906, 25.675493 WGS84. Max height 95.01 m (p95 94.43 m); 50 m cut 34.5 m by 19.5 m at 0.0 deg; 88 m cut 31.5 m by 16.5 m; 6 m south amenity podium extending 16 m south.",
+      "use": "Establish exact cardinal shaft footprint, 95.0 m roof height, and low south amenity podium.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.354906, 25.675493 WGS84. Median bare earth 577.9 m (1.2 m total range across 35 m radius).",
+      "use": "Bare-earth grade baseline for 1.5 m DSM subtraction.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "tile_in1W4gABjiE.tif (2023-06-30) · -100.354937, 25.675504 WGS84. Max height 90.0 m, 25 m cut 33.5 m by 22.0 m at 0.0 deg.",
+      "use": "Confirm shaft presence and cardinal alignment in June 2023.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://skyscraperpage.com/cities/?buildingID=63195",
+      "use": "SkyscraperPage record for Torre Murano. Designed by Vidal Arquitectos, completed 2009, 26 residential floors (~120 loft units) at Dr. Juan de Dios Treviño 205."
+    }
+  ]
+}
