@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/downtown-manhattan-heliport",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Downtown Manhattan Heliport (Downtown Skyport since April 2025) on Pier 6: the two-storey terminal, car park, landing pad and parking barge. It replaces only the terminal's generated building (BIN 1075697) and the plain survey deck. Measured from city survey data: pier and barge outline, deck elevation 5.03 ft (1.53 m), terminal outline, and roof height 37 ft (11.28 m) used for the main ridge. Published figures used: 62 ft landing pad, 45 ft and 44 ft parking circles. Estimated from photos: eave, gable, wing and porch heights, the 5.8 m width of the clock gable, window sizes and spacing, block bands, skylights, chimney, roof mast and wind cone, awning, lamps, fences, enclosure, curbs, fender plates, piles, the short shore ramp, circle positions, paving patches, colors and night lighting. The apron facade and the piles under the deck were not visible in the references and are inferred. The terminal photos predate the 2025-26 interior renovation, so the awning and doors may have changed. The four parked helicopters and four cars are plain generic shapes placed for scale. The landing pad mark is kept as a standard pavement marking. Parking numbers, sign lettering, logos and the flag are left out, and sign panels are blank. Left out: the freight barge and gangways beside the terminal, where pile driving was reported to have started in December 2026.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 21280000012.0 and 12280000109.0",
+      "use": "Pier and barge deck outline, deck elevation and terminal roof outline and elevation.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1075697, DOITT ID 1289765",
+      "use": "Terminal outline and roof height. The record's 2018 year was not used, since photos show the same building in 2008.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYS ITS Geospatial Services orthoimagery, spring 2024: hip roof meeting a gabled cross wing, half-hipped harbor wing, low corner pieces, five skylights on each long slope, three pier circles, ten barge circles in two rows, the square landing pad, hatched lanes and car park."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Manhattan_Heliport.JPG",
+      "terms": "reference-only",
+      "use": "Shore front: banded concrete block, clock gable, three upper windows, awning, gabled porch, chimney and street lamps."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Downtown_Manhattan_Heliport.jpg",
+      "terms": "reference-only",
+      "use": "East side: two rows of eight small windows, skylights, hip roof and flush barge."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Downtown_Manhattan_Heliport_2011-08-29.JPG",
+      "terms": "reference-only",
+      "use": "Harbor side: single-storey wing, three wide windows, roof mast and deck markings in August 2011."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Busy_Bees,_NYC_(24818714345).jpg",
+      "terms": "reference-only",
+      "use": "Red and white deck curb, pale plates and dark deck edge."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:P20240226AS-0182.jpg",
+      "terms": "reference-only",
+      "use": "Curbs, barge edge and yellow lines in February 2024."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/Downtown_Manhattan_Heliport",
+      "terms": "reference-only",
+      "use": "Identity, 2025 name, two storeys, pad size and parking circle sizes and counts."
+    },
+    {
+      "kind": "reference",
+      "url": "https://dos.ny.gov/f-2026-0168a",
+      "terms": "reference-only",
+      "use": "March 2026 state filing: address, block and lot, existing terminal and pads still in place, and the separate freight barge proposal."
+    }
+  ]
+}
