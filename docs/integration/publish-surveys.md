@@ -7,7 +7,7 @@ npm run surveys -- --dry-run /path/to/berlin/pack /path/to/berlin/assets
 npm run surveys -- /path/to/berlin/pack /path/to/berlin/assets
 ```
 
-`--only berlin,paris` and `--hold mumbai` pick from a long list of pairs by survey name. **Pass every city that should stay on the site**, since the command writes the whole list again. A city that is already uploaded only gets a quick check. The upload needs the bucket key that `npm run tiles -- publish` uses.
+`--only berlin,paris` and `--hold rome` pick from a long list of pairs by survey name. **Pass every city that should stay on the site**, since the command writes the whole list again. A city that is already uploaded only gets a quick check. The upload needs the bucket key that `npm run tiles -- publish` uses.
 
 ## Storage
 
@@ -29,4 +29,4 @@ A survey holds a copy of each landmark from the time it was compiled. After a la
 
 ## Before a city goes live
 
-Read its page in `docs/data/`. Mumbai and Ho Chi Minh City are held until someone has reviewed the local rules on publishing map data that [their](../data/mumbai.md) [pages](../data/ho-chi-minh-city.md) name.
+Read its page in `docs/data/`. Some pages, such as [Mumbai](../data/mumbai.md) and [Ho Chi Minh City](../data/ho-chi-minh-city.md), name local rules on publishing map data. A maintainer decides on those before the upload. Look closely at the landmarks, too. Small detections can fill a courtyard, and `landmarkCourts` removes the ones you name.

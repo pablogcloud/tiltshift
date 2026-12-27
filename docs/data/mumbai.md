@@ -17,6 +17,10 @@ python compiler/city_surveys/open_buildings.py --city "$city" "$work/3bf.csv.gz"
 
 Continue with [compile, check and photograph](city-surveys.md#compile-check-and-photograph). Use the verification command against the complete extract. A smaller window is only for source inspection.
 
+## Clear the landmark courts
+
+Three small detections stand where the landmarks have open ground: `3bf:8149370` in the forecourt of Chhatrapati Shivaji Maharaj Terminus, `3bf:2463851` in the court of Haji Ali Dargah and `3bf:1006986` beside the CSMVS museum. `landmarkCourts` leaves them out. The compiler stops if one is missing, exceeds 100 m² or lies outside its landmark’s outline.
+
 ## Review and credits
 
 Google Research [Open Buildings v3](https://sites.research.google/gr/open-buildings/) outlines and [Open Buildings Temporal](https://sites.research.google/gr/open-buildings/temporal/) 2023 heights, adapted for approximate 3D geometry under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Contains modified Copernicus Sentinel data 2023.
