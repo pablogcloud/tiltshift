@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "new-york/10-liberty-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original interpretation of the Liberty Plaza apartments at 10 Liberty Street, also addressed 27-37 Cedar Street and 68-78 William Street. It is separate from One Liberty Plaza. NYC survey roof faces set the plan of every tier except the east shoulder, plus the 9.5 m entrance block, 20.6 m William Street podium, 138.1-138.5 m shoulders (one 138.3 m parapet here), 142.9 m main roof, 150.0 m mechanical well and 154.9 m screen. The footprint roof field gives 149.5 m for comparison. One correction: the survey merges the outer Liberty Street wing into a 138.5 m shoulder. USGS lidar gives that wing a 20.7 m roof and the shoulder a 137.5 m deck, and city aerial photos from 2016 to 2024 agree. The wing is modeled at 20.6 m and the shoulder edge is simplified from lidar and the footprint line. Estimated: 3.1 m storey pitch, window spacing and widths, base openings, awnings, entrance piers, planters, equipment sizes and positions, colors and occupied rooms. The separate garden kiosk, nearby public art, house number and all lettering are omitted.",
+  "sources": [
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/financial-district/liberty-plaza-10-liberty-street/review/34461",
+      "use": "Building name, alternate Cedar and William Street addresses, 45 storeys, rose brick and low base. Photo checked for the stepped roofline, blank crown and glazed chamfered corners."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.glenwoodnyc.com/properties/downtown/liberty-plaza/",
+      "use": "Current owner page. Photos checked for the arched limestone entrance, brass frames, lantern piers, retail awnings, window belts, sill grilles and podium windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, exact flight date not stated, compared with the 2016, 2018, 2020 and 2022 services. Shows the tall east shoulder ending short of the low outer Liberty wing, an open mechanical well with a large round tank and a white fan unit, white units on the southeast roof, a Cedar Street terrace with three planted beds, and clear gaps to neighbors."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1086256, DOITT 942459",
+      "use": "Site outline, frontage orientation, 14 ft ground field, 490.34 ft roof cross-check and 2002 construction year",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000420022",
+      "use": "10 Liberty Street address, 45 floors, one building on the lot and 2002 year",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 942459, pack 3/-3_-7/59",
+      "use": "Roof polygons and elevations for the podium, entrance block, shoulders, main roof, mechanical well and screen, with survey command center for the mask. The merged 138.5 m east face was corrected with lidar.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT, all returns within 34 m of -74.0081539,40.7074004",
+      "use": "Height of the outer Liberty wing (20.7 m), east shoulder edge and 137.5 m deck, 7.9 m entrance roof, checks of all other tiers",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    }
+  ]
+}
