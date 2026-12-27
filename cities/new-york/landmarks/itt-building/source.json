@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/itt-building",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of the International Telephone Building, also called the ITT Building and 67-75 Broad Street. NYC Open Data gives the outline (corners rounded to 0.1 m, near-collinear points merged), the 132.7 m footprint roof height and CityGML tiers at 49.4, 50.7, 51.2, 60.4, 67.7, 71.2, 81.7, 113.8, 121.0, 132.6 and 139.3 m. The top is the 139.3 m pierced crown screen. Copings add up to 0.75 m at terraces. PLUTO lists 34 floors and 1928. Storey spacing, bay counts and widths, base height, entrance position on Broad Street, arch sizes, colors, lighting, crown openings and heights of rooftop and terrace equipment are estimates. The 1929 pinnacles and flagpole are absent because recent photos no longer show them. The South William corner porch has a plain blue vault. Its mosaic scene, all lettering and relief sculpture are omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1000849, DOITT 587562",
+      "use": "Outline, placement, 435.44 ft roof height, 1928 date and neighboring outlines",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000290070",
+      "use": "75 Broad Street address, one building, 34 floors and 1928 date",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 587562, new-york/3/-4_-8/49",
+      "use": "Roof tiers, setbacks, crown screen and representative point",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "2024 NYC orthophoto by the city, exact day not stated. Inspected overhead: octagonal crown screen with open plant court, steel frame at its north end, pale roofs in the middle, dark unit with three fans at the south, terraces on all sides and the step in the east wall. Not traced or measured."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:75_Broad_Street.jpg",
+      "terms": "reference-only",
+      "use": "Limestone base, dentil cornice, buff brick, joined bays by the chamfered corner and plain punched windows beyond."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:75_Broad_Street_001.jpg",
+      "terms": "reference-only",
+      "use": "Corner bays, patterned spandrels and stepped street wall."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Manhattan_January_2025_044.jpg",
+      "terms": "reference-only",
+      "use": "January 2025 condition of the crown: paired arches, corbel table, balustrade, pierced screen, no pinnacles or flagpole."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:75_Broad_SW_door_jeh.JPG",
+      "terms": "reference-only",
+      "use": "Southwest corner porch: arch, curved recess, two bronze doors and steps. Mosaic not reproduced."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Beaver_street,_nabij_Wall_street_in_het_financi%C3%ABle_district_van_New_York,_Verenigde_Staten_van,_SFA001018959.jpg",
+      "terms": "reference-only",
+      "use": "Early view from Beaver Street: arched entrance in the northwest corner and overall setback order."
+    },
+    {
+      "kind": "reference",
+      "url": "https://busac.com/project/75-broad-street-new-york-ny/?lang=en",
+      "terms": "reference-only",
+      "use": "Current building name and address, central arched Broad Street entrance with two flanking openings."
+    },
+    {
+      "kind": "reference",
+      "url": "https://skyscraperpage.com/b39711/new-york/itt-building",
+      "terms": "reference-only",
+      "use": "ITT Building alias, 1928 date and approximate height."
+    }
+  ]
+}
