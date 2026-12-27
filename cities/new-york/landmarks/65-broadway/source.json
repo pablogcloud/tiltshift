@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/65-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of 65 Broadway, the former American Express Company Building (1916-17). Measured from NYC data: footprint, H plan, both light court outlines, bridge depths, 19.9 m Broadway court floor, 89.0 and 89.1 m wing roofs (modeled at 89.0 m), 92.2 and 94.0 m service roofs, 100.8 and 101.0 m equipment houses. The separate footprint height is 305.5 ft (93.1 m). Estimated: 3.78 m typical floor pitch, bay and window widths, base and cornice heights, arch springing, 1 m parapet, machinery sizes and positions, colors and lighting. The survey gives 19.9 m for both court floors. Photographs show third-floor windows open to the Trinity Place court, so that court floor is estimated at 16.2 m. Lettering, medallions, street numbers, all eagle sculptures and carved ornament are omitted. The frieze is blank and a plain keystone marks each arch.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 306236, BIN 1000809",
+      "use": "Exact footprint corners, street orientation, roof height cross-check and 1917 construction year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000210004",
+      "use": "65 Broadway address, one building, 21 floors and 1917 construction.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 306236, new-york/3/-4_-7/17",
+      "use": "Roof tiers, light court outlines, bridge depths and representative point for the replacement mask.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1932.pdf",
+      "use": "LPC designation report LP-1932, pp. 1-5 and photographs. Identity and address, H plan, floor counts on each street, white brick, terra cotta and granite, two-story colonnades, bridges on coffered arches, Trinity Place docks and gridded windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/65_Broadway",
+      "use": "Facts only: former names, bays, base arrangement, bridges at floors 20 and 21, eagle dates and later entrance changes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:65_Broadway.jpg",
+      "use": "Current Broadway wings, window grouping, court rear wall and bare flagpoles."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:65_Broadway_001.JPG",
+      "use": "Broadway proportions beside 61 and 71 Broadway, three-story base and crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:American_Express_Company_Building_65_Broadway_top.jpg",
+      "use": "Arched bridge, open colonnade, cornice levels and paired windows in the court."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:65_Broadway_AMEX_01.jpg",
+      "use": "Three arches, columns, dark metal glazing, doors in the south and center bays, third-floor windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:65_Broadway_AMEX_06.jpg",
+      "use": "Entrance steps, plinths, entablature and angled poles."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer/export?bbox=-8239113.2,4969206.6,-8238989.2,4969330.6&bboxSR=3857&imageSR=3857&size=1100,1100&format=png&f=image",
+      "use": "Overhead photo, NYS ITS Geospatial Services, 2024 layer, exact flight date not stated. Two open courts closed by street bridges, long pale north service roof, central two-fan cooling unit, smaller two-fan unit near Broadway, round tank and two dark equipment houses on the south side. Viewed for layout only. The 2016, 2018 and 2020 layers show the same arrangement."
+    }
+  ]
+}
