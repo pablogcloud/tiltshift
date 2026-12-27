@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "id": "monterrey/los-arcangeles-iv",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "The complete fourth tower and its raised terrace front San Alberto. The shared approach and separate recreation facilities stay outside this lot. From the downhill edge to the main parapet the survey indicates about 68 m. The service room rises a further four metres above the roof. The real ground rises about 11 m under the building. A flat lot exposes the uphill retaining wall. Entry openings, service plant, rear window spacing and sparse night lighting are estimates.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "DENUE ID 8997672, Condominio de la Torre IV Conjunto Los Arcángeles, San Alberto 1005. The access is 27 m south of the high roof. Contrast 12354815, the recreation building across the street, and the separately modeled Torre III to the southeast.",
+      "use": "Identify this property and distinguish access from the measured roof.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 at -100.3422863, 25.6604982. In a 110 m radius isolate the T-shaped slab between the 74 m western tower and 124 m eastern blade at 40 m. The oriented rectangle is 39 × 35 m at −41°. Check its recessed north wing at 53 m, the southwest edge at 65 m and the terrace at 8 m.",
+      "use": "Surface in the local 1.5 m height difference for massing, angle and placement.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 at -100.3422863, 25.6604982. In a 110 m radius isolate the T-shaped slab between the 74 m western tower and 124 m eastern blade at 40 m. The oriented rectangle is 39 × 35 m at −41°. Check its recessed north wing at 53 m, the southwest edge at 65 m and the terrace at 8 m.",
+      "use": "Terrain in the local 1.5 m height difference for massing, angle and placement.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.edemx.com/site/edificios-de-san-pedro-garza-garcia/",
+      "use": "Edificios de México lists Torre 4 as a completed twenty-storey building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vidalarquitectos.com/wp-content/uploads/2024/01/Vidal-Arquitectos-Arcangeles-Torre-III-13-scaled.jpg",
+      "use": "Vidal Arquitectos, aerial gallery for Torre III, image 13. The shorter tower immediately to the left of III has a T-shaped roof, pink lift housing, corner balconies and a high walled deck above the bend. Photographer and date unspecified."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vidalarquitectos.com/wp-content/uploads/2024/01/Vidal-Arquitectos-Arcangeles-Torre-III-11-scaled.jpg",
+      "use": "Vidal Arquitectos, image 11, foreground building to the left of III. Paired recessed balcony bands, pale side bays, pink central frame and deep projecting cornices. Photographer and date unspecified."
+    }
+  ]
+}
