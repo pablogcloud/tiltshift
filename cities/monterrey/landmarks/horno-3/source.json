@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "id": "monterrey/horno-3",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Museo del Acero horno³ in the former Fundidora steelworks. One connected group comprising the cast house, blast furnace, skip incline and funicular, stoves and flues, gallery with its garden roof, entrance pavilion and exterior gangways. Grimshaw gives a height of 70 m. The engineer describes a circular roof of roughly 30 m diameter, historical records an 8.5 m internal hearth and the adaptation account a 42 m upper walk. Stereo and historical LiDAR locate the cast house and high eastern chimney independently. The tall metalwork was filtered, so the furnace center, three stove centers, ancillary stack widths, pipe runs, platforms, vegetation and roof details are estimates. Terrain varies roughly 1.5 m. The park point and the office address do not locate this building. No logos, art or lettering. Article 5 of the 2009 decree addresses commercial reproduction. Keep local pending a separate review of those terms.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m FID 84226, CVEGEO 1903900012716001, Parque Fundidora industrial grounds",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.28279543, 25.6764127 WGS84. Within 80 m isolate the 15 to 17 m contour of the diagonal casting hall and crossing roofs. Use the main 25.9 m return beside the furnace as control. Compare the 19 to 22 m ridges and the 6 to 8 m contours of the planted western gallery beside the cast house. Stereo observation date 2 February 2017.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Aligned the model at 58 degrees clockwise from east using the 17 to 20 m contour orientation of the pitched hall. Fitted lower return, gallery, stair and lobby limits. The slender stoves, stacks and headframe are missing in this surface. Use published specifications for the overall height.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.28279543, 25.6764127 WGS84. Within 80 m isolate the 15 to 17 m contour of the diagonal casting hall and crossing roofs. Use the main 25.9 m return beside the furnace as control. Compare the 19 to 22 m ridges and the 6 to 8 m contours of the planted western gallery beside the cast house. Stereo observation date 2 February 2017.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Aligned the model at 58 degrees clockwise from east using the 17 to 20 m contour orientation of the pitched hall. Fitted lower return, gallery, stair and lobby limits. The slender stoves, stacks and headframe are missing in this surface. Use published specifications for the overall height.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.28279543, 25.6764127. Within 80 m compare the northern 24 m roof ridge and the separate 59 m high return 38 m east and 21 m south of the anchor. The footprint and the 2007 first returns are used only for relative positions and estimated heights of the flues and adjacent roofs.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.28279543, 25.6764127. Within 80 m compare the northern 24 m roof ridge and the separate 59 m high return 38 m east and 21 m south of the anchor. The footprint and the 2007 first returns are used only for relative positions and estimated heights of the flues and adjacent roofs.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.horno3.org/somos-horno",
+      "use": "Museo del Acero horno³. Operator history and scope of 2005–07 restoration, entrance pavilion and 600 m² green gallery roof."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://inba.gob.mx/multimedia/transparencia/inmuebles/34/34-ARCH-34_alto_horno_num_3.pdf",
+      "use": "Diario Oficial de la Federación / INBAL. Industrial heritage status and internal hearth dimension. Article 5 addresses commercial reproduction."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.wernersobek.com/projects/museo-del-acero/",
+      "use": "Werner Sobek AG. Structural engineer describes the ≈30 m folded-plate circular gallery, chevron columns and curved glass."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.archdaily.com/115031/horno-3-steel-museum-grimshaw",
+      "use": "Grimshaw via ArchDaily. Inclined twin-cab funicular and 42 m access to high catwalks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.asla.org/awards-events-main-landing/honors-awards/pro-student-awards/2009-professional-awards/120",
+      "use": "Surfacedesign + Harari arquitectos. Gallery image 2 credited to Paul Riveria / Archphoto.. Project narrative specifies 70 m steelwork. Inspected near-vertical roof photo 2. Off-center round terrace, short bridge, radial planting beds and continuous pale rim, not a full-site overhead."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Centro_Interactivo_de_Ciencia_y_Tecnolog%C3%ADa_en_Parque_Fundidora.jpg",
+      "use": "Pequeño mar, 2023-12-03. Low steel frame and pierced entrance screens, planted slope, silver ridge monitor and tilted elevator."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Horno_3.jpg",
+      "use": "Luis Antonio Rodriguez Ochoa, 2007-12-09. Forked gas pipe, irregular platforms, ring walk and zigzag stair."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Parque_Fundidora_por_la_noche_-_5.jpg",
+      "use": "ProtoplasmaKid, 2022-11-15. Exposed elevator lattice, subdued cast house and concentrated amber and blue lights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Parque_Fundidora_por_la_noche_-_6.jpg",
+      "use": "ProtoplasmaKid, 2022-11-15. Long paired tracks between steel braces, projected platforms and walkway link to secondary equipment."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI · Ortofoto Digital G14C26a3 Escala 1:10 000 con Resolución de 1 Metro (Color) · Oct-2007. Green circular gallery southwest of the pitched casting hall. The three cylindrical stoves sit on the northeast side, the other surviving metalwork extends east of the hall. Qualitative observation only. No tracing or image measurements."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://grimshaw.global/projects/culture-and-exhibition/horno%C2%B3-museo-del-acero/",
+      "use": "Grimshaw, photographs credited to Archphoto. 70 m overall, cast hall, skip lift and gallery. Examined front and reverse elevations, the planted roof, night installations and the restored roof truss. A silver louvered hall with a taller glazed ridge monitor abuts the furnace, and the inclined lift descends beside the entry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://miguelmalo.com/eng/foto-de-la-semana/horno-3-parque-fundidora-monterrey/",
+      "use": "Miguel Malo. Rear oblique shows three large raised cylinders in a row, a pair of tall narrow stacks and the wide downcomer pipe connected to the top platform."
+    }
+  ]
+}
