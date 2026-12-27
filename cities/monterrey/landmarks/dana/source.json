@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "id": "monterrey/dana",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "DANA includes the whole 88.81 m residential tower at Boulevard Sofía 609. Its two retail levels, double-height lobby, amenity terrace, lap pool and staggered glazed wings are one building. JW Marriott on Roble 670, the separate restaurant on Sofía 605, the older Arboleda galleries to the west and La Nube opposite stay out. Municipal file JAFG-SDU-440/2024 gives ground occupation of 1,792.07 m² and typical floors of 855.39 m². The residences span levels 4 to 26 with 13 omitted. The deep central recess is exposed on the park side. Internal drive alignments, terrace perimeter and concealed service areas are estimated. Review the private subdivision lines independently. Owner photographs from the park, the Sofía side and pool deck establish the stepped crown, open slot and pod off the east face. The municipal tables confirm a roof of 885.49 m² and the uncovered amenity area. No usable straight-down view surfaced in the INEGI catalog or owner galleries. Estimate roof screens, pool length and inaccessible side bays.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1901900010384018 and 1901900010384019. Compare 19e 1901900010275700001 Sofía and 1901900010297200001 Boulevard Arboleda. Treat internal block lines as context only.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 12289231, Arboleda Dana, at Parque Oriente Arboleda, Paseo Encinos 660. This is a complex-level location. Municipal record NFRCV-34165/2022 identifies the individual building at Boulevard Sofía 609.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.35533363, 25.64879163 WGS84. Compare the former excavation at 608 to 611 m in the 2017 terrain with the adjoining ground at about 623 m. In a 110 m radius the older 16–20 m storefronts northwest form a separate mass. Compare parcel 11-225-002 in the municipal record.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Use the old excavation as a cross-check, with street grade for the finished tower. The geographic framework splits this private development at an internal Boulevard Arboleda axis through the later upper return. The municipal decision does not set a street alignment on this condominium. Distinguish the public Sofía corridor to the south.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.35533363, 25.64879163 WGS84. Compare the former excavation at 608 to 611 m in the 2017 terrain with the adjoining ground at about 623 m. In a 110 m radius the older 16–20 m storefronts northwest form a separate mass. Compare parcel 11-225-002 in the municipal record.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Use the old excavation as a cross-check, with street grade for the finished tower. The geographic framework splits this private development at an internal Boulevard Arboleda axis through the later upper return. The municipal decision does not set a street alignment on this condominium. Distinguish the public Sofía corridor to the south.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.35533363, 25.64879163. Use a 620 m square centered at -100.35500260, 25.64810343. Select the component 33 m west and 76 m north at height 68 m or more and presence at least 0.50. Transform its mean projected cell center from EPSG:32614 to WGS84. Long axis 2.9 degrees west of north. Compare the 77 m cut and the low apron at 3 m or higher, presence 0.14 to 0.25. Effective detail approximately 4 m. The terrace is less certain.",
+      "use": "Adapt the 2023 numerical return to estimate the 34 by 30 m upper envelope and unit center. The component covers 889.25 m² against the 885.49 m² municipal roof. Low presence along the east terrace is consistent with the recorded uncovered area. Cross-check the 2017 excavation, the older neighboring shops and the separate return north of the tower against the completed patio photographs. Use the published height.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.odg.com.mx/proyectos/dana",
+      "use": "ONE Development Group. OPD designed the delivered residential building with 22 upper levels and two levels of commercial spaces. It is located at the meeting of Sofía and the Roble development."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://arboleda.mx/residencial/dana",
+      "use": "Arboleda. 216 residences with five unit types. This unit count independently matches the named municipal file."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://transparencia.sanpedro.gob.mx/documentosTransparenciaLinks/5306/600anexo_45154_34165.pdf#page=29",
+      "use": "San Pedro Garza García, Secretaría de Desarrollo Urbano, 2024-03-04. The municipality records that the site is part of a horizontal condominium, with no street alignment assigned in this decision."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://transparencia.sanpedro.gob.mx/documentosTransparenciaLinks/5306/600anexo_45154_34165.pdf#page=31",
+      "use": "San Pedro Garza García, Secretaría de Desarrollo Urbano, 2024-03-04. The area table includes terraces on the first residences and repeated 855.39 m² floors above level four. Levels continue to 26 with 13 omitted, for 22 residential storeys."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://transparencia.sanpedro.gob.mx/documentosTransparenciaLinks/5306/600anexo_45154_34165.pdf#page=34",
+      "use": "San Pedro Garza García, Secretaría de Desarrollo Urbano, 2024-03-04. Lot 9, cadastral 11-225-002. The completed project is 88.81 m high against a 92.62 m maximum. The final total includes 32,997.34 m² over all uses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://transparencia.sanpedro.gob.mx/documentosTransparenciaLinks/5306/600anexo_45154_34165.pdf#page=35",
+      "use": "San Pedro Garza García, Secretaría de Desarrollo Urbano, 2024-03-04. Actual ground occupation of 1,792.07 m² for this building. Preserve the ground level beyond the tower without covering the rest of the property."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://transparencia.sanpedro.gob.mx/documentosTransparenciaLinks/5306/600anexo_45154_34165.pdf#page=55",
+      "use": "San Pedro Garza García, Secretaría de Desarrollo Urbano, 2024-03-04. DANA’s area schedule identifies the roof at 885.49 m² and the uncovered amenity area on N3 at 866.49 m²."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://transparencia.sanpedro.gob.mx/documentosTransparenciaLinks/5306/600anexo_45154_34165.pdf#page=120",
+      "use": "San Pedro Garza García, Secretaría de Desarrollo Urbano, 2024-03-04. Completion and vertical condominium decision for the building on parcel 11-225-002 at Boulevard Sofía 609. This is the same property as the completed tower identified in the tables."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://transparencia.sanpedro.gob.mx/documentosTransparenciaLinks/5306/600anexo_41059_34729.pdf#page=23",
+      "use": "San Pedro Garza García, Secretaría de Ordenamiento y Desarrollo Urbano, 2023-09-18. Separate reference to 216 apartments on the 3,447.95 m² property with cadastral identifier 11-225-002 and street number 609."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.odg.com.mx/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Ffef7udrdl2no%2F5ddw8GxEDVbzy9OXNggtB5%2F22bd812b3a826aa21f8f6f48275442cd%2FCaptura_de_pantalla_2026-01-14_a_la_s__9.33.45%C3%A2__a.m..png&w=3840&q=100",
+      "use": "ONE Development Group, photographer not specified, undated. The dark residential grille starts above an open transitional storey. The slim blank end wall has a single tall slit, and the adjoining hotel is independently identifiable beyond the swimming terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.odg.com.mx/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Ffef7udrdl2no%2F5w6v7bWlkjgxy1xudCtvHv%2Fce1c45f0dec797f76fbedb793973ea67%2FCaptura_de_pantalla_2026-01-14_a_la_s__9.34.51%C3%A2__a.m..png&w=3840&q=100",
+      "use": "ONE Development Group, photographer not specified, undated. Pool on the eastern edge, timber deck, a dark handrail and open level under the grille. The visible hotel beyond the end of this outdoor amenity is separate."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.prismic.io/arboleda/bf878e4a-8543-4ad6-a86a-e9fd58c38d0e_DD-ARB-EN-02-min.jpeg?auto=compress,format",
+      "use": "Arboleda, photographer not specified, undated. The narrow end has an open dark recess with a stack of sloping lights next to alternating balcony modules. The taller of the two slabs stands toward La Nube."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cuatro44.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2F08tcq5urwau4%2F7lJggY5u9ebYnovI2UAcQ8%2F7813cbae154a6d7812fa8b27c328b626%2FLaNube-One-14__1_.jpg&w=3840&q=75",
+      "use": "Cuatro44 / ONE Development Group, individual photographer unspecified, undated. On the right of the avenue, the dark slab faces east with isolated bright suites in a patchwork of vertical and horizontal sections. La Nube is the rounded tower across the street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.marriott.com/es/hotels/mtyjw-jw-marriott-hotel-monterrey-valle/overview/",
+      "use": "Marriott International. The adjacent hotel to the north has its own address at Avenida del Roble 670. Separate it from the housing on Sofía and the commercial plinth belonging to the residences."
+    }
+  ]
+}
