@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "monterrey/boulevard-acero",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Local landscape study connecting the steelworks to the park entrance and lake. The continuous 3.36 km trace of open ground clears the reviewed venues and generated roofs. The operator describes the 3.5 km circuit as approximate. Keep the measured trace instead of scaling. The two-meter display grid cannot establish lane edges. Relative to the early study, move the east-west path north of the Niños CONARTE and Papalote roofs, follow the passage between workshops, clear the approach to Sopladores, remove procedural trees on the track and add a shore curb. The lake follows the 2021 polygon. Secondary path runs, widths, planting, light spacing, benches and finishes are original estimates. No public art reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-topo-g14c26-2021",
+      "record": "G14C26 area_publica_a 8545526, 8545917, 8545918 and cuerpo_agua_a 8547689.",
+      "use": "Park extent and shoreline.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_50_000/889463855613_s.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Conjunto de Datos Vectoriales de Información Topográfica G14C26 (Monterrey) Escala 1:50 000, 2021. Adapted by Tiltshift for regional map context. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3S. Former works and entrance from the southwest.",
+      "use": "Fit the main circuit around roof and canopy breaks. Use the open alleys between the two rows of workshops.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3T, former works.",
+      "use": "Verify the circuit on the survey height residual.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a4",
+      "record": "G14C26A4S. Eastern coverage beyond the circuit.",
+      "use": "Check sheet coverage along the eastern edge only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174272_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A4, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19sia 12660.",
+      "use": "Terminate the park approach at the margin of the Santa Lucía walk.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-867",
+      "record": "Tile 867. Generated context at the public park, especially 75QXMPG8+RHC7, 75QXMPG8+W6G3 and 75QXMPG8+Q7VF.",
+      "use": "Check the interior paths for conflict with existing roof footprints. The context estimates are not parcel boundaries.",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/867_buildings.csv.gz",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings v3, tile 867 (CC BY 4.0). Filtered and adapted building outlines for 3D display. https://sites.research.google/gr/open-buildings/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.parquefundidora.org/mapa/",
+      "use": "Operator names the circuit and Lago Aceración. Describes approximately 3.5 km."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.parquefundidora.org/",
+      "use": "Reference for planting, industrial context and public use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI October 2007 overhead of G14C26a3. Separate lake promenades and open clearings around the industrial structures. Old paths differ from newer survey. No image tracing."
+    }
+  ]
+}
