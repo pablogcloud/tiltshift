@@ -446,6 +446,8 @@ function repeatedEdge(p:Outline,parts:Outline[]){
   for(const q of parts){
     if(!q.hidden||!q.clip||q.height!==p.height||q.base!==p.base||
        q.clip.every((v,i)=>v===clip[i])||!crosses(p,q))continue;
+    if(p.id!==q.id&&clip[0]!==q.clip[2]&&clip[2]!==q.clip[0]&&
+       clip[1]!==q.clip[3]&&clip[3]!==q.clip[1])continue;
     let count=0,shared=0;
     for(let i=0;i<8;i++)for(let j=0;j<8;j++){
       const x=p.west+(i+.5)*(p.east-p.west)/8,y=p.south+(j+.5)*(p.north-p.south)/8;
@@ -453,11 +455,19 @@ function repeatedEdge(p:Outline,parts:Outline[]){
       count++;
       if(inRoof(q,x,y))shared++;
     }
-    if(!count||shared/count<replaced)continue;
+    // The lot splitter assigns separate IDs on opposite sides of a tile
+    // boundary. Different IDs need stronger evidence than an ordinary eave.
+    if(!count||shared/count<(p.id===q.id?replaced:.8))continue;
     const area=roofArea(p);
     if(area>0&&(1-shared/count)*area<replaced*roofArea(q))return true;
   }
   return false;
+}
+
+function atEdge(p:Outline){
+  if(!p.clip)return false;
+  const [w,s,e,n]=p.clip;
+  return p.west<w||p.south<s||p.east>e||p.north>n;
 }
 
 /** A single upload can change dozens of visible fields in sequence.
@@ -513,13 +523,14 @@ export function surveyMatcher(paint?:(city:CityManifest,walls:readonly RetainedW
     }
     hidden=[];
     const walls:Outline[]=[];
+    const edges=new Map<number,Outline[]>(),pending:number[]=[];
     const omitted=new Set(paint?excluded:[]);
     const lotsInView=paint?excluded.flatMap(id=>shapes.get(id)??[]):[];
     // Keep the world ID for any distinct uncovered roof, including one
     // added when a neighboring tile enters the view.
     for(const [id,list] of shapes){
       const start=walls.length;
-      let uncovered=false,matched=false;
+      let uncovered=false,matched=false,edge=false;
       for(const p of list){
         // A neighboring overzoom tile can include only the buffer around
         // a building. Its stencil never draws that fragment. A buffer or
@@ -541,6 +552,13 @@ export function surveyMatcher(paint?:(city:CityManifest,walls:readonly RetainedW
             });
           }else p.detail=false;
         }
+        if(atEdge(p)){
+          if(p.hidden){
+            let group=edges.get(p.height);
+            if(!group)edges.set(p.height,group=[]);
+            group.push(p);
+          }else edge=true;
+        }
         if(p.hidden){matched=true;continue;}
         uncovered=true;
         if(!p.detail||omitted.has(id))continue;
@@ -552,6 +570,23 @@ export function surveyMatcher(paint?:(city:CityManifest,walls:readonly RetainedW
         // A repeated edge must not leave a strip of lit windows behind.
         walls.length=start;
         hidden.push(id);
+      }else if(edge)pending.push(id);
+    }
+    // Only compare pieces that straddle a tile edge. A separate wing or
+    // even one unmatched neighbor sharing the feature ID vetoes removal.
+    if(edges.size&&pending.length){
+      const repeated=new Set<number>();
+      for(const id of pending){
+        const parts=shapes.get(id)!;
+        if(parts.every(p=>p.hidden===true||atEdge(p)&&repeatedEdge(p,edges.get(p.height)??[]))){
+          repeated.add(id);
+          hidden.push(id);
+        }
+      }
+      if(repeated.size){
+        let kept=0;
+        for(const wall of walls)if(!repeated.has(wall.id))walls[kept++]=wall;
+        walls.length=kept;
       }
     }
     if(paint&&(painted.length!==walls.length||walls.some((part,i)=>painted[i]!==part))){
@@ -560,6 +595,25 @@ export function surveyMatcher(paint?:(city:CityManifest,walls:readonly RetainedW
     }
     return hidden;
   };
+}
+
+type HostRoof={id:number;rings:LngLat[][]};
+
+/** One host feature can span several active lots. Evaluate the union in
+ * one local frame so overlapping masks only contribute once. An unrelated
+ * roof sharing the ID must still veto the filter. */
+export function replacedRoofs(sites:readonly Region[],houses:HostRoof[]){
+  if(!sites.length)return [];
+  const point=(p:LngLat)=>local(sites[0],p);
+  const footprints=sites.flatMap(r=>(r.replace??[]).map(ring=>ring.map(point)));
+  if(!footprints.length)return [];
+  const hits=new Set<number>(),keep=new Set<number>();
+  for(const {id,rings} of houses){
+    if(keep.has(id))continue;
+    if(rings.length&&rings.every(ring=>share(ring.map(point),footprints)>=replaced))hits.add(id);
+    else keep.add(id);
+  }
+  return [...hits].filter(id=>!keep.has(id));
 }
 
 /** Only the stock style is managed. Nothing mutates a caller's style. */
@@ -800,18 +854,17 @@ export function bindWorld(map:Host,layer:TiltshiftLayer,source:WorldSource,label
   interface Fit {drives:Drive[];hidden:number[];done?:boolean}
   const fits=new Map<Region,Fit>(),apart=new Set<Region>();
   let nextLook=0,soon:number|undefined;
-  const look=(region:Region,streets:()=>LngLat[][],buildings:()=>{id:number;rings:LngLat[][]}[]):Fit=>{
-    const footprints=(region.replace??[]).map(ring=>ring.map(p=>local(region,p)));
-    // Tiles with a lot carry an id for this. See plots.ts. Other tiles can
-    // join many buildings. Those stay, unless the lot replaces them all.
-    const hidden=!footprints.length?[]:buildings().filter(b=>b.rings.length&&
-      b.rings.every(ring=>share(ring.map(q=>local(region,q)),footprints)>=replaced)).map(b=>b.id);
+  let active:Region[]=[],hostRoofs:number[]=[],refreshRoofs=false;
+  const look=(region:Region,streets:()=>LngLat[][]):Fit=>{
     const found=(region.access??[]).map(a=>driveway(region,a,streets()));
-    return {drives:found,hidden:[...new Set(footprints.length?[plotID(region),...hidden]:[])],done:found.every(d=>d.properties.joined)};
+    return {drives:found,hidden:region.replace?[plotID(region)]:[],done:found.every(d=>d.properties.joined)};
   };
   let match:ReturnType<typeof surveyMatcher>|undefined,tilesChanged=true,checkAfter=0;
   const changed=(event:{sourceId?:string;sourceDataType?:string;tile?:unknown})=>{
-    if(event.sourceId===planet&&(event.tile||event.sourceDataType==='content'))tilesChanged=true;
+    if(event.sourceId===planet&&(event.tile||event.sourceDataType==='content')){
+      tilesChanged=true;
+      refreshRoofs=true;
+    }
   };
   map.on('sourcedata',changed);
   const replacements=(near:boolean,lots:number[])=>{
@@ -839,28 +892,41 @@ export function bindWorld(map:Host,layer:TiltshiftLayer,source:WorldSource,label
       if(movingCity===city&&now<filterAfter)return;
       movingCity=city;
     }else movingCity=undefined;
+    // A shared podium is only replaced while its contributing sites are
+    // present. Invalidate on departure as well as arrival, even when still.
+    if(active.length!==sites.length||active.some(r=>!sites.includes(r))){
+      active=sites;
+      hostRoofs=[];
+      nextLook=0;
+      refreshRoofs=true;
+    }
     // Its own id can hide a building before anybody looks at the tiles.
     for(const r of sites)if(!fits.has(r))fits.set(r,{drives:[],hidden:r.replace?[plotID(r)]:[]});
     const open=near?sites.filter(r=>!fits.get(r)!.done&&map.getBounds().contains(r.origin)):[];
     // A new lot gets its first look also when the map has come to rest.
-    if(now<nextLook&&soon===undefined&&open.some(r=>fits.get(r)!.done===undefined))
+    const refresh=near&&refreshRoofs&&sites.some(r=>r.replace?.length&&fits.get(r)?.done!==undefined);
+    if(now<nextLook&&soon===undefined&&(refresh||open.some(r=>fits.get(r)!.done===undefined)))
       soon=window.setTimeout(()=>{soon=undefined;map.triggerRepaint();},nextLook-now);
-    if(open.length&&now>=nextLook&&map.isSourceLoaded(planet)){
+    if((open.length||refresh)&&now>=nextLook&&map.isSourceLoaded(planet)){
       nextLook=performance.now()+500;
-      let ways:LngLat[][]|undefined,houses:{id:number;rings:LngLat[][]}[]|undefined;
+      let ways:LngLat[][]|undefined;
       const streets=()=>ways??=map.querySourceFeatures(planet,{sourceLayer:'transportation',
         filter:['all',types(...driven),['!',['in',['get','brunnel'],['literal',['tunnel','bridge']]]]]}).flatMap(({geometry:g})=>
         (g.type==='LineString'?[g.coordinates]:g.type==='MultiLineString'?g.coordinates:[]) as LngLat[][]);
-      const buildings=()=>houses??=map.querySourceFeatures(planet,{sourceLayer:'building'}).flatMap(({id,geometry:g})=>
+      const buildings=()=>map.querySourceFeatures(planet,{sourceLayer:'building'}).flatMap(({id,geometry:g})=>
         typeof id!=='number'?[]:[{id,rings:(g.type==='Polygon'?[g.coordinates[0]]:
           g.type==='MultiPolygon'?g.coordinates.map(p=>p[0]):[]) as LngLat[][]}]);
-      for(const r of open)fits.set(r,look(r,streets,buildings));
+      for(const r of open)fits.set(r,look(r,streets));
+      const ready=sites.filter(r=>r.replace?.length&&fits.get(r)?.done!==undefined);
+      if(ready.length)hostRoofs=replacedRoofs(ready,buildings());
+      refreshRoofs=false;
     }
     // The new filter reaches the tiles in the next frame. Wait until they
     // have dropped the old building, then let its neighbors cover the lot.
     for(const r of apart)if(!near||!sites.includes(r))apart.delete(r);
     if(fresh)fresh=false;
-    else if(near&&sites.some(r=>fits.has(r)&&!apart.has(r))&&map.isSourceLoaded(planet))
+    else if(near&&sites.some(r=>fits.has(r)&&!apart.has(r))&&map.isSourceLoaded(planet)
+        &&hostRoofs.every(id=>without.includes(id)))
       for(const r of sites)if(fits.get(r)?.hidden.every(id=>without.includes(id)))apart.add(r);
     layer.setWorldDepth(r=>apart.has(r));
     const found=sites.flatMap(r=>fits.get(r)??[]);
@@ -870,7 +936,7 @@ export function bindWorld(map:Host,layer:TiltshiftLayer,source:WorldSource,label
       drawn=paved;
       map.getSource<GeoJSONSource>(drives)?.setData({type:'FeatureCollection',features:found.flatMap(f=>f.drives)});
     }
-    const omitted=found.flatMap(f=>f.hidden);
+    const omitted=found.flatMap(f=>f.hidden).concat(near?hostRoofs:[]);
     const hidden=[...new Set([...omitted,...replacements(near,omitted)])].sort((a,b)=>a-b);
     if(hidden.join()===without.join())return;
     if(movingCity)filterAfter=now+67;
