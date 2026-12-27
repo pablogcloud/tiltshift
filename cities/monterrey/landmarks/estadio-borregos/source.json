@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "id": "monterrey/estadio-borregos",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Estadio Borregos in Monterrey, built by Beck and opened in 2019. The university used Estadio Banorte from March 2021 and called the venue Estadio Borregos at a November 2026 home game. One continuous sunken bowl with banks to the west, east and north. The west pavilion is about 112 by 32 m. The playing surface is about 85 by 121 m including margins. The architect places it 7 m below the concourse at street level. The largest lighting return reaches 25.5 m. Exact tower heights, upper terraces, screen, access bays, aisles, lighting, trellis spacing and roof details are estimates. North and east volumes are less distinct in the numerical grid. A 2022 Beck study includes an aerial at night. No reliable vertical photograph of the completed roofs was found in the INEGI archive, Tec or the architect portfolio. Keep the open south end clear. Exclude the separate public plaza, old stadium, park, graphics, logos, names and art. This is a terrain integration study. The 2017 MDT gives a western threshold near 530.2 m. The estimated 2019 playing surface at 523.2 m is 7 m lower. The shoulder and the east transition require a recent ground survey to confirm. The native flat lot clips the lower bowl and turf at true street elevation. The two field tunnels and east stair under the trellis are illustrative. The stair reconciles the raised walk and the lower terrain observed in the 2017 MDT. The lamp frame spacing on the lower east roof follows that of the measured west peaks.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19sip FID 13234, Estadio de los Borregos del Tec, and 19m FID 87659 on CVEGEO 1903900011934003. The service point is about 9 m east of the inferred playing center. Check 19e FID 241423 at the west edge and Fernando García Roel, FID 236376. Also 19e FID 239265 Nogales, 239138 Jesús Cantú Leal. The four street axes are shown schematically for context.",
+      "use": "Check the host block and its relationship to the named street axes. Statistical references only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS at [-100.28562485, 25.65443847] WGS84. In a 200 m window around the new field, examine the 2017 elevations and confirm that the broad stand southwest of the selected field belongs to the former Estadio Tecnológico. Inspect the pre-existing grade at x ±70 m across the new field. Stereo source 2 February 2017.",
+      "use": "Surface in the 1.5 m roof-to-ground comparison. The old stadium is on another site. The 2017 terrain varied by about 3 m across the new site before construction. Use only the newer survey to position the upper structures.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT at [-100.28562485, 25.65443847] WGS84. In a 200 m window around the new field, examine the 2017 elevations and confirm that the broad stand southwest of the selected field belongs to the former Estadio Tecnológico. Inspect the pre-existing grade at x ±70 m across the new field. Stereo source 2 February 2017.",
+      "use": "Bare earth in the 1.5 m roof-to-ground comparison. The old stadium is on another site. The 2017 terrain varied by about 3 m across the new site before construction. Use only the newer survey to position the upper structures. Derive local 4 m terrain with an illustrative excavation around the new field. Western threshold based on grade near x −79 and y 0, concourse levelled inside the west stand. The published 7 m depth below this walk is preserved. No post-construction survey is available for the field.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "8662c_2023_06_30/tile_in1W4gABjiE.tif, EPSG:32614, bands 2 and 3, around [-100.28562485, 25.65443847]. Within 115 m in axes turned 0.55 degrees counterclockwise, at 0.42 presence above 2 m find the rectangle near (−63,1). Peaks are near x −62 at y −50, −11, 9 and 49 m. Inspect the low east screen at 0.14, x 56–75, y ±55 m, and the north bar at y 64–85 m.",
+      "use": "Locate the 112 × 32 m main roof. Compare the long west edge with the surveyed block and the north edge near y 64 m. The 0.14 threshold is used only where Beck confirms the open east trellis or the low north wing. At this level the area between the stands is over 99 percent clear. The approximate field area agrees with the university’s 10,266 m² of turf.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "url": "https://conecta.tec.mx/es/noticias/monterrey/deportes/todo-listo-conoce-el-nuevo-estadio-borregos-del-campus-monterrey",
+      "use": "Luis Mario García, Tecnológico de Monterrey, 22 April 2019, photography uncredited. New site, 10,266 m² of turf, basement, 15,314.74 m² built, seven entrances and standard field markings. The west volume has projecting roof slabs, continuous strip lights and a deep central entrance between pale stacked panels. The four light frames stand above the roof. The field has two blue end zones, yellow secondary lines and yellow goals.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tec.mx/es/borregos/monterrey",
+      "use": "Tecnológico de Monterrey. University confirms Estadio Borregos name and 2019 opening.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Estadio_Borregos,_2019..jpg",
+      "use": "Diegonyc, 2019-06-29. Blue stands separated by pale aisles, flat upper hospitality line and exposed frame elements.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.beckgroup.com/projects/tec-de-monterrey-estadio-borregos/",
+      "use": "The Beck Group. The designer counts 10,057 seats, a field depressed 23 feet, upper-level offices and suites, open terraces, two storeys above the walk, and the public plaza at the south end.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.beckgroup.com/news/new-tec-de-monterrey-stadium/",
+      "use": "The Beck Group, 9 May 2019. Opening events from 30 April to 4 May 2019. NCAA-compliant playing area, east concourse beneath open trellises, south plaza accessible from outside the ticket gates.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://grupobeckmexico.com/wp-content/uploads/2022/03/CE01_EstadioBorregos.pdf#page=3",
+      "use": "Grupo Beck México, March 2022, photographs uncredited. A night oblique and the architect’s account confirm the west pavilion, north and east banks and open south end. Seven metres between field and street, concrete columns, aluminum screens, timber soffits, paired exposed floor edges and a broad trellis. Beck quotes a different facility area from Tec. Use the area figures only as context.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://conecta.tec.mx/en/news/monterrey/institution/borregos-stadium-presented-2020-design-award",
+      "use": "Luis Mario García, Tecnológico de Monterrey, 24 May 2020, photography uncredited. The field corners show the tall screen above the north bank, aisles between groups of blue seats, grass at the open end, east concourse under the low roof and four exposed lamp frames on each long side. Designers Rick del Monte and Tobias Newham.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://conecta.tec.mx/es/noticias/monterrey/deportes/estadio-banorte-la-nueva-casa-de-borregos-monterrey",
+      "use": "Luis Mario García, Tecnológico de Monterrey, 1 March 2021, photography uncredited. The sponsored name began in March 2021. The north screen is set above a low segmented wall, behind black and blue seats and the yellow fork goal. Sponsor panels and graphics excluded.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://conecta.tec.mx/es/noticias/monterrey/deportes/la-final-disputara-borregos-mty-campeonato-de-onefa-fotogaleria",
+      "use": "Luis Mario García, Tecnológico de Monterrey, 20 November 2026, photos Itzel Coble. The current game report calls this Estadio Borregos. Field-level photographs of the Pumas CU semifinal confirm blue and dark blue seats, cool concrete parapets and yellow soccer markings.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://coversports.com/resources/field-guides/college-football-field-dimensions-guide",
+      "use": "CoverSports. For the playing markings only, 120 by 53⅓ yards including two 10-yard end zones, 40 feet between internal hash marks and 18 feet 6 inches between uprights.",
+      "terms": "reference-only"
+    }
+  ]
+}
