@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "id": "new-york/red-hook-ferry-landing",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "NYC Ferry's Red Hook/Atlantic Basin landing off Clinton Wharf, Brooklyn: the floating barge, its gangway and the short shore platform. It replaces no building. Mary A. Whalen, Pier 11, Pier 12, the cruise terminal, the unfinished Homeport II and any docked ferry are left out. Measured from the city pier record: barge 27.4 by 11.3 m, turned about 43 degrees clockwise from east, gangway 3.5 m wide across 19.3 m of water, and shore platform 6.3 by 9.3 m. The record gives one deck elevation, 6.04 ft (1.84 m), for the whole outline. The barge is drawn at 1.4 m and the platform at 1.55 m, sloping down to 0.32 m, because the map's shore is flatter and lower than the real one. The slope is an adaptation to the map. The barge moves with the tide and is shown at one level. Estimated by eye from the overhead photos: canopy extent, its eight vaults, positions of the eight barge piles and two free-standing piles, and the two boarding ramps. Estimated from typical NYC Ferry landings, because no ground-level photo of this site with usable terms was found: canopy clearance of about 3.2 m, pile tops at about 8.1 m, pile diameter of 0.92 m, truss pattern, railings, fender posts, gate frame, benches, ticket machines, lamps and all colors other than the white canopy and tan gangway. Signs, lettering and logos are left out.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 0.0, status New, elevation 6.044921875, shape_area 4663.5595373 (the outline centered near -74.0133, 40.6809)",
+      "use": "Plan outline of the barge, gangway and shore platform, orientation, placement and surveyed deck elevation.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/Latest/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, New York State orthoimagery, newest mosaic (2022-2025, exact flight date not stated), compared with the 2022 layer: ribbed white canopy set back from the northwest end, tan gangway, gray shore platform, two brackets on each side of the barge, and two free-standing piles in the basin."
+    },
+    {
+      "kind": "reference",
+      "url": "https://dos.ny.gov/system/files/documents/2021/05/f-2021-0309_homeport_ii.pdf",
+      "terms": "reference-only",
+      "use": "2021 permit filing. States that the Atlantic Basin NYC Ferry landing is on Clinton Wharf and shows it as existing, next to the Mary A. Whalen. The separate Homeport II proposal is not modeled."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/article/2021/06/floating-ferry-landings-help-solve-nyc-transit-travails",
+      "terms": "reference-only",
+      "use": "Typical NYC Ferry landing: 35 by 90 ft steel barge with about 7 ft of freeboard, six to eight steel piles of 30 to 36 in. in collars, aluminum gangway pinned at the shore, tension canopies. Does not describe Red Hook specifically."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Ferry_at_India_Street_Pier_jeh.jpg",
+      "terms": "reference-only",
+      "use": "Sister landing, for type only: white truss gangway, tall brown piles, dark fender posts."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:05_30_2022_new_pier_Coney_Island_Creek_Kaiser_Park.jpg",
+      "terms": "reference-only",
+      "use": "Sister landing, for type only: open-sided vaulted white canopy between taller piles."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.ferry.nyc/blog/summer-schedule-2026/",
+      "terms": "reference-only",
+      "use": "Red Hook/Atlantic Basin still in use in 2026, with a shuttle listed for September 12."
+    }
+  ]
+}
