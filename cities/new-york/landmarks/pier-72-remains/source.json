@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "id": "new-york/pier-72-remains",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of the timber piles left from Pier 72. Measured from 2017 NOAA lidar: three rows about 13 m apart, clusters every 6.1 m, the extent of each cluster and the relative height of the pile tops. Each modeled pile stands on a lidar return thinned to at least 0.72 m spacing, so cluster shapes are measured but the count and exact position of individual piles are estimates. Estimated: pile diameter of 0.31 to 0.39 m, slight lean, wood colors and the wet band. The piles are shown as at low tide, with tops raised 0.78 m from NAVD88 to the map's river surface. Most stand 0.35 to 0.75 m clear and the tallest about 1.5 m. At higher tides they are under water. One cluster beside the bulkhead is left out because the survey cannot separate it from rubble. Piles were visible in 2020 and 2022 aerials. The 2024 aerial neither shows nor rules them out, so their present condition is unconfirmed. The deck is gone and none is modeled. The heliport barge, upland and any artwork are left out.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-lidar",
+      "record": "20170504_982212.copc.laz and 20170504_980212.copc.laz, strip with adjusted GPS time 178962283 to 178962524 (16 May 2017)",
+      "use": "Position, plan extent and relative top elevation of 47 surviving pile clusters.",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/index.html",
+      "terms": "NOAA-9306",
+      "termsUrl": "https://www.fisheries.noaa.gov/inport/item/64728"
+    },
+    {
+      "kind": "reference",
+      "url": "https://hudsonriverpark.org/app/uploads/2021/05/Draft-Plan-Hudson-River-Park-Estuarine-Sanctuary-Management-Plan.pdf",
+      "terms": "reference-only",
+      "use": "Hudson River Park Trust draft plan, 2021. Lists Pier 72 as a pile field and maps it between the heliport and West 33rd Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2022/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, New York State orthoimagery, spring 2022. Three rows of pile clusters at the surface, running from the bulkhead just north of the moored heliport barge. No deck. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2020/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, New York State orthoimagery, spring 2020. Broader clusters in the middle row and narrow ones in the outer rows. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, New York State orthoimagery, spring 2024. Murky water, no piles discernible, and the heliport barge is gone. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8518750/datums.json?units=metric",
+      "terms": "reference-only",
+      "use": "The Battery tide station. Mean low water lies about 0.78 m below NAVD88, a check on how much of the piles low tide exposes."
+    }
+  ]
+}
