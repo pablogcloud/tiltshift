@@ -230,7 +230,10 @@ test('every landmark gets a packed copy, once per format and apart from tiles',a
   assert.equal(at,`${url}l/1/${last}/boston/${model}`)
   assert.ok((await fetch(at)).ok)
   assert.equal(packedURL(city,root,'3/0_-4.bkt'),`${url}k/1/${before}/boston/3/0_-4.bkt`,'tiles as before')
-  assert.equal(modelURL({store:{...city.store,models:{...city.store.models,format:2}}},root,model),undefined,'a format from the future')
+  // BL01 through BL03 have known readers. Future formats must still fall back.
+  for(const format of [0,4,99]){
+    assert.equal(modelURL({store:{...city.store,models:{...city.store.models,format}}},root,model),undefined,'unknown landmark format '+format)
+  }
   log.length=0
   await call(source,'publish')
   assert.deepEqual([(await pin()).id,log.length],[last,0],'nothing changed')
