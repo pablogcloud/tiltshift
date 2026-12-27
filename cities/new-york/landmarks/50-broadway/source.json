@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/50-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of 50 Broadway (BIN 1000813), the 1927 through-block office tower by H. Craig Severance on the site of the demolished Tower Building. Measured: footprint, terraces at 46, 64 and 82.1 m, 131.2 m shaft roof, 137.2 m stair block and 140.4 m penthouse from NYC survey planes; the nearly equal 63.9 and 64.2 m terraces are joined at 64 m. USGS lidar confirms every tier and adds the north light court, about 13 m square with a floor near 22.7 m, which the simplified survey roof omits. The 453.39 ft footprint height (138.2 m) and published 136.6 m count from higher street levels than the 140.4 m survey datum. Broadway bay rhythm, tower bays, stone bands, loggia, portal and penthouse follow the look of a 1927 photograph. Estimated: floor spacing, window sizes, relief depth, colors, room lighting, court and south windows, the whole New Street elevation and the present Broadway shopfronts, for which no clear recent photograph was found. Temporary scaffolds, the 1927 flagpole and all lettering are left out.",
+  "sources": [
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer/export?bbox=-74.01300,40.70585,-74.01185,40.70665&bboxSR=4326&imageSR=2263&size=1100,1000&format=png&f=image",
+      "terms": "reference-only",
+      "use": "New York State ITS 2024 orthophoto. Overhead check of the shaft on the south lot line, narrow long penthouse with pale rim, fan unit at its east end, stepped New Street terraces and shaded north court. Exact flight date not shown."
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2018/MapServer/export?bbox=-74.01300,40.70585,-74.01185,40.70665&bboxSR=4326&imageSR=2263&size=1100,1000&format=png&f=image",
+      "terms": "reference-only",
+      "use": "New York State ITS 2018 orthophoto. Same roof arrangement and both New Street setbacks in clearer light. Exact flight date not shown."
+    },
+    {
+      "kind": "reference",
+      "url": "https://mappingnyc.mcny.org/o/mcny/post/2798ba61-c4d0-45b1-9941-6741c127d781",
+      "terms": "reference-only",
+      "use": "Museum of the City of New York, Irving Underhill, 1927. Architect and builder, 2-4-2 Broadway bays, three-by-eight shaft bays, base and portal, setbacks, loggia, cornices, north court and rounded penthouse."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.skyscrapercenter.com/building/50-broadway/10144",
+      "terms": "reference-only",
+      "use": "Name, 1927 completion, 37 floors and 136.6 m published height, read from search results because the page refused access."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 815255, BIN 1000813",
+      "use": "Site corners, placement, orientation, 1927 date and roof height cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 815255, new-york/3/-4_-8/14",
+      "use": "Terrace, shaft, stair block, penthouse and roof house outlines and heights. Representative point for removal",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000220024",
+      "use": "50 Broadway address, one building, 38 floors and 1927 construction",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-cooling",
+      "record": "source_id 1212001769, BIN 1000813",
+      "use": "Cooling tower outline at the east end of the shaft roof",
+      "url": "https://data.cityofnewyork.us/d/x748-37q7",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT, returns within the BIN 1000813 footprint to octree depth 12",
+      "use": "Tier check, light court extent and floor, cooling tower height",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    }
+  ]
+}
