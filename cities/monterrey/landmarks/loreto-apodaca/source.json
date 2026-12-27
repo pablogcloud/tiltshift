@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "id": "monterrey/loreto-apodaca",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Loreto Apodaca Tower occupies the corner at Miguel Alemán 800 and Concordia. Both L-shaped wings stand on two levels of shops and an open gallery. A single-level retail return encloses the front of the court. Model the entire high-rise and this lower structure but leave the patio free of replacement polygons. Approximate floor and roof heights from two retail levels, sixteen apartment levels and a short rooftop enclosure, about 64.2 m overall. The lower retail outline, private entrances and limits of the roof garden are less certain than the upper footprint. Daytime glazing and staggered concrete panels follow the built condition rather than the promotional images. Evening lighting is inferred. No usable overhead photo of the finished project was found in the builder, developer or commercial listings. The numerical sections show both wings and an open inside corner. Low returns along the front agree with the early oblique and the builder’s photograph of retail works. The smaller plant screens and planted roof deck are estimates. Estimate the placement of the advertised pool and photovoltaic modules. The developer depicts both in concept images and finished rental listings corroborate these amenities.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1900600010954003 and 19e 1900600013037800012 Concordia, 1900600010236900016 Miguel Alemán.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "IDs 2943085 Alcázar Real and 6366313 La Agencia de las Cervezas Modelo are Miguel Alemán 830 and 840 respectively. Sendero La Fe, ID 6724031 at 789, is across the intersection. Confirm the numbered corner by the developer and commercial Local 10 listing at 800. Exclude an unrelated freight business in a different locality at the same number.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c16e3",
+      "record": "G14C16E3 MDS · -100.19167238, 25.76788378 WGS84. Inspect a 120 m radius around the new tower. The paired surfaces both return 434.21 m at its center. The source stereo from 18 November 2016 predates Loreto. Across this site street grade is approximately 433.8 to 434.3 m. A low roof reaching 14 m remains separate to the northeast.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Use the historical absence to rule out conflation with the older building toward Miguel Alemán 830. Locate the 2023 high slab over the open part of the earlier block. The current service apron and the older low roof are outside the model.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463845843_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C16E3, edición 2020. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c16e3",
+      "record": "G14C16E3 MDT · -100.19167238, 25.76788378 WGS84. Inspect a 120 m radius around the new tower. The paired surfaces both return 434.21 m at its center. The source stereo from 18 November 2016 predates Loreto. Across this site street grade is approximately 433.8 to 434.3 m. A low roof reaching 14 m remains separate to the northeast.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Use the historical absence to rule out conflation with the older building toward Miguel Alemán 830. Locate the 2023 high slab over the open part of the earlier block. The current service apron and the older low roof are outside the model.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463849223_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C16E3, edición 2020. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023-northeast",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_6MwCNC1ZmVU.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.19167238, 25.76788378. In a 260 m square about −100.19134, 25.76694 select the high L northwest of the crossing at height at least 33 m and presence at least 0.50. Recompute in a 402 m square about its center. Transform mean projected sample coordinates from EPSG:32614 to WGS84. At 50 m the center moves 0.41 m and bearing changes by 0.8 degrees. Effective resolution about 4 m. Use local cross sections at 3 m with 0.10 presence and 4 m with 0.15 only for the less certain low return.",
+      "use": "Simplify the 1,522 m² upper return to two connected wings in a 65 by 41 m envelope. Turn the main slab 35.3 degrees clockwise from east. The inside corner faces the crossing and the separate lower neighbor from the older survey is still present. Adapt the low return to a recessed shopping arcade and a planted front roof in agreement with the retail descriptions and finished photographs. Do not use the numerical peak as the architectural height.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_6MwCNC1ZmVU.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, Northeast, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://loretotower.com/",
+      "use": "Loreto Apodaca Tower. The corner is Miguel Alemán 800 at Concordia. The project includes apartments, a two-level retail programme, a pool and underground parking. The developer uses illustrations. Pool and solar installations are advertised."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://infoobras.mx/toma-altura-fase-estructural-de-torre-mixta-en-apodaca/",
+      "use": "Infoobras, 2023-03-24. Construction had reached level 11 by 24 March 2023. The report describes two retail levels, 21 commercial units, 266 apartments and additional upper units. A separate marketing account groups the floors differently."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://investo.com.mx/propiedades/loreto-tower-en-apodaca-departamentos-en-venta-monterrey-n-l/",
+      "use": "Investo. Three parking levels, two retail floors and sixteen apartment levels. The indicated 2025 delivery was a sales projection. Do not count below-ground floors as façade levels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.veca.mx/es/proyectos/torre-loreto",
+      "use": "VECA. The contractor dates the prefabricated aluminum and glass module installation to 2024 and marks the package finished."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincali.com/en/home/local-10-primer-piso-loreto-apodaca-tower",
+      "use": "Pincali via EasyBroker, listing EB-TV9207. The commercial unit is on Miguel Alemán 800 and measures 5.93 by 10.80 m. The dated listing was withdrawn on 13 December 2025."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincali.com/inmueble/departamento-equipado-en-renta-en-loreto-apodaca-tower-3t1gd",
+      "use": "AMETRÍA Inmobiliaria via Pincali. New apartments marketed for rental on floors 3 and 14. Corroborates the installed residential programme. The listing describes the pool and solar panels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.veca.mx/_next/image?url=%2Fimages%2Fprojects%2Ftorre-loreto%2F01-fachada.jpg&w=2560&q=75",
+      "use": "VECA, individual photographer not specified, undated. A broad L with dark end strips and staggered white infills between tall black window frames. The rear roof rises over both ends. Retail space remained screened off at this date."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://assets.easybroker.com/property_images/5429207/101174873/EB-TV9207.HEIC?s=f5ab7525d90ee68e&version=1769643868",
+      "use": "Pincali listing EB-TV9207 via EasyBroker, photographer uncredited, undated. Exposed concrete piers carry wide white spandrels with a glass rail above the shopfront. A small stone water feature sets off the open court."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://assets.easybroker.com/property_images/5429207/93944190/EB-TV9207.JPG?s=b2fa469d18768ad9&version=1769643868",
+      "use": "Pincali listing EB-TV9207 via EasyBroker, photographer uncredited, undated. The pale outer frame carries dark aluminum glazing in staggered modules with thin vertical divisions. The open gallery returns around the inside corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://loretotower.com/wp-content/themes/loreto/assets/img/inicio/slider-sm.webp",
+      "use": "Loreto Apodaca Tower, renderer unspecified, undated. The earlier visualization identifies the patio, low retail front and the two adjoining wings. For the cladding and access details prefer the completed storefront photographs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://loretotower.com/wp-content/themes/loreto/assets/img/general/offcanvas-img.webp",
+      "use": "Loreto Apodaca Tower. An undated sales illustration shows photovoltaic arrays on the roof. The exact arrangement is illustrative."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://loretotower.com/wp-content/themes/loreto/assets/img/inicio/slider-2-sm.webp",
+      "use": "Loreto Apodaca Tower. This is an undated design rendering. A pool and covered seating are shown adjacent to the upper terrace."
+    }
+  ]
+}
