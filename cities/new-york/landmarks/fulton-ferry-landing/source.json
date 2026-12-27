@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "new-york/fulton-ferry-landing",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Fulton Ferry Landing, the public pier at the foot of Old Fulton Street beside the Brooklyn Bridge. The model supplies the pier deck and what stands on it. Measured from city data: the deck outline, and the plan and 4.9 m (16 ft) roof height of the small shed. The survey puts the deck at 1.66 m (5.44 ft). It is drawn at 1.25 m because the map shore is flatter than the real one, with the curved paving band sloped to meet the plaza. Estimated by eye from photographs and the overhead view: edge beam depth, pile spacing, fender piles, railing height and bays, light posts, stone inlay shapes, cleat seats, boulder, the 10 m pole at the street corner, the open bar frame (about 10 by 9 m and 3.5 m high) and its kitchen, colors and night lighting. Condition: the Bargemusic barge left in January 2025, so its outline is removed and the slip is open water. Two small water patches cover ground the survey kept under it; their edges are faintly visible by day. The bar is closed for winter and its cloth roof is shown drawn back. Pile and bulkhead repairs were under way in late 2026 and their temporary work barge is not shown. Left out: the ferry gangway and pontoon, the fireboat house and other neighbors, the poem in the railing, all plaque lettering and relief artwork, and the bar's sign, which is a blank panel.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 21280000008 (hydrography structure)",
+      "use": "Deck outline and 5.44 ft deck elevation. The attached barge outline in the same record is used only to remove the departed barge.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3335853 and 3395552",
+      "use": "Plan and 16 ft roof height of the shed on the deck. Outline of the neighboring fireboat house, kept clear.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC OTI 2024 orthophoto: four-sided timber deck with a curved street edge, red shed roof, open white bar frame joined to it by a kitchen, S-shaped stone band, round medallions at both outer corners, cleat seats along the north and south rails. The barge was still moored then."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer",
+      "terms": "reference-only",
+      "use": "Second overhead check, NYC OTI 2022 orthophoto: medallions, stone band, plank direction and shed position before the present bar frame."
+    },
+    {
+      "kind": "reference",
+      "url": "https://mnlandscape.com/projects/fulton_ferry_landing",
+      "terms": "reference-only",
+      "use": "Project page and photos: wood plank deck, stainless cable railing with fanned stays, cleat seats, concrete edge beam on piles, timber fender piles, stone and bronze inlays, lit rail posts, completed 1995."
+    },
+    {
+      "kind": "reference",
+      "url": "https://brooklynbridgepark.org/places-to-see/fulton-ferry-landing/",
+      "terms": "reference-only",
+      "use": "Identity, location at the foot of Old Fulton Street and description of the railings and deck inlays."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_Park_td_(2026-01-18)_005_-_Fulton_Ferry_Landing,_High_Tide.jpg",
+      "terms": "reference-only",
+      "use": "Condition in January 2026: white gabled shed with a sign panel and mint window, white kitchen with navy base, open bar frame with drawn-back cloth, boulder and corner pole."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:View_of_Manhattan_Financial_District_Skyline_from_the_Fulton_Ferry_Landing.jpg",
+      "terms": "reference-only",
+      "use": "Condition in November 2025: empty barge slip, railing pattern, round-capped posts and amber post lights."
+    },
+    {
+      "kind": "reference",
+      "url": "https://brooklyneagle.com/305456/bargemusics-new-chapter-in-brooklyn-bridge-park-kicks-off-saturday/",
+      "terms": "reference-only",
+      "use": "The concert barge left the landing on 13 January 2025 (read as a search summary)."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.brooklynbridgepark.org/park-alerts-closures/",
+      "terms": "reference-only",
+      "use": "Notice of pile and bulkhead maintenance with a work barge in the former barge slip."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.6sqft.com/mixed-feedback-from-lpc-on-proposed-open-air-pavilion-at-fulton-ferry-landing/",
+      "terms": "reference-only",
+      "use": "The bar was designed as an open-air structure joined to the existing utility shed."
+    }
+  ]
+}
