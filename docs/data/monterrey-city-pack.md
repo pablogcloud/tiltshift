@@ -45,9 +45,9 @@ Monterrey**:
   `gs://open-buildings-temporal-data/v1/geotiffs/86`).
 
 `compiler/city_surveys/monterrey.json` therefore pins the verified `manifest` URL
-and SHA-256 directly on `sources[1]`. When plugging Monterrey into `open_buildings.py`,
-the reader should prefer `cfg["sources"][1].get("manifest")` before falling back to
-`token[:2]`. Once `open_buildings.py` runs end-to-end against `867_buildings.csv.gz`,
+and SHA-256 directly on `sources[1]`. The compiler uses this pinned URL and verifies the downloaded or cached
+manifest against that digest. Configurations without a manifest URL use the
+first two characters of the footprint token. Once `open_buildings.py` runs end-to-end against `867_buildings.csv.gz`,
 the resulting extract's `output_sha256` and `windows_sha256` from `.audit.json`
 populate the top-level `sha256` and `windowsSha256` fields in `monterrey.json`.
 
@@ -205,19 +205,16 @@ Once raw archives are staged in `.cache/raw/` and `cities/monterrey/` is present
    a building-only `city_surveys` façade pack (merging the 104 standalone lots once
    PR #271/#278 land), followed by a full terrain-enabled `cities/monterrey/` pack
    for the 11 sloped/bridge landmarks — or directly as a full city pack?
-2. **`open_buildings.py` manifest URL override:** Confirm accepting an explicit
-   `sources[1].manifest` URL in `compiler/city_surveys/open_buildings.py` so S2
-   level-4 cell `867` resolves `87_EPSG_32614_2023_06_30.json` cleanly.
-3. **Metropolitan frame & outer municipalities:** The 63.488 km square covers the
+2. **Metropolitan frame & outer municipalities:** The 63.488 km square covers the
    continuous urban core plus Santiago, García, Hidalgo, Apodaca, and Cadereyta
    within BH01's 4M-knot ceiling, while leaving `estacion-san-juan` outside. Should
    an upstream pack narrow to the 12-sheet 1.5 m INEGI footprint (~30 km) or keep
    the full 63.488 km mountain-rimmed basin (Cerro de la Silla, Mitras, Chipinque,
    La Huasteca)?
-4. **RNC 2025 divided carriageways & bridge integration:** `Puente de la Unidad`
+3. **RNC 2025 divided carriageways & bridge integration:** `Puente de la Unidad`
    and the `Viaducto Santa Catarina` carry stacked road levels in INEGI RNC 2025
    (`NIVEL` stacking order, not surveyed deck heights). Confirm the preferred deck
    clipping / `roadCut` workflow with `compiler/pack.py` before compiling street tiles.
-5. **`NOTICE.md` consolidation:** Confirm consolidating INEGI and Google Research
+4. **`NOTICE.md` consolidation:** Confirm consolidating INEGI and Google Research
    Open Buildings attribution with PR #428 in a single `integration` commit rather
    than duplicating paragraphs across lot and city-pack PRs.
