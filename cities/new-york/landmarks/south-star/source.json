@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/south-star",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original interpretation of The South Star, the 1927 former Travelers Insurance Building at 80 John Street. The city footprint gives the exact base outline. CityGML roof planes and public lidar give the setbacks, terrace decks from 42.3 to 84.2 m, 94.2 m main roof and 103.4 m cooling enclosure. Small roof notches are simplified and CityGML tiers move 0.64 m north to meet the footprint. The John Street rhythm of thirteen bays follows photos. Gold and Platt Street bay counts, storey heights below the first setback, storefronts, entrance and garage positions, parapet details, bulkhead shapes, colors and lit rooms are estimated. The party wall is plain. Lettering is omitted.",
+  "sources": [
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/financial-district/south-star-80-john-street/review/4873",
+      "use": "Names, southwest corner of Gold Street, 24 stories, five setbacks, beige brick, granite and limestone base, chevron frieze, angled spandrels, green sills, canopy and garage."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/financial-district/south-star-80-john-street/4873",
+      "use": "John Street photo checked by eye for the 2-3-3-3-2 window grouping, broad piers, ribbed upper base storey, triple windows, chevrons and flagpole."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/market-insight/carters-view/archives/80-john-street-being-converted-condos/485",
+      "use": "Corner photo checked by eye for the stepped profile and metal rooftop enclosure. Former Travelers Insurance identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer",
+      "use": "NYC 2018 overhead photo. Red paved terraces step in from John, Gold and Platt. Gray rooftop enclosure has one large fan with sloping covers at both ends. Taller neighbor adjoins to the west."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC 2024 overhead photo. Confirms the same setbacks, fan enclosure and party wall remain. Lower terraces are in shadow."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001115, DOITT 650727",
+      "use": "Exact site outline, placement, frontage bearing, 1927 date and 314.01 ft roof cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000687501",
+      "use": "80 John Street address, 26 floors and 1927 date",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 650727, pack 3/-3_-7/85",
+      "use": "Roof polygons and elevations for the setbacks, corner pavilions and penthouse",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT, 64 m square centered at -74.006859, 40.7081518",
+      "use": "Terrace deck heights, setback cross-check, and extent and 103.4 m top of the rooftop cooling enclosure",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    }
+  ]
+}
