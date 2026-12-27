@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/21-west-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "21 West Street Building (Le Rivage apartments), 21-23 West, 11-21 Morris and 34-38 Washington Streets, built 1929-31 by Starrett & Van Vleck. Measured: NYC footprint of 53.8 by 22.0 m, CityGML setbacks at 37.6, 58.4, 76.4, 93.6, 107.5 and 114.2 m and a 120 m bulkhead checked against the recorded 394.4 ft roof, cooling tower centers. CityGML outlines were moved 0.4 m west and 0.8 m north onto the footprint. Estimated: floor spacing of 3.467 m, bay grid and window sizes, 2.2 m cut corners, arcade depth and arch steps, parapets, finials, colors, small vents, roof bulkhead and lit rooms. Two drinking water tanks are on record without positions and are not modeled. Building lettering omitted. The Downtown Athletic Club to the south keeps its own model.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 61264, BIN 1000047",
+      "use": "Site, rotation, outline, replacement center and 394.4 ft roof height",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 61264, tile 3/-4_-8 command 70",
+      "use": "Nine roof faces for setback positions, cut corners, heights and bulkhead",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000150022",
+      "use": "Confirmed 21 West Street, 31 floors and construction year 1931",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-cooling",
+      "record": "BIN 1000047, source IDs 1212000259 and 1212000260",
+      "use": "Centers and sizes of two roof cooling towers",
+      "url": "https://data.cityofnewyork.us/d/x748-37q7",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2016/MapServer/export?bbox=-74.01620,40.70595,-74.01485,40.70690&bboxSR=4326&imageSR=2263&size=1100,1020&format=jpg&f=image",
+      "use": "NYS ITS 2016 overhead orthoimagery. Two square cooling towers north of a dark bulkhead, reddish paved terraces, cut corners, two Washington Street shoulders and flush south party wall. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer/export?bbox=-74.01620,40.70595,-74.01485,40.70690&bboxSR=4326&imageSR=2263&size=1100,1020&format=jpg&f=image",
+      "use": "NYS ITS 2024 overhead orthoimagery. Same setbacks, bulkhead and cooling towers remain in place. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1999.pdf",
+      "use": "Landmark report LP-1999. Name, addresses, date, architects, storeys at each setback, ten Morris Street bays, arcade, entrance bay, corner windows, finials and brick colors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/21_West_Street",
+      "use": "Le Rivage alias, residential conversion and present use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.newyorkitecture.com/tag/le-rivage/",
+      "use": "Street photos of all three fronts, arcade, entrance, corner windows and the join with the Downtown Athletic Club."
+    }
+  ]
+}
