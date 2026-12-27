@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/brooklyn-bridge-park-pier-1",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 1 landscape west of the main greenway. Measured from open data: bulkhead, marsh, ponds, streams, path outlines and riprap from the city planimetric layers. Hill relief on a 5 m lattice, lawn edges, most of the larger tree crowns, 21 light masts of about 12 to 13.7 m, the granite step slope and the old pile field come from federal lidar flown in March 2014. The hill peaks about 6 m above the promenade, matching the roughly 20 ft published by the park. The map keeps its ground nearly level here, so heights are relative to the promenade, all water sits closer to deck level than in life, and the hill is eased to grade over 8 m at the greenway. Estimated: tree growth since 2014 (heights times 1.3), species mix, infill trees and shrubs (fewer than the 500 or more trees reported), step outline and count of 12 tiers, promenade width, playground outline and equipment, railing, benches, mast fixtures, rocks and pile tops. Overhead check: the city's 2024 orthophoto was viewed for layout only. It predates the finished entry. The 2025 Pier 1 Pavilion, the greenway, Fulton Ferry Landing and the hotel and housing stay on the city map and are not modeled or masked. No signs, lettering or public art. A landscape architect's grading sheet turned up in the search and was set aside. Neither it nor any photo shaped the geometry. The compressed size is over the usual target because the site covers 2.5 hectares of uneven ground with several hundred separate piles, rocks and planting positions.",
+  "sources": [
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York 2024 orthophoto, inspected at level 19. Two large lawns and the smaller Vale, wooded banks, path layout, granite steps beside the promenade, blue playground surface at the north tip, reed marsh with riprap and open pile field. The entry area east of the greenway was still a construction site. Looked at only, not traced or measured."
+    },
+    {
+      "kind": "reference",
+      "url": "https://brooklynbridgepark.org/park/pier-1",
+      "terms": "reference-only",
+      "use": "Names and order of the lawns, Granite Prospect, salt marsh, water gardens, playground and promenade. Peak of about 20 ft, over 500 trees and salvaged granite steps."
+    },
+    {
+      "kind": "reference",
+      "url": "https://brooklynbridgepark.org/places-to-see/pier-1-pavilion/",
+      "terms": "reference-only",
+      "use": "The 2025 pavilion is a separate building at the entry, left out of this landscape."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.brooklynbridgepark.org/park-alerts-closures/",
+      "terms": "reference-only",
+      "use": "Current condition check. No closure listed for the Pier 1 lawns, steps or paths on 27 December 2026."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-water",
+      "record": "SOURCE_ID 21260000005, 21262000003, 21261000001, 21261000002, 21261000006, 21263000007, 21263000008",
+      "use": "River bulkhead outline, salt marsh, three water garden ponds and two streams.",
+      "url": "https://data.cityofnewyork.us/d/pjs3-c3z5",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-sidewalk",
+      "record": "SOURCE_ID 21380000701, part west of the greenway",
+      "use": "Park path outlines and the edge shared with the greenway.",
+      "url": "https://data.cityofnewyork.us/d/52n9-sdep",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "SOURCE_ID 21281000007",
+      "use": "Riprap ring around the salt marsh and the matching pier mask.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT, returns from March 2014 within -73.9984 to -73.9946, 40.7003 to 40.7038",
+      "use": "Hill relief on a 5 m lattice, lawn outlines from return intensity, tree crowns, 21 light mast positions and heights, granite step slope and pile positions.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3429561, 3401675 and 3398446",
+      "use": "Identity and position check only. The Pier 1 Pavilion and adjoining buildings stay on the city map.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-park",
+      "record": "GISPROPNUM B431, Brooklyn Bridge Park",
+      "use": "Park identity and extent check.",
+      "url": "https://data.cityofnewyork.us/d/enfh-gkve",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
