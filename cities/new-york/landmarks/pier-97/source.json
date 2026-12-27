@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "new-york/pier-97",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 97 at West 57th Street, the landscaped pier in Hudson River Park that opened in 2024. It replaces only the map's plain pier deck and no building. Measured: the deck outline and orientation come from the city pier record. The 1.9 m step in the north edge near the shore is kept and a smaller one on the south is simplified, and the northwest corner is cut back by eye. Published sizes used as targets: turf 120 ft long, climbing tower 26 ft high and sun lawn about 7,600 sq ft (drawn at 693 sq m). Estimated by eye from the city's 2024 overhead photo and 2024 visitor photos: the position and shape of every garden bed, path, sunset deck, belvedere, ramp, step, canopy, play feature, bench, tree, lamp, fence and fender. An approximate metre scale was shown over the photo while judging positions; nothing was traced. Also estimated: the belvedere 1.9 m above the main deck, canopies up to 4.5 m, floodlights 9 m, colors and night lighting. The main deck is set 1.75 m above the model origin so it clears the map's sloping water and meets its shore. It is not a surveyed elevation. The west overlook was under protective covering in the overhead photo, so its timber floor, steps and granite slide are the least certain parts. Left out: all lettering and signs, the painted emblem on the turf (replaced by a plain circle and halfway line), the planned historic vessel, and the separate park building on the shore north of the pier. Close view is slightly above the 17,000 byte guide because the park has many distinct features.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 13280000106.0",
+      "use": "Pier deck outline, orientation and extent, about 203.5 by 37.8 m. The elevation value was not used.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1091663",
+      "use": "Upland park building outline checked so that it stays outside the pier model.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, City of New York 2024 orthophoto, level 20, exact flight date not stated: sunset deck and beds at the river end, lawn, two folded canopies on the north side, curved ramp, turf field, teal playground, nine fenders and a bench row on the south side. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.6sqft.com/?p=198915",
+      "terms": "reference-only",
+      "use": "October 2024 opening, 120 ft turf, 26 ft climbing tower, lawn of about 7,600 sq ft, granite slide, belvedere on the north edge and promenade on the south. Photos checked for canopy plates, slatted seat wall, tube slide, ship, sand pit, shade sails, fences and paving."
+    }
+  ]
+}
