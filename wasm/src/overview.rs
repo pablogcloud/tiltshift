@@ -84,6 +84,6 @@ pub fn decode<'a>(arena: &'a Arena, trig: &Trig, input: &[u8]) -> Option<Tile<'a
     if !r.rest.is_empty() { return None; }
     // Water never reflects at this distance.
     m.wet = false;
-    let result = seal(arena, m, None, None)?;
+    let result = seal(arena, m, None, None, false)?;
     Some(Tile { ground: split, ..result })
 }

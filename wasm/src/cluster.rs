@@ -93,10 +93,11 @@ fn bin<'a>(
 }
 
 /// `area` is the west and south edge and the size of a tile, where clusters
-/// are wanted. A vertex takes `wide` quads, its position first.
+/// are wanted. A vertex takes `wide` quads, its position first. Only
+/// full-width landmark meshes without survey ranges can share corners.
 pub fn finish<'a>(
     arena: &'a Arena, verts: &'a mut [Quad], wide: usize, tris: &[[u32; 3]], area: Option<([f64; 2], f64)>,
-    spans: &mut [[f32; 6]],
+    spans: &mut [[f32; 6]], share: bool,
 ) -> Packed<'a> {
     let count = verts.len() / wide;
     let used = arena.slice::<u32>(count);
@@ -110,27 +111,30 @@ pub fn finish<'a>(
             None
         }
     };
-    let mut kept = count;
-    let mut remap: &[u32] = &[];
-    if count >= 4096 {
+    let trim = if count >= 4096 {
         let n = used.iter().sum::<u32>() as usize;
-        if (n as f64) < count as f64 * 0.97 || (n <= 65535 && count > 65535) {
-            let mut to = 0;
-            for (i, slot) in used.iter_mut().enumerate() {
-                let keep = *slot != 0;
-                *slot = to as u32;
-                if !keep { continue; }
-                for k in 0..wide { verts[to * wide + k] = verts[i * wide + k]; }
-                to += 1;
-            }
-            // Even discarded endpoints move to the next live vertex.
-            for span in spans {
-                for i in &mut span[4..] { *i = used.get(*i as usize).copied().unwrap_or(n as u32) as f32; }
-            }
-            kept = n;
-            remap = used;
+        (n as f64) < count as f64 * 0.97 || (n <= 65535 && count > 65535)
+    } else { false };
+    let kept = if share {
+        // Sharing after removing unused vertices would require two index
+        // maps. Skip those vertices here, building the same map in one pass.
+        share_corners(verts, used, trim)
+    } else if trim {
+        let mut to = 0;
+        for (i, slot) in used.iter_mut().enumerate() {
+            let keep = *slot != 0;
+            *slot = to as u32;
+            if !keep { continue; }
+            for k in 0..wide { verts[to * wide + k] = verts[i * wide + k]; }
+            to += 1;
         }
-    }
+        // Even discarded endpoints move to the next live vertex.
+        for span in spans {
+            for i in &mut span[4..] { *i = used.get(*i as usize).copied().unwrap_or(to as u32) as f32; }
+        }
+        to
+    } else { count };
+    let remap: &[u32] = if kept != count { used } else { &[] };
     // WebGL 2 reserves index 65535 for primitive restart.
     let narrow = kept <= 65535;
     let indices = if narrow {
@@ -143,6 +147,35 @@ pub fn finish<'a>(
         out.as_ptr().cast()
     };
     Packed { verts: &verts[..kept * wide], narrow, indices, count: tris.len() as u32 * 3, clusters: bins.map_or(&[], |b| b.1) }
+}
+
+/// Match shareCorners in mesh.ts, including the one-candidate collision
+/// rule. Compare the complete 32-byte records before reusing a vertex.
+fn share_corners(verts: &mut [Quad], remap: &mut [u32], trim: bool) -> usize {
+    let mut recent = [0u32; 1024];
+    let mut n = 0;
+    let points = verts.as_chunks_mut::<2>().0;
+    for (i, index) in remap.iter_mut().enumerate() {
+        if trim && *index == 0 { continue; }
+        let point = points[i];
+        let [x, y, z, _] = point[0];
+        let key = x.wrapping_add(y.wrapping_mul(31)).wrapping_add(z.wrapping_mul(73));
+        let slot = &mut recent[(key.wrapping_mul(0x9e37_79b1) >> 22) as usize];
+        let same = |other: &[Quad; 2]| {
+            let a = v128_xor(load(&other[0]), load(&point[0]));
+            let b = v128_xor(load(&other[1]), load(&point[1]));
+            !v128_any_true(v128_or(a, b))
+        };
+        if *slot != 0 && same(&points[*slot as usize - 1]) {
+            *index = *slot - 1;
+            continue;
+        }
+        if i != n { points[n] = point; }
+        *index = n as u32;
+        n += 1;
+        *slot = n as u32;
+    }
+    n
 }
 
 #[inline(always)]

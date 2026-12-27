@@ -201,11 +201,24 @@ pub unsafe extern "C" fn overview(at: *const u8, bytes: usize) -> *const u8 {
 /// As for `decode`.
 #[unsafe(no_mangle)]
 pub unsafe extern "C" fn model(at: *const u8, bytes: usize) -> *const u8 {
+    // SAFETY: the caller supplied the position and the file.
+    unsafe { landmark(at, bytes, false) }
+}
+/// The same landmark with identical corners already shared, for the worker.
+/// # Safety
+/// As for `model`.
+#[unsafe(no_mangle)]
+pub unsafe extern "C" fn shared_model(at: *const u8, bytes: usize) -> *const u8 {
+    // SAFETY: the caller supplied the position and the file.
+    unsafe { landmark(at, bytes, true) }
+}
+
+unsafe fn landmark(at: *const u8, bytes: usize, share: bool) -> *const u8 {
     let Some(state) = STATE.0.get() else { return core::ptr::null() };
     // SAFETY: the host wrote this layout. The block is aligned to 16 bytes.
     let position = unsafe { *at.cast::<mesh::Vec3>() };
     let input = unsafe { slice::from_raw_parts(at.add(size_of::<mesh::Vec3>()), bytes) };
-    emit(model::decode(&ARENA, state, position, input))
+    emit(model::decode(&ARENA, state, position, input, share))
 }
 
 fn emit(result: Option<Tile>) -> *const u8 {

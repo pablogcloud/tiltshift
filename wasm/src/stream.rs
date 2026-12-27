@@ -211,7 +211,8 @@ struct Ring {
     old: [i32; 4], // edge lengths of the previous outline
 }
 
-pub struct Tile {
+pub struct Tile<'a> {
+    checksum: &'a crc::Checksum,
     pub b: Vec<u8>,
     p: usize,
     h: Vec<Node>,
@@ -311,9 +312,10 @@ fn side(p: P, b: i32) -> usize {
     if p.0 == -b { 1 } else if p.0 == b { 2 } else if p.1 == -b { 3 } else if p.1 == b { 4 } else { 0 }
 }
 
-impl Tile {
-    pub fn new(size: usize, raw: Option<&[u8]>) -> Tile {
+impl<'a> Tile<'a> {
+    pub fn new(size: usize, raw: Option<&[u8]>, checksum: &'a crc::Checksum) -> Self {
         Tile {
+            checksum,
             b: raw.map(|r| r.to_vec()).unwrap_or_else(|| vec![0; size]), p: 0, h: Vec::with_capacity(size / 5), last: Vec::with_capacity(size / 5),
             #[cfg(feature = "enc")]
             map: Default::default(),
@@ -723,7 +725,7 @@ impl Tile {
         let want = if I::DEC { io.sym(SEED + self.level, 0) } else { 15 };
         if want < 15 || !I::DEC {
             for &(_, s, t) in &order[..k] {
-                let h = crc::seed(s, t);
+                let h = self.checksum.seed(s, t);
                 if !known[..n].contains(&h) { known[n] = h; n += 1; if n == 15 || n > want { break; } }
             }
         }
@@ -982,34 +984,78 @@ impl Tile {
 }
 
 pub mod crc {
-    const TABLE: [u32; 256] = {
-        let mut t = [0; 256];
-        let mut i = 0;
-        while i < 256 {
-            let mut c = i as u32;
-            let mut k = 0;
-            while k < 8 { c = if c & 1 != 0 { c >> 1 ^ 0xedb88320 } else { c >> 1 }; k += 1; }
-            t[i] = c;
-            i += 1;
+    /// Slice the standard IEEE CRC by 8. Each table advances one byte
+    /// through an extra zero step. Build them once with the reader's prior
+    /// instead of adding the expanded tables to every module download.
+    pub struct Checksum([[u32; 256]; 8]);
+    impl Default for Checksum {
+        fn default() -> Self {
+            let mut t = [[0; 256]; 8];
+            for (i, entry) in t[0].iter_mut().enumerate() {
+                let mut c = i as u32;
+                for _ in 0..8 {
+                    c = if c & 1 != 0 { c >> 1 ^ 0xedb88320 } else { c >> 1 };
+                }
+                *entry = c;
+            }
+            for i in 1..t.len() {
+                for j in 0..256 {
+                    let c = t[i - 1][j];
+                    t[i][j] = c >> 8 ^ t[0][(c & 255) as usize];
+                }
+            }
+            Self(t)
         }
-        t
-    };
-    #[inline(always)]
-    fn step(c: u32, b: u8) -> u32 { c >> 8 ^ TABLE[((c ^ b as u32) & 255) as usize] }
-    fn decimal(mut c: u32, v: i32) -> u32 {
-        if v < 0 { c = step(c, b'-'); }
-        let a = v.unsigned_abs();
-        let (mut n, t) = (a / 10, a % 10);
-        let mut d = [0u8; 8];
-        let mut k = 0;
-        loop { d[k] = b'0' + (n % 10) as u8; k += 1; n /= 10; if n == 0 || k == 8 { break; } }
-        while k > 0 { k -= 1; c = step(c, d[k]); }
-        step(step(c, b'.'), b'0' + t as u8)
     }
-    pub fn sum(b: &[u8]) -> u32 { !b.iter().fold(!0, |c, b| step(c, *b)) }
-    /// crc32("x.x/y.y") & 255 for coordinates in decimetres.
-    pub fn seed(x: i32, y: i32) -> u8 {
-        (!decimal(step(decimal(!0, x), b'/'), y)) as u8
+    impl Checksum {
+        #[inline(always)]
+        fn step(&self, c: u32, b: u8) -> u32 { c >> 8 ^ self.0[0][((c ^ b as u32) & 255) as usize] }
+        pub fn sum(&self, b: &[u8]) -> u32 {
+            let t = &self.0;
+            let (blocks, tail) = b.as_chunks::<8>();
+            let mut c = !0u32;
+            for bytes in blocks {
+                c ^= u32::from_le_bytes([bytes[0], bytes[1], bytes[2], bytes[3]]);
+                c = t[7][(c & 255) as usize]
+                    ^ t[6][((c >> 8) & 255) as usize]
+                    ^ t[5][((c >> 16) & 255) as usize]
+                    ^ t[4][(c >> 24) as usize]
+                    ^ t[3][bytes[4] as usize]
+                    ^ t[2][bytes[5] as usize]
+                    ^ t[1][bytes[6] as usize]
+                    ^ t[0][bytes[7] as usize];
+            }
+            !tail.iter().fold(c, |c, b| self.step(c, *b))
+        }
+        fn decimal(&self, mut c: u32, v: i32) -> u32 {
+            if v < 0 { c = self.step(c, b'-'); }
+            let a = v.unsigned_abs();
+            let (mut n, t) = (a / 10, a % 10);
+            let mut d = [0u8; 8];
+            let mut k = 0;
+            loop { d[k] = b'0' + (n % 10) as u8; k += 1; n /= 10; if n == 0 || k == 8 { break; } }
+            while k > 0 { k -= 1; c = self.step(c, d[k]); }
+            self.step(self.step(c, b'.'), b'0' + t as u8)
+        }
+        /// crc32("x.x/y.y") & 255 for coordinates in decimetres.
+        pub fn seed(&self, x: i32, y: i32) -> u8 {
+            (!self.decimal(self.step(self.decimal(!0, x), b'/'), y)) as u8
+        }
+    }
+
+    #[cfg(test)]
+    #[test]
+    fn canonical_checksum() {
+        let table = Checksum::default();
+        assert_eq!(table.sum(b"123456789"), 0xcbf43926);
+        let bytes: [u8; 1040] = core::array::from_fn(|i| (i * 79 ^ (i >> 3)) as u8);
+        for offset in 0..16 {
+            let mut c = !0;
+            for n in 0..=1024 {
+                assert_eq!(table.sum(&bytes[offset..offset + n]), !c);
+                c = table.step(c, bytes[offset + n]);
+            }
+        }
     }
 }
 

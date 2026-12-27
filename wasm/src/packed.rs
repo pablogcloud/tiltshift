@@ -8,6 +8,7 @@ use alloc::vec::Vec;
 
 /// Similar contexts share one adaptive model.
 pub struct Prior {
+    pub checksum: alloc::boxed::Box<crc::Checksum>,
     pub m: Vec<Cdf>,
     pub rate: Vec<u8>,
     pub map: Vec<u16>,
@@ -41,7 +42,7 @@ impl Prior {
                 normal(&w)
             })
             .collect();
-        Some(Prior { m, rate: d[..k].to_vec(), map })
+        Some(Prior { checksum: Default::default(), m, rate: d[..k].to_vec(), map })
     }
 }
 /// Scale to 32768 with every symbol at least 4.
@@ -80,12 +81,12 @@ pub fn decode(src: &[u8], prior: &Prior) -> Result<Vec<u8>, &'static str> {
     let sum = src.get(p..p + 4).ok_or("Truncated tile")?;
     let mut models = prior.m.clone();
     let mut d = Dec::new(&src[p + 4..], &mut models, &prior.map, &prior.rate);
-    let mut t = Tile::new(size, None);
+    let mut t = Tile::new(size, None, &prior.checksum);
     t.b[..9].copy_from_slice(&src[..9]);
     t.b[3] = b'1';
     t.open(0);
     t.walk(&mut d)?;
-    if !d.done() || crc::sum(&t.b).to_le_bytes() != sum {
+    if !d.done() || prior.checksum.sum(&t.b).to_le_bytes() != sum {
         return Err("Damaged tile");
     }
     Ok(t.b)

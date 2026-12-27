@@ -74,7 +74,7 @@ async function run({jobs,terrain,ways,root,rounds}) {
     WebAssembly.compile=b=>f.call(WebAssembly,b).catch(e=>{self.postMessage({compiled:false});throw e;});
     WebAssembly.Instance=function(m){
       const e={...new I(m).exports};
-      for(const k of ['decode','overview','model']){const g=e[k];e[k]=(...a)=>{try{const v=g(...a);if(v)built++;return v;}catch(x){traps++;throw x;}finally{self.postMessage({built,traps});}};}
+      for(const k of ['decode','overview','model','shared_model']){const g=e[k];e[k]=(...a)=>{try{const v=g(...a);if(v)built++;return v;}catch(x){traps++;throw x;}finally{self.postMessage({built,traps});}};}
       self.postMessage({compiled:true});return {exports:e};};}`;
   const code=await (await fetch('/worker.js')).text();
   const worker=new Worker(URL.createObjectURL(new Blob([watch,code],{type:'text/javascript'})));

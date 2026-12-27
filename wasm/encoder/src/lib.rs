@@ -30,7 +30,7 @@ pub mod math {
 use lattice::Grid;
 use packed::Prior;
 use rans::enc::Enc;
-use stream::{Tile, crc, halves, trees};
+use stream::{Tile, halves, trees};
 
 /// What training wants to know besides the file.
 pub struct Report {
@@ -50,7 +50,7 @@ pub fn grid(raw: &[u8]) -> Option<Grid> {
 pub fn encode(raw: &[u8], grid: Option<Grid>, prior: &Prior, log: bool) -> Result<(Vec<u8>, Report), &'static str> {
     let mut m = prior.m.clone();
     let mut e = Enc { ops: vec![], m: &mut m, map: &prior.map, rate: &prior.rate, log: log.then(Vec::new) };
-    let mut t = Tile::new(raw.len(), Some(raw));
+    let mut t = Tile::new(raw.len(), Some(raw), &prior.checksum);
     t.open(halves(raw));
     t.grid = grid;
     t.walk(&mut e)?;
@@ -62,7 +62,7 @@ pub fn encode(raw: &[u8], grid: Option<Grid>, prior: &Prior, log: bool) -> Resul
         n >>= 7;
     }
     out.push(n as u8);
-    out.extend(crc::sum(raw).to_le_bytes());
+    out.extend(prior.checksum.sum(raw).to_le_bytes());
     let log = e.log.take().unwrap_or_default();
     out.extend(e.finish());
     Ok((out, Report { log }))

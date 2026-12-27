@@ -69,13 +69,30 @@ const KEEP: usize = 128;
 impl Recent {
     fn touch(&mut self, v: i16) {
         if self.0.first() == Some(&v) { return; }
-        let p = self.0.iter().position(|x| *x == v).unwrap_or_else(|| {
+        let p = self.find(v).unwrap_or_else(|| {
             if self.0.len() == KEEP { KEEP - 1 } else { self.0.push(v); self.0.len() - 1 }
         });
         self.0.copy_within(0..p, 1);
         self.0[0] = v;
     }
+    #[cfg(not(target_feature = "simd128"))]
     fn find(&self, v: i16) -> Option<usize> { self.0.iter().position(|x| *x == v) }
+
+    /// Scan in recency order. Only the first matching lane supplies the rank.
+    #[cfg(target_feature = "simd128")]
+    #[inline]
+    fn find(&self, v: i16) -> Option<usize> {
+        use core::arch::wasm32::*;
+        let (chunks, tail) = self.0.as_chunks::<8>();
+        let needle = i16x8_splat(v);
+        for (i, chunk) in chunks.iter().enumerate() {
+            // SAFETY: the chunk contains exactly the 16 bytes of one unaligned load.
+            let row = unsafe { v128_load(chunk.as_ptr().cast()) };
+            let hits = i16x8_bitmask(i16x8_eq(row, needle));
+            if hits != 0 { return Some(8 * i + hits.trailing_zeros() as usize); }
+        }
+        tail.iter().position(|x| *x == v).map(|i| 8 * chunks.len() + i)
+    }
     fn at(&self, r: u32) -> i16 { self.0.get(r as usize).copied().unwrap_or(0) }
 }
 /// How well the first guess has done lately, in eight steps.
@@ -139,8 +156,9 @@ fn paint<I: Io>(io: &mut I, seen: &mut Vec<u32>, c: usize, n: usize, v: u32) -> 
     let r = seen.iter().take(15).position(|p| *p == v).unwrap_or(15);
     let r = io.sym(c, r);
     if r < 15 && r < seen.len() {
-        let v = seen.remove(r);
-        seen.insert(0, v);
+        let v = seen[r];
+        seen.copy_within(..r, 1);
+        seen[0] = v;
         return v;
     }
     let mut out = 0;
@@ -168,9 +186,9 @@ impl Solids {
     pub fn new(size: usize) -> Self {
         let n = size / 14;
         Solids {
-            points: Vec::with_capacity(n), steps: Vec::with_capacity(n), faces: Vec::with_capacity(n),
-            tris: [Seen::new(n), Seen::new(n)], spots: [Seen::new(n), Seen::new(n)], axes: Seen::new(3 * n), twins: Seen::new(n), kinds: Vec::with_capacity(n), starts: Vec::with_capacity(n), bases: Vec::with_capacity(n),
-            places: [0; 3].map(|_| Recent(Vec::with_capacity(KEEP))), lengths: Recent(Vec::with_capacity(KEEP)), how: [2; 3], hows: Vec::with_capacity(n), ids: [0; 3], codes: 0, hits: 0, shape: [0; 3],
+            points: vec![], steps: vec![], faces: vec![],
+            tris: [Seen::new(n), Seen::new(n)], spots: [Seen::new(n), Seen::new(n)], axes: Seen::new(3 * n), twins: Seen::new(n), kinds: vec![], starts: vec![], bases: vec![],
+            places: [0; 3].map(|_| Recent(Vec::with_capacity(KEEP))), lengths: Recent(Vec::with_capacity(KEEP)), how: [2; 3], hows: vec![], ids: [0; 3], codes: 0, hits: 0, shape: [0; 3],
             paint: vec![], trust: Default::default(), past: [0; 2], sizes: [[0; 4]; 3], turn: [0; 8],
         }
     }
@@ -189,6 +207,15 @@ impl Solids {
         out.extend((unit as u16).to_le_bytes());
         let [n, t] = [0, 1].map(|i| big(io, BIG + 34 * (1 + i), u32::from_le_bytes(r.take())) as usize);
         if n == 0 || t == 0 || n > 300_000 || t > 100_000 || out.len() + n * 6 + t * 7 > limit { return Err("Invalid model size"); }
+        // Use the exact validated counts. The decoder's arena only reclaims
+        // the abandoned buffers of a growing vector at the end of the file.
+        self.points.reserve_exact(n);
+        self.steps.reserve_exact(n);
+        self.kinds.reserve_exact(n);
+        self.bases.reserve_exact(n);
+        self.hows.reserve_exact(n);
+        self.faces.reserve_exact(t);
+        self.starts.reserve_exact(t);
         out.extend((n as u32).to_le_bytes());
         out.extend((t as u32).to_le_bytes());
         let turn: [u8; 8] = r.take();
@@ -275,9 +302,13 @@ impl Solids {
                 paint(io, &mut self.paint, TINT + (order.min(1) * 2 + (gc == tint_last) as usize) * 16 + (hit & 7), 0, want.1)
             };
             if hit & 8 != 0 && self.paint.first() != Some(&color) {
-                if let Some(p) = self.paint.iter().position(|p| *p == color) { self.paint.remove(p); }
-                self.paint.insert(0, color);
-                self.paint.truncate(64);
+                if let Some(p) = self.paint.iter().position(|p| *p == color) {
+                    self.paint.copy_within(..p, 1);
+                    self.paint[0] = color;
+                } else {
+                    self.paint.insert(0, color);
+                    self.paint.truncate(64);
+                }
             }
             out[tint + 4 * i..tint + 4 * i + 4].copy_from_slice(&color.to_le_bytes());
 
@@ -355,6 +386,13 @@ impl Solids {
                     next += 1;
                 }
             }
+            // The point and color columns have fixed offsets. Append each
+            // face now, while its absolute indices are still available.
+            for v in [face[0] - prev[0][0], face[1] - face[0], face[2] - face[0]] {
+                let mut x = (v << 1 ^ v >> 31) as u32;
+                while x > 127 { out.push(x as u8 | 128); x >>= 7; }
+                out.push(x as u8);
+            }
             self.faces.push((back, color));
             prev = [face, prev[0]];
         }
@@ -366,18 +404,6 @@ impl Solids {
                 out[p..p + 2].copy_from_slice(&d.to_le_bytes());
             }
             next += 1;
-        }
-        // Corners as the varints of the file.
-        let (mut q, mut last) = (0i32, 0i32);
-        for (back, _) in &self.faces {
-            let mut f = [0; 3];
-            for k in 0..3 { f[k] = q - back[k]; q = q.max(f[k] + 1); }
-            for v in [f[0] - last, f[1] - f[0], f[2] - f[0]] {
-                let mut x = (v << 1 ^ v >> 31) as u32;
-                while x > 127 { out.push(x as u8 | 128); x >>= 7; }
-                out.push(x as u8);
-            }
-            last = f[0];
         }
         r.p = faces;
         self.extras(io, version, &mut r, &mut out, limit)?;

@@ -4,7 +4,6 @@
 use crate::packed::Prior;
 use crate::rans::Dec;
 use crate::solid::{CONTEXTS, Solids};
-use crate::stream::crc;
 use alloc::vec::Vec;
 
 pub fn prior() -> Option<Prior> { Prior::read(include_bytes!("solid.bin"), CONTEXTS) }
@@ -27,6 +26,6 @@ pub fn decode(src: &[u8], prior: &Prior) -> Result<Vec<u8>, &'static str> {
     let mut models = prior.m.clone();
     let mut d = Dec::new(&src[p + 4..], &mut models, &prior.map, &prior.rate);
     let raw = Solids::new(size).walk(&mut d, &[], size)?;
-    if raw.len() != size || !d.done() || crc::sum(&raw).to_le_bytes() != sum { return Err("Damaged model"); }
+    if raw.len() != size || !d.done() || prior.checksum.sum(&raw).to_le_bytes() != sum { return Err("Damaged model"); }
     Ok(raw)
 }

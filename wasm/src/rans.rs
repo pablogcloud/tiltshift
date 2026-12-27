@@ -122,7 +122,11 @@ pub mod enc {
     }
     pub fn cost(m: &Cdf, s: usize) -> f32 {
         let hi = if s == 15 { 32768 } else { m[s + 1] as u32 };
-        15. - ((hi - m[s] as u32) as f32).log2()
+        // Use the same f32 log2 as the original price calculation. A tile
+        // considers many alternatives, each with a 15-bit frequency.
+        static BITS: std::sync::OnceLock<Vec<f32>> = std::sync::OnceLock::new();
+        let bits = BITS.get_or_init(|| (0..=32768).map(|n| 15. - (n as f32).log2()).collect());
+        bits[(hi - m[s] as u32) as usize]
     }
     impl<'a> Enc<'a> {
         pub fn finish(self) -> Vec<u8> {

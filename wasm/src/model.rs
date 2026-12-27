@@ -42,7 +42,7 @@ impl Place {
     }
 }
 
-pub fn decode<'a>(arena: &'a Arena, state: &'a State, origin: Vec3, input: &[u8]) -> Option<Tile<'a>> {
+pub fn decode<'a>(arena: &'a Arena, state: &'a State, origin: Vec3, input: &[u8], share: bool) -> Option<Tile<'a>> {
     let terrain = state.relief[2].as_ref();
     let mut r = Reader { rest: input };
     let version = match &r.array()? {
@@ -69,8 +69,10 @@ pub fn decode<'a>(arena: &'a Arena, state: &'a State, origin: Vec3, input: &[u8]
     let deltas = r.take(count * 6)?;
     let (dx, rest) = deltas.split_at(2 * count);
     let (dy, dz) = rest.split_at(2 * count);
-    let mut points = Buf::<Vec3>::with_capacity(arena, count);
-    let mut world = Buf::<Vec3>::with_capacity(arena, count);
+    // Draped faces need the height before applying the terrain.
+    // Both paths use the same horizontal coordinates.
+    let heights = arena.slice::<f64>(count);
+    let world = arena.slice::<Vec3>(count);
     let [mut x, mut y, mut z] = [0i16; 3];
     for i in 0..count {
         x = x.wrapping_add(short(dx, 2 * i));
@@ -79,10 +81,10 @@ pub fn decode<'a>(arena: &'a Arena, state: &'a State, origin: Vec3, input: &[u8]
         let (dx, dy) = (x as f64, y as f64);
         let [px, py] = [origin[0] + scale * (dx * cs - dy * sn), origin[1] + scale * (dx * sn + dy * cs)];
         let pz = scale * z as f64;
-        points.push([px, py, pz]);
+        heights[i] = pz;
         let sunk = pz.abs() <= 0.1 && terrain.is_some();
         let foot = if sunk { min(base, m.ground(px, py) - 0.3) } else { base };
-        world.push([px, py, foot + pz]);
+        world[i] = [px, py, foot + pz];
     }
 
     let colors = r.take(triangles * 4)?;
@@ -115,7 +117,7 @@ pub fn decode<'a>(arena: &'a Arena, state: &'a State, origin: Vec3, input: &[u8]
             }
             continue;
         }
-        let mut corners = ids.map(|i| points[i]);
+        let mut corners = ids.map(|i| [world[i][0], world[i][1], heights[i]]);
         let flat = corners[0][2] == corners[1][2] && corners[1][2] == corners[2][2];
         if !flat {
             for p in &mut corners { p[2] += m.ground(p[0], p[1]); }
@@ -186,7 +188,7 @@ pub fn decode<'a>(arena: &'a Arena, state: &'a State, origin: Vec3, input: &[u8]
     if !r.rest.is_empty() { return None; }
 
     smooth(arena, &mut m, &curved, count * 4);
-    let result = seal(arena, m, Some(0.55), None)?;
+    let result = seal(arena, m, Some(0.55), None, share)?;
     let mut objects = result.objects;
     objects[7] = lights.finish();
     Some(Tile { objects, wires: wires.finish(), ..result })

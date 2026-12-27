@@ -30,7 +30,7 @@ fn par<T: Sync, R: Send>(v: &[T], f: impl Fn(&T) -> R + Sync) -> Vec<R> {
     }); });
     out.into_inner().unwrap().into_iter().map(Option::unwrap).collect()
 }
-fn flat() -> Prior { Prior { m: vec![normal(&[0; 16]); CONTEXTS], rate: vec![5; CONTEXTS], map: (0..CONTEXTS as u16).collect() } }
+fn flat() -> Prior { Prior { checksum: Default::default(), m: vec![normal(&[0; 16]); CONTEXTS], rate: vec![5; CONTEXTS], map: (0..CONTEXTS as u16).collect() } }
 
 fn main() {
     let a: Vec<String> = std::env::args().collect();

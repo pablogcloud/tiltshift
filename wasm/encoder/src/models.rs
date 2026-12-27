@@ -2,7 +2,6 @@
 use crate::packed::Prior;
 use crate::rans::enc::Enc;
 use crate::solid::Solids;
-use crate::stream::crc;
 
 /// The packed file, and the context and symbol of every choice if asked.
 pub fn encode(raw: &[u8], prior: &Prior, log: bool) -> Result<(Vec<u8>, Vec<(u16, u8)>), &'static str> {
@@ -13,7 +12,7 @@ pub fn encode(raw: &[u8], prior: &Prior, log: bool) -> Result<(Vec<u8>, Vec<(u16
     let mut n = raw.len();
     while n > 127 { out.push(n as u8 | 128); n >>= 7; }
     out.push(n as u8);
-    out.extend(crc::sum(raw).to_le_bytes());
+    out.extend(prior.checksum.sum(raw).to_le_bytes());
     let log = e.log.take().unwrap_or_default();
     out.extend(e.finish());
     Ok((out, log))
