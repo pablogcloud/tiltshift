@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "id": "monterrey/estacion-santa-lucia",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Estación Santa Lucía on Metrorrey Line 3. The 1.5 m deck widens between local chainages -170 and -52 m. The 2023 covered strip is about 29 by 134 m. Concourse and platform elevations allow the lower road viaduct to pass beneath. Chainage measured northward from the canal in the local model frame. The track, wires and main supports belong to linea-tres-santa-lucia. This station supplies the concourse, two platforms and access towers. The 2017 surface predates the roof. Individual stair runs, landings, towers, canopy curvature and night lighting are original estimates. The first steps meet the provisional city relief. Local study only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19sil 7998. Florencio Antillón to Domingo Gayoso, 19e 234846.",
+      "use": "Fit the station centerline between cross streets on the rail alignment.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3S, Florencio Antillón to Domingo Gayoso, 19e 234846.",
+      "use": "Compare the width and height change on the 2017 rail viaduct.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3T, Florencio Antillón to Domingo Gayoso, 19e 234846.",
+      "use": "Check street profiles and arrival grades.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-867",
+      "record": "867, 75QXMPC2+HJVG.",
+      "use": "Identify and replace the overlapping survey station roof.",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/867_buildings.csv.gz",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings v3, tile 867 (CC BY 4.0). Filtered and adapted building outlines for 3D display. https://sites.research.google/gr/open-buildings/"
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "June 2023 surface and presence around 75QXMPC2+HJVG.",
+      "use": "Constrain the extent and maximum envelope of the finished canopy independently of the early deck survey.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://metrorrey.blogspot.com/2018/06/estacuines-204.html",
+      "use": "José Ramírez, June 2018, Colonia Obrera. Membrane over red trusses, double stairs and elevated transfer hall."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://metrorrey.blogspot.com/2018/06/estaciones-202-parte.html",
+      "use": "José Ramírez, June 2018, eastern approach and stair landings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://metrorrey.blogspot.com/2018/06/estaciones-201-parte.html",
+      "use": "José Ramírez, June 2018, western access and transverse view from the canal."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Linea_3_-_Estacion_Santa_Lucia.jpg",
+      "use": "Scap298, December 2018, Santa Lucía access bay under construction. Red beam inside a masonry frame, white roof skin."
+    }
+  ]
+}
