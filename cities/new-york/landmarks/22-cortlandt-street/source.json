@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/22-cortlandt-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of the 34-floor office tower at 22 Cortlandt Street. Measured from NYC data: footprint and orientation, 26.2 m podium, tower setbacks, 140.4 m parapet, 137.0 m main roof (footprint record 447.62 ft, 136.4 m), 130.2 m plant well and 30.2 m terrace bulkhead. The north tower wall is squared from a survey line that skews by 0.8 m. Five bays of four lights per street face, upper louvers, pale piers, painted Cortlandt Street podium wall and rooftop equipment types follow photos. Estimated: 3.78 m floor spacing, pier and mullion widths, podium window heights, colors, shop bays, equipment sizes and the exposed south part of the east facade, which repeats the visible rhythm. Lit rooms are illustrative. Temporary sidewalk sheds, all signs and flags are omitted. The former bank at 26 Cortlandt Street (BIN 1001070) is a separate building and stays in the survey layer.",
+  "sources": [
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "use": "NYS ITS Geospatial Services overhead photo, spring 2024. Checked broad parapet terrace, chamfered recessed roof, two rows of cooling fans, round tank, small white dome, open white framing on the east side and northeast plant room."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2018/MapServer",
+      "use": "NYS ITS Geospatial Services overhead photo, 2018. Checked eight fans in each cooling row, dark northeast plant room roof and tan tank in better light."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Church_St_WTC_33_-_26_Cortlandt_(Century_21).jpg",
+      "use": "February 2018 view of the Dey and Church Street sides. Checked five bays, four lights per bay, pale piers, dark louvers at the top and the separate bank building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_November_2025_125.jpg",
+      "use": "November 2025 view of the Cortlandt Street and west sides. Checked current facade, gray painted podium front and terrace antennas."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Century_21_NYC_001.jpg",
+      "use": "July 2024 view of the Cortlandt Street podium. Checked five framed window bays and blank wall above the shops."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Dey_Street,_Manhattan,_New_York,_US.jpg",
+      "use": "May 2025 view of the Dey Street podium. Checked pale stone, framed window bays and temporary sidewalk shed."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.metro-manhattan.com/buildings/22-cortlandt-street-office-space",
+      "use": "Building name, address, 34 stories and dark glass description. Its street image was not used."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001069, DOITT 658930, base BBL 1000630003",
+      "use": "Exact site outline, orientation, replacement mask and roof height cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000630003, 22 CORTLANDT STREET",
+      "use": "Address, office class, 34 floors and 1973 year",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 658930, New York tile 3/-3_-7 building 137",
+      "use": "Podium, tower setback, parapet, recessed roof and plant elevations",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
