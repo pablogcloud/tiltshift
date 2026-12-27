@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/us-realty-building",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "United States Realty Building, 115 Broadway, BIN 1001030. Measured: the 83.0 by 18.25 m plan, its bearing, the 91.3 m footprint roof height, and city roof tiers at 92.2-98.6 m for the end blocks, parapet and four crenellated towers. The adjacent Trinity Building model supplies the shared footbridge over Thames Street and its mask. Estimated by eye: story heights, sash, ornament, colors, street-front crowns, copper club story, water tank and cooling plant. Shield, lettered ribbon, figures and stained glass are left out. Overhead photo checked: spring 2022 and 2024 NYS orthoimagery.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 437805, BIN 1001030",
+      "use": "Exact plan rectangle, orientation, site point, 1907 construction year and 299.54 ft roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000500001",
+      "use": "Confirm 115 Broadway, one building, 21 floors, 1907.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 437805, new-york/3/-4_-7/7",
+      "use": "Measured roof tiers from 91.3 to 98.6 m and plan positions of the towers, end blocks and rooftop penthouse.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1558.pdf",
+      "terms": "reference-only",
+      "use": "Identity, 1907 date, Kimball, base-shaft-capital division, story of each stringcourse, gable, arch and balustrade, materials, 1912 club story and Thames Street footbridge. Plates viewed for bay rhythm."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/Trinity_and_United_States_Realty_Buildings",
+      "terms": "reference-only",
+      "use": "Alternate names, story count, 11 ft site slope and footbridge history."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Manhattan_March_2025_089.jpg",
+      "terms": "reference-only",
+      "use": "Cedar Street front in March 2025: nine arcade bays, two paired-tower units, end bays, copper cornice, parapet finials and stone color."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_2025_193.jpg",
+      "terms": "reference-only",
+      "use": "Broadway front in 2025: five-bay rhythm, gabled base bay and cornice."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Manhattan_buildings_Oct_2014.jpg",
+      "terms": "reference-only",
+      "use": "Trinity Place crown: shoulders, great window, ribbed stepped parapet and green copper roofs."
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYS ITS Geospatial Services natural color orthoimagery, spring 2024, compared with the 2022 service. Four square tower tops on the Cedar side, sloping copper roof edge, penthouse, round water tank, two-fan cooling tower, end-block skylights and a footbridge to 111 Broadway. Viewed only; nothing traced or measured."
+    }
+  ]
+}
