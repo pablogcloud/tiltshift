@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/125-maiden-lane",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of 125 Maiden Lane, also listed as Water Street Plaza. Measured: the NYC footprint, and USGS lidar roof levels above 2.16 m survey ground, giving decks near 38.6, 49.0 and 56.6 m, housings at 60.5, 61, 63.8 and 70.2 m, a 68.7 m cooling-tower screen and a 70.9 m top. The 227.97 ft (69.5 m) footprint height agrees with the upper housing within about 1.5 m. Lidar puts the Maiden Lane roof edge about 1.4 m outside the footprint. The footprint is used, so the first terrace there is shallower than lidar suggests. Estimated: bay counts and widths, 3.5 m storey spacing (checked against lidar returns on window ledges), shopfront divisions, entrance and flag sizes, Fletcher Street elevation, screen openings, roof planting, colors, lit rooms and the 60.5 m ridge of the pitched pavilion added after the lidar survey. The Fletcher Street facade was not seen in a photo and repeats the measured massing with matching bays. Neighbors are left to the city survey. Signs are blank.",
+  "sources": [
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "use": "NYS ITS orthoimagery, spring 2024, exact day not stated. Building standing. Stepped terraces on all sides, flush middle on Fletcher Street, two-fan cooling tower in a pale-rimmed screen, small roof housings, pitched pavilion toward Pearl Street and three planted beds toward Water Street. Visual check only, nothing measured or traced."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2022/MapServer",
+      "use": "NYS ITS orthoimagery, 2022. Clearer light on the pitched pavilion and planted terrace. The pavilion is absent from the 2018 image."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.primemanhattan.com/search/new-york-office-search/property-details/100296/125-maiden-lane-office",
+      "use": "Broker's own street photos, 2015 and later. Buff-gray brick piers, dark gray spandrels, sash windows, pale strips at the parapets, six-bay screen with openings, limestone lower floors, granite portal, steel panels and two flags. Also 17 stories and 1958."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://timeequities.com/properties/125-maiden-lane",
+      "use": "Owner's page. Address, current office use and ground-floor corner photos showing steel fascia, granite sill and broad shop windows. The page's upper-facade photo looks like street-level map imagery and was not used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.emporis.com/buildings/114391/water-street-plaza-new-york-city-ny-usa",
+      "use": "Search summary only: Water Street Plaza and U. S. Life Building as other names."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1087484, DOITT 746846",
+      "use": "Site outline, orientation, replacement mask, 1958 date and 227.97 ft roof cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000707501",
+      "use": "125 Maiden Lane address, 16 floors, one building and 1958 date",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT, all nodes within 60 m of -74.0062535, 40.7066127",
+      "use": "Terrace, roof housing and cooling-tower screen outlines and elevations",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    }
+  ]
+}
