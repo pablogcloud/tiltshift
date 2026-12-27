@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "new-york/sunset-pier-94-studios",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Sunset Pier 94 Studios at 755 12th Avenue, opened in January 2026: the shoreline headhouse, the reused pier shed, its deck and the public walkway. It replaces the one generated building with BIN 1027184 and the survey deck of Pier 94. Pier 92, its ramp and Clinton Cove keep their own map geometry. Measured from city data: the shed outline, about 229 by 38 m; the outer limits of the headhouse, about 53 by 178 m; the pier deck edge; and the 60 ft (18.3 m) roof height. Level labels in the July 2022 design review were used as facts: a lower headhouse roof 3.5 ft below the upper one, a shed ridge 46.4 ft above the deck and a studio floor 8 ft above the deck. Building work may differ from that design. Estimated by eye: the deck height of 1.4 m above map ground, eave height, all divisions inside the headhouse outline, the loading yard, community room, pergola, open roof well and south roof plant, bay spacing, window sizes, truss members, railings, benches, piles, rooftop units, colors and night lighting. The city footprint record is current but still draws the headhouse as a plain rectangle, so its setbacks are approximate. The roof is drawn mid gray because the completed photo appears to show frost or snow on it. No clear overhead photo of the finished building was found: the 2024 city image shows the stripped frame and cleared headhouse site, the 2022 image shows the earlier buildings, and the state's 2025 imagery does not cover Manhattan. Left out: all signs, lettering, logos and banner artwork, with blank panels kept in their frames; the solar panels seen only in a rendering; the site fence and guard booth; and the vessel moored beside the pier.",
+  "sources": [
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, City of New York 2024 orthophoto: pier outline, narrow north and south aprons, wider west end, stripped shed frame, cleared headhouse site and its relation to Pier 92 and the ramp."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, City of New York 2022 orthophoto: single ridge along the retained pier shed before the rebuild and the position of the former headhouse."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nyc.gov/assets/designcommission/downloads/pdf/08-08-2022-pres-EDC-p-Pier94.pdf",
+      "terms": "reference-only",
+      "use": "Labeled levels, material names and arrangement of the July 2022 design: headhouse roofs, shed ridge, raised floor, precast and metal cladding, entrance glazing, four banner frames, roof plant."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commercialobserver.com/2026/03/pier-94-studios-hudson-river-park/",
+      "terms": "reference-only",
+      "use": "Completed exterior in 2026: pale ribbed walls, glazed entrance corner, blank frame positions, dark ribbed shed, pale roof, open west truss, aprons and railings."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.gensler.com/blog/sunset-pier-94-studios-sustainable-design-and-adaptive-reuse",
+      "terms": "reference-only",
+      "use": "Raised floor, reuse of the shed frame, general arrangement and west porch."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.sunsetstudios.com/wp-content/uploads/2025/03/Sunset-Pier-94-Studios-One-Sheet-LO_RES-1.pdf",
+      "terms": "reference-only",
+      "use": "Use of each part: stages in the headhouse, production suites in the pier shed, west balcony."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1027184, DOITT ID 1306318, edited 2026-06-23",
+      "use": "Building outline, 60 ft roof height, ground elevation and 2026 construction year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12280000040, 12280000053 and 12282000076",
+      "use": "Pier deck, headhouse platform and bulkhead outlines.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
