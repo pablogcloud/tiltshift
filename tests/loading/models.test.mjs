@@ -254,11 +254,11 @@ test('only queued survey tiles can justify fetching a decoder on a busy connecti
   assert.equal(s.queue[0].url,undefined);
 });
 
-test('the reader of packed landmarks waits for enough of them on a slow link at rest',t=>{
+for(const format of [1,2,3])test('the BL0'+format+' reader waits for enough landmarks on a slow link at rest',t=>{
   const {stream:s,city,messages}=scene(t),loads=()=>messages.filter(m=>m.models);
   const file=n=>Array.from({length:n},(_,i)=>({landmark:'b'+i,key:`m/landmarks/${i}.bkm`,url:`https://tiles.test/landmarks/${i}.bkm`,priority:0}));
   s.module=undefined;s.reader='models.bin';s.pace.heard=6;
-  city.store.models={format:1,folders:['small/']};
+  city.store.models={format,folders:['small/']};
   s.queue=[...ground(60),...file(47)];s.accelerate();
   s.queue=[...ground(6),...file(48)];
   s.started=false;s.accelerate();s.started=true;
@@ -268,7 +268,7 @@ test('the reader of packed landmarks waits for enough of them on a slow link at 
   s.twin={dead:false};s.accelerate();s.twin=undefined;
   s.pace.window=6;s.accelerate();s.pace.window=3;
   s.pace.heard=5;s.accelerate();s.pace.heard=6;
-  city.store.models.format=2;s.accelerate();city.store.models.format=1;
+  city.store.models.format=4;s.accelerate();city.store.models.format=format;
   const {models}=city.store;delete city.store.models;s.accelerate();city.store.models=models;
   assert.deepEqual(loads(),[]);
   s.accelerate();s.accelerate();
@@ -380,4 +380,24 @@ test('changing detail reverses the fallback and ranks only pending models',t=>{
   s.queue=[];s.wanted.clear();s.resident.clear();
   assert.equal(s.model(m,camera,false),high);
   assert.equal(s.queue.length,1,'eviction must allow a fresh request');
+});
+
+test('landmark copies retain their own version and original folder index',async()=>{
+  const {modelURL,tileURL,packedURL}=await source('src/tiles/store.ts');
+  const file='landmarks/tower.bkm',root='https://tiles.test/city/';
+  for(const format of [1,2,3]){
+    const models={format,folders:['../current/','../previous/']};
+    const city={store:{folders:['./','../older/'],files:{[file]:1},models,packed:{format:2,folders:['bad/']}}};
+    assert.equal(modelURL(city,root,file),'https://tiles.test/previous/'+file);
+    assert.equal(modelURL(city,root,'other.bkm'),'https://tiles.test/current/other.bkm');
+    assert.equal(tileURL(city,root,file),'https://tiles.test/older/'+file);
+    assert.equal(packedURL(city,root,'3/1_2.bkt'),undefined);
+    for(const version of [0,-1,1.5,4,99,'1','2','3',undefined]){
+      models.format=version;
+      assert.equal(modelURL(city,root,file),undefined);
+    }
+    models.format=format;
+    models.folders.pop();
+    assert.equal(modelURL(city,root,file),undefined);
+  }
 });
