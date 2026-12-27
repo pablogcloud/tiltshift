@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "id": "monterrey/palacio-del-obispado",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Local city terrain study only. INEGI sets the center grade near 615.45 m. Both surveys show a rise of roughly 4 to 5 m across the site. A stepped foundation and the downhill entrance are needed. The forecourt lies about 1.2 m below the center grade and the main roof about 8.6 m above it. The chapel rises to roughly 21 m above local ground. The upper lantern and cross, roof finials, courtyard details, back wall and lights are estimates. No sculpture, devotional art, flags, lettering or logos. The lower public staircase and plaza are outside the building. The 2025 restoration and additional 2026 works are acknowledged. Check the finishes once current exterior views are available.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m block 1903900014144009. Check the winding 19e Rafael J. Verger approach, segments 1903900010949300001 and 1903900010954600002 west and uphill of the building. Only these centerlines are shown, as symbolic 1 m lines.",
+      "use": "Check the host block and its relationship to the named street axes. Statistical references only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 7563678 Museo Regional de Nuevo León, Rafael José Verger. Check the identity only. The DENUE pin is near the upper lookout and was rejected for positioning.",
+      "use": "Check the establishment name and street. The establishment pin is excluded from the fitted center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS at [-100.34235788, 25.67339435] WGS84. Select the isolated rectangular masonry building below the summit and southeast of Rafael J. Verger. In a 58 m square aligned 45 degrees east of north, fit the 4, 5, 6 and 7 m height envelopes. At 5 m the roof spans 31 by 39.5 m. Check the peak about 12 m forward of center, the inner court and the steps at the front.",
+      "use": "Surface in the 1.5 m roof-to-ground comparison. Estimate the chapel projection, elevations of the main roof and interior gallery, court opening, side returns and grade beneath the steps. The nearby narrow return outside the east wall is excluded.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c25c4",
+      "record": "G14C25C4 MDS 5 m at [-100.34235788, 25.67339435]. In a 58 m square at the selected center compare the paired samples in the front oratory and the rear wall. The dome reaches about 18 m above the old under-building terrain, and is about 19 m above the newer center grade. Both surveys show a rise exceeding 4 m under the footprint. No tower at the summit was used.",
+      "use": "Surface for a historical check of the footprint and underlying slope in the 2007 LiDAR grid.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404307_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C25C4, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT at [-100.34235788, 25.67339435] WGS84. Select the isolated rectangular masonry building below the summit and southeast of Rafael J. Verger. In a 58 m square aligned 45 degrees east of north, fit the 4, 5, 6 and 7 m height envelopes. At 5 m the roof spans 31 by 39.5 m. Check the peak about 12 m forward of center, the inner court and the steps at the front.",
+      "use": "Bare earth in the 1.5 m roof-to-ground comparison. Estimate the chapel projection, elevations of the main roof and interior gallery, court opening, side returns and grade beneath the steps. The nearby narrow return outside the east wall is excluded. Sample the local terrain at 4 m intervals.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c25c4",
+      "record": "G14C25C4 MDT 5 m at [-100.34235788, 25.67339435]. In a 58 m square at the selected center compare the paired samples in the front oratory and the rear wall. The dome reaches about 18 m above the old under-building terrain, and is about 19 m above the newer center grade. Both surveys show a rise exceeding 4 m under the footprint. No tower at the summit was used.",
+      "use": "Bare earth for a historical check of the footprint and underlying slope in the 2007 LiDAR grid.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404321_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C25C4, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "url": "https://inah.gob.mx/boletines/en-proceso-restauracion-de-la-fachada-del-obispado-en-monterrey-nuevo-leon",
+      "use": "INAH 2025. Restoration of the main facade and dome.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://inah.gob.mx/images/boletines/2026/162/Boletin_162.pdf",
+      "use": "INAH, 16 April 2026. Additional work at the museum after restoration of the facade and cupola.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://lugares.inah.gob.mx/sites/default/files/2023-06/Mini%20gui%CC%81a-El%20Obispado_EN.pdf",
+      "use": "INAH, Nuevo León Regional Museum visitor guide. Square oratory, octagonal dome, ogee entry and interior arcade. Site plan excluded.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Antiguo_Obispado_o_Museo_Regional_de_Nuevo_Le%C3%B3n.JPG",
+      "use": "Brendablue77, 2012. Frontal view with four arches and an upper balcony flanking each side of the staircase.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Fachada_sur_poniente_del_Museo_Regional_de_Nuevo_Le%C3%B3n.jpg",
+      "use": "Dianava Ramírez 86, 2022. Southwest view showing retaining wall, side arch, staggered window openings and the exposed timber posts.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Antiguo_Obispado_o_Museo_Regional_de_Nuevo_Le%C3%B3n_6.JPG",
+      "use": "Mauriciosalinasmoreno, 2014. Courtyard looking back at the cream dome, deep window recesses, ochre drum, roof finials and lantern.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Antiguo_Obispado_o_Museo_Regional_de_Nuevo_Le%C3%B3n_8.JPG",
+      "use": "Mauriciosalinasmoreno, 2014. Round-arched interior patio walk with simple cylindrical supports and red collars.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Museo_Regional_de_Nuevo_Le%C3%B3n_(_El_Obispado_)_23.jpg",
+      "use": "Jacques Prefontaine, 2018. Corner view showing the timber gallery, red trim, railing and projecting roof.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.elhorizonte.mx/nuevoleon/estrena-el-obispado-nueva-cara-restauran-historica-fachada/5908987495/amp",
+      "use": "Vanessa Aguilar, El Horizonte, 9 October 2025. Post-restoration event photo confirms the stairs and silhouette at night. Temporary colored projection excluded.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305170",
+      "use": "INEGI, historical colour orthophoto G14C25C4, May 2007. Square diagonal roof, court opening and projected front below the separate summit lookout. Visual check only.",
+      "terms": "reference-only"
+    }
+  ]
+}
