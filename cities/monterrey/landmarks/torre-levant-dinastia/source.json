@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "id": "monterrey/torre-levant-dinastia",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Torre Levant Dinastía at Av. Puerta del Sol 205 in Residencial Dinastía / Cumbres, Monterrey, completed around 2015. Twin 29-story contemporary residential towers rising from a shared 3-level commercial plaza and parking podium with an elevated central pool terrace, charcoal and white concrete frames, aluminum window walls, and cantilevered balconies. June 2023 Open Buildings Temporal (tile_in1W4gABjiE.tif) locates the 80 m by 30 m diagonal podium (-43.7 deg NW-SE) between Puerta del Sol and Paseo de Dinastía and separates the 94.0 m SE shaft and 91.2 m NW shaft. Podium retail bays, terrace fittings, and night lighting are architectural estimates.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "1903900014905005 · Dinastía block flanked parallel by Av. Puerta del Sol (37 m SW) and Paseo de Dinastía (36 m NE).",
+      "use": "Verify block containment and generous setback from both parallel avenues.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 9432894 (7 ELEVEN SUC 1698 DINASTIA LEVANT, PUERTA DEL SOL 205, DINASTIA 3ER SECTOR).",
+      "use": "Confirm Levant Dinastía mixed-use commercial plaza address.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "tile_in1W4gABjiE.tif (2023-06-30) · -100.376220, 25.700320 WGS84. 30 m cut 79.8 m by 29.6 m at -43.7 deg; 85 m cuts isolate twin towers at (-100.376112, 25.700191) max 94.0 m and (-100.376387, 25.700422) max 91.2 m.",
+      "use": "Extract twin-tower separation, diagonal orientation, podium footprint, and heights.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.levant.mx/",
+      "use": "Levant Dinastía (INSAR / Gava Capital). Mixed-use twin residential towers over a commercial plaza with lap pool, clubhouse, and panoramic balconies."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://skyscraperpage.com/cities/?buildingID=96972",
+      "use": "SkyscraperPage record for Torre Levant Dinastía. Confirms completed ~2015, 29 floors in Residencial Dinastía."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.indalum.com.mx/",
+      "use": "Indalum architectural glazing reference for Levant Dinastía floor-to-ceiling aluminum window walls and glass balcony railings."
+    }
+  ]
+}
