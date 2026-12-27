@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "id": "monterrey/antiguo-santuario-de-guadalupe",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Original procedural study of the former Guadalupe sanctuary in Colonia Independencia. The raised porch, paired stair approaches, single striped tower, belfry, checkerboard pilasters, transverse chapel and ribbed dome follow the historic church after the 2026 color restoration. Use only on a supported city terrain surface. The site cannot be represented responsibly on a level standalone lot.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "Monterrey 19m 1903900011898002 FID 76971. 19e Jalisco FID 217149 1903900010630000008 and Tepeyac FID 219513 1903900010709800015. The old sanctuary is on the southern portion of the same block as the contemporary basilica, near Tepeyac.",
+      "use": "Check the host block and its relationship to the named street axes. Statistical references only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "DENUE 2991039. The parish office point is displaced across the street and northwest of the historic sanctuary. Do not fit the church to that point.",
+      "use": "Check the establishment name and street. The establishment pin is excluded from the fitted center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS at [-100.314412379, 25.657003755] WGS84. Inspect an 80 m square with local east rotated 169.45° from east. In the 2017 MDS minus MDT the 10.7 m return is about 25.6 × 51.5 m. The higher lobes lie at local (3.9, −19.2) and (−0.2, 15.3). At the narrow north front the stereo mass is smeared west, so use the other two epochs to locate the axis and crossing. The southern crossing is distinct from the newer basilica farther north.",
+      "use": "Surface in the 1.5 m roof-to-ground comparison. Use the narrow longitudinal return, cross arm, lower northern forecourt and Tepeyac boundary. Combine the two independent height checks for the belfry and crossing. Distinguish the transverse chapel wings from the taller tower. The clock, lantern, stair layout and small roof elements are interpretations.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m at [-100.314412379, 25.657003755]. October 2007. In the same axes, inside 26 m east and west of center, compare local Y from −25 to +27 m every 5 m. The center of the nave lies near X −2 m. The main rear crossing reaches 18.1 m at (−0.3, 13.1). The northern belfry is too narrow to resolve at this spacing.",
+      "use": "Surface for a historical check of the footprint and underlying slope in the 2007 LiDAR grid.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT at [-100.314412379, 25.657003755] WGS84. Inspect an 80 m square with local east rotated 169.45° from east. In the 2017 MDS minus MDT the 10.7 m return is about 25.6 × 51.5 m. The higher lobes lie at local (3.9, −19.2) and (−0.2, 15.3). At the narrow north front the stereo mass is smeared west, so use the other two epochs to locate the axis and crossing. The southern crossing is distinct from the newer basilica farther north.",
+      "use": "Bare earth in the 1.5 m roof-to-ground comparison. Use the narrow longitudinal return, cross arm, lower northern forecourt and Tepeyac boundary. Combine the two independent height checks for the belfry and crossing. Distinguish the transverse chapel wings from the taller tower. The clock, lantern, stair layout and small roof elements are interpretations. Sample the local terrain at 4 m intervals.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m at [-100.314412379, 25.657003755]. October 2007. In the same axes, inside 26 m east and west of center, compare local Y from −25 to +27 m every 5 m. The center of the nave lies near X −2 m. The main rear crossing reaches 18.1 m at (−0.3, 13.1). The northern belfry is too narrow to resolve at this spacing.",
+      "use": "Bare earth for a historical check of the footprint and underlying slope in the 2007 LiDAR grid.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "8662c_2023_06_30/tile_in1W4gABjiE.tif, EPSG:32614, bands 2 and 3, around [-100.314412379, 25.657003755]. 2023 numerical grid around this origin, same orientation. Limit to the taller connected cross at X −17…15 and Y −26…27 m. At presence above 0.29, compare transverse height profiles on the approach and at Y 9…18 m. The central return at (−1.5, −18) reaches 23.9 m, the crossing at (−1.8, 13.4) 17.5 m.",
+      "use": "Check the central axis, north entry, belfry position and approximate height of the crossing. Numerical presence and height only. Do not use these estimates for details or infer an exact cross height.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=monumento_icahe&table_id=1511",
+      "use": "Historic identity, porch arcade, side buttresses, lantern and raised stair approaches. Earlier finish, appearance only.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.arquidiocesismty.org/arquimty/primera-etapa-de-restauracion-del-santuario-de-la-virgen-de-guadalupe-en-la-colonia-independencia/",
+      "use": "Archdiocese. Identity of the building and first restoration stage.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.elporvenir.mx/cultural/concluyen-segunda-etapa-de-restauracion-del-antiguo-santuario/1019695",
+      "use": "2026 night appearance with amber bell openings.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.elhorizonte.mx/estilodevida/restauran-el-antiguo-santuario-de-guadalupe-en-monterrey/9174742043",
+      "use": "Restored ochre and deep red trim, front and side arch rhythm.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://reportenuevoleon.com/nuevo-leon/santuario-guadalupe-monterrey-historia/",
+      "use": "Historic stairs, portals and upper stages before the color restoration.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://virgendeguadalupe.org.mx/wp-content/uploads/2023/12/Expediente-Coronacion-de-la-Virgen-de-Guadalupe-MONTERREY-NUEVO-LEON-6-Diciembre-2023.pdf",
+      "use": "Distinguish the earlier demolished chapel, the surviving north to south sanctuary nave completed in 1908 and the later basilica. No architectural plans or figures copied.",
+      "terms": "reference-only"
+    }
+  ]
+}
