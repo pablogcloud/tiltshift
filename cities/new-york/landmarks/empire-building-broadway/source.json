@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "id": "new-york/empire-building-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of the 1897-98 Empire Building at 71 Broadway (also 69-73 Broadway, 1-5 Rector Street and 51-53 Trinity Place in the landmark record). MEASURED: the city footprint sets the plan, and 2017 lidar sets the cornice top (84.5 m above the Broadway sidewalk), 21st-storey roof (90.5 m), stair tower (97.5 m, matching the 319.99 ft city roof height), cooling equipment (103.5 m) and both south light courts. z=0 follows the Broadway sidewalk in the map terrain, which flattens the real fall to Trinity Place from about 3.9 m to 1.7 m, so basement shopfronts are shortened. ESTIMATED: floor levels, bay spacing, corner radius, ornament depth, colours, roof fixture sizes and lit rooms. Sign panels stay blank, the carved entrance eagles are left out above plain globes, and flagpoles carry no banners.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 584348, BIN 1000810",
+      "use": "Plan, Rector Street orientation, 319.99 ft roof height, construction year and replacement mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000210006, 71 Broadway",
+      "use": "Address, single building on the lot, year 1898 and floor count cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-lidar",
+      "record": "20170504_980195.copc.laz, returns within 50 m of the site",
+      "use": "Street grades, cornice, 21st-storey roof, stair tower, cooling equipment heights and light court extents.",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/index.html",
+      "terms": "NOAA-9306",
+      "termsUrl": "https://www.fisheries.noaa.gov/inport/item/64728"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-dem",
+      "record": "Compiled New York terrain grid at the site",
+      "use": "Vertical offset between the anchor and the Broadway sidewalk, and the Rector Street slope.",
+      "url": "https://data.usgs.gov/datacatalog/data/USGS%3A3a81321b-c153-416f-98b7-cc8e5f0e17c3",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1933.pdf",
+      "use": "LPC report LP-1933: identity, aliases, storey groups, materials, entrance, loggias, 1928-30 21st storey and elevator tower. Photographs viewed for bay rhythm, balconies and corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC 2024 overhead orthoimagery. Checked the pale eastern roof with four vents, long stair tower, four-fan cooling bank, round brown tank, south light court, angled Broadway corner and planted western terrace. Viewed only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Empire_Building_71_Broadway_entrance.jpg",
+      "use": "2012 entrance photograph: paired columns, globes, arch, blank-panel position, flagpoles and seven-window Broadway rhythm."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Elizabeth_Berger_Plaza_11_-_71_Broadway.jpg",
+      "use": "Trinity Place entrance, louvre and pale granite above a gray base."
+    }
+  ]
+}
