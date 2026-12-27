@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/pier-11-wall-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original low-poly model of the NYC DOT ferry pier at the foot of Wall Street, without vessels. Measured from NYC planimetric outlines and USGS lidar: position, deck, outer platform, four barges, gangway lines, the original canopies, the tilted roof (8.15 m to 7.0 m NAVD88 over a 2.15 m deck), guide piles, lamp heights and the flagpole (highest return 14.6 m NAVD88, about 12.5 m above the deck). Spacing above the deck is kept, while the deck stands 1.7 m above the map's river and slopes to its lower shore. Barge freeboard is reduced to about 0.7 m. The lidar predates the south canopy and the outer north canopy: both are estimates that repeat the surveyed canopy section and its 3.25 m bay. The south one starts at the terminal wall line and has ten bays, and the outer north one repeats the surveyed 39 m length beyond the gangway. Also estimated: wall positions under the roof, glazing bays, benches, cabin, signs, railings, mast heights, colors and lit panes. A lamp that stood where the south canopy now runs is left out. The fifth barge in the lidar is left out because it is absent from the 2024 references. Working barges, vessels, all lettering, seals, advertising and the artworks at the entrance and outer platform are left out. The outer platform is a plain deck.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "Source IDs 21280000029, 21280000026, 21280000027, 21280000015, 21282000023 and 21280000031",
+      "use": "Placement, pier edges, outer platform, barge and gangway outlines, covered roofs, esplanade joins and masks.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1087760",
+      "use": "Terminal and attached canopy outline, building replacement mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT returns within 100 m of the pier, all depths",
+      "use": "Deck, roof plane, canopy, barge platform, ramp, guide pile, lamp and flagpole heights and positions.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYS ITS Geospatial Services, Spring 2024 orthoimagery. Overhead check, spring 2024. Four barges with zigzag walkways and boarding ramps, one pale tilted terminal roof, four panelled canopies, a detached outer platform and no fifth barge. Used for facts and comparison. Model coordinates come from the survey records or stated estimates."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Pier_11_November_2024-1.jpg",
+      "terms": "reference-only",
+      "use": "Pier 11 November 2024-1. Barge hulls, guide piles, fender piles, lanterns and slatted northeast wall, 20 November 2024."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Pier_11_November_2024-3.jpg",
+      "terms": "reference-only",
+      "use": "Pier 11 November 2024-3. Leaning canopy columns, gangway truss, timber fenders and roof masts."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Pier_11_November_2024-4.jpg",
+      "terms": "reference-only",
+      "use": "Pier 11 November 2024-4. Barge platform, railings, pile collars and blank form of the slip sign."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Pier_11_November_2024-6.jpg",
+      "terms": "reference-only",
+      "use": "Pier 11 November 2024-6. Fifth slip has a gate but no barge."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Pier_11_November_2024-7.jpg",
+      "terms": "reference-only",
+      "use": "Pier 11 November 2024-7. Slate end bay, west entrance, girder, eave beams and door layout."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Pier_11_November_2024-8.jpg",
+      "terms": "reference-only",
+      "use": "Pier 11 November 2024-8. Hangar door glazing grid, east entrance and south eave."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Pier_11_November_2024-9.jpg",
+      "terms": "reference-only",
+      "use": "Pier 11 November 2024-9. Flagpole with yardarm, paired benches, curved lamps and canopy rhythm."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Pier_11_November_2024-10.jpg",
+      "terms": "reference-only",
+      "use": "Pier 11 November 2024-10. Canopy frame, translucent panels, timber benches and mesh railing."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/Pier_11/Wall_Street",
+      "terms": "reference-only",
+      "use": "Pier 11/Wall Street, Wikipedia. Identity, five named landings, terminal completed in 2000, about 2,100 square feet, hangar door about 45 feet wide, and continued ferry use."
+    }
+  ]
+}
