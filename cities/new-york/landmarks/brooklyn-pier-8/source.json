@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "new-york/brooklyn-pier-8",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 8 of the Brooklyn Marine Terminal, the former Port Authority pier between Piers 7 and 9A, with its single transit shed. The model supplies only this pier, its shed, the truck dock and short ramps at the shore end, and two floodlight poles. It replaces one survey building and one survey pier deck. Piers 7 and 9A, the bulkheads and the paved upland stay with the map. Measured from city and federal survey data: shed and deck outlines, the three ridges at 11.1 m above the deck, the gutters at about 7.4 m and eaves at about 7.2 m, the dock canopy, 12.2 m ridge vent spacing, vent size, the 0.85 m step from deck to upland, and the pole positions and heights. The deck is drawn 0.95 m above the map's flat upland. The survey puts it about 2.6 m above datum, so the drop to the water is reduced. The north apron is level with the land on site and eases down here to meet the map. Estimated by eye from photos and the overhead view: colors, roll-up door count and size, bollard and pile spacing, translucent roof panel size, weathered roof patches, front openings, glass block, fins, office windows, ramp widths and night lighting. No photo of the west end was found, so its three doors are a guess based on the sides. Left out: vessels, parked vehicles, shipping containers, trailers, the rooftop aerials other than one, and all signs and lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3397711, DOITT ID 1161863",
+      "use": "Shed outline, position and 38.84 ft survey roof height. BIN 3397716 and 3426935 were checked as neighbors.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 19280000043",
+      "use": "Pier deck outline and 8.31 ft deck elevation. The adjoining bulkheads 19282000118 and 19282000120 were checked for the shoreward end.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity returns within about 145 m of -74.0043, 40.6903, octree depths 0 to 8",
+      "use": "Ridge, valley, eave, canopy, deck and upland heights, ridge vent spacing and size, and the two floodlight poles. Data available from U.S. Geological Survey, National Geospatial Program.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://edc.nyc/sites/default/files/2024-10/NYCEDC-BMT-Public-Workshop-1-Info-Boards-Final.pdf",
+      "terms": "reference-only",
+      "use": "Pages 15, 16, 18 and 19. Names and locates Pier 8 between Piers 7 and 9A, reports fair condition and U.S. Customs in the warehouse. Photos show the blue corrugated walls, roll-up doors, bollards, timber edge, gabled front, fins, windows, glass block and truck dock canopy."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, City of New York 2024 orthophoto. Three parallel gables, two dark gutters, paired translucent roof panels on every slope, a row of vents on the middle ridge only, a newer metal patch at the northwest corner, weathered patches and narrow aprons on three sides."
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/arch_reports/950.pdf",
+      "terms": "reference-only",
+      "use": "Figure 8 on PDF page 82, 2006. Three blue gables in profile, the office gable in the middle, floodlight pole and regular doors along the north side."
+    },
+    {
+      "kind": "reference",
+      "url": "https://edc.nyc/project/brooklyn-marine-terminal",
+      "terms": "reference-only",
+      "use": "City management of the terminal and planned repairs to Piers 7, 8 and 10."
+    }
+  ]
+}
