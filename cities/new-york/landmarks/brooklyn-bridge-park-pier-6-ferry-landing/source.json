@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "id": "new-york/brooklyn-bridge-park-pier-6-ferry-landing",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Atlantic Avenue ferry landing on the south side of Brooklyn Bridge Park Pier 6: the floating barge, its canopy, boarding ramps and guide piles, and the gangway to the bulkhead. Ferries, the pier deck, the promenade and its railings are not included. It replaces only the surveyed barge and gangway deck, and no building. Measured: position, orientation, the 27.4 by 10.4 m barge outline, and the 14.8 by 3.5 m gangway come from the city survey. The survey puts the barge deck at 1.53 m and the bulkhead at 1.81 m. The deck is drawn 1.1 m above the river and the gangway meets the shore at about 0.5 m, because the map's shore is flatter than the real one. Estimated by eye from photos and general descriptions of the city's ferry landings: canopy size (about 21.8 by 9 m) and height (about 5.1 m above the deck), its nine bays and steel frame, the four end piles (0.92 m across, tops 5.6 m above the deck), pile collars, fender frames, berth and ramp positions, gangway truss depth, gate frame, cabinets, benches, screens, railings, colors and lighting. Left out: four separate mooring piles in the river west of the barge, because no approved survey record for them was found. The banner is blank, with no signs, lettering or logos. Overhead check: the city's 2024 orthophoto was inspected by eye and not traced or measured.",
+  "sources": [
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC OTI 2024 orthophoto (exact flight date not stated): one white ribbed canopy over most of the barge, two pile positions at each end, two boarding ramps on the river side, one gangway to the bulkhead near mid-barge, four separate piles farther west and no moored ferry."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_Park_td_(2022-11-27)_014_-_Pier_6_NYC_Ferry.jpg",
+      "terms": "reference-only",
+      "use": "November 2022 condition: white scalloped fabric canopy with a low shore eave, dark guide piles, bowed aluminum gangway truss, inner ramps, gate frame and banner."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_Park_td_(2022-11-27)_016_-_Pier_6_NYC_Ferry.jpg",
+      "terms": "reference-only",
+      "use": "November 2022 condition: canopy end arch and branching struts, pile collars, gray hull and small lights under the canopy."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:NYC_Ferry_Atlantic_Avenue.jpg",
+      "terms": "reference-only",
+      "use": "June 2017 river side: berth recess, white-sided boarding ramp, gray fender frames with black cylinders, deck rails and life ring."
+    },
+    {
+      "kind": "reference",
+      "url": "https://ferry.nyc/routes-and-schedules/south-brooklyn",
+      "terms": "reference-only",
+      "use": "Landing name, active listing on the route page and covered waiting area, checked December 2026."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.brooklynbridgepark.org/places/pier-6",
+      "terms": "reference-only",
+      "use": "Ferry dock on the southern edge of Pier 6."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/article/2021/06/floating-ferry-landings-help-solve-nyc-transit-travails",
+      "terms": "reference-only",
+      "use": "Typical landing: 35 by 90 ft steel barge, 30 to 36 in. guide piles with deck collars, aluminum gangway on a freestanding bent, fenders and tension canopy. Does not describe Pier 6 itself."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "status New, elevation 5.032809, shape_area 3665.88276497 (source_id is 0.0, so not unique)",
+      "use": "Barge and gangway outline, position, orientation and deck elevation.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 19282000122.0",
+      "use": "Bulkhead edge and elevation where the gangway lands.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
