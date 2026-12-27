@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/77-water-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original interpretation of 77 Water Street, also addressed 1 Gouverneur Lane, 77-93 Water Street and 78 Front Street. It shows the intended finished form of the apartment conversion. In December 2026 the building was still a construction site, so scaffolding, hoist, sidewalk shed, fence and crane are left out. Measured from NYC Open Data: 52.65 by 35.16 m outline, position, bearing and 106.6 m original roof. The 130.76 m top follows the single 429 ft proposed height in the city enlargement filing, read as height above local ground. Estimated: the crown's plan, setbacks, balcony angles and storey heights, with the Front Street half mirrored from the Water Street rendering. Also estimated: 3.66 m floor pitch, 10.2 m arcade, column size, pane count, lobby and mezzanine plan, planting, colors, lit rooms and the low roof plant. The open thirteenth floor is documented on Water Street and assumed on the other three sides. The 2024 overhead view predates the enlargement, and the 2025 state layer is blank here, so no overhead photo confirms the new roof. The old tanks, cooling towers and replica aircraft are gone from the roof. Plaza sculpture, pools, the adjoining plaza, signs and lettering are omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 575710, BIN 1000863",
+      "use": "Rectangular outline 52.65 by 35.16 m, orientation, position, 349.73 ft original roof and replacement point.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000330001",
+      "use": "Lot address 77 Water Street, one building, 26 original floors and 1969 date.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "use": "New York State ITS 2024 orthophoto, exact flight date not stated. Bounds -74.0092,40.7034,-74.0072,40.7050. Shows the roof before enlargement: plain rectangular outline, pale coping, two round tanks, a two-fan cooling tower, stair block and clear streets on all sides. Used to check orientation and neighbors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://data.cityofnewyork.us/resource/w9ak-ipjd.json?job_filing_number=M01157498-I1",
+      "use": "NYC DOB enlargement filing. Facts only: 26 existing and 33 proposed stories, 373 ft existing and 429 ft proposed height, 647 homes, permit active in December 2026."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.6sqft.com/162-affordable-apartments-available-at-fidi-office-to-rental-conversion-from-1056-month/",
+      "use": "Published city housing agency rendering of the Water Street front. Six bays, white spandrels, open thirteenth floor, glazed mezzanine behind the columns, planted roof edge and set back glass crown with angled end balconies. Judged by eye."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ccm.nyc/77-water-street",
+      "use": "Construction manager's page and site photos. Seven added floors, old roof equipment removed, steel frame set back from the roof edge above a tall open level."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hushstreet.com/whats-being-built-in-the-financial-district/",
+      "use": "Status in December 2026: under construction, completion expected in 2027. Alternate address 1 Gouverneur Lane."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkyimby.com/wp-content/uploads/2022/08/77-Water-Street-%C2%A9-John-W.-Cahill-CTBUH-2-671x1200.jpg",
+      "use": "Street view before conversion. Six by four bays, continuous window strips, white corner posts, tall square columns, dark Front Street base and open Old Slip arcade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/financial-district/77-water-street/191236",
+      "use": "Alternate addresses 77-93 Water Street and 78 Front Street, 33 floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://apops.mas.org/?p=2050",
+      "use": "Arcade and plaza description, used to identify the public art and pools that are left out."
+    }
+  ]
+}
