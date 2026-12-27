@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "new-york/201-pearl-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original MIT geometry for 201 Pearl Street, the 2007 tower whose tax lot is labelled 211 Pearl Street. Measured from city records: street outline from the footprint, and from the 3-D Building Model the 20.9 m street wall, 14.2 m pool hall, 10.6 m rear wing, tower plan with two recesses, 82.2 m main roof, 85.9 m Maiden Lane end, 87.2 m plant room and 97.2 m equipment enclosure. The roof model lies 0.95 m south of the footprint record and is moved onto it. The footprint gives a single roof height of 90.09 m and a published listing 94 m. Estimated: 21 even tower levels, window bays, balcony reach, storefront and window heights, brick wing divisions, the 17.1 m top and 7.6 m width of the preserved 211 Pearl front, rooftop equipment, courtyard elevations, colors and lit rooms. The Maiden Lane base bays follow the Pearl Street corner and the related 2 Gold Street base. No sign lettering, logos or street art.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1107962, BIN 1087832",
+      "use": "Street outline, placement, replacement mask and 295.57 ft roof height cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1107962, new-york/3/-3_-7/33",
+      "use": "Tower plan, setbacks, recesses and roof tier heights, moved 0.95 m north to match the footprint",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000690006",
+      "use": "Lot label 211 Pearl Street, 28 floors, one building, built 2007",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "use": "NYS ITS overhead orthophoto, spring 2024. Observed the taller Maiden Lane end with a slot behind its parapet, octagonal equipment well in a pale enclosure, dark plant room beside it, pale terrace with loungers and planting along Pearl Street, gridded blue glass pool roof, podium terraces and the hotel touching the northeast wall. Not traced or measured."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2018/MapServer",
+      "use": "NYS ITS overhead orthophoto, 2018. Clearer light on the pool roof, tan podium terraces and equipment well. Same roof layout as 2024."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nybits.com/apartments/201_pearl_st.html",
+      "use": "Building name 201 Pearl Street, 28 floors, 189 units, built 2007, managed by TF Cornerstone."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cityrealty.com/nyc/financial-district/211-pearl-street/18920",
+      "use": "Address aliases 201 to 209 Pearl Street and 99 to 105 Maiden Lane. Its street photo carries a Google watermark and was excluded as a modeling reference."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/financial-district/2-gold-street/review/33721",
+      "use": "Relationship to the separate 2 Gold Street tower, similar base, preserved 211 Pearl Street front and architect of the complex."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.amny.com/news/real-estate-tidbits-from-the-seaport/",
+      "use": "Second phase of the 2 Gold Street project at the corner of Maiden Lane, with shared terraces and pool."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/201-pearl-street/20698",
+      "use": "Published 94 m height and 28 floors from the search listing, used as a cross-check. The page refused automated access."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/?p=6314",
+      "use": "Preserved 1830s front at 211 Pearl Street: three window bays, four upper floors, stone lintels and a garage opening."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://us1.discourse-cdn.com/flex019/uploads/yimby/optimized/2X/0/0f4e658240113e6afd026c3d919e6f8b76dc3d46_2_750x1000.JPG",
+      "use": "Forum photo of the Pearl Street wall: cream brick corner, red brick wing with window groups of three, four and three, and the lower old front."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://us1.discourse-cdn.com/flex019/uploads/yimby/optimized/3X/a/7/a76f36183b8ae7882c06ddbeea8e66b5144398fe_2_706x1000.jpg",
+      "use": "Forum photo from Maiden Lane: dark brick with punched windows, glazed corner and top floors, two balcony stacks, roof frame."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://us1.discourse-cdn.com/flex019/uploads/yimby/optimized/2X/6/69aef349d1f435ec4567c9bb43cec23094bad347_2_1332x1000.jpg",
+      "use": "Forum photo from Platt Street: balconies every second floor, staggered heater grilles and blank paneled northeast wall."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/1024x/webp/a/a9/a92ffdd0d49ac5adc024b325668ae61926bef398/215-pearl-street-2.jpg",
+      "use": "Construction photo of the neighboring hotel showing the full Pearl Street tower face and balcony rhythm."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://d2vzzrt96cc2ja.cloudfront.net/building-images/d72946c9-5e38-4400-9c51-63d4b6d6e433.webp",
+      "use": "Street photo from Maiden Lane and Gold Street: glazed pool hall and the stone and brick base of the related tower."
+    }
+  ]
+}
