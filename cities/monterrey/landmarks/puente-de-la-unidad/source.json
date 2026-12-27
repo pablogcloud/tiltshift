@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "id": "monterrey/puente-de-la-unidad",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Puente de la Unidad, Río Santa Catarina. A local city study only. The compact 8 m terrain sample at the point of placement is 590.75 m. The visible road rises from about 599.5 to 607.8 m and the mast top measures about 732.6 m in the 2017 survey. Earlier LiDAR shows the same elevated reach. The engineering study gives a 133 m mast above the deck and 155 m from its footing, a 60 degree tilt, a 5 m shaft width and bays of 71.9, 186 and 46.5 m. The consultant rounds the stayed span to 187 m. Nominal published widths differ. Use a tapered 28 to 34 m overall envelope from the surface fit and design references. Two planes of thirteen stays and a pair of vertical rear cables. A short schematic road test beneath the crossing omits the portion of Morones Prieto east of the central intersection. The outer ramp heights are adjusted by less than 0.3 m at the two bank joins to meet the 8 m terrain. Independent original estimates for eye diameters, mast curvature, cable stations, brackets, deck cross section, illumination and piers. Side ramps follow the sampled surface to the road. The north end stops at the joint with the next viaduct. Separate approach roads, terrain and clipping masks need integration in a full pack before release. No bridge or road is displaced in the local test. No art, lettering or signs.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19sil FIDs 7793 and 4781. 19e FIDs 232784, 234127, 100736, 234129, 232487, 100732, 242067 and 243262. Crossings of Rogelio Cantú Gómez and Humberto Lobo with Morones Prieto and Antonio L. Rodríguez.",
+      "use": "Check identity, axis and the two roads beneath the bridge. Approximate context for a local test only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "WGS84 −100.38017631, 25.66805609. G14C25C4. Sample the visible deck in a 24 m strip from station −90 to 250 m and fit the elevated centerline between stations 50 and 210 m. Inspect the ±8 m mast window and ramp returns to grade. Stereo source dated 2 February 2017.",
+      "use": "Estimate surface alignment, approach lengths, grades, width, mast plane and upper return.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "WGS84 −100.38017631, 25.66805609. G14C25C4. Compare ground at station 0 and each support with the overlying surface and sample a 768 m square centered here.",
+      "use": "Compute vertical datum, bank, streambed and support heights. Also generate local 8 m BH01 terrain for the city study.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c25c4",
+      "record": "WGS84 −100.38017631, 25.66805609. G14C25C4 5 m MDS. Historical survey in the 100 m square south of the deck intersection and on the 186 m north span.",
+      "use": "Independent 2007 check of elevated deck and peak at the rear of the pylon.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404307_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C25C4, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c25c4",
+      "record": "WGS84 −100.38017631, 25.66805609. G14C25C4 5 m MDT. Same southern mast and main span window.",
+      "use": "Historic vertical control for comparison with the later surface.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404321_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C25C4, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.systra.com/ibt/project/puente-de-la-unidad-monterrey-mexico/",
+      "use": "SYSTRA IBT. Designer confirms 304 m total, 187 m main span, variable width, four lanes and a central walkway, concrete pylon inclination and 13 sets of stays. Use published metric figures only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Monterrey-Puente.jpg",
+      "use": "Comisión Mexicana de Filmaciones, 2014-01-13 13:11:51. Pale inclined mast, circular perforations, ramp through the base and narrow red edge rail."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Puente_Atirantado.jpg",
+      "use": "José Rodolfo Espinosa, 2015-09-27. Single backward-leaning pylon and split approach lanes over the river."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Puente_Atirantado_39.jpg",
+      "use": "Valdez Lopez, Publication March 11, 2007. Splayed base frames a traffic opening."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Tirante_puente_atirantado_cable-stayed_bridge.JPG",
+      "use": "Magnus Colossus, 2006-03-30. Stay cables enter prominent metal sleeves and shoe plates."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Puente_Atirantado_o_Puente_de_la_Unidad.jpg",
+      "use": "Rick González, 2015-07-30. Central pedestrian route flanked by repeated cables in paired planes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305170",
+      "use": "INEGI. Single inclined mast at southern end of the main crossing. Ramps diverge beyond it. Qualitative observation only. No tracing or image measurements."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.academia.edu/39141977/UNIVERSIDAD_AUTONOMA_DE_NUEVO_LEON",
+      "use": "José Luis González Gámez, Facultad de Ingeniería Civil, UANL. Thesis distinguishes 133 m above deck from 155 m above footing. The three bays are 71.90, 186 and 46.50 m. The 5 m wide white mast has two vertical backstays and a lower opening for Morones Prieto. Nominal deck width differs from the consultant. Engineering facts only, no drawings copied."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://aplicativos.sanpedro.gob.mx/transparencia/actasSesiones/actaCabildo_22082023_N7B36O3LLW.pdf#page=79",
+      "use": "San Pedro Garza García. Municipal confirmation of VSL stays completed in 2003, joint maintenance and the two municipalities."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Puente_atirantado.PNG",
+      "use": "Supaman89 at English Wikipedia, 28 January 2007 (original upload date). Cold white harp stays, glowing rims at the two circular openings, red aviation light on the tip. Historical lighting reference."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Puenteatirantado015.JPG",
+      "use": "Valdez López. Two vertical backstays anchored into separate niches in the narrow south edge. The rear curve flattens to a straight run high on the mast."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Puenteatirantado021.JPG",
+      "use": "Valdez López. Tricolor lighting was for Independence Day. Excluded from regular nighttime appearance."
+    }
+  ]
+}
