@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/25-water-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "25 Water Street, also marketed as SoMA, formerly 4 New York Plaza. The city lot label is 115 Broad Street and all three refer to BIN 1000007. Original model of the completed 2025 residential conversion. The plan follows the city footprint, with small jogs under 0.8 m merged. The 86.0 m brick roof comes from the older city roof survey. The 121 m crown is a published figure, and the 128 m bulkhead is an estimate informed by the 427 ft permit height. No survey of the ten added storeys was found. Their plan, setbacks, faceted ends, south wing and floor heights are estimates by eye, as are the two light courts (sized from a published total near 3,000 sq ft), window spacing, pool, planting, tanks and roof plant. The hoist bay on the north face is shown finished to match its neighbors. The ground floor, east face and south side lack clear photographs of the finished work and are inferred. Room lighting is illustrative. Signs are omitted. The raised walk on Broad Street lies outside the footprint and is not modeled. The newest city overhead photo, from 2024, shows construction.",
+  "sources": [
+    {
+      "kind": "reference",
+      "url": "https://data.cityofnewyork.us/resource/w9ak-ipjd.json?bin=1000007",
+      "terms": "reference-only",
+      "use": "DOB NOW job M08013214 for 25 Water Street. Vertical enlargement and residential conversion, 22 to 33 storeys and 321 to 427 ft."
+    },
+    {
+      "kind": "reference",
+      "url": "https://data.cityofnewyork.us/resource/pkdm-hqz6.json?bin=1000007",
+      "terms": "reference-only",
+      "use": "Certificates of occupancy issued February and July 2025 for 1,320 homes at 25 Water Street, BIN 1000007."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/25_Water_Street",
+      "terms": "reference-only",
+      "use": "Former name 4 New York Plaza, 1969 origin, 22 original floors, painted brick and conversion history."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.skyscrapercenter.com/building/soma/47104",
+      "terms": "reference-only",
+      "use": "Published 121 m (397 ft) height and 32 floors, read from a search summary because the page refused direct access."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.fieldcondition.com/blog/2025/5/9/construction-update-25-water-street-soma",
+      "terms": "reference-only",
+      "use": "April and May 2025 photos. White brick, 1969 slits above banded windows, two metal storeys, open amenity level, seven crown floors, faceted ends, west pool, tanks and white frame."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.architecturalrecord.com/articles/17512-in-manhattan-cetraruddy-transforms-an-aging-office-building-into-much-needed-housing",
+      "terms": "reference-only",
+      "use": "Two light wells totalling about 3,000 sq ft, ten-storey metal and glass addition and light gray paint."
+    },
+    {
+      "kind": "reference",
+      "url": "https://metroloft.com/project/soma/",
+      "terms": "reference-only",
+      "use": "Project identity, 2025 completion, 32 storeys and the developer's exterior rendering for the finished crown and roof screens."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "2024 NYC OTI overhead photo during construction. Crown set in from both ends, angled ends, south wing with three fans, dark light courts either side, and the tower at 125 Broad Street hard against the south wall."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer",
+      "terms": "reference-only",
+      "use": "2022 NYC OTI overhead photo of the original roof before the addition."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1000007, DOITT 655190, 4 New York Plaza",
+      "use": "Exact plan, bearing, center, replacement mask and 1969 construction year. The 303.14 ft roof height predates the conversion.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000050010",
+      "use": "Lot address 115 Broad Street, one building, 1969 and 32 current floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 655190, ten roof planes in new-york/3/-3_-8/1",
+      "use": "Original main roof at 86.0 m and corner bulkheads near 92.3 m.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
