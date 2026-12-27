@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "id": "new-york/bay-ridge-ferry-landing",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "The Bay Ridge ferry landing on the north side of the American Veterans Memorial Pier at 69th Street, Brooklyn: the floating barge, its canopy, the gangway and the mooring piles only. The pier itself stays with the survey map. No building is replaced and no vessel is modeled. Measured: position, bearing and plan outline of the barge (27.5 by 11.1 m) and gangway (3.4 m wide, 24 m long), and the pier deck elevation of 6.88 ft, about 2.1 m, all from one city survey record. Estimated by eye: barge freeboard, canopy extent and height, rib count, pile positions and heights, gangway slope and truss, gates, fenders, rails, benches, cabinets, colors and night lighting. The map draws the pier deck nearly at water level, so the gangway meets it at about 1 m instead of the surveyed height, and a short ramp that is not on the real pier closes the gap. A small water-colored panel covers bare ground under the gangway where the survey deck is cut. The survey datum is not the river surface, so heights above the water are approximate. The barge is drawn at one fixed tide. The canopy section, truss pattern and deck fittings follow the standard landing design seen at another stop, since no clear eye-level photo of the finished Bay Ridge landing was found. Banners, signs, logos and lettering are left out.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 19280000015",
+      "use": "Plan outline, position and bearing of the ferry barge and gangway, the adjoining pier edge and the pier deck elevation.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "use": "New York State ITS 2024 orthoimagery, capture day not confirmed. Viewed top-down for facts only: white ribbed canopy over most of the barge with open deck at both ends, two square gate frames and small fender panels on the north side, a pile pair at each end of the barge, two free piles farther north, and a pale gangway with side trusses meeting the pier at right angles. No tracing or pixel measurement.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://ferry.nyc/routes-and-schedules/landing/bay-ridge/",
+      "use": "Identity, address at American Veterans Memorial Pier and covered waiting area.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.mgmclaren.com/projects/nyc-ferry-landings/",
+      "use": "Engineer's page on the standard landing: floating barge, canopy, steel piles, fenders, and a hinged gangway carried on its own pile cap. Its Rockaway photo was viewed for the general look of the arched canopy, truss gangway and dark piles.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://dos.ny.gov/system/files/documents/2018/10/october122016misc.pdf",
+      "use": "Search extract only: typical landing barge size of 35 by 90 feet, agreeing with the city survey outline.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://brooklynreporter.com/story/photos-local-pols-tour-bay-ridge-ferry-landing-construction-site/",
+      "use": "Landing under construction at the 69th Street pier in March 2017, with dark steel piles in place.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.silive.com/nyc/2026/10/nyc-ferry-to-raise-ticket-prices-starting-this-month-see-the-new-fares.html",
+      "use": "Search extract only: NYC Ferry operating with new fares in October 2026.",
+      "terms": "reference-only"
+    }
+  ]
+}
