@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/whitney-museum",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "99 Gansevoort Street. NYC footprint and 2017 lidar give an approximately 86 m long gallery front, east decks at 24.8, 32.1 and 38.7 m above local grade, clerestories near 47 m, north service roof around 50 m and plant to 56 m. The footprint record’s low roof does not describe the stepped building. Lobby recess, steel panel spacing, exterior stair runs, glazing, roof equipment details and sloped folds are estimates. Adjacent building and High Line left to the map.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1256125, BIN 1089239",
+      "use": "Museum footprint, orientation and replacement of 3/-3_0/75. Low recorded roof excluded.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006440005",
+      "use": "Owner, museum class and nine-story count including service space.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-lidar",
+      "record": "NOAA Digital Coast 9306, 20170504_980207.copc.laz, EPSG:6347 within 65 m of 583680.85, 4510322.10",
+      "use": "Ground, roof levels, setbacks and plant. 2017 survey, unsuitable for critical use.",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/index.html",
+      "terms": "NOAA-9306",
+      "termsUrl": "https://www.fisheries.noaa.gov/inport/item/64728"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC Orthos 2024, City of New York, level 20 columns 308718–308723 rows 394139–394142. Parallel white roof monitors south of six fans, three descending east decks and separate lower roof northeast. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://whitney.org/about/our-building",
+      "terms": "reference-only",
+      "use": "Museum photos and account of High Line terraces, upper glazing and exposed flights."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.guidafinestra.it/media/153113389-8f88974c-542d-4dad-b6f8-e321042eb3a9.jpg",
+      "terms": "reference-only",
+      "use": "Two rows of punched office windows under the projection and vertical panel joints."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.artandobject.com/sites/default/files/styles/gallery_item/public/whitney-museum-american-art-november-2019.jpg?itok=Zxofqp2M",
+      "terms": "reference-only",
+      "use": "Southwest corner, setback lobby, long projecting river window and sloping gallery shell."
+    },
+    {
+      "kind": "reference",
+      "url": "https://media.architecturaldigest.com/photos/561555266a662058513500bd/master/w_1024%2Cc_limit/the-architects-eye-whitney-museum05.jpg",
+      "terms": "reference-only",
+      "use": "V supports below street canopy and recessed entry."
+    },
+    {
+      "kind": "reference",
+      "url": "https://whitneymedia.org/assets/image/648797/large_schenck_whitney_2014_09_17_dsc_9261.jpg",
+      "terms": "reference-only",
+      "use": "Whitney construction photo, west-facing stacked windows and service tower."
+    }
+  ]
+}
