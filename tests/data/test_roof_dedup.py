@@ -107,8 +107,12 @@ class CompareTests(unittest.TestCase):
                 for i in ([0, 1] if folder == before else [1]):
                     x = 511.5 + i
                     t = Tile(3, i, 0)
+                    if i == 1:
+                        # The podium covers more of the lost area, but the
+                        # other tower is a much closer match to its outline.
+                        t.building((x, 10), 1, 0, 1, 3, [(3, list(rings(sh.box(x-20, 0, x+20, 20))))])
                     t.building((x, 10), 1, 0, 3, 10, [(10, list(rings(sh.box(x-5, 5, x+5, 15))))])
                     t.save(folder / "3" / f"{i}_0.bkt")
             self.assertEqual(list(compare(before, after)), [
-                ["test", "0_0:0", "1_0:0", 10, 10, .9, .9, 10]
+                ["test", "0_0:0", "1_0:1", 10, 10, .9, .9, 10]
             ])

@@ -80,14 +80,17 @@ def compare(before, after):
             if not row or not row[0].area:
                 raise ValueError(f"Inspect changed complex roof {key}")
             p, height = row
-            best, match, top, area = 0, "", "", 0
+            best, match, top, area, score = 0, "", "", 0, 0
             for u in range(x - 1, x + 2):
                 for v in range(y - 1, y + 2):
                     for address, q, h in nearby(u, v):
                         if p.intersects(q):
                             overlap = p.intersection(q).area
-                            if overlap > best:
-                                best, match, top, area = overlap, address, h, q.area
+                            # A whole podium can also cover the lost roof.
+                            # Prefer its actual counterpart over a larger host.
+                            iou = overlap / (p.area + q.area - overlap)
+                            if iou > score:
+                                best, match, top, area, score = overlap, address, h, q.area, iou
             yield [old["id"], key, match, height, top, round(best / p.area, 5),
                    round(best / area, 5) if area else 0, round(p.area - best, 2)]
 
