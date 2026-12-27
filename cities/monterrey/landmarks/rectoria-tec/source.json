@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "id": "monterrey/rectoria-tec",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Rectoría del Tecnológico de Monterrey. The 1954 library building has a long east-west axis. Its framed west field, 32.4 × 7 m per the campus magazine, is deliberately left as stone cladding. No protected artwork, lettering or logos. Model the renovated glass vestibule, split stair and mezzanine under the upper volume, side sunshades, high stair enclosures and rear grid. Exclude CETEC, the pool, quadrangle and walks. INEGI historical imagery shows a flat roof interrupted near the center. No post-renovation vertical overhead located in INEGI, OpenAerialMap, the Commons building collection or the renovation portfolios. Recess depth, equipment, side stair positions, fin divisions, lighting and survival of historic rear details are estimates.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1903900012010005, Tecnológico de Monterrey main campus",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.29085, 25.65145 WGS84. Select the free-standing 13 m rectangular roof within 34 m of center, between the east-west classroom blocks and north of the twin leaning towers. Sample inside the central 44 × 28 m. Stereo input 2 February 2017.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. The median roof return rises 13.5 m over ground and peaks near 13.8 m. The terrain changes by 0.5 m across the building. The northern and southern canopy returns merge with the roof at lower thresholds.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.29085, 25.65145 WGS84. Select the free-standing 13 m rectangular roof within 34 m of center, between the east-west classroom blocks and north of the twin leaning towers. Sample inside the central 44 × 28 m. Stereo input 2 February 2017.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. The median roof return rises 13.5 m over ground and peaks near 13.8 m. The terrain changes by 0.5 m across the building. The northern and southern canopy returns merge with the roof at lower thresholds.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.29085, 25.65145. Within 34 m use the 10 m return, about 49.5 × 30 m. A central dip separates two high halves near 13.5 m. One small return reaches 15.8 m approximately 13 m east and 5 m north of center. Use to estimate the recessed roof and upper service enclosure.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.29085, 25.65145. Within 34 m use the 10 m return, about 49.5 × 30 m. A central dip separates two high halves near 13.5 m. One small return reaches 15.8 m approximately 13 m east and 5 m north of center. Use to estimate the recessed roof and upper service enclosure.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.29085, 25.65145. At 0.45 presence and 7 m within 34 m, select the 50 × 34.5 m detached rectangle at the west end of the campus axis.",
+      "use": "Compare north and south extents and the position of the long sides. The fitted center is within 1 m of the selected origin. Discard the estimated 24 m height because it conflicts with both independent elevation surveys.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tec.mx/es/monterrey?page=1",
+      "use": "Tecnológico de Monterrey. Official campus address. Only the text was consulted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://biblioteca.tec.mx/cervantina/historia",
+      "use": "Tecnológico de Monterrey. Special collections were inaugurated in the building on 5 November 1954."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://revistacampuscultural.tec.mx/sites/g/files/vgjovo1461/files/Revista%2086.pdf#page=14",
+      "use": "Tecnológico de Monterrey. 1950s construction and dimensions of the main front panel. Exclude its artwork."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Rector%C3%ADa_del_Tecnol%C3%B3gico_de_Monterrey.jpg",
+      "use": "CONARTE Consejo para la cultura y las Artes Nuevo León, 2021-04-15. Large framed panel carried above narrow dark supports and a glass lower lobby with paired stairs. Ignore artwork."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Rector%C3%ADa_y_CETEC_-_Campus_Monterrey_(ITESM).jpg",
+      "use": "LordSpencer507, 2025-10-11. Projected end of broad panel above a deep colonnade, toward the two tilted towers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI · Ortofoto Digital G14C26a3 Escala 1:10 000 con Resolución de 1 Metro (Color) · Oct-2007. Stand-alone rectangular roof at the western end of a central campus axis, north of CETEC. Qualitative observation only. No tracing or image measurements."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.sasaki.com/projects/tecnologico-de-monterrey-la-rectoria-renovation/",
+      "use": "Sasaki, project photographs dated March 2021, individual credit not given on page. Dusk frontal and day oblique views show six dark columns beneath the projecting upper frame. Full-width glazing, paired stairs, shaded undercroft and three tight white bands of projecting fins along the north face. Warm light on the soffit. No artwork reproduced."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sites.google.com/tec.mx/obraarquitectonicatec/campus-monterrey/rector%C3%ADa",
+      "use": "Tecnológico de Monterrey, Fondo G-TEC and historical photographs from 1954 and 1960, contributors not identified. Historic east elevation with nine bays of deep projecting frames, paired end stairs and a low plinth recessed below. Official account identifies grey stone, perimeter circulation and recognition as a state cultural landmark. Check the front against the renovation."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cuatro44.com/proyectos/rectoria",
+      "use": "Cuatro Cuarenta y Cuatro, interior designers. Renovation of the mezzanine and public areas, ground floor amphitheater and opened approach. Use written project facts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://interni.mx/blogs/escolar/rectoria-itesm-piedra-tecnologica",
+      "use": "Interni México. Stone supplier confirms the scope of the final phase included the façade and two lower levels, designed by Francisco González-Pulido."
+    }
+  ]
+}
