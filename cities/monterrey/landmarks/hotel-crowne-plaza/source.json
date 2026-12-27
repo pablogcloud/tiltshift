@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "id": "monterrey/hotel-crowne-plaza",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Single standalone lot for Crowne Plaza Monterrey, Av. Constitución 300 Oriente, Centro, Monterrey, Nuevo León. The stepped cross-shaped room block measures about 46 × 46 m, −12° from east, with 61.6 m roof and 65 m south lift house. The approximately 54 × 81 m podium rises 14 m and extends to the north. Eight vertical room slots per façade, stone returns, sloping east glazing and south podium screen. Rear and lobby treatment, skylight, floor spacing and lighting are estimates.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m block 1903900011741017, 19e Constitución to the south and Emilio Carranza to the east",
+      "use": "Check statistical block and clearance to Constitución to the south and Emilio Carranza to the east. Boundaries are approximate.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "6446124 Hotel Crowne Plaza Monterrey, Constitución, Centro.",
+      "use": "Check address and identity at Av. Constitución 300 Oriente. Establishment points only.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS at [-100.3141719, 25.6648675] WGS84.",
+      "use": "Compare 1.5 m surface with terrain to fit high roof and lower podium. The stepped cross-shaped room block measures about 46 × 46 m, −12° from east, with 61.6 m roof and 65 m south lift house. The approximately 54 × 81 m podium rises 14 m and extends to the north.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT at [-100.3141719, 25.6648675] WGS84.",
+      "use": "Subtract terrain heights for above-ground dimensions. Approximately 536.4–537.2 m beneath the tower.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-961e15e4-c38d-4cce-b4fd-46f095b5e84a/7db17ecb-95e1-4cf1-bdf9-77e162d83251.pdf",
+      "use": "Crowne Plaza Monterrey sales brochure pp. 2, 11, 20. Night exterior, east glazed hall, vertical ribs and inset corners, roof beacons, tennis facility and downtown address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ihg.com/crowneplaza/hotels/es/es/monterrey/mtypl/hoteldetail",
+      "use": "IHG property listing for MTYPL. Confirm Monterrey Centro hotel identity and address."
+    }
+  ]
+}
