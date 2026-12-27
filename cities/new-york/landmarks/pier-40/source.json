@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/pier-40",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 40 at West Houston Street in Hudson River Park: the square former cargo terminal, its sunken court of synthetic turf fields, upper roadway and ramps, roof parking, two rooftop fields, office penthouse, cargo masts and the shed on the finger pier. It replaces the single generated building (BIN 1012249) and keeps the survey pier deck, floating docks, shoreline and neighbors. Measured: the outer wall comes from the city footprint, adjusted by up to 2 m on the river sides to the lidar roof edge. Lidar heights in NAVD88 are deck 2.4 m, upper roadway 8.4 m, parking roof 14.0 m, penthouse 18.4 m and its tower 22.0 m, finger shed 8.5 m, mast chords 19.8 and 21.8 m, and hatch portals 26.3 and 28.3 m. Model heights are those less the 2.4 m deck: roof 11.6 m and highest portal 25.9 m. The roof opening, ramps, stair heads, mast lengths and portals, 20 court floodlights and most roof lamps are also placed from lidar. Estimated: facade bay count, doors, windows, colors, the street drives, field lines, clay cutouts, goals, fences, mast post spacing and bracing, column spacing, roof surface zones, and the east floodlights of the corner field. The rooftop field sizes start from a published 120 by 210 ft and are fitted by eye between surveyed lamps. Parked cars are generic and scattered by eye along the marked rows. The map's ground varies by about 2 m across the pier, so the court floor is drawn 0.52 m above the reference deck to clear it and the walls run below grade. Condition: the overhead view is spring 2024 and the lidar returns are time-stamped August 2013 to April 2014. The trapeze rig seen in 2016 is gone in 2024 and is left out; a green deck with tables is shown there instead. The Trust reported in June 2026 that the fields and garage remain in use while garage and fire system repairs continue, so temporary closures are not shown. Banners and wall lettering are left out and their panels are blank. Ships are left out.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012249, DOITT ID 1213667",
+      "use": "Outer wall, courtyard opening, southwest wing and replacement mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12280000042.0",
+      "use": "Pier deck outline, aprons and finger pier.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "EPT nodes to depth 10 inside -74.0154,40.7280,-74.0108,40.7309",
+      "use": "Deck, upper gallery, roof, penthouse, ramp, stair bulkhead, light pole and cargo mast heights and positions.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYS ITS Geospatial Services orthophoto, spring 2024: court fields and clay cutouts, ballast strip and roadway, two ramps at the south side, two rooftop fields, green deck with tables, office penthouse, roof parking rows, stair heads, masts on the three river sides, finger pier shed and floating docks."
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2018/MapServer",
+      "terms": "reference-only",
+      "use": "Earlier overhead check, 2018: confirms the masts and roof zones and shows the former trapeze area."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/Pier_40",
+      "terms": "reference-only",
+      "use": "Identity, former terminal use, three deck levels, tan brick and blue-grey enamel, published court and rooftop field sizes."
+    },
+    {
+      "kind": "reference",
+      "url": "https://hudsonriverpark.org/app/uploads/2026/06/HRPT-Accomplishment-Report-FY-25-26.pdf",
+      "terms": "reference-only",
+      "use": "Current use and continuing garage and fire system repairs, as reported for fiscal year 2026."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Manhattan20160507-021-1_(26789452202).jpg",
+      "terms": "reference-only",
+      "use": "North side in 2016: blue base, pale upper bays, brick east end, masts and lit court."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Manhattan_-_Pier_40_-_01_(9440475213).jpg",
+      "terms": "reference-only",
+      "use": "River facades: concrete frame, white infill, pale blue doors, ribbon windows, rust-colored masts and tan penthouse."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Pier_40_Hudson_01.jpg",
+      "terms": "reference-only",
+      "use": "West Street front: two drives, tan brick base, enamel panels with pale mullions and blank areas behind the banners."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Pier_40_Hudson_05.jpg",
+      "terms": "reference-only",
+      "use": "Court: columns, open ground floor, upper storey windows, fence and goals."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Pier_40_Hudson_08.jpg",
+      "terms": "reference-only",
+      "use": "Court: floodlights, clay cutouts, ramp edge and parking above."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Pier_40_Hudson_River_Park_and_Pier_45,_46_in_Manhattan.JPG",
+      "terms": "reference-only",
+      "use": "Whole pier from the south in 2015: roofline, portals, finger shed and south facade rhythm."
+    }
+  ]
+}
