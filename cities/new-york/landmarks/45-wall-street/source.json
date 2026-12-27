@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "new-york/45-wall-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of the 1958 to 1959 limestone tower at William Street, confirmed as BIN 1000826 with no separate official building name. Measured from NYC Open Data: footprint, setbacks at 42.8, 53.2, 60.3, 74.0 and 98.5 m, and the mechanical screen and enclosures to 112.6 m. The roof survey was moved 0.15 m west and 0.9 m north to meet the newer footprint. Estimated by eye: 28 storeys at about 3.45 m, bay spacing, window sizes, battered ground openings, garage entry, three-bay Wall Street portal, glass canopy, bare flagpoles, parapet heights, cooling units, planters and furniture. Bays on the setback floors continue the street pattern as an estimate. All lettering is left out.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1000826, DOITT 838301, BBL 1000260021",
+      "use": "Outline, frontages, west party-wall jog, site position and replacement mask. Roof field 319.07 ft and construction year 1958.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000260021",
+      "use": "Lot address 45 WALL STREET, 27 floors, built 1958, altered 1996, 435 residential units and one building on the lot.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 838301, tile 3/-3_-8, building 71, 15 roof faces",
+      "use": "Setback lines and roof levels at 42.8, 53.2, 60.3, 74.0 and 98.5 m, with mechanical screen and enclosures up to 112.6 m.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead photo, NYS ITS Geospatial Services natural color orthoimagery, spring 2024, exact day not stated. Checked the stepped south and east terraces, tan lounge deck, planters, L-shaped screen, open cooling bays, grey strip roof and the attached neighbors on the west. Viewed for layout only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/financial-district/45-wall-street/4339",
+      "terms": "reference-only",
+      "use": "Facts and photos: 28 stories, 1959 offices by Voorhees, Walker, Smith & Smith, 1997 residential conversion, Wall Street bay rhythm, portal, rounded glass canopy, lanterns and rooftop terrace."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/financial-district/45-wall-street/review/4339",
+      "terms": "reference-only",
+      "use": "Facts: Three setbacks, original insurance company use, conversion to 435 apartments and rooftop lounge with sundeck."
+    },
+    {
+      "kind": "reference",
+      "url": "https://wikimapia.org/5423698/45-Wall-Street-Apartments-by-TF-Cornerstone",
+      "terms": "reference-only",
+      "use": "Facts and photos: limestone cladding, granite base, curved canopy, Exchange Place garage, William Street bay rhythm, tall ground openings and paired flagpoles. No map geometry used."
+    }
+  ]
+}
