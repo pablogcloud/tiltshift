@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "new-york/astoria-ferry-landing",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Astoria NYC Ferry landing in Hallets Cove, Queens, beside Astoria Houses: one moored barge with a membrane canopy, two bow-loading berths and one gangway to the esplanade. It replaces no building and swaps only the plain generated pier deck. Measured: the barge outline of about 27.4 by 10.8 m, its position and bearing, the gangway line and 3.2 m width, and the bulkhead edge come from city survey records. The barge size agrees with the published 35 by 90 ft standard. Adjusted: the published freeboard is about 2.1 m, but the deck is drawn 1.5 m above the water because the map's shore is lower and flatter than the real bulkhead. This keeps the gangway near level. A short paved apron, sized by eye, eases it down to the map's path. Estimated by eye from photos and the overhead views: canopy arch and height (peak 5.2 m above the deck), eight canopy bays, column and strut positions, pile positions and height (0.9 m diameter from the published range), fenders, ramps, railings, truss rhythm, windbreaks, benches, ticket machines, shore pylons, colors and night lighting. The 2022 and 2024 city overhead photos show the same layout, and the operator still lists the landing. No later closure notice was found, but conditions after the 2024 photo were not seen directly. Left out: boats, all signs, lettering and logos. The pylons and machines are blank.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 0.0, status New, SHAPE_Area 4036.23 at Hallets Cove",
+      "use": "Barge and gangway plan outline, position, orientation and the generated deck replaced by this model.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 13282000043",
+      "use": "Bulkhead edge along the Hallets Cove esplanade, where the gangway lands.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, City of New York 2024 orthophoto (exact flight date not stated in the service): white ribbed canopy covering most of the barge, exposed deck at both ends, four piles in end collars, two river-side bow berths with tan ramps and flared guide fenders, one gangway and two dark posts at the bulkhead. A ferry was docked, which is left out."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer",
+      "terms": "reference-only",
+      "use": "Second overhead check, City of New York 2022 orthophoto, with no boat docked: same layout, both boarding ramps and all four piles visible."
+    },
+    {
+      "kind": "reference",
+      "url": "https://qns.com/story/2017/08/29/astoria-residents-look-forward-shorter-commute-ferry-service-launches/",
+      "terms": "reference-only",
+      "use": "Opening-day photos: arched membrane on a pipe frame, leaning columns that fork into four struts, dark steel piles, gray hull, truss guide fenders, aluminum picket and truss railings, glass windbreaks."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/article/2021/06/floating-ferry-landings-help-solve-nyc-transit-travails",
+      "terms": "reference-only",
+      "use": "Typical NYC Ferry landing: 35 by 90 ft barge, about 7 ft freeboard, 30 to 36 in piles, 70 to 100 ft aluminum gangway. Not specific to Astoria."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.dnainfo.com/new-york/20170829/astoria/nyc-ferry-astoria-route-launch-aug-29",
+      "terms": "reference-only",
+      "use": "Identity and opening: Astoria landing at 3-10 Astoria Boulevard beside Astoria Houses, opened August 29, 2017."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.ferry.nyc/es/routes-and-schedules/landing/astoria/",
+      "terms": "reference-only",
+      "use": "Operator's current page for the Astoria landing and its address."
+    }
+  ]
+}
