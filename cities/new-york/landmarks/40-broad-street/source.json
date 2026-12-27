@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "new-york/40-broad-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of 40 Broad Street, the 1982 office block converted to condominiums as the Setai Wall Street and also numbered 34-40 New Street. Measured: NYC Open Data footprint, and CityGML roof tiers at 23.0, 26.5, 74.1, 108.2, 112.5, 115.0 and 118.2 m, shifted about 1 m to register with the footprint. The footprint roof height is 117.9 m. The model tops out at 118.6 m at the water tank cone. PLUTO lists 31 floors, while older descriptions give 24, 25 or 30. Estimated from photographs by eye: bay widths, storey spacing, window size, entrance court depth, colors, ledges, flag staffs, tank, cooling units and terrace furniture. No New Street photograph was found, so that elevation repeats the Broad Street grid with assumed service doors. Room lighting is illustrative. Both flags are plain of lettering and logos.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1078985, DOITT 173269",
+      "use": "Street outline, party walls, 1982 construction year and 386.95 ft roof height cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000247501",
+      "use": "40 Broad Street address, single building on the lot, 31 floors and 1982 construction",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 173269, tile 3/-4_-8 building 68",
+      "use": "Seven roof faces for podium, setback, main roof, club room, plant screen and stair heights and outlines, plus representative point for the mask",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, viewed at level 20. Checked visually only: open plant screen with a conical tank and two four-fan units, glass-roofed club to the north, paved terrace on the Broad Street side, stair volume at the southwest and Continental Bank directly north."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/financial-district/40-broad-street/review/36481",
+      "use": "Building identity, Gruzen & Partners and Avinash K. Malhotra, pink granite and precast facade, recessed three-story entrance with bronze columns, setbacks and glass-enclosed roof club. The page photograph shows nine tower bays in groups of three, eight podium bays, the bronze ledge, two flags and stepped glass upper floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/market-insight/carters-view/archives/marketing-starts-setai-new-york-condos-40-broad-street/646",
+      "use": "Setai name, 1982 opening and conversion history. The earlier photograph was used to count podium and tower rows and check the entrance court."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/bsa/downloads/pdf/decisions/38-08-BZ.pdf",
+      "use": "Alias 34-40 New Street and through-lot site between Broad and New streets."
+    }
+  ]
+}
