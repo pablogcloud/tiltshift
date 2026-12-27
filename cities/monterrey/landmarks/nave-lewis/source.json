@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "id": "monterrey/nave-lewis",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Nave Lewis in Parque Fundidora, Monterrey. The old rolling mill now houses the Acero and Maestranza exhibition halls, central lobby and a connected projection room. The architect records a surviving 235 m structural frame with an approximate 20 m ridge. The two elevation surveys give 17–18 m above the surrounding paths. Fit the roof at 17.8 m. The 35.14 m clear venue width and 213.27 m combined event-room lengths exclude auxiliary areas. Model about 244 m of walls, 249 m of overlapping roofs and nearly 260 m between the projecting end doors. The grade changes by about a metre along the site. A common floor level approximates this slope. Keep the ground tight around walls, including the paired passages. Upper gable eaves project beyond the ground at both south corners. The rear dome rises from a depressed court, shown only above grade. Its faceting, paired passages, service doors, plant, alternating roof seams and night lights are estimates. No signage, flags, south globe sculpture, pools or adjacent park structures.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m FID 84226, CVEGEO 1903900012716001. Contains the park, mill, arts halls and CINTERMEX. Use the block for context only.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.28478216, 25.67961735 WGS84. In a 141 m window about this position fit the line through the midpoints of the 14.5 and 15.2 m height bands across the central 238 m. At 15 m the main component spans 248.5 m. At 9 m look for end returns about 259 m apart. A separate rounded high near local (−9, 46) connects to the larger body by a low bridge at 7 to 8 m. Stereo observations from 2 February 2017.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Estimate the long axis, central gable, northern and southern entrances and three short projecting service ranges. Confirm the raised dome and low link. Exclude the tall isolated point near (68, −28) without a matching structural return in the 2007 data.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.28478216, 25.67961735 WGS84. In a 141 m window about this position fit the line through the midpoints of the 14.5 and 15.2 m height bands across the central 238 m. At 15 m the main component spans 248.5 m. At 9 m look for end returns about 259 m apart. A separate rounded high near local (−9, 46) connects to the larger body by a low bridge at 7 to 8 m. Stereo observations from 2 February 2017.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Estimate the long axis, central gable, northern and southern entrances and three short projecting service ranges. Confirm the raised dome and low link. Exclude the tall isolated point near (68, −28) without a matching structural return in the 2007 data.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.28478216, 25.67961735. Within 140 m of the survey center select the 15 m return about 244 m long. Confirm the 18.2 m high point in the same orientation and a smaller 14 m peak near (−8, 47) north of it. Use an approximate 11 m radius for the dome comparing the two surveys and leave links schematic.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.28478216, 25.67961735. Within 140 m of the survey center select the 15 m return about 244 m long. Confirm the 18.2 m high point in the same orientation and a smaller 14 m peak near (−8, 47) north of it. Use an approximate 11 m radius for the dome comparing the two surveys and leave links schematic.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.parquefundidora.org/preguntas-frecuentes/",
+      "use": "Parque Fundidora. Confirms continuing use of the named event spaces."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Antigua_Nave_Lewis_Parque_Fundidora.jpg",
+      "use": "Marco de Leija, 2007-09-30. Glazed south vestibule, dark bronze frame, triangular web fascia and three tall door groups across the opening. Omit the freestanding sculpture."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI · Ortofoto Digital G14C26a3 Escala 1:10 000 con Resolución de 1 Metro (Color) · Oct-2007. Long pitch with a shaded north side, short transverse roofs, two end entries, lower annex along the eastern half and a reflective northern dome. Qualitative observation only. No tracing or image measurements."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://es.scribd.com/document/6851045/Rizoma-5-Julio-Septiembre-2007",
+      "use": "Oscar Martínez Garza, July–September 2007. Restoration architect identifies a 1955 frame shortened to 235 m, a south access near midspan and end doors to the two wings. Four projecting vestibules, rebuilt lower north aisle and sunken northern auditorium. Approximate 20 m crest. Text only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ocvmty.com.mx/wp-content/uploads/OCV-Monterrey-Guia-Oficial-Organizacion-Eventos.pdf#page=63",
+      "use": "Oficina de Convenciones y Visitantes de Monterrey. All three event rooms have 35.14 m clear width. Acero 80.22 m, Maestranza 88.95 m and lobby 44.10 m are interior lengths, excluding service bays."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://libros.uanl.mx/index.php/u/catalog/download/155/217/543?inline=1#page=73",
+      "use": "Alberto Casillas Martínez, UANL. Combination rolling mill in service from 1956. Retained overhead crane inside the original industrial frame."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://fondoeditorialnl.gob.mx/pdfs/memoriaforum.pdf#page=63",
+      "use": "Fondo Editorial de Nuevo León. The mill was retired in 1986. Reopening as an exhibition space in 2007."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vidrioplano.com/media/4922/vitro-informe-anual-2007.pdf#page=14",
+      "use": "Vitro, 2007. Front photo shows orange overlapping roof sections over a narrow dark band and pale wall. Slight gap between the projecting vestibule and eaves. Laminated envelope glass."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://x.com/parquefundidora/status/1002579490227154945",
+      "use": "Parque Fundidora, 2018. Dark glass plinth and projecting full-height entrance. Bronze diagonal web above the doors and deep grey cladding below eave vents."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nuevoleon.travel/nave-lewis/",
+      "use": "Fermín Téllez via Secretaría de Turismo de Nuevo León. Two metallic passages with dark windows connect the glazed north aisle to a silver faceted auditorium dome. Secondary roof has a deep overhang and exposed diagonal braces. Verified park address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://fermintellez.blogspot.com/2009/05/domo-en-mty-vs-domo-en-paris.html",
+      "use": "Fermín Téllez, May 2009. Rear elevation of the same dome against the staggered ridge. Construction of this room does not establish operation as an IMAX cinema."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cintermex.com/social/salones-y-jardines/nave-lewis",
+      "use": "CINTERMEX. Venue area about 10,000 m². Interior night view shows a dark steel frame, tall lower glass and pools of warm event lighting. Exterior lighting is an estimate."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.parquefundidora.org/wp-content/uploads/2026/08/vista-aerea-parque-horno-3-naves-1024x682.jpg",
+      "use": "Parque Fundidora, gallery published August 2026. Oblique from the north shows the terracotta roofs, stepped overlapping sheets and transverse eastern service bay of Nave Lewis in the foreground. The parallel brick halls stand beyond the trees."
+    }
+  ]
+}
