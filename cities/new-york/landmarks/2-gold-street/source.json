@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "id": "new-york/2-gold-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "2 Gold Street, also marketed as Two Gold Street, is the 51-storey rental tower at Gold and Platt Streets and Maiden Lane. The exact footprint sets its outline and 45.15 degree bearing. Public lidar from spring 2014 gives a podium roof near 19.7 m, a 4.4 m setback on Maiden Lane, the 147.7 m main roof, a 153.7 m plant screen, a 165.4 m tank enclosure and a 167.3 m tank top, all above local ground near 3.3 m. Three shallow bays on Gold Street begin near 53 m in the same returns. Storey heights, window widths and spacing, colors, stone joints, canopy size and position, equipment, planting, trellis and furniture are estimates informed by photographs. Balconies reported on upper floors are omitted because their positions could not be verified. The separate 26-storey second phase, the glass pool hall and the low connecting building are outside this object. The plaza sculpture, all lettering and temporary sidewalk sheds are omitted.",
+  "sources": [
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/financial-district/2-gold-street/review/33721",
+      "terms": "reference-only",
+      "use": "Identity, 51 storeys, 2005 opening, later 26-storey phase, beige brick, corner windows, marquee, roof deck and illuminated tank enclosure. Photograph from Platt Street plaza checked for facade rhythm."
+    },
+    {
+      "kind": "reference",
+      "url": "https://propertyclub.nyc/building/2-gold-street",
+      "terms": "reference-only",
+      "use": "Exterior and entrance photographs checked for the Maiden Lane setback, stone base, brick piers, glass corners and blank canopy shape."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "2024 NYC OTI overhead photo, zoom 20. Checked the notched slab, western plant court, round tank in a square enclosure with an octagonal opening, central bulkhead, lawn, white trellis, seating and separate southeast tower. No measurements taken."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1087146, DOITT 987831",
+      "use": "Exact site outline, position, bearing and 485 ft roof height. Replacement mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000690018",
+      "use": "Confirm 2 GOLD STREET, 51 floors, year 2003 and two buildings on the lot.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT returns within 62 m of -74.0069785, 40.7073453, March to April 2014",
+      "use": "Podium roof, tower setback, main roof, plant screen, tank enclosure and bulkhead heights. Positions of three projecting bays on Gold Street.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    }
+  ]
+}
