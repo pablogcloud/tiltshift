@@ -36,6 +36,12 @@ DETAIL_TOLERANCE = .14
 DUPLICATE_SHARE = .8
 
 
+def detail_outline(poly):
+    # Tile.xy uses nearest-even rounding. Tile origins are whole metres.
+    unit = UNIT[3]
+    return sh.transform(poly.simplify(DETAIL_TOLERANCE), lambda xy: np.rint(xy * unit) / unit)
+
+
 def same_volume(p, t, q, u, *, packed=False):
     """Two equal bases extrude from ground to the taller roof, even if
     digitized in a different order. For distinct bases require consistent
@@ -50,16 +56,29 @@ def same_volume(p, t, q, u, *, packed=False):
     # Use the same decimetres as Tile.building, including at the threshold.
     a, b = round(10 * t[1]), round(10 * u[1])
     if abs(a - b) > max(5, .05 * min(a, b)):
-        return False
-    share = p.intersection(q).area / max(p.area, q.area)
+        # Survey vertices can differ by millimetres yet encode the same
+        # extrusion. Preserve setbacks unless the rendered bases coincide.
+        if packed or p.intersection(q).area < .98 * max(p.area, q.area):
+            return False
+        left, right = detail_outline(p), detail_outline(q)
+        return left.is_valid and right.is_valid and left.area > 0 and left.equals(right)
+    overlap = p.intersection(q).area
+    # A slightly higher, inset roof can be a real setback. Preserve its
+    # lower ledge even when both volumes clear the reciprocal threshold.
+    if a != b:
+        upper, lower = (p, q) if a > b else (q, p)
+        if upper.area < .98 * lower.area and overlap >= .99 * upper.area:
+            return False
+    share = overlap / max(p.area, q.area)
     if share >= DUPLICATE_SHARE:
         return True
     if packed or share < .75:
         return False
     # Thin faces can cross the threshold when simplified and snapped for
     # the detail tile. Avoid doing this work for distant or clear matches.
-    p, q = (sh.set_precision(g.simplify(DETAIL_TOLERANCE), 1 / UNIT[3]) for g in (p, q))
-    return not (p.is_empty or q.is_empty) and p.intersection(q).area >= DUPLICATE_SHARE * max(p.area, q.area)
+    p, q = detail_outline(p), detail_outline(q)
+    return (p.is_valid and q.is_valid and min(p.area, q.area) > 0
+            and p.intersection(q).area >= DUPLICATE_SHARE * max(p.area, q.area))
 
 
 def distinct_outlines(records, *, discarded=None, packed=False):
