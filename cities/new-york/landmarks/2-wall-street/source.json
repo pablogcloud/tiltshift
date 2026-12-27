@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/2-wall-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of the First National Bank Building, Walker & Gillette, 1932, at 2 Wall Street on the northeast corner of Broadway. Measured from city data: the 35.4 by 21.3 m footprint, street orientation, 78.7 m street wall, attic setbacks at 83.2, 86.2 and 90.1 m, penthouses at 93.3 to 102.5 m and the 103.3 m cooling plant. The footprint table gives a single roof height of 320.9 ft (97.8 m). The higher matched roof survey governs. The setback lines are squared by up to 0.3 m. Estimated: base and belt heights, 3.66 m typical floors, window sizes, attic windows, Broadway parapet pediment and corner finial, flagpoles, small roof units, colours and lighting. Bay and row counts come from photographs. A partial residential conversion of floors 8 to 21 was filed in 2024. No exterior change was found, so the documented exterior is modeled. Tenant lettering and logos are left out and the sign band is blank.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 648643, BIN 1001023",
+      "use": "Exact perimeter, street orientation, placement and roof height cross-check of 320.9 ft.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000460001",
+      "use": "Lot address 2 Wall Street, year 1932 and 21 floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 648643",
+      "use": "Roof plan and heights of the setbacks, penthouses and light court from matched survey in new-york/3/-4_-7/2.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "Provider NYC OTI, 2024 orthophoto, exact flight date not stated. Observed three stepped ledges along Wall Street, dark flat penthouse roofs, a pale parapet around three joined roof blocks, green rooftop units, white pipe hoops and a three-fan cooling plant to the northeast. Checked by eye only. No tracing or pixel measurement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer",
+      "use": "Provider NYC OTI, 2018 orthophoto, exact flight date not stated. Clearer sun on the same ledges, east notch and cooling plant. The roof layout matches 2024."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gcomfort.com/portfolio-items/2-wall-street/",
+      "use": "Manager's page and two exterior photos. Address, corner, 1932, 21 floors, 12 ft slab spacing and pink granite. Four paired bays on Broadway, six pairs and one single on Wall Street, 15 regular rows, tall bank windows, gabled lintels, corner finial and flagpoles."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2024/11/office-residential-conversion-2-wall-street/",
+      "use": "2024 conversion filing for floors 8 to 21, 21 stories, and an exterior photo used to check bay counts, mezzanine windows and the sign band."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://collections.mcny.org/asset-management/2F3408JEU83",
+      "use": "Catalogue title seen in search results only: 2 Wall Street, First National Bank Building. Confirms the historic name."
+    }
+  ]
+}
