@@ -73,3 +73,28 @@ test('the delivered menu must confirm a deferred origin before it can supply cre
   assert.equal(links.resolve('campus','missing').city,'campus')
   assert.deepEqual(links.resolve('campus'),{city:'midtown',place:'theatre'})
 })
+
+test('a terrain pack claims only its absorbed lots and preserves their public links',()=>{
+  const region={...city('monterrey',['torre','plaza']),terrain:'terrain.bkh',
+    absorbedLots:{'monterrey-torre':['torre'],'monterrey-missing':['missing']}}
+  const links=surveyLinks([...cities,region])
+  assert.deepEqual(links.resolve('monterrey-torre'),{city:'monterrey',place:'torre'})
+  assert.equal(links.resolve('monterrey-torre','torre').city,'monterrey')
+  assert.equal(links.source('monterrey','torre'),'monterrey-torre')
+  assert.equal(links.source('monterrey','plaza'),'monterrey')
+  assert.equal(links.resolve('monterrey-missing','missing').city,'monterrey-missing')
+  assert.equal(links.resolve('another-torre','torre').city,'another-torre')
+  assert.equal(links.resolve('london-custom-house','custom-house').city,'london')
+  assert.equal(region.surveyContext,undefined)
+})
+
+test('a deferred terrain pack skips a duplicate lot but waits for its menu to confirm credit',()=>{
+  const region={...city('monterrey',[]),terrain:'terrain.bkh',later:true,
+    absorbedLots:{'monterrey-torre':['torre']}}
+  const links=surveyLinks([region])
+  assert.equal(links.resolve('monterrey-torre','torre').city,'monterrey')
+  assert.equal(links.source('monterrey','torre'),'monterrey')
+  region.places=[{id:'torre'}]
+  delete region.later
+  assert.equal(links.source('monterrey','torre'),'monterrey-torre')
+})
