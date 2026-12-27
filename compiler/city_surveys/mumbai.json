@@ -38,6 +38,11 @@
     "Mumbai"
   ],
   "regions": [],
+  "landmarkCourts": {
+    "3bf:8149370": "csmt-headquarters",
+    "3bf:2463851": "haji-ali-dargah",
+    "3bf:1006986": "csmvs-museum"
+  },
   "sha256": "35c90627f910dcbfad51097cf84f9ae6ea99fd84dd554e77a99f66d65f0f33a9",
   "windowsSha256": "74c988bbc71f5f09a6d056422bfbb749a6aa72c421f084b8688b35f67c0b4177",
   "openBuildings": {

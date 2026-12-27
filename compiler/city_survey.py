@@ -153,6 +153,25 @@ def check_fragment(key, shape, mask):
         raise ValueError(f"{key}: footprint no longer matches the reviewed landmark fragment")
 
 
+def court_masks(config, models):
+    """Outline the grounds of landmarks for small detections reviewed by hand."""
+    by_id = {m["id"]: m for m in models}
+    courts = {}
+    for key, site in config.get("landmarkCourts", {}).items():
+        rings = [m["ring"] for m in by_id.get(site, {}).get("masks", []) if "building" in m["layers"]]
+        if not rings:
+            raise ValueError(f"{key}: no building masks for the court of {site}")
+        courts[key] = sh.union_all([sh.Polygon(ring).buffer(0) for ring in rings]).convex_hull
+    return courts
+
+
+def check_court(key, shape, court):
+    # Trees and statues in a courtyard can pass for a building. Only a small
+    # shape within the landmark's own outline can go.
+    if shape.area > 100 or shape.intersection(court).area < shape.area * 0.9:
+        raise ValueError(f"{key}: footprint no longer matches the reviewed landmark court")
+
+
 def retain_wings(key, shape, mask):
     # Inputs are projected in metres. A small setback keeps the quantized
     # wall from coinciding with a custom wall. Preserve existing courtyards.
@@ -205,6 +224,9 @@ def ingest(city, db, rows, stats, window=None, models=()):
     factor = {"m": 1, "ft": 0.3048, "us-ft": 1200 / 3937}[city.config.get("unit", "m")]
     cuts = wing_masks(city.config, models)
     fragments = wing_masks(city.config, models, "landmarkFragments")
+    courts = court_masks(city.config, models)
+    if courts.keys() & (cuts.keys() | fragments.keys()):
+        raise ValueError("A footprint in a landmark court cannot also be part of the landmark")
     if fragments.keys() & cuts.keys():
         raise ValueError("A landmark fragment cannot also have retained wings")
     sections = city.config.get("wingSections", {})
@@ -214,7 +236,7 @@ def ingest(city, db, rows, stats, window=None, models=()):
     # Keep only the reviewed roofs, without inventing a landmark or changing
     # the mask of a nearby custom building.
     separate = dict(city.config.get("roofSections", {}))
-    if separate.keys() & (cuts.keys() | fragments.keys()):
+    if separate.keys() & (cuts.keys() | fragments.keys() | courts.keys()):
         raise ValueError("A reviewed roof cannot also be a landmark host or fragment")
     if any(not isinstance(parts, list) or not parts for parts in separate.values()):
         raise ValueError("Expected a nonempty list of reviewed roof sections")
@@ -245,6 +267,10 @@ def ingest(city, db, rows, stats, window=None, models=()):
         if fragments and str(key) in fragments:
             check_fragment(key, shape, fragments.pop(str(key)))
             stats["landmark_fragments"] += 1
+            continue
+        if courts and str(key) in courts:
+            check_court(key, shape, courts.pop(str(key)))
+            stats["landmark_courts"] += 1
             continue
         reviewed = None
         if cuts and str(key) in cuts:
@@ -277,6 +303,8 @@ def ingest(city, db, rows, stats, window=None, models=()):
         raise ValueError("Missing shared survey roof: " + ", ".join(sorted(cuts)))
     if fragments and window is None:
         raise ValueError("Missing reviewed landmark fragment: " + ", ".join(sorted(fragments)))
+    if courts and window is None:
+        raise ValueError("Missing reviewed footprint in a landmark court: " + ", ".join(sorted(courts)))
     if separate and window is None:
         raise ValueError("Missing reviewed roof: " + ", ".join(sorted(separate)))
     if not stats["indexed"]:
