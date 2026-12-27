@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/munson-building",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original wedge-shaped model of the 1921 Munson Building, also marketed as 67 Wall Street, on the exact NYC footprint. Measured: outline, roof setbacks at 73.7, 85.3 and 90.8 m, lift house at 95.0 m and tank house at 102.2 m. The city footprint record gives 98.7 m for the roof. Estimated: floor spacing, nine paired bays on Wall Street, ten pairs and one single bay on Beaver Street, base divisions, cornice projection, pitch of the clay tile roofs, finish and windows of the three set-back floors, sizes of the cooling units and roof frame, colors and lighting. The Wall Street door position is illustrative. Carved reliefs, the shipping line emblem and all lettering are omitted, leaving plain panels.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 119028, BIN 1000829, base BBL 1000270017",
+      "use": "Site position, exact outline, street wall bearings, replacement position and 323.93 ft roof height cross-check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000270017",
+      "use": "Confirm the 67 WALL STREET lot address, 25 floors, one building and 1921 construction.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 119028, 7 roof faces in new-york/3/-3_-8/63",
+      "use": "Setback outlines at 73.7, 85.3 and 90.8 m, lift house at 95.0 m and tank house at 102.2 m.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:67_Wall_Street.jpg",
+      "use": "Wall Street and Pearl Street fronts. Paired windows, raised brick strips, pale top floors, medallions and bracketed cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Munson_Building,_Manhattan,_New_York,_US.jpg",
+      "use": "Beaver Street and Pearl Street fronts. Single corner bay, two-bay end, stone base, fourth-floor band, dentils, window frames and flagpole."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Pearl_Street_(53023211240).jpg",
+      "use": "Recent street corner view. Granite plinth, three-part base openings, metal spandrels and lanterns."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Hudson_Steamship_Line_(6217323926).jpg",
+      "use": "Color and layout of the metal spandrels and leaded transoms. The emblem and ornament are not modeled."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/Category:Munson_Building_(Manhattan)",
+      "use": "Building name, 67 Wall Street alias and the Beaver Street frontage."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 overhead photograph. Red tile slopes behind two pale ledges, hipped tank house with a flat center, square lift house, louvred enclosure, three twin-fan units and an open frame at the west end. Viewed only, with no tracing or pixel measurement."
+    }
+  ]
+}
