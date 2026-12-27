@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/new-york-marriott-downtown",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of the New York Marriott Downtown, 85 West Street, formerly the Marriott Financial Center. The city lot label is 80 West Street. Measured from NYC Open Data: outer footprint, notched and folded tower plan, main roof at 107.5 m, rooftop core at 114.5 m, enclosure at 111.4 m and podium roofs from 13.4 to 23.6 m. The footprint table gives 114.12 m. Small survey jogs were simplified. Estimated by eye: the 32 repeated hotel levels, room spacing, brick piers, west crest steps, base glazing and louvres, podium parapets, tanks, plant and flag positions. No usable photo of the east or notch elevations was found, so their windows and the service openings on Carlisle and Washington Streets are estimates. The wall sign is omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 391085, BIN 1001061",
+      "use": "Outer walls, street orientation, placement and 374.42 ft roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000550016",
+      "use": "80 West Street lot address, 38 floors, one building and 1989 year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 391085, tile 3/-4_-7 building 50",
+      "use": "Packed CityGML roof planes for the folded tower, rooftop core, tank enclosure and eight podium tiers.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "2024 NYC OTI orthophoto, exact day not stated. Opened over the site. Checked the folded south edge, stepped west parapet, two round timber tanks, raised core, condenser bank, six-fan podium cooler and two sunken plant wells. No pixels were measured or traced."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:New_York_Marriott_Downtown_001.jpg",
+      "terms": "reference-only",
+      "use": "November 2022 west elevation. Checked stepped crest, square opening, corner windows and dark central ribbons."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:New_York_Marriott_Downtown_002.jpg",
+      "terms": "reference-only",
+      "use": "January 2023 southwest view. Checked the fold, brick pier and ribbon windows on the south side."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:New_York_Marriott_Downtown,_Manhattan,_New_York,_US.jpg",
+      "terms": "reference-only",
+      "use": "June 2025 street view. Checked current condition, five-bay glazed base, louvres, flags and blank Albany Street podium."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.hosthotels.com/Properties/Domestic/New-York/New-York-Marriott-Downtown",
+      "terms": "reference-only",
+      "use": "Owner page. Checked hotel name and 85 West Street address."
+    }
+  ]
+}
