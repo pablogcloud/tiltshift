@@ -616,6 +616,16 @@ export function replacedRoofs(sites:readonly Region[],houses:HostRoof[]){
   return [...hits].filter(id=>!keep.has(id));
 }
 
+/** Keep host buildings for legacy packs and views spanning the edge of a grid. */
+export function ownsBuildings(map:Host,city?:CityManifest){
+  if(!city?.buildingGrid||!city.surveyContext||map.getZoom()<12)return false;
+  const [west,south,east,north]=city.bounds;
+  const bounds=map.getBounds();
+  const [x,y]=local(city,bounds.getSouthWest().toArray());
+  const [u,v]=local(city,bounds.getNorthEast().toArray());
+  return x>=west&&y>=south&&u<=east&&v<=north&&x<=u;
+}
+
 /** Only the stock style is managed. Nothing mutates a caller's style. */
 export function bindWorld(map:Host,layer:TiltshiftLayer,source:WorldSource,labels=true,_tiles?:string,cover?:string) {
   const layers=planetLayers();
@@ -633,9 +643,12 @@ export function bindWorld(map:Host,layer:TiltshiftLayer,source:WorldSource,label
   let skipped:Region|undefined;
   let retireTimer=0,edgeTimer=0,deadline=0;
   const cityNames=['bk-street-names','bk-park-names','bk-station-names'];
+  const roofs=layers.filter(l=>'source-layer' in l&&l['source-layer']==='building');
+  let owned=false;
   let localNames=false;
   const show=(id:string,visible:boolean)=>{
     if(localNames&&cityNames.includes(id))visible=false;
+    if(owned&&roofs.some(l=>l.id===id||l.id+'-blocks'===id))visible=false;
     if(map.getLayer(id))map.setLayoutProperty(id,'visibility',visible?'visible':'none');
   };
   // OpenFreeMap's first building footprints are in z13. At 12.5 we
@@ -649,7 +662,7 @@ export function bindWorld(map:Host,layer:TiltshiftLayer,source:WorldSource,label
     vectors.calculateTileZoom=zoom>=12?buildingZoom:undefined;
     // At 11.5–12.5 only the buildings need a finer grid. Isolate the
     // half-size tiles so they can't change line widths or label spacing.
-    const early=live&&streets&&zoom>=earlyZoom&&zoom<12.5;
+    const early=!owned&&live&&streets&&zoom>=earlyZoom&&zoom<12.5;
     if(earlyBlocks===early)return;
     earlyBlocks=early;
     if(early&&!map.getSource(blocks)){
@@ -746,12 +759,26 @@ export function bindWorld(map:Host,layer:TiltshiftLayer,source:WorldSource,label
       if(map.getLayer(layer.id))layer.setWorldGround(undefined);
     },3000);
   };
+  // Keep the host visible through the initial survey load. The first batch
+  // can arrive on a stationary map without a camera or region change.
+  const canOwn=()=>source===OPENFREEMAP&&!!layer.infillCity?.buildingGrid&&
+    !!layer.infillBatches?.length&&ownsBuildings(map,layer.infillCity);
   const sync=(settled=false)=>{
     scheduled=false;
     if(edgeTimer){clearTimeout(edgeTimer);edgeTimer=0;}
     if(!map.getLayer(layer.id))return;
     const infill=!!source&&layer.surveyInfill;
-    layer.setWorldInfill(infill);
+    const next=canOwn();
+    if(owned!==next){
+      owned=next;
+      match=undefined;
+      tilesChanged=true;
+      checkAfter=0;
+      layer.setWorldInfill(false);
+      for(const roof of roofs)show(roof.id,live);
+      detail();
+    }
+    layer.setWorldInfill(infill&&!owned);
     // Only the stock vector source and explicit building surveys opt in.
     // Set both widths before adding the layers on a direct visit. Change
     // already-loaded layers only when crossing a survey boundary.
@@ -829,6 +856,7 @@ export function bindWorld(map:Host,layer:TiltshiftLayer,source:WorldSource,label
       for(const entry of layers){
         if(entry.id==='bk-houses')before=layer.id;
         map.addLayer(entry,entry.type==='symbol'?above:before);
+        if(owned&&roofs.includes(entry))show(entry.id,false);
         if(entry.type==='symbol')show(entry.id,labels);
       }
     } else {
@@ -959,7 +987,8 @@ export function bindWorld(map:Host,layer:TiltshiftLayer,source:WorldSource,label
     // the foreground. Don't fill its intentional gaps with a second layout.
     const region=layer.city&&layer.catalog?.cities.find(r=>r.id===layer.city);
     const useCity=!!region&&coverageAt(region,...local(region,map.getCenter().toArray()))>=solidAt(map.getZoom(),region);
-    fit(layer.regions);
+    if(owned!==canOwn())queue();
+    if(!owned)fit(layer.regions);
     if(localNames!==useCity){
       localNames=useCity;
       for(const id of cityNames)show(id,labels);

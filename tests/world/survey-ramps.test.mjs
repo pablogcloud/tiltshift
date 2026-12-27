@@ -74,3 +74,22 @@ test('only explicit surveys on the default source switch widths and restore both
     }
   }
 });
+
+test('only a reconciled survey owns buildings inside its compiled bounds',async()=>{
+  const {ownsBuildings}=await source('src/world.ts');
+  const city={origin:[-75,40],scale:[85000,110000],bounds:[-2000,-2000,2000,2000],surveyContext:true};
+  let east=-74.99;
+  const map={getZoom:()=>15,getBounds:()=>({
+    getSouthWest:()=>({toArray:()=>[-75.01,39.99]}),
+    getNorthEast:()=>({toArray:()=>[east,40.01]})
+  })};
+  assert.equal(ownsBuildings(map,city),false);
+  city.buildingGrid='test';
+  assert.equal(ownsBuildings(map,city),true);
+  assert.equal(ownsBuildings({...map,getZoom:()=>11.99},city),false);
+  assert.equal(ownsBuildings({...map,getZoom:()=>12},city),true);
+  assert.equal(ownsBuildings(map,{...city,surveyContext:false}),false);
+  east=-74.91;
+  assert.equal(ownsBuildings(map,city),false);
+  assert.equal(ownsBuildings(map,undefined),false);
+});
