@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/pearl-house",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pearl House, 160 Water Street, the 2024 residential conversion of a 1972 office tower. Measured: footprint, and from pre-conversion lidar the 104.1 m perimeter screen top and 96.4 m former main roof above local ground. DOB filings state 342 ft existing and 414 ft proposed height and 30 stories, checked against the lidar screen top. The model reads 414 ft (126.2 m) as the plant bulkhead top. Estimates: that reading, terrace deck at 102.8 m, roof at 121.4 m, water tanks to 130.7 m, all setback depths, window rows, bay counts away from Water Street, upper facade windows, terrace planting, rooftop equipment sizes and the Fletcher and Pearl Street bases. Water Street has 19 window bays and four recessed ground-floor bays, counted by eye. Sign lettering is omitted. The low annex BIN 1001133 and 180 Water Street stay in the survey city.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001135, DOITT 110009",
+      "use": "Site position, exact outline and party wall",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000700043",
+      "use": "Address, 30 floors, 588 units and 1972 construction year",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-cooling",
+      "record": "BIN 1001135, source IDs 1212001701 to 1212001704",
+      "use": "Checked pre-conversion rooftop equipment, now replaced",
+      "url": "https://data.cityofnewyork.us/d/x748-37q7",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "EPT nodes within 48 m of -74.0058654, 40.706823",
+      "use": "Pre-conversion ground, main roof and perimeter screen heights",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://data.cityofnewyork.us/resource/w9ak-ipjd.json?bin=1001135",
+      "terms": "reference-only",
+      "use": "DOB NOW job M00613562 for BIN 1001135. Conversion to residential, 24 to 30 stories, 342 ft existing and 414 ft proposed height."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC 2024 orthoimagery. Overhead check of the perimeter terrace on three sides, set-back addition against the northeast party wall, pale roof, two round tanks on a long bulkhead, twin-fan cooling tower and folded duct. Construction materials were still on the terrace."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer",
+      "terms": "reference-only",
+      "use": "NYC 2022 orthoimagery. Confirms the earlier open rooftop well and equipment were replaced."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.gensler.com/projects/pearl-house-160-water-street",
+      "terms": "reference-only",
+      "use": "Name, address, completed conversion, five added floors, 30 stories, dark metal and glass at the amenity terrace."
+    },
+    {
+      "kind": "reference",
+      "url": "https://globaldesignnews.com/pearl-house-showcases-sustainable-urban-transformation-through-adaptive-reuse-by-gensler/",
+      "terms": "reference-only",
+      "use": "Water Street elevation: silver panels, vertical fins, 19 window bays, recessed entrance and lit piers."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commercialobserver.com/2024/03/office-residential-conversion-how-to/",
+      "terms": "reference-only",
+      "use": "Infilled double-height mechanical floor, five-story overbuild and retained upgraded curtain wall."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.fieldcondition.com/blog/tag/Pearl+House",
+      "terms": "reference-only",
+      "use": "March 2024 construction update. Amenity terrace is labeled the 28th floor."
+    }
+  ]
+}
