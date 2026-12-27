@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/150-william-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of 150 William Street, the 1927 Royal Insurance building by Starrett & van Vleck, listed in PLUTO as 81 Fulton Street and also addressed on Ann and Gold Streets. Measured: the four-sided footprint, setback outlines and tier heights of 45.1, 53.7, 65.4, 70.8, 76.7, 81.2, 87.6 and 91.4 m, and the cooling unit outline. The footprint record gives a nominal roof of 86.1 m; the 3-D survey roof faces reach 91.4 m, used here as the east ridge. Estimated: floor spacing, bay counts on Gold and Ann Streets, window sizes, parapets, cornice profiles, loggia depth, eave heights, the length of each roof section, roof frame height, fans, mechanical boxes, awnings, colors and lit rooms. The carved emblem and all lettering are omitted. Two drinking water tanks are reported for the building but neither is visible in the overhead image, so none is modeled.",
+  "sources": [
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC 2024 orthophoto, viewed near 40.70953, -74.00579. Checked concentric setbacks, green gabled roofs at both ends, central open steel frame with two fans, the terrace jog on the Fulton side and shop awnings. Not traced."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer",
+      "terms": "reference-only",
+      "use": "NYC 2018 orthophoto. Clearer light on the same roof layout and red awnings on Fulton Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:150_William_Street,_Manhattan,_New_York,_US.jpg",
+      "terms": "reference-only",
+      "use": "June 2025 street view of the William and Fulton corner. Limestone color, paired windows, cornices, columned upper floor, pediment and flagpole."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:22_Cortlandt_Street_One_Liberty_Plaza_from_2WTC_1984.jpg",
+      "terms": "reference-only",
+      "use": "1984 high view of the west front. Order of setbacks, loggia, arched pavilion windows and gables."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Construction_at_150_william_street_for_fulton_center_project.jpg",
+      "terms": "reference-only",
+      "use": "2012 street view. Arched entrance, bronze doors, arched shopfronts and the subway entrance beside the door."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Downtown_(37691254561).jpg",
+      "terms": "reference-only",
+      "use": "2017 night view. Three arches south of the entrance and the lit subway opening."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.skyscrapercenter.com/building/150-william-street/11992",
+      "terms": "reference-only",
+      "use": "Building name, 1927 completion and 20 floors."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/Starrett_%26_van_Vleck",
+      "terms": "reference-only",
+      "use": "Architect and 1927 date."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001280, DOITT 544216",
+      "use": "Footprint, position, 1927 date and nominal roof height of 282.42 ft.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000930001",
+      "use": "81 Fulton Street lot address, 150 William Street Associates ownership, 20 floors and 1927 date.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 544216, new-york 3/-3_-7/95, 14 roof faces",
+      "use": "Setback outlines and roof elevations from the packed CityGML survey. Building center for replacement.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-cooling",
+      "record": "BIN 1001280, source ID 1212001859",
+      "use": "Outline of the cooling unit at the center of the roof.",
+      "url": "https://data.cityofnewyork.us/d/x748-37q7",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-tanks",
+      "record": "BIN 1001280, reports for 2017, 2023 and 2024",
+      "use": "Confirms the 150 William Street address and reported tank count.",
+      "url": "https://data.cityofnewyork.us/d/gjm4-k24g",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
