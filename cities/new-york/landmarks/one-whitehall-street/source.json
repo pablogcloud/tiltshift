@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/one-whitehall-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original MIT model of One Whitehall Street, the 21-story office tower completed in 1962 and also listed as 1 Whitehall Street and the Topps Company Building. It was sold in July 2026 for a planned residential conversion. No evidence of finished exterior changes was found, so the existing facade is shown. From NYC Open Data: ground outline, orientation, setback plan, roof decks at about 32, 42, 53, 71 and 77 m, narrow bulkhead at 80.3 m, 90.2 m crown rim, 81.6 m equipment well and cooling tower plan. Survey roof planes were moved 0.13 m west and 0.9 m north to meet the footprint. The footprint file gives 286.54 ft (87.3 m) as roof height. The 3-D survey roof at 88.7 m and rim at 90.2 m were kept. The rim is carried around the whole crown, and roofs at 32.6 and 42.7 m are merged with adjoining decks. Estimated by eye: 1.5 m bays, 3.55 m floors, colors, corner pier widths, parapets, crown louvers, fan, tank and other equipment sizes, room lighting. No permitted view of the street storey or the east walls was found. Storefronts, the Whitehall Street entrance and canopy and the plain masonry east walls are estimates. NYC OTI overhead photos from 2018 and 2024 were inspected for roof layout, not traced or measured. Signs, lettering and artwork are left out. NYC inputs keep their own terms.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1000027, DOITT 676805",
+      "use": "Exact site outline, orientation, anchor, 1962 date and 286.54 ft roof height check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000100023, 1 WHITEHALL STREET",
+      "use": "Address match, single building, 1962 date and 21 floors",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 676805, new-york/3/-4_-8/35",
+      "use": "Setback plan, 32 to 77 m roof tiers, crown rim, east roof and equipment well from the local full-detail tile",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-cooling",
+      "record": "BIN 1000027, source_id 1212000248",
+      "use": "Plan position and size of the rooftop cooling tower",
+      "url": "https://data.cityofnewyork.us/d/x748-37q7",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI overhead photo, 2024, exact date not stated. Shows stepped terraces on three streets, narrow steps at both eastern ends, three round fans in a recessed crown well, a round tank in its own southern compartment and diagonal bracing. Much of the site is in shadow."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer",
+      "use": "NYC OTI overhead photo, 2018. Clearer view of the same roof: tan eastern roof with two small units, tank compartment, eastern equipment frame, pale copings and low neighbors on the east."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.commercialsearch.com/commercial-property/us/ny/new-york/the-topps-company-building-1",
+      "use": "Topps Company Building alias, One Whitehall Street address, 21 stories and 1962. Exterior photos show dark windows, violet-gray spandrels, slim pale mullions, broad pale corner piers, setbacks, tall dark crown louvers and a pale blank bay."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_Aerial.JPG",
+      "use": "2009 oblique aerial. Checked the stepped Whitehall Street front, paired corner piers on each tier and window grid reaching the crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2026/04/metro-loft-quantum-pacific-1-whitehall-street-100m/",
+      "use": "April 2026 condition: existing 21-story office building in contract for conversion to rental housing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bisnow.com/news/new-york/deal-sheet/metroloft-quantum-pacific-acquire-next-office-conversion-this-weeks-ny-deal-sheet-135421",
+      "use": "July 2026 sale report for the office tower, read as a search summary."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://data.cityofnewyork.us/d/gjm4-k24g",
+      "use": "Inspection record for BIN 1000027 confirming one rooftop water tank."
+    }
+  ]
+}
