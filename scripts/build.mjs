@@ -3,6 +3,7 @@ import {spawn} from 'node:child_process';
 import {driveGround} from './drive-ground.mjs';
 import {cp,mkdir,readFile,rm,writeFile} from 'node:fs/promises';
 import {gzipSync} from 'node:zlib';
+import {decoderGzip} from './decoder-gzip.mjs';
 import {windows} from './height-parts.mjs';
 import {prepareDelivery} from './delivery.mjs';
 import {mapNotices} from './notices.mjs';
@@ -42,7 +43,7 @@ const banner={js:'/*! Earcut\n'+noticeRaw.trim()+'\n*/'};
 const gpu={name:'gpu',setup:b=>b.onResolve({filter:/^\.{1,2}\/gpu$/},()=>({path:'./webgpu.js',external:true}))};
 
 const wasmBins=Promise.all(['mesh','models'].map(async name=>{
-  const zipped=gzipSync(await readFile('wasm/'+name+'.wasm'),{level:9});
+  const zipped=await decoderGzip(await readFile('wasm/'+name+'.wasm'));
   await writeFile(out+'/'+name+'.bin',zipped);
   return [name+'.bin',zipped];
 }));
