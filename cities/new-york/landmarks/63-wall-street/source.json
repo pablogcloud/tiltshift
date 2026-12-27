@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/63-wall-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of the 1929 Wall and Hanover Building, also known as 59 Wall Street, 59-65 Wall Street and The Crest. Measured from NYC Open Data: footprint, party line, light court, setback lines and tiers at 19.8, 57.4, 74.6, 104.8, 111.5 and 130.1 m. The survey sets were simplified by dropping jogs under 1.5 m. The roof ridge is 138.8 m from the footprint record and the equipment reaches the 140.1 m survey tier. Estimates: floor spacing, window and pier widths, base storey levels, Hanover and court bay counts, party wall windows, hip roof pitch, equipment, colors and lighting. Party wall openings are simplified. Distant dark panes in the light court are merged while lit rooms stay fixed. Coins are blank medallions, the copper roofline birds are plain folded prows, and all lettering, banners and flags are omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 718439, BIN 1000828, base BBL 1000270009",
+      "use": "Outer walls, party line, placement, replacement mask and roof height of 455.26 ft.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000270009",
+      "use": "Confirm lot address 63 WALL STREET, one building, 1929 and 37 floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 718439, tile 3/-3_-8, building 62, 9 faces",
+      "use": "Roof tiers at 19.8, 57.4, 74.6, 104.8, 111.5, 130.1 and 140.1 m, setback lines and the Hanover Street light court.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_NR_Wall_Street.pdf#page=83",
+      "terms": "reference-only",
+      "use": "2006 National Register district form. Identity, 59-65 Wall, 79-83 Beaver and 1-5 Hanover aliases, architect, five-story stone base, coin medallions, brick piers, six Wall and five Beaver bays, chamfered corner, zigzag cornice."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/63_Wall_Street",
+      "terms": "reference-only",
+      "use": "Names Wall and Hanover Building, 59 Wall Street and The Crest, 1929 completion and residential conversion."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 overhead photo. Visual check of the L-shaped gray metal hip roof, central equipment well, pale parapet, projecting birds, narrow upper ledges, south terraces and open Hanover Street court. Exact flight date not stated in the tile."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2018 overhead photo. Confirms the same roof, terraces and neighbor connection in clearer light."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:63-wall-street.jpg",
+      "terms": "reference-only",
+      "use": "2009 street view. Stepped crown, octagonal windows, copper birds, slotted parapets and tall base openings."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:63_Wall_Street_001.jpg",
+      "terms": "reference-only",
+      "use": "2024 view of the Hanover Street court. Four paired bays, five birds and pointed buttresses on the tower."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:63_Wall_Street_002.jpg",
+      "terms": "reference-only",
+      "use": "January 2026 view for current condition. Eleven shaft floors, buff brick, brown ribbed spandrels, three-part sash and stone cornice."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_NYC_Aug_2021_59.jpg",
+      "terms": "reference-only",
+      "use": "2021 view of the corner doorway, pediment, balcony, fluted pilasters, medallions and paired bays."
+    }
+  ]
+}
