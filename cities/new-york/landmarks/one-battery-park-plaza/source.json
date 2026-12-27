@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/one-battery-park-plaza",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "One Battery Park Plaza, the 1971 office tower on the lot recorded as 24 State Street. It is also listed as 24 Whitehall Street. Measured: plan, bearing and position from the city footprint. From USGS returns relative to 3.44 m median ground: 147 m screen, 146 m walkway, main roof near 136.6 m, 145.3 m plant room, 142.3 m plant room, 145.2 m cooling tower, 146.2 m tanks, 150.6 m raised cooler and terraces about 0.85 m high. The modeled top is 150.9 m near and 150.6 m far. The returns were shifted 1.12 m north and 0.15 m east to match the footprint. Estimated by eye: 9 m street storey, 33 window rows and their heights, 7 by 4 bays, sash proportions, two vented floors on State Street, crown ribs, service bays, entrances, planters, stands under rooftop equipment and colours. The north, south and east street fronts had no close photo, so their openings are interpretations. All lettering is omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1000021, DOITT 230134",
+      "use": "Position, bearing, 61.76 by 33.98 m plan, 136.0 m main roof height, 1971 construction year and replacement mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000090029",
+      "use": "Lot address (24 STATE STREET), 35 floors, one building, year 1971.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-cooling",
+      "record": "BIN 1000021: source IDs 1212002111, 1212000249 and three new units",
+      "use": "Positions and sizes of the three-cell cooling tower, raised cooler and small condensers.",
+      "url": "https://data.cityofnewyork.us/d/x748-37q7",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT, 16 nodes covering 60 by 45 m either side of the site",
+      "use": "Heights of the screen, walkway, sunken deck, plant rooms, tanks, coolers and davits, and the raised terraces, relative to nearby ground.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "2024 NYC OTI overhead photo, exact flight date not stated. Shows a rectangular roof with a perimeter walkway behind the screen, three fans in a north-south row, two round tanks to their east, a two-fan cooler south of the tanks and plant rooms along the north side. Visual check only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.rudin.com/properties/office-spaces/one-battery-park-plaza",
+      "terms": "reference-only",
+      "use": "Owner's page. Current name and use, and an aerial view of the north and west fronts with seven long-side bays and a dark ribbed crown."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:One_Battery_Park_Plaza_(24275).jpg",
+      "terms": "reference-only",
+      "use": "July 2021 view from the river. Four west bays, pale window frames, bronze cladding, blank crown and two vented floors."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.amny.com/wp-content/uploads/2012/01/pg-8-Rudin-brief-pic.jpg",
+      "terms": "reference-only",
+      "use": "State Street base in 2012. Tall glazed street storey behind dark piers, sash divisions, entrance position and raised planter."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.commercialcafe.com/commercial-property/us/ny/new-york/one-battery-park-plaza/",
+      "terms": "reference-only",
+      "use": "Listing under the alias 24 Whitehall Street, with 35 floors and year 1971."
+    }
+  ]
+}
