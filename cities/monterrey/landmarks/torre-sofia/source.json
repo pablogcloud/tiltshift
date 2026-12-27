@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "id": "monterrey/torre-sofia",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Torre Sofía by Pelli Clarke & Partners faces east across Ricardo Margáin. INEGI’s 2017 samples show a high rectangle about 53 by 32 m, separated from the lower parking structure above 11 m. The east side follows a nearly north-south axis. The 158 m architectural height and 41-storey description follow the designer. The ground varies by about two metres in the immediate area. The planted terrace is leveled and stops at the west edge of this lot, clear of Equus and the remainder of Arboleda. The exact waves in the glass and balcony edges, lobby openings, arrival canopies, equipment and lighting are estimates. No logos or artwork. San Pedro municipal data listings, INEGI orthophoto listings, architect and specialist galleries produced no cleared overhead photograph of Sofía in its completed state. Project photos show two gently waved crest lines and the garden deck. Screen depth and roof layout are estimates.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1901900010384012",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 6862403, FOINBRA, Edificio Sofía, Ricardo Margáin Zozaya 440.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.353398, 25.6479888 WGS84. Inspect 84 m at the tower. The north-south shaft above 75 m peaks near 156 m. Compare 11 and 16 m elevations to demarcate the west podium. The Equus buildings to the southwest remain separate.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Set the long axis, shaft center, front at Margáin, and extent of the portion of the parking terrace immediately behind the tower.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.353398, 25.6479888 WGS84. Inspect 84 m at the tower. The north-south shaft above 75 m peaks near 156 m. Compare 11 and 16 m elevations to demarcate the west podium. The Equus buildings to the southwest remain separate.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Set the long axis, shaft center, front at Margáin, and extent of the portion of the parking terrace immediately behind the tower.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pcparch.com/es/work/sofia",
+      "use": "Pelli Clarke & Partners. Architect’s completion date, height, floor count, lobby separation, amenity floor and Arboleda context."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/torre-sofia/25617",
+      "use": "Council on Vertical Urbanism. Independent 158 m height. Different completion convention."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pcparch.com/media/pages/work/sofia/9996d747bb-1737997764/sofia-exterior-hero.jpg",
+      "use": "Jeff Goldberg / ESTO, principal photography credited by Pelli Clarke & Partners, undated. Silver-blue glazing and continuous bright floor edges below twin waves of the screened crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pcparch.com/media/pages/work/sofia/adf37dd3ef-1737997768/sofia-porte-cochere.jpg",
+      "use": "Jeff Goldberg / ESTO, principal photography credited by Pelli Clarke & Partners, undated. Warm full-height lobby with curving white canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pcparch.com/media/pages/work/sofia/7d73b65acd-1737997770/sofia-tower-top.jpg",
+      "use": "Jeff Goldberg / ESTO, principal photography credited by Pelli Clarke & Partners, undated. Glazed parapets and sharp balcony corners. The glass crown curves in contrasting directions on the two faces."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pcparch.com/media/pages/work/sofia/e26ab1ddb0-1737997783/sofia-rooftop-garden.jpg",
+      "use": "Jeff Goldberg / ESTO, principal photography credited by Pelli Clarke & Partners, undated. Planted parking roof over open concrete bays and setback glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pcparch.com/media/pages/work/sofia/7effdb44e7-1737997760/sofia-hero-image.jpg",
+      "use": "Jeff Goldberg / ESTO, principal photography credited by Pelli Clarke & Partners, undated. Narrow central recess and stacked balcony edges on the side. Dark rooms in low light."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.skyscrapercenter.com/building/torre-sofia_one-development-group1.jpg",
+      "use": "ONE Development Group via The Skyscraper Center, undated. Alternating white flared balconies and a rippling curved screen at the crown, rising highest at one edge."
+    }
+  ]
+}
