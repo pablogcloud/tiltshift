@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/gansevoort-peninsula",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Gansevoort Peninsula, Hudson River Park, opened October 2023, pavilion 2024. Measured from NYC records: shoreline (about 105 m by 170 m of ground), greenway edge, canopy outline and 17 ft (5.18 m) canopy height. Published: beach about 60 by 250 ft, marsh about one third of an acre. Estimated by eye: field size (95 by 67 m) and markings, lawn knoll, beds, paths, dog run, canopy openings, room shapes, furniture, tree positions and heights, lamps and 20.8 m light masts. The Pier 53 fire station, Day's End artwork, boats, vehicles and lettering are omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1091665, DOITT 1303980",
+      "use": "Canopy outline, 17 ft roof height, 2024 construction and replacement of the generic pavilion.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-shore",
+      "record": "source_id 21390000002, vertices around the peninsula",
+      "use": "Shoreline outline of the park ground.",
+      "url": "https://data.cityofnewyork.us/d/59xk-wagz",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-sidewalk",
+      "record": "source_id 12380000644 and 12380000664",
+      "use": "Eastern park limit along the greenway.",
+      "url": "https://data.cityofnewyork.us/d/52n9-sdep",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12280000132 (Pier 53) and 12282000065 (west bulkhead)",
+      "use": "Confirm the west bulkhead and the Pier 53 deck left outside this model.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC Orthos 2024, City of New York, level 20 around 40.7400, -74.0109. Overhead check of the built park: field in the centre, three-opening canopy to the east, lawn and pine beds south, sand with blue umbrellas, dog run and marsh north, fire station at the northwest. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/article/2021/04/construction-begins-on-nyc-waterfront-park-beach",
+      "terms": "reference-only",
+      "use": "Beach about 60 by 250 ft, marsh about one third of an acre, granite ledges, boardwalks and planetree promenade."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.governor.ny.gov/news/governor-hochul-and-mayor-adams-celebrate-opening-gansevoort-peninsula-hudson-river-park",
+      "terms": "reference-only",
+      "use": "Search summary only: identity, 5.5 acres and October 2, 2023 opening."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.azuremagazine.com/article/gansevoort-peninsula-field-operations/",
+      "terms": "reference-only",
+      "use": "Blue umbrellas, Adirondack chairs, pine-lined boardwalk, knoll, U13 field and marsh."
+    },
+    {
+      "kind": "reference",
+      "url": "https://narchitects.com/work/gansevoort-peninsula-park-pavilion/",
+      "terms": "reference-only",
+      "use": "Three volumes, canopy openings, green roofs and backlit perforated concrete panels."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.architecturalrecord.com/articles/17472-a-pair-of-distinct-park-pavilions-rise-on-manhattan-and-hobokens-hudson-riverfronts",
+      "terms": "reference-only",
+      "use": "Pavilion photos: sloping rooms, orange doors, slender columns, light masts and netting."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.fieldcondition.com/blog/2023/10/6/gansevoort-peninsula",
+      "terms": "reference-only",
+      "use": "Photos of granite ledges and river edge, and the extent of the separate artwork that is left out."
+    }
+  ]
+}
