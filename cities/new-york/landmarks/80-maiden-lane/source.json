@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/80-maiden-lane",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "80 Maiden Lane, the 1912 Fire Companies Building by D. H. Burnham & Company, also 13-25 Cedar Street. NYC records measure the outline, both street fronts, light courts and roof planes at 96.4, 100.0, 100.4 and 102.0 m, plus a 16.9 m court roof. The footprint roof field gives 100.8 m. Estimated by eye: floor lines, nine Maiden Lane and eleven Cedar Street bays, 92.4 m eave and attic slope, party-wall and court openings, Cedar Street base, storefronts, rooftop equipment, colors and room lighting. Lettering is omitted and carved ornament is reduced to plain shapes. The flag is shown as in 2019.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001015, DOITT 664329",
+      "use": "Exact outline, street frontages, light court, 1912 date and 330.74 ft roof cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000427501",
+      "use": "80 Maiden Lane address, 26 floors and year 1912",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 664329, pack 3/-3_-7/29",
+      "use": "Roof polygons and elevations at 16.9, 96.4, 100.0, 100.4 and 102.0 m, with survey command center for the mask",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "Overhead photo. NYC 2024 orthophoto, zoom 20 near column 308724, row 394266. Checked both light courts, four fans beside the western court, stepped central roofs, pale wing ends, steel frame on the west wing and sloped street edges. Building is mostly in shadow."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer",
+      "use": "Overhead photo. NYC 2018 orthophoto at the same tiles, with clearer light. Checked the same roof layout, small hatches and lower eastern neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:MMDA-Photos_-_2019-06-01_-_80_Maiden_Lane.jpg",
+      "use": "2019 street view. Building address, three central doorways, fluted pilasters, paired third-floor windows, crests, pale stone and flag."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Manhattan_January_2025_022.jpg",
+      "use": "January 2025 view from the north. Nine Maiden Lane bays, two bays on the return, porthole attic, metal spandrels, ornamental belts and current condition."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Manhattan_November_2024_025.jpg",
+      "use": "November 2024 view of the same corner. Window pairs, brick shaft and crown layout."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:New_York_2016-05_98.jpg",
+      "use": "2016 Cedar Street view. Largely blank eastern party wall with a few window pairs, and the projecting cornice above the base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Manhattan,_Gold_Street_and_Platt.jpg",
+      "use": "2017 view of the base. Capitals, paired fourth-floor windows and the shaft above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://selfabsorbedboomer.blogspot.com/2009/04/downtown-manhattan-study-in.html",
+      "use": "2009 crown view, the original Fire Companies Building name and Burnham attribution. Sloped top storey with small windows behind the round openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://structurae.net/en/structures/fire-companies-building",
+      "use": "Search summary only: Fire Companies Building name, D. H. Burnham & Company and 26 floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/Category:80_Maiden_Lane",
+      "use": "Search summary: 1912 opening and alternate 13-25 Cedar Street address."
+    }
+  ]
+}
