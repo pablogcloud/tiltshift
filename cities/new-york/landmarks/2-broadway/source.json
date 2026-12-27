@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "new-york/2-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "2 Broadway (2-8 Broadway), the MTA office building at Bowling Green. The ground outline, 128.4 m main roof, terrace outlines and tiers near 32.7, 36.4, 65.5 and 90.4 m follow city surveys. Roof planes are shifted 0.9 m north to meet the footprint and lowered 0.8 m to its height datum. Tiers within 1 m are merged or moved to the nearest storey line. Storey spacing, 1.5 m mullion pitch, 10.9 m base, shopfronts, louver positions, room lights and small roof equipment are estimates. Three estimated roof boxes reach 129.2 m. About 16% of rooms are lit on the Broadway front, with the same rooms at both detail levels. Plain panels replace both entrance mosaics, and all lettering is omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 65190, BIN 1000029",
+      "use": "Exact ground outline, bearing, position, replacement point and 421.38 ft (128.4 m) roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 65190, 15 matched roof planes",
+      "use": "Setback outlines, tier heights, plant well floor and east wing penthouse.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000110001",
+      "use": "Confirm the 2 Broadway address, 32 floors and 1958 year built.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-cooling",
+      "record": "Source ID 1212000252, BIN 1000029",
+      "use": "Rooftop cooling plant outline inside the well.",
+      "url": "https://data.cityofnewyork.us/d/x748-37q7",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/2_Broadway",
+      "terms": "reference-only",
+      "use": "Identity, aliases, 32 storeys, 1999 SOM recladding, MTA occupancy and the presence of two entrance mosaics."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:2_Broadway_001.jpg",
+      "terms": "reference-only",
+      "use": "January 2026 view of the Broadway front: window ribbons, dark central spandrels, close mullions and louver rows at the top."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:2_Broadway_(41927908350).jpg",
+      "terms": "reference-only",
+      "use": "2018 view of the stepped rear, window rows per tier and intake louvers."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:2_Broadway_Feb_2020_01.jpg",
+      "terms": "reference-only",
+      "use": "Spandrel, glass and mullion character on the rear wings."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:09._2_Broadway_in_Storm_Prep_(8135056942).jpg",
+      "terms": "reference-only",
+      "use": "Dark stone base and tall glazed lobby at street level."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "2024 NYC OTI overhead photo. Checked the stepped upper roof, terraces, open plant well with a row of eight fans, east penthouse, three pale units and steel frame. Not traced or measured."
+    }
+  ]
+}
