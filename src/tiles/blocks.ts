@@ -3,9 +3,15 @@ import type {CityManifest} from '../types';
 export type ModelBlock=[string,[number,number][]];
 export interface Block {hash:string; keys:string[]; sizes:number[]; bytes:number; x:number; y:number}
 
-export function indexBlocks(city:CityManifest&{modelBlocks?:ModelBlock[]}){
+export type BlockCity=CityManifest&{
+  modelBlocks?:ModelBlock[];
+  packedBlocks?:ModelBlock[];
+  prefetchBlocks?:boolean;
+  siteBlocks?:boolean;
+};
+export function indexBlocks(city:BlockCity,packed=false){
   const index=new Map<string,Block>();
-  for(const [hash,items] of city.modelBlocks??[]){
+  for(const [hash,items] of (packed?city.packedBlocks:city.modelBlocks)??[]){
     if(!/^[a-f0-9]{64}$/.test(hash)||items.length>20||items.length<4)continue;
     const block:Block={hash,keys:[],sizes:[],bytes:0,x:0,y:0};
     for(const [i,size] of items){

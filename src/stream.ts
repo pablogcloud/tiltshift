@@ -1,4 +1,4 @@
-import {indexBlocks,verifyBlock,type Block} from './tiles/blocks';
+import {indexBlocks,verifyBlock,type Block,type BlockCity} from './tiles/blocks';
 import {usesSurveyInfill} from './survey-context';
 import {trailingCars} from './tiles/consist';
 import type {Camera} from './camera';
@@ -62,6 +62,7 @@ export interface Head extends Map<string,{data:Promise<ArrayBuffer|undefined>;co
 
 export class Stream {
   private blocks:Map<string,Block>;
+  private dense=false;
   private unavailable=new Set<Block>();
   private predictor=new Predictor();
   private pace=new Pace();
@@ -147,9 +148,10 @@ export class Stream {
   get backed(){return this.resident.has('overview');}
   constructor(readonly renderer:Engine, readonly city:CityManifest, private root:string,
     private invalidate:()=>void,private error:(e:Error)=>void,workerURL?:string|URL,overview?:ArrayBuffer,private preview?:Head) {
-    this.blocks=preview?new Map():indexBlocks(city);
+    this.blocks=!preview&&(city as BlockCity).siteBlocks?new Map():indexBlocks(city);
     // A preview is gone before a second decoder would pay for itself.
     if(preview)this.module=this.reader=undefined;
+
     for(const [key,{data,controller}] of preview??[])this.ahead.set(key,{controller,patience:8000,done:data.then(bytes=>{
       if(!bytes||this.dead&&!this.lent)return;
       if(key.startsWith('m/'))this.received.models+=bytes.byteLength;
@@ -305,6 +307,8 @@ export class Stream {
     for(const job of this.queue)if(job.cell&&!job.landmark)job.url=this.tile(job.key);
   }
   private usePackedModels(enabled:boolean){
+    if(this.modelPacks!==enabled&&!this.preview)
+      this.blocks=!enabled&&(this.city as BlockCity).siteBlocks?new Map():indexBlocks(this.city,enabled);
     this.modelPacks=enabled;
     for(const job of this.queue)if(job.landmark)job.url=this.landmark(job.key.slice(2));
   }
@@ -342,7 +346,9 @@ export class Stream {
   private startBlock(block:Block,background=false){
     const controller=new AbortController();
     const done=(async()=>{
-      const response=await fetch(new URL('blocks/'+block.hash+'.bin',this.root),{
+      const path=(this.city as BlockCity).siteBlocks?'/start/'+block.hash+'.bin':
+        new URL('blocks/'+block.hash+'.bin',new URL(this.root,document.baseURI));
+      const response=await fetch(path,{
         signal:controller.signal,priority:background?'low':'auto'});
       if(!response.ok)throw Error('Missing block');
       const data=await response.arrayBuffer();
@@ -366,12 +372,12 @@ export class Stream {
   private async fetch(req:Pending) {
     const {job,controller,id}=req;
     try {
-      const block=job.landmark&&this.parallel===undefined&&!this.transit&&this.blocks.get(job.key);
-      if(block&&!this.unavailable.has(block)&&!this.cache.has(job.key)&&!this.shared(job.key)&&
+      const block=this.dense&&!req.plain&&job.landmark&&this.parallel===undefined&&!this.transit&&this.blocks.get(job.key);
+      if(block&&this.unavailable.size<2&&!this.unavailable.has(block)&&!this.cache.has(job.key)&&!this.shared(job.key)&&
         !block.keys.some(key=>this.ahead.has(key))){
         let demand=0;
         for(const [i,key] of block.keys.entries())
-          if(this.wanted.has(key)&&!this.resident.has(key)&&!this.cache.has(key)&&
+          if(this.wanted.has(key)&&!this.resident.has(key)&&!this.cache.has(key)&&!this.shared(key)&&
              (key===job.key||!this.busy.has(key)))demand+=block.sizes[i];
         if(demand>=block.bytes*.95)this.startBlock(block);
       }
@@ -649,7 +655,8 @@ export class Stream {
     if(!this.needs(key))return pair;
     const distance=Math.hypot(x-c.target[0],y-c.target[1])/Math.max(m.radius,150,c.mpp*420);
     const priority=(distance<1.8&&pp>35?-4:pp>33?.9:4.5)+distance*.24-Math.min(2,pp/220);
-    this.queue.push({key,url:this.landmark(file),priority:key===this.preview?.focus?-98:priority+penalty+(this.blocks.size&&file===m.overview&&priority>=0?Math.min(2,distance*.65):0),position:m.position,landmark:m.id,
+    const edge=this.dense&&this.blocks.has(key)&&file===m.overview&&priority>=0?Math.min(2,distance*.65):0;
+    this.queue.push({key,url:this.landmark(file),priority:key===this.preview?.focus?-98:priority+penalty+edge,position:m.position,landmark:m.id,
       roofHeight:!m.motion&&m.height>=45&&(m.group==='tower'||m.group==='building')?m.height:undefined,
       site:this.city.grounds&&{level:groundAt(this.city.relief,x,y)}});
     return pair;
@@ -678,7 +685,22 @@ export class Stream {
     // Use the incoming view, never the renderer's previous light. Without
     // that angle, keep the original square just as for reflected views.
     const trim=small&&(c.sunAltitude??0)>=30;
-    this.models=shownModels(c,trim).map(m=>this.model(m,c,small));
+    const visible=shownModels(c,trim);
+    // Leave a close-up or a sparse opening on its original schedule.
+    this.dense=visible.length>=2*manyModels;
+    this.models=visible.map(m=>this.model(m,c,small));
+    // A dense overview pays for the decoder. Start it alongside the first
+    // streets, without holding any individual request for WebAssembly.
+    if(this.dense&&this.reader&&!moving&&!this.transit&&!this.paused&&(this.city as BlockCity).packedBlocks?.length&&
+       this.city.store?.models?.format===3&&this.queue.length>=manyModels){
+      let waiting=0;
+      for(const [key,alt] of this.models)if(alt&&this.wanted.has(key)&&!this.cache.has(key)&&
+        !this.resident.has(key)&&modelURL(this.city,this.root,key.slice(2))&&++waiting===manyModels){
+        this.worker.postMessage({models:this.reader});
+        this.reader=undefined;
+        break;
+      }
+    }
     for(const {file,at,level} of grounds??[])this.add({key:'g/'+file,priority:-100,site:{at,level}});
     this.overlays.clear();
     for(const cell of this.cells)this.request(cell,c);
@@ -738,7 +760,7 @@ export class Stream {
     if(document.hidden||!this.pace.roomy||(navigator as Navigator&{connection?:{saveData?:boolean}}).connection?.saveData)return;
     let left=budget===mobile?256000:1000000;
     // One small adjacent block, charged to the same idle allowance as streets.
-    if(this.blocks.size&&budget!==mobile&&c.view.zoom<=16&&this.pace.window>=8){
+    if((this.city as BlockCity).prefetchBlocks&&this.blocks.size&&budget!==mobile&&c.view.zoom<=16&&this.pace.window>=8){
       const distance=(b:Block)=>Math.hypot(b.x-c.target[0],b.y-c.target[1]);
       const candidate=[...new Set(this.blocks.values())].filter(b=>b.bytes<=48000&&
         distance(b)<Math.max(c.width,c.height)*c.mpp&&!this.unavailable.has(b)&&
