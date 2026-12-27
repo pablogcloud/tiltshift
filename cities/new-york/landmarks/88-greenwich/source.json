@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/88-greenwich",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "88 Greenwich Street (Greenwich Club Residences, formerly 19 Rector Street; lot address 13 Rector Street). The exact ground outline, position, bearing and 138.07 m survey roof come from the NYC building footprint. The footprint year 1956 conflicts with the published 1929-30 construction date, which photos of the building support. A published 466 ft (142 m) roof is treated as the top of the rooftop machinery. Estimates judged by eye from photos: 3.6 m storeys, 10.5 m base, every setback height and terrace depth, the light court, tower plan, crown steps, window sizes and bay spacing, brick stripes and rooftop equipment. Terrace planting and lit rooms are design choices. Original simplified geometry without lettering, logos or flag artwork, including the painted wall sign, which is left out. The overhead photo was viewed for layout only, never traced or measured.",
+  "sources": [
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/88_Greenwich_Street",
+      "terms": "reference-only",
+      "use": "Identity and aliases: 88 Greenwich Street, Greenwich Club Residences, formerly 19 Rector Street. 1929-30, 37 storeys, published 466 ft roof, conversion to homes."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/financial-district/greenwich-club-88-greenwich-street/review/2091",
+      "terms": "reference-only",
+      "use": "Beige masonry, travertine two-storey base, terracotta accents at setbacks, entrance marquee and wall flagpoles."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead photo, 2024 NYC orthoimagery (capture day not stated). Twin-fan cooling unit, round tank and bulkhead on the crown, south light court, paved southeast roof deck, stepped Washington Street terraces and drums on the low north wing. Viewed only, never traced or measured."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:88_Greenwich_Street.jpg",
+      "terms": "reference-only",
+      "use": "Rector and Washington corner: stone base, stepped terraces, ribbed bays and crown."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Elizabeth_Berger_Plaza_92_-_88_Greenwich.jpg",
+      "terms": "reference-only",
+      "use": "View from the southeast: Greenwich Street setbacks, blank court walls and tower east face."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Oct_2026_131.jpg",
+      "terms": "reference-only",
+      "use": "October 2026 condition: low corner wing, broad windows, north face pink brick stripes."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Oct_2026_135.jpg",
+      "terms": "reference-only",
+      "use": "Drum platform, rooftop railings, crown steps and slot windows."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Oct_2026_137.jpg",
+      "terms": "reference-only",
+      "use": "Greenwich Street bay layout, floor count below the first setback, green diamonds and dark spandrels."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Oct_2026_145.jpg",
+      "terms": "reference-only",
+      "use": "Residential entrance, canopy, flagpoles and stone piers. Lettering and flag artwork omitted."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Oct_2026_165.jpg",
+      "terms": "reference-only",
+      "use": "Mechanical penthouse and relative heights of the wing, terraces and shaft."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1000794, DOITT 247052",
+      "use": "Exact ground outline, position, bearing and 453 ft (138.07 m) survey roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000187501",
+      "use": "Lot address 13 Rector Street and 38 floors, used to confirm identity.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
