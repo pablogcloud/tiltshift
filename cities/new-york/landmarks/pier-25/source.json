@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/pier-25",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 25 in Hudson River Park at North Moore Street, Tribeca, as an activity pier: timber sun deck, turf field, three sand volleyball courts, miniature golf with the snack building, small swings, playground and boat landings. Measured from city survey data: the pier outline (about 254 m by 39 m, plus the 47 m wide playground block), the landings and gangways, and the snack building's outline and 7.16 m height. That height is given to the high river end of its tilted roof. The survey deck level is not used directly. The map's ground climbs about 1.6 m from the pier head to the shore walk, so the deck is drawn level at 1.55 m above the ground at the pin and slopes down 0.2 to 0.45 m to meet the shore walk. Estimated by eye from photos and the overhead view: the size and position of every activity area, planting, trees, paving, lamps, railings, benches, nets, play equipment, golf greens and rocks, roof slopes, wall positions, skylights, the radio mast, colors, night lighting, gangway slopes and mooring piles. The golf course is simplified to ten greens of the eighteen. Left out: Pier 26, the walk between the piers, the separate park buildings on the shore, the skate park and the planned study center, moored vessels, signs and lettering. The exact flight date of the overhead mosaic is not published in the service. The latest source for current use is a 2026 park guide in search results, and no closure or rebuilding of the pier was found.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12280000138 (first part)",
+      "use": "Plan outline of the deck, playground block, boat landings and gangways.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1002107",
+      "use": "Snack and golf building outline, height and the building replaced.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1088456 and 1088457",
+      "use": "Neighboring park building outlines kept clear.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/Latest/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, New York State ITS natural color orthophoto (mosaic of 2022 to 2025 flights, exact flight date not published in the service): order of the areas from the sun deck to the playground, planted banks with gaps beside the turf, blue seats at both ends of the sand, roof of the snack building, climbing wall, swing pads and boat landings."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.mnlandscape.com/projects/hudson_river_park_pier_25",
+      "terms": "reference-only",
+      "use": "Landscape architect's page: playground, 18-hole miniature golf, sand volleyball, turf field and western viewing platform in that order, and a length of about 1,000 feet."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tribecacitizen.com/2010/11/01/sneak-peek-pier-25/",
+      "terms": "reference-only",
+      "use": "Opening photos: stepped timber sun deck with pale blue chaises, stone and mesh golf details, tilted zinc roof with square skylights, green base tile, two-lantern lamps, railings, arch swings, climbing wall with holds, court netting and play tower colors."
+    },
+    {
+      "kind": "reference",
+      "url": "https://mommypoppins.com/kids/photos-of-the-new-pier-25-park-and-playground-in-tribeca",
+      "terms": "reference-only",
+      "use": "Playground of about 25,000 square feet with water play, sand, climbing wall, rope climber, spinning wheel and separate swing areas."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tribecacitizen.com/2025/09/24/updates-on-the-estuarium-planned-for-hudson-river-park/",
+      "terms": "reference-only",
+      "use": "The planned study center stands on the upland between Piers 25 and 26 and is not part of the pier."
+    }
+  ]
+}
