@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/battery-maritime-building",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original MIT geometry of the Battery Maritime Building at 10 South Street with ferry slips 5, 6 and 7. Measured from NYC footprints: position, 16.71 degree bearing, a roughly 97 m river front, an 82 m street hall and the four river piers. Measured from 2017 lidar, above street level at 2.3 m NAVD 88: street eave 15.3 m, ridge 18.8 m, flat deck 14.6 m, hall monitor 20.5 m, main cornice 19 m, pergola 22.1 m, fifth floor deck 22.8 m, its roof 27.3 m, plant 31 m and four masts 32.6 m. Outlines of the slip racks and landing come from the city hydrography structures. The rack walls stand 2.3 m above the street in lidar. Counted by eye in photos: three river arches, nine window groups per bay, five street bays, six column pairs, three tall slots on the east end. Estimates: arch curves, floor and window sizes, columns, brackets, steel ornament, slip interiors, colors, roof unit sizes and sixth floor canopy. The map draws the river close to street level, so the floating landing, rubble and low piles are raised about 1 to 2 m. The freestanding building to the northeast (BIN 1089745), the Whitehall terminal, vessels, sign lettering and street furniture are left out.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 703016, BIN 1000003",
+      "use": "Building outline, bearing of the long frontage, and replacement mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12281000009, 12281000010, 12281000011, 12280000102",
+      "use": "Outlines of the fender racks between the slips, the long east rack and the west landing.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-lidar",
+      "record": "NOAA Digital Coast 9306, 20170504_980192.copc.laz, within 115 m of E 583492.77 N 4506024.66 (EPSG:6347)",
+      "use": "Street and water level, eave, ridge, monitor, cornice, pergola, fifth floor, plant, masts, slip racks and landing heights. 2017 survey, unsuitable for critical use.",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/index.html",
+      "terms": "NOAA-9306",
+      "termsUrl": "https://www.fisheries.noaa.gov/inport/item/64728"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000020002",
+      "use": "Lot and address check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC Orthos 2024, City of New York, level 20, columns 308710-308715 and rows 394287-394292. Hipped roof on north and east only, white deck, tinted and green monitor glazing, condenser row, pink upper terrace, plant, shaded east terrace, open west terrace, landing, rubble crib, sheet-pile cell and planted crib. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20230124/10-South-Street.pdf",
+      "terms": "reference-only",
+      "use": "2022 photos of the built roof, cupolas and pergola, and the approved sixth floor changes."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20221018/10-South-Street.pdf",
+      "terms": "reference-only",
+      "use": "Photos of the east, north and west elevations and the history of the one-story addition."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Battery-Maritime-Building_Water-View_2021-06-16_15-06.jpg",
+      "terms": "reference-only",
+      "use": "River front rhythm, arches, pink inner walls, blue panels and window counts."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Battery_Maritime_Building_-_Casa_Cipriani_(55313844251).jpg",
+      "terms": "reference-only",
+      "use": "May 2026 condition of the street front, column pairs, timber sash, loggia vaults and west gallery."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:2026-05-03_Hudson_River_-_166.jpg",
+      "terms": "reference-only",
+      "use": "May 2026 river view confirming the glass floor and dark red rooftop canopy."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Battery_Maritime_Building_at_night,_September_2025.jpg",
+      "terms": "reference-only",
+      "use": "Street front lamps and window grouping at night."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/Battery_Maritime_Building",
+      "terms": "reference-only",
+      "use": "Slip numbers, floor use, five street bays, six column pairs and landmark status."
+    }
+  ]
+}
