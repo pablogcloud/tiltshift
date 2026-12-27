@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/broad-exchange-building",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of the 1902 Broad Exchange Building at 25 Broad Street, also numbered 25-33 Broad Street and 44-60 Exchange Place. The NYC footprint still outlines the 20-storey south wing removed about 2013. Lidar from 2017 and the 2018 and 2024 aerials show it gone, so the model stops at the standing stem and keeps only a low terrace there. Measured from NYC and USGS records: street frontage, courts, 86 m main roof, 87 m cornice, 91 m penthouse deck, rooftop plant and 99 m tank top above the survey's 9 ft ground elevation. Estimated: floor spacing, window sizes, pier and joint spacing, rear bay counts, wall offset behind the cornice, small roof planting, colors and room lighting. Cartouches, lion heads and scrolls are reduced to plain blocks. The frieze, banner and fascias are blank. Temporary scaffolding is omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 487361, BIN 1000824, base BBL 1000250019",
+      "use": "Site, street frontage lines, court outlines, bearing and 299.41 ft roof height. South wing portion of the outline omitted because it no longer stands.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 487361, new-york/3/-3_-8/54",
+      "use": "Representative point for placement and removal, 91.3 m single roof level cross-check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000257502, 25 BROAD STREET",
+      "use": "Address, lot identity, 21 floors and single building count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT, all depths within 65 m of -74.0107696, 40.7058946",
+      "use": "86 m main roof, 91 m penthouse deck, 87 m cornice edge, 88 m rear stem, stair heads, cooling plant, 99 m tank, 8 m light-court roofs and absence of the south wing above its low terrace. Data available from U.S. Geological Survey, National Geospatial Program.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-cooling",
+      "record": "Source 1212001756, BIN 1000824",
+      "use": "Position and plan of the rooftop cooling plant.",
+      "url": "https://data.cityofnewyork.us/d/x748-37q7",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2074.pdf",
+      "use": "Landmarks designation LP-2074. Name, address range, ten Broad Street bays, end-bay rustication, entrance portico, materials, attic columns, 20 storeys and 286 ft roof as designed."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/Broad_Exchange_Building",
+      "use": "26 Exchange Place bays, penthouse storey and demolition of the south wing during the 2013 renovation."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Broad_Exchange_Building_(55312936022).jpg",
+      "use": "2026 corner view. Current brick, terracotta and granite colors, paired windows, copper cornice and temporary scaffold."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Broad_Exchange_building_002.JPG",
+      "use": "Base storeys, central six bays, scroll brackets and flagstaff."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC 2024 orthophoto, inspected at the site. South wing absent, twin-fan cooling plant, round tank on the rear stem, planted beds along the street edge, pale terraces, stair heads and low green terrace south of the stem."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer",
+      "use": "NYC 2018 orthophoto. Same roof arrangement with clearer view of courts and absent south wing."
+    }
+  ]
+}
