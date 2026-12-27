@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "id": "new-york/40-exchange-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "40 Exchange Place, the former Lord's Court Building at 27 William Street. The survey footprint sets both street fronts, the open light court and west wing, and the survey roof sets the 82.84 m cornice. City records give 20 floors and 1902. Secondary sources date the first phase to 1893 or 1896, with floors added later. Five William Street bays, eight Exchange Place bays, paired windows, the arched former top storey and dark cornice follow public descriptions and one owner photo. Storey heights, bay widths, court and party-wall windows, roof equipment sizes and positions are estimates. The west wing is assumed to share the main roof height. Shop signs are blank and ornament is reduced to plain blocks. A residential conversion was financed in February 2026; the model shows the existing exterior before any later change.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1000825, DOITT 454973",
+      "use": "Site, street alignment, light-court outline, replacement centroid and 271.8 ft (82.84 m) survey roof height",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000250027",
+      "use": "Confirm address 40 EXCHANGE PLACE, one building, 20 floors and recorded year 1902",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "2024 NYC OTI orthophoto, inspected at level 20 with the 2018, 2020 and 2022 editions. Exact capture day not stated. Pale flat roof, open light court, west wing, a large lift house north of the court, two smaller plant enclosures, one conical tank and one flat-topped tank. Visual check only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.gfpre.com/properties/40-exchange-place",
+      "terms": "reference-only",
+      "use": "Owner's photo of the William Street and Exchange Place corner. Bay rhythm, pale brick and stone, black middle shopfront, marquee, belts, arches and dark bracketed cornice."
+    },
+    {
+      "kind": "reference",
+      "url": "https://wikimapia.org/21859443/Lord-s-Court-Building",
+      "terms": "reference-only",
+      "use": "Name, eight by five bays, three-storey stone base, belt levels, arched floors 14 and 15 and later added storeys."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.6sqft.com/former-home-of-new-york-stock-exchange-in-fidi-to-become-nearly-400-apartments/",
+      "terms": "reference-only",
+      "use": "20 storeys, architect John Townsend Williams and the 2025 application for residential conversion."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.gfpre.com/news/former-nyse-home-gets-192-million-loan-for-apartment-conversion",
+      "terms": "reference-only",
+      "use": "Construction financing for the residential conversion of the existing building."
+    }
+  ]
+}
