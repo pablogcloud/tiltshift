@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/gantry-plaza-pier-4",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 4, the fishing pier and southernmost of the four piers in Gantry Plaza State Park, near Center Boulevard and 50th Avenue. Measured: the stepped deck outline, about 88 m long, 6 m wide at the neck and 13 m at the platform, the gangway, low walkway and dock finger positions, and the 4.84 ft (1.48 m) survey elevation come from the city's pier record. Outline corners are simplified by up to about 0.5 m, and the deck is drawn at 1.5 m. Estimated from photos and the overhead view: 4.9 m lamps and their even spacing, railing height and post spacing, plank rhythm, pile spacing and braces, benches, the shape of the fish cleaning table and its stools, gate, gangway slope, dock height, mooring posts, old piles, colors and lighting. Only this pier is supplied. It replaces the flat survey deck within its own outline. The other piers, gantries, shoreline walk and buildings stay as they are. Moored boats, signs and lettering are left out. No current close photo of the table was found, so its details are approximate.",
+  "sources": [
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC 2024 orthophoto by the City of New York (exact flight day not stated): widened river end, narrow neck, platform on the north side, eight lamps along the south edge, wavy table near the river end, long benches, gangway, low walkway and two dock fingers. A moored boat is left out."
+    },
+    {
+      "kind": "reference",
+      "url": "https://parks.ny.gov/visit/state-parks/gantry-plaza-state-park",
+      "terms": "reference-only",
+      "use": "Official park page: four piers, and a fishing pier with its own cleaning table. No pier closure listed when checked on 2026-12-27."
+    },
+    {
+      "kind": "reference",
+      "url": "https://dec.ny.gov/get-involved/events/2026/10/fishing-at-the-gantries-pier-4-queens-county-1",
+      "terms": "reference-only",
+      "use": "Identifies Pier 4 by Center Boulevard and 50th Avenue and shows a public fishing clinic scheduled there for October 24, 2026."
+    },
+    {
+      "kind": "reference",
+      "url": "https://qns.com/2021/07/shoreline-redevelopment-at-gantry-plaza-state-park-complete-area-reopens-to-public/",
+      "terms": "reference-only",
+      "use": "Boat launch and docking area on Pier 4 repaired in the work completed in 2021."
+    },
+    {
+      "kind": "reference",
+      "url": "https://escholarship.org/content/qt66x458m7/qt66x458m7_noSplash_e0d7090c3cd9b67574b56807b32a9614.pdf",
+      "terms": "reference-only",
+      "use": "Places 15.1: four reconstructed piers, one for fishing, crossing some of the old piles and leaving others exposed."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Gantry_Plaza_td_(2019-04-14)_088_-_Pier_4.jpg",
+      "terms": "reference-only",
+      "use": "April 2019: timber handrail, steel posts, mesh panels, mesh gate, trussed gangway, plank direction and dish-topped lamps."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Gantry_Plaza_td_(2019-04-14)_090_-_Pier_4.jpg",
+      "terms": "reference-only",
+      "use": "April 2019: two low dock fingers with timber decking and mooring posts."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Hunters_Point_South_Pk_td_(2019-09-09)_007_-_Gantry_Plaza_Pier_4.jpg",
+      "terms": "reference-only",
+      "use": "September 2019: south side from the shore, dark timber piles and braces, paired mooring posts and gangway."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 10280000024",
+      "use": "Plan outline and elevation of the pier deck, gangway, low walkway and dock fingers, and the extent of the replaced survey deck.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
