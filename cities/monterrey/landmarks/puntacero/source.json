@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "monterrey/puntacero",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Puntacero Life Plaza on Avenida Fundidora 200, Colonia Obrera, Monterrey, completed in 2022. A 128.5 m, 30-storey mixed-use development occupying the tapered wedge of block 1903900012716073 (+87° main axis). Comprises a three-level stepped commercial gallery with dark columns, perforated pale-grey fascias, glass balustrades and a terracotta louver accent screen; a dark-slate northern commercial cube topped with a planted terrace; a mid-rise reflective blue-glass office block; a 128.5 m dark-charcoal and off-white residential tower with a recessed vertical glazed spine; and a narrower southern hotel wing with dark charcoal end-walls and alternating cream-and-charcoal vertical window bays. No logos or signage lettering are reproduced. Off-lot pedestrian skybridge spans across Avenida Fundidora and Francisco Márquez are omitted because their off-lot endpoints lack independent survey coordinates and public streets must stay clear. Individual intermediate volume heights, western elevation bay counts, rooftop mechanical enclosures and night lighting are estimates. Completed street and elevated oblique views from Puntacero Life Plaza were inspected; no licensed vertical orthophoto was available.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m block 1903900012716073 (7,625 m²) bounded by 19e axes 231863 Francisco Márquez (west) and 232485 Fundidora (east), aligned near +87° from east.",
+      "use": "Check tapered wedge block 1903900012716073 and clearance from Francisco Márquez (west) and Avenida Fundidora (east). Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "10315517 Froyo Doyo and 9458012 Oxxo Puntacero, Avenida Fundidora 200.",
+      "use": "Check active commercial occupancy at Avenida Fundidora 200 (10315517 Froyo Doyo and 9458012 Oxxo Puntacero). Establishment points are not surveyed centers.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.29037457, 25.67628253 WGS84 (February 2017 observation, pre-construction context).",
+      "use": "Historical February 2017 surface predating tower construction; confirms neighboring Pabellón Ciudadano and Fundidora ramp clearance.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.29037457, 25.67628253 WGS84 (February 2017 observation).",
+      "use": "Bare-earth grade reference across block 1903900012716073 (519–521 m elevation).",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Presence ≥0.50 spans 123.1 × 37.5 m (Y=[-50,+73], X=[-21,+16]) narrowing on the southern hotel prow to X=[-6,+10] for Y=[-46,-6], with the tallest return centered near Y=[-2,+22]. Effective resolution ~4 m.",
+      "use": "Adapted the CC BY 4.0 numeric estimates for the tapered ~122 × 36 m complex envelope (narrowing to ~16 m on the southern hotel prow, main axis +87° from east) and peak residential tower position. Height uses the published 128.5 m record.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/puntacero/42195",
+      "use": "Council on Vertical Urbanism. Architectural height 128.5 m, 30 storeys, completed 2022, Avenida Fundidora 200."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://puntacero.com/",
+      "use": "Puntacero Life Plaza official portal. Confirms active retail, office, residential and Holiday Inn Express hotel components."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://puntacero.com/wp-content/uploads/2026/12/IMG_4085-1536x1110.jpg",
+      "use": "Completed elevated oblique photograph of Puntacero Life Plaza. Confirms the dark-charcoal south hotel wing with alternating pale/charcoal vertical window bays, the taller charcoal-and-white residential shaft with recessed dark glazed spine, the blue-glass mid-rise office cube, the dark north commercial box, and the stepped commercial terrace with terracotta louver screen."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://puntacero.com/wp-content/uploads/2026/12/IMG_4067-1024x683.jpg",
+      "use": "Completed commercial gallery photograph. Confirms dark cylindrical columns, perforated pale-grey fascia panels and continuous glass balustrades along the retail decks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://avans.com/proyecto/puntacero/",
+      "use": "Avans vertical transport project record. Confirms integrated mixed-use massing sequence (north dark podium, blue office cube, central residential tower, south hotel wing)."
+    }
+  ]
+}
