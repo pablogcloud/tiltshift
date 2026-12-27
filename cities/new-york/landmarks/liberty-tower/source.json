@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/liberty-tower",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Liberty Tower, 55 Liberty Street (lot label 53 Liberty Street; formerly the Bryant and Sinclair Oil Building). The survey footprint sets the plan and the 117.78 m maximum, assigned to the north flue. The landmark report gives the 64 ft copper roof, bay counts, cornice floors and dormer positions. Floor heights, pier and window widths, recess depth, gable and pinnacle heights, ridge deck and small roof dormers are estimates judged by eye. Figures, crockets and blind tracery are plain blocks and panels. Signs, lettering and shop awnings are omitted. The base runs 1.2 m below grade to meet the sloping streets. The 2014 city orthophoto shows the roof clearly; the darker 2024 image shows the same flue, gable and dormer arrangement.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 99304, BIN 1001084",
+      "use": "Four-sided plan, position, bearing, replacement centroid and the 386.41 ft (117.78 m) maximum roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 99304, DA12, one matched roof plane",
+      "use": "Compare the survey cap (118.65 m above its own ground value). The dataset has no roof tiers for this building.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000640008",
+      "use": "Check the lot address (53 Liberty Street), 33 floors, one building and 1910 year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1243.pdf",
+      "terms": "reference-only",
+      "use": "LPC report LP-1243: identity, address, lot, architect, bay counts, cornice floors, dormers and 64 ft roof."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/Liberty_Tower_(Manhattan)",
+      "terms": "reference-only",
+      "use": "Aliases, number of floors, bay arrangement and later restorations."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:55_Liberty_Street_003.jpg",
+      "terms": "reference-only",
+      "use": "December 2025 photograph: current terra-cotta fronts, paired windows, spandrels and cornices."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.newyorkitecture.com/liberty-tower/",
+      "terms": "reference-only",
+      "use": "Photographs of the north gable, flue, copper roof, dormers, oriel and entrance."
+    },
+    {
+      "kind": "reference",
+      "url": "https://skylinerestoration.com/project/liberty-tower/",
+      "terms": "reference-only",
+      "use": "Liberty Street bay rhythm, oriel, buttresses and restored cladding."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2014/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2014 overhead photo: hipped copper roof, narrow lengthwise ridge deck, two dormers on each long side, one on Liberty Street, north gable and flue near the northwest corner."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 overhead photo, dark in shadow: same roof outline, flue, gable and low northern neighbors."
+    }
+  ]
+}
