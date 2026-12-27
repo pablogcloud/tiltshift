@@ -4,7 +4,7 @@
   "license": "MIT",
   "origin": "survey",
   "checked": "2026-12-27",
-  "description": "Pier 34 in Hudson River Park: the Holland Tunnel's four-story New York river ventilation building, its timber-edged platform and the two narrow decks to the Manhattan bulkhead. Measured: the deck outline, tower base (14.7 by 32.6 m) and orientation come from the city hydrography survey. The building record gives a 129 ft (39.3 m) roof height, used for the top of the brown stack screens. The National Register gives 107 ft (32.6 m) above the deck, used for the lower central roof, since photos show the corner stacks rising well above it. That reading is an interpretation. The surveyed deck is about 2.4 m above datum but is drawn at 1.5 m to meet the map's flat shore, and the tower heights are counted from it. Estimated by eye from photos and the overhead view: brick heights, ledges, louver and window sizes, ribs, stack plans, flared foot, roof slope and equipment, rails, fences, lamps, benches, pile caps, trailer, cabinets and floodlights. The east face is assumed to match the west, based on a distant 1992 photo. Night lighting is estimated, and the old pile stubs are illustrative in position. The bare flagpole follows the May 2026 photo. The notice panel is blank and no lettering is modeled. The masks remove the generated tower and deck, plus mapped tunnel roads drawn on the water inside the pier loop. The same roads farther west in the river and on the esplanade belong to the base map and are left alone.",
+  "description": "Pier 34 in Hudson River Park: the Holland Tunnel's four-story New York river ventilation building, its timber-edged platform and the two narrow decks to the Manhattan bulkhead. Measured: the deck outline, tower base (14.7 by 32.6 m) and orientation come from the city hydrography survey. The building record gives a 129 ft (39.3 m) roof height, used for the top of the brown stack screens. The National Register gives 107 ft (32.6 m) above the deck, used for the lower central roof, since photos show the corner stacks rising well above it. That reading is an interpretation. The surveyed deck is about 2.4 m above datum but is drawn at 1.5 m to meet the map's flat shore, and the tower heights are counted from it. Estimated by eye from photos and the overhead view: brick heights, ledges, louver and window sizes, ribs, stack plans, flared foot, roof slope and equipment, rails, fences, lamps, benches, pile caps, trailer, cabinets and floodlights. The east face is assumed to match the west, based on a distant 1992 photo. Night lighting is estimated, and the old pile stubs are illustrative in position. The bare flagpole follows the May 2026 photo. The notice panel is blank and no lettering is modeled. The masks remove the generated tower and deck. A road-only mask follows the submerged Holland Tunnel across the Hudson to hide the surface road strokes and I-78 labels. Its margins are estimated from the compiled centerlines and roadbed outlines.",
   "sources": [
     {
       "kind": "data",
@@ -21,6 +21,24 @@
       "record": "BIN 1088954",
       "use": "Tower outline cross-check, 129 ft roof height and the replacement mask.",
       "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "tiger",
+      "record": "Hudson County 34017, I- 78, TLIDs 59610056, 59613222, 641076560, 641076569, 641076571, 641076572",
+      "use": "Locate both tunnel centerlines in the western Hudson for the road mask.",
+      "url": "https://www.census.gov/geographies/mapping-files/2025/geo/tiger-line-file.html",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www2.census.gov/geo/pdfs/maps-data/data/tiger/tgrshp2025/TGRSHP2025_TechDoc.pdf"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-roadbed",
+      "record": "Holland Tunnel, Hudson River west of Pier 34",
+      "use": "Locate the roadbed polygons in the eastern Hudson for the road mask.",
+      "url": "https://data.cityofnewyork.us/d/i36f-5ih7",
       "terms": "NYC-Open-Data",
       "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
     },
