@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/pier-76",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of Pier 76 as an interim public park. Measured from NYC Open Data: site, angle, the former shed's 193.0 by 77.7 m pier outline and its wings, the deck outline, and a 37.76 ft roof height and 5.87 ft deck elevation, giving a frame top of about 10.4 m above the deck. Estimated by eye: 16 bays, four evenly spaced column lines, steel sections, haunches, bracing and purlin spacing (simplified). The enclosed south hall is set to one structural bay and aisle on that grid, with a small canopy half a bay deep; hall and wing roof heights, the event tent, awnings, planters, benches, flagpoles, lamps and trees are also estimated. Paving on the mainland side stops short of the city sidewalk at Twelfth Avenue. The survey footprint predates the 2021 removal of the roof, walls and north headhouse, so its mask covers those too. Wall lettering, state seal, sign letters, park sign and the displayed ship propeller are omitted. Flags are plain. The Trust's June 2026 financing plan says the pier remains interim open space and its redesign has not begun.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012261 (DOITT ID 1224763)",
+      "use": "Outline of the former shed, retained hall and wings; roof height 37.76 ft; replacement mask",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "Source IDs 12280000078.0 and 12280000047.0",
+      "use": "Deck outline and 5.87 ft deck elevation; covered-structure outline and 40.16 ft elevation",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "kind": "reference",
+      "terms": "reference-only",
+      "use": "Overhead check, spring 2024: open steel frame, bay count and column lines, white-roofed south hall and lower wing, narrow side canopy, white tent, dark paving, pale apron and cleared north plaza with planters."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://parks.ny.gov/news/press-releases/new-york-state-announces-grand-opening-pier-76-manhattans-western-shore",
+      "use": "Public opening in June 2021, retained steel structure, railings, lighting and benches."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hudsonriverpark.org/app/uploads/2026/06/Financing-Plan-FY2026-27.pdf",
+      "use": "Current interim public park status in 2026, building removed, redesign not started."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.6sqft.com/?p=23777",
+      "use": "2021 photographs viewed for haunched portals, column colors, purlins, planters and hall panels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.liro.com/projects/pier-76/",
+      "use": "Photographs and text viewed for retained steel, flagpoles, planters, benches and side canopy."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-sidewalk",
+      "record": "Source ID 12380000853.0",
+      "use": "East limit of the entrance paving",
+      "url": "https://data.cityofnewyork.us/d/52n9-sdep",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
