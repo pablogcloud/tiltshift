@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/little-island",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Little Island at Pier 55, Hudson River Park, opened in May 2021. The model supplies the whole park: scalloped edge, tulip supports, hills, paths, lawns, plaza, the Glade, the amphitheatre and both gangways. It replaces no building and leaves the esplanade, Pier 57 and Gansevoort Peninsula to the map. The older NYC pier layer has no record here, so no old deck is masked. Measured: the outline (2.35 acres) and the notches between edge tulips come from the updated city shoreline. USGS lidar flown on 24 March 2025 gives ground heights from about 4 m at the stage and 5.3 m at the plaza to 19.5 m at the southwest overlook, the 8.3 m and 7.5 m wide gangways, seat and stage levels, the control booth, two food stands, plaza poles, and the positions and heights of 104 trees. Paths, lawns, plaza and stage outlines were read from lidar return intensity. Estimated: tulip depth, petal profile and pile positions, the hidden inner tulips (published pentagon pattern, approximate phase and count), stair and wall details, seating rows and aisles, light masts and lamps, railings, shrubs, boulders, tables, tree species, colors and night lighting. Seven lidar peaks over the seats and booth were left out as people or fittings. The gangways meet the shore lower than their real 2.4 m because the map draws a lower esplanade, so they slope more than in life. A water surface covers the land the map draws inside the city shoreline. Signs, lettering, artwork and the remaining Pier 54 piles and arch are left out. The close view is over the compressed size target because the ground, paths and 55 different edge tulips are irregular and share few repeated parts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-shore",
+      "record": "source_id 21390000002, status Updated",
+      "use": "Island outline and the notches between edge tulips.",
+      "url": "https://data.cityofnewyork.us/d/59xk-wagz",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "hudson",
+      "record": "USGS_LPC_NJ_NE6County_B23_K6D8.laz, sha256 ad2510dc7c21f5fcb65814dd654c9360fd0660f92002692e7da5e03ebafaaaaa, points flown 24 March 2025 within 60 m of the island",
+      "use": "Ground heights, gangway outlines and slopes, stage and seat levels, tree positions and heights, booth and kiosk, and path, lawn and plaza outlines from return intensity.",
+      "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/NJ_NE6County_B23/NJ_NE6Co_2_B23/LAZ/",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, City of New York 2024 orthophoto, level 20 columns 308713-308721 rows 394129-394135. Finished park with stage on the river side, three-sided seating, booth, central lawn crossed by a looping path, round plaza with two stands, switchback paths at three corners, Glade lawn, one straight and one L-shaped gangway. Visual comparison only, not traced or measured."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/Little_Island_at_Pier_55",
+      "terms": "reference-only",
+      "use": "Identity, opening date, 2.4 acres, 132 tulips with tops 15 to 62 ft above the water, 3 ft piles, 687 seats, overlooks at three corners, open year round."
+    },
+    {
+      "kind": "reference",
+      "url": "https://landezine.com/little-island-by-mnla/",
+      "terms": "reference-only",
+      "use": "Repeating pentagon pattern of the pots, weathering steel sheet piling, black locust stairs and boulder scrambles."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Tulip_Structure_of_Little_Island_NYC.jpg",
+      "terms": "reference-only",
+      "use": "Petal shape, narrow stems, separate round piles and rust-colored pickets."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:New_York%27s_Little_Island_Park_13_View_over_Amphitheatre.jpg",
+      "terms": "reference-only",
+      "use": "Gray timber benches, pale aisles, rust control booth, tall perforated masts and rust end walls."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:New_York%27s_Little_Island_Park_44_entryway.jpg",
+      "terms": "reference-only",
+      "use": "South gangway planks and rails, and the tulip arch above it."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:New_York%27s_Little_Island_Park_05.jpg",
+      "terms": "reference-only",
+      "use": "Plaza paving, slender white poles with overhead lines, loose tables and lawn edge."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Little_Island_November_2025.jpg",
+      "terms": "reference-only",
+      "use": "Condition in November 2025: evergreens and grasses along the upriver rim."
+    }
+  ]
+}
