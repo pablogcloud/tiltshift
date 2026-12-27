@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/brooklyn-bridge-park-pier-6",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Brooklyn Bridge Park Pier 6 at the foot of Atlantic Avenue, with the play areas directly ashore. Measured: deck outline with clipped corners, bearing and position from City hydrography record 19280000051.0, about 203 by 103 m; deck level 9.77 ft (2.98 m) above datum; concession outline and 11.75 ft (3.58 m) roof height from BIN 3397706; paved shore edge and upland loops from the City sidewalk record; playground limit from DCA-1019. Estimated by eye without measuring or tracing photos: garden walk routes and widths, bed grades up to 1.15 m, lawn, meadow and picnic limits, court spacing, tree positions, heights and species, 8.6 m light masts, railings, piles, concession facade, stair and roof furniture, colors, and all play equipment positions and shapes. The spring 2024 State orthophoto was opened and compared at north-up orientation. It shows leaf-off planting, while the model shows the growing season. The Latest service was also checked; the 2025 service returned no picture here, so later small changes are unconfirmed. The deck is flat and an apron eases it to the map's sloping shore. The ferry pontoon and gangway, moored vessels, public art, lettering, logos and upland apartment buildings are left out. Survey trees outside the play circles are kept.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "Hydrography structure source_id 19280000051.0, feat_code 2800, shape_area 225174.076309 sq ft",
+      "use": "Pier 6 deck outline, corner chamfers, placement, bearing and surveyed deck elevation. Ferry pontoon 0.0 and gangway 19282000122.0 checked only to keep them out.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3397706, DOITT 1159615",
+      "use": "Concession building outline, ground elevation and 11.75 ft roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-sidewalk",
+      "record": "source_id 21380000701.0, sub_code 380010",
+      "use": "Paved edge at the pier root and upland path loops. Play areas are placed between them.",
+      "url": "https://data.cityofnewyork.us/d/52n9-sdep",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-play",
+      "record": "DCA-1019, B431-ZN06",
+      "use": "Limit of the upland play areas and selection outline ashore.",
+      "url": "https://data.cityofnewyork.us/d/j55h-3upk",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "terms": "reference-only",
+      "use": "New York State ITS Geospatial Services natural color orthoimagery, spring 2024. Opened straight-down views of the pier. Checked by eye: broad concrete promenade on three sides, northwest picnic plaza with ten tables, west lawn, central meadow split by looping paths, three sand courts, square concession building with rooftop seating, narrow hedged walks. Vessels and the ferry pontoon are separate. No pixels measured or traced."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.brooklynbridgepark.org/places/pier-6",
+      "terms": "reference-only",
+      "use": "Current identity and facilities, checked December 27, 2026: half-acre flower field, three regulation sand volleyball courts, picnic tables at the west end, lawns and the concession with a roof deck."
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-dem",
+      "record": "n41w075, as sampled by the city's terrain grid",
+      "use": "Local ground levels under the pier and at the root, used to set the deck height and slope the apron.",
+      "url": "https://data.usgs.gov/datacatalog/data/USGS%3A3a81321b-c153-416f-98b7-cc8e5f0e17c3",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    }
+  ]
+}
