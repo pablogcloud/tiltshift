@@ -206,7 +206,7 @@ def build(m):
 
     # Four-storey Gold Street annex and its taller back room.
     m.prism(ANNEX, -1.5, 7.4, STONE, False)
-    upper = inset(ANNEX, [0, 0, 0, 0, 0, 0, .2, .2])
+    upper = inset(ANNEX, [0, 0, 0, 0, 0, .2, .2, .2])
     w = m.walls(upper)
     for i, bays in ((7, 10), (6, 3)):
         base(m, m.walls(ANNEX)[i], bays)
