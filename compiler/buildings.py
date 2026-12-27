@@ -2,11 +2,12 @@
 import math
 import re
 import zlib
+import numpy as np
 import shapely as sh
 import massing
 from store import polygons
 from streets import num
-from tile import rings, clamp
+from tile import UNIT, rings, clamp
 
 
 def seed(x, y):
@@ -31,22 +32,86 @@ def skin(height, age, role, material, variant, place):
     return 0 if variant % 5 else 1
 
 
-def distinct_outlines(records):
-    """Collapse coincident extrusions including rings in reverse order.
+DETAIL_TOLERANCE = .14
+DUPLICATE_SHARE = .8
 
-    A Boston OBJ can include multiple identical outlines for the same
-    tower at different elevations. All our walls start at local grade, so
-    only the tallest is visible. Prefer the richer roof on an exact tie.
+
+def same_volume(p, t, q, u, *, packed=False):
+    """Two equal bases extrude from ground to the taller roof, even if
+    digitized in a different order. For distinct bases require consistent
+    heights and substantial reciprocal area, including any courtyards.
     """
-    selected = {}
-    for p, t in records:
-        key = p.normalize().wkb
-        if key not in selected or (t[1],len(t[-1])) > (selected[key][1][1],len(selected[key][1][-1])):
-            selected[key] = (p,t)
-    return list(selected.values())
+    if not p.is_valid or not q.is_valid:
+        return False
+    if p.equals(q):
+        return True
+    if t[-1] or u[-1] or min(t[1], u[1]) < 1.5:
+        return False
+    # Use the same decimetres as Tile.building, including at the threshold.
+    a, b = round(10 * t[1]), round(10 * u[1])
+    if abs(a - b) > max(5, .05 * min(a, b)):
+        return False
+    share = p.intersection(q).area / max(p.area, q.area)
+    if share >= DUPLICATE_SHARE:
+        return True
+    if packed or share < .75:
+        return False
+    # Thin faces can cross the threshold when simplified and snapped for
+    # the detail tile. Avoid doing this work for distant or clear matches.
+    p, q = (sh.set_precision(g.simplify(DETAIL_TOLERANCE), 1 / UNIT[3]) for g in (p, q))
+    return not (p.is_empty or q.is_empty) and p.intersection(q).area >= DUPLICATE_SHARE * max(p.area, q.area)
 
 
-def match(records, city, *, references=None):
+def distinct_outlines(records, *, discarded=None, packed=False):
+    """Remove repeated ground-up volumes before assigning commands to tiles.
+
+    A pair must agree in both directions. Containment alone would erase
+    courtyard buildings and towers rising from shared podiums.
+    """
+    if len(records) < 2:
+        return records
+    shapes = np.asarray([row[0] for row in records], dtype=object)
+    area = sh.area(shapes)
+    bounds = sh.bounds(shapes)
+    index = sh.STRtree(shapes)
+    matches = {}
+    # Prune by the largest possible overlap before invoking GEOS overlays.
+    # Bound intermediate arrays even for dense multi-part downtown blocks.
+    for start in range(0, len(shapes), 512):
+        i, j = index.query(shapes[start:start + 512])
+        i += start
+        left, right = bounds[i], bounds[j]
+        span = np.minimum(left[:, 2:], right[:, 2:]) - np.maximum(left[:, :2], right[:, :2])
+        required = .75 * np.maximum(area[i], area[j])
+        ok = (i < j) & (required > 0) & (np.minimum(area[i], area[j]) >= required)
+        ok &= span[:, 0] * span[:, 1] >= required
+        for a, b in zip(i[ok], j[ok]):
+            p, t = records[a]
+            q, u = records[b]
+            if not same_volume(p, t, q, u, packed=packed):
+                continue
+            matches.setdefault(a, set()).add(b)
+            matches.setdefault(b, set()).add(a)
+    if not matches:
+        return records
+
+    def priority(i):
+        p, t = records[i]
+        return (-t[1], -len(t[-1]), -area[i], str(t[0]), p.wkb)
+
+    # Compare only against survivors. A ≈ B and B ≈ C do not imply A ≈ C.
+    dropped = set()
+    for winner in sorted(matches, key=priority):
+        if winner in dropped:
+            continue
+        for loser in matches[winner]:
+            if loser not in dropped and discarded is not None:
+                discarded.append((records[loser], records[winner]))
+            dropped.add(loser)
+    return [row for i, row in enumerate(records) if i not in dropped]
+
+
+def match(records, city, *, references=None, discarded=None):
     """Optionally record the exact source key of each accepted volume.
     Reference order matches the returned buildings, after all rejections.
     """
@@ -57,8 +122,7 @@ def match(records, city, *, references=None):
         elif k == "infill":
             infill.append((p, t))
     volumes = massing.Parts(records)
-    if city.key == "bos":
-        municipal = distinct_outlines(municipal)
+    municipal = distinct_outlines(municipal, discarded=discarded)
     source = [g for g, _ in municipal]
     official = sh.STRtree(source)
     suggestions = {}
@@ -118,6 +182,12 @@ def match(records, city, *, references=None):
         for part in polygons(p):
             buildings.append((part, [ref, h, year, levels, role, faces], material, True, assumed))
     result = []
+    # Infill can also repeat at source boundaries. Deduplicate after the
+    # official-footprint filter so a rejected suggestion cannot win.
+    if len(extras) > 1:
+        selected = distinct_outlines([(p, t) for p, t, *_ in extras])
+        keep = {id(t) for _, t in selected}
+        extras = [row for row in extras if id(row[1]) in keep]
     for p, info, mat, measured, assumed in (buildings + extras):
         ref, height, year, levels, role, faces = info
         if not 0.5 <= height <= 620 or p.area < 5:
@@ -188,7 +258,7 @@ def sections(d, building):
     elif faces and d<3:
         pieces = massing.coarse(poly, faces, h, d)
     if not pieces:
-        p = poly.simplify([3.5, 1.7, .62, .14][d])
+        p = poly.simplify([3.5, 1.7, .62, DETAIL_TOLERANCE][d])
         pieces = [(h, list(rings(part))) for part in polygons(p)]
     return pieces
 

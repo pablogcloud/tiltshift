@@ -240,6 +240,15 @@ def ingest(city, db, rows, stats, window=None, models=()):
         raise ValueError("A reviewed roof cannot also be a landmark host or fragment")
     if any(not isinstance(parts, list) or not parts for parts in separate.values()):
         raise ValueError("Expected a nonempty list of reviewed roof sections")
+    # A displaced detection can have almost no intersection with the real
+    # tower. Require an explicit, source-pinned review rather than matching
+    # nearby towers by distance. Never carry these IDs into a new survey.
+    displaced = dict(city.config.get("displacedRoofs", {}))
+    if displaced:
+        if city.config.get("displacedSurveySha256") != city.config.get("sha256"):
+            raise ValueError("Recheck displaced roofs for this survey version")
+        if displaced.keys() & (cuts.keys() | fragments.keys() | courts.keys() | separate.keys()):
+            raise ValueError("Conflicting displaced roof review")
     for row in rows:
         stats["input"] += 1
         props = row["properties"]
@@ -259,6 +268,12 @@ def ingest(city, db, rows, stats, window=None, models=()):
         ):
             raise ValueError(f"{key}: expected WGS84 longitude, latitude")
         if window and (e < window[0] or n < window[1] or w > window[2] or s > window[3]):
+            continue
+        if displaced and str(key) in displaced:
+            review = displaced.pop(str(key))
+            if not review.get("reason") or review["height"] != number(props[fields["height"]]) * factor:
+                raise ValueError(f"{key}: displaced roof evidence changed")
+            stats["displaced"] += 1
             continue
         shape = project(city, outline)
         if not shape.is_valid:
@@ -299,6 +314,8 @@ def ingest(city, db, rows, stats, window=None, models=()):
             db.add("building", poly, [ref, round(h, 2), year, levels, role, []])
             stats["indexed"] += 1
             stats["with_height" if h else "without_height"] += 1
+    if displaced and window is None:
+        raise ValueError("Missing reviewed displaced roof: " + ", ".join(sorted(displaced)))
     if cuts and window is None:
         raise ValueError("Missing shared survey roof: " + ", ".join(sorted(cuts)))
     if fragments and window is None:
@@ -476,18 +493,24 @@ def replaced(poly, masks):
     return False
 
 
-def district(db, city, i, j):
-    # Assign by centroid, including roofs straddling a district or tile edge.
+def district(db, city, i, j, stats):
+    # Match across district seams before assigning each survivor (or
+    # rejection) to its centroid district, as in the regional packer.
     size = SIZE[1]
-    bounds = (i * size, j * size, (i + 1) * size, (j + 1) * size)
-    rows = []
-    for row in db.nearby(bounds):
-        x, y = row[2].centroid.coords[0]
-        if floor(x / size) == i and floor(y / size) == j:
-            rows.append(row)
-    rows.sort(key=lambda r: (str(r[1][0]), r[2].bounds))
-    refs = []
-    return zip(buildings.match(rows, city, references=refs), refs, strict=True)
+    bounds = (i * size - 72, j * size - 72, (i + 1) * size + 72, (j + 1) * size + 72)
+
+    def owned(x, y):
+        return floor(x / size) == i and floor(y / size) == j
+
+    rows = sorted(db.nearby(bounds), key=lambda r: (str(r[1][0]), r[2].bounds))
+    refs, discarded = [], []
+    volumes = buildings.match(rows, city, references=refs, discarded=discarded)
+    for (poly, _), _winner in discarded:
+        if owned(*poly.centroid.coords[0]):
+            stats["duplicates"] += 1
+    for building, ref in zip(volumes, refs, strict=True):
+        if owned(*building[1]):
+            yield building, ref
 
 
 def indices(city, cells, models):
@@ -538,7 +561,7 @@ def bake(city, db, stats, models, record, trees):
                         for x in range(i * scale, (i + 1) * scale)
                         for y in range(j * scale, (j + 1) * scale)
                     }
-                    for building, ref in district(db, city, i, j):
+                    for building, ref in district(db, city, i, j, stats):
                         poly, (x, y), h = building[:3]
                         if len(masks) and replaced(poly, masks):
                             stats["replaced"] += 1
@@ -562,7 +585,7 @@ def bake(city, db, stats, models, record, trees):
                     for (_, a, c), tile in tiles.items():
                         save(tile, a, c)
             save(far, u, v)
-    if stats["buildings"] + stats["replaced"] != stats["indexed"]:
+    if stats["buildings"] + stats["replaced"] + stats["duplicates"] != stats["indexed"]:
         raise ValueError("Building count changed during compilation")
     if stats["trees_input"] != sum(stats[k] for k in ("trees", "trees_blocked", "trees_overlap", "trees_outside")):
         raise ValueError("Regional tree count changed during compilation")
