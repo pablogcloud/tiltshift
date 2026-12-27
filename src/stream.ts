@@ -1,3 +1,4 @@
+import {indexBlocks,verifyBlock,type Block} from './tiles/blocks';
 import {usesSurveyInfill} from './survey-context';
 import {trailingCars} from './tiles/consist';
 import type {Camera} from './camera';
@@ -60,6 +61,8 @@ export interface Head extends Map<string,{data:Promise<ArrayBuffer|undefined>;co
 }
 
 export class Stream {
+  private blocks:Map<string,Block>;
+  private unavailable=new Set<Block>();
   private predictor=new Predictor();
   private pace=new Pace();
   /** Models sent beyond the usual limit, and how many of them are done. */
@@ -144,6 +147,7 @@ export class Stream {
   get backed(){return this.resident.has('overview');}
   constructor(readonly renderer:Engine, readonly city:CityManifest, private root:string,
     private invalidate:()=>void,private error:(e:Error)=>void,workerURL?:string|URL,overview?:ArrayBuffer,private preview?:Head) {
+    this.blocks=preview?new Map():indexBlocks(city);
     // A preview is gone before a second decoder would pay for itself.
     if(preview)this.module=this.reader=undefined;
     for(const [key,{data,controller}] of preview??[])this.ahead.set(key,{controller,patience:8000,done:data.then(bytes=>{
@@ -335,9 +339,42 @@ export class Stream {
     this.failed.add(key);
     this.error(new Error('Tiltshift '+key+' – '+message));
   }
+  private startBlock(block:Block,background=false){
+    const controller=new AbortController();
+    const done=(async()=>{
+      const response=await fetch(new URL('blocks/'+block.hash+'.bin',this.root),{
+        signal:controller.signal,priority:background?'low':'auto'});
+      if(!response.ok)throw Error('Missing block');
+      const data=await response.arrayBuffer();
+      this.received.models+=data.byteLength;
+      await verifyBlock(block,data);
+      if(controller.signal.aborted||this.dead&&!this.lent)return;
+      let at=0;
+      for(const [i,key] of block.keys.entries()){
+        const end=at+block.sizes[i];
+        if(!this.cache.has(key))this.cache.remember(key,data.slice(at,end));
+        at=end;
+      }
+    })().catch(()=>{this.unavailable.add(block);}).finally(()=>{
+      clearTimeout(timeout);
+      for(const key of block.keys)if(this.ahead.get(key)?.controller===controller)this.ahead.delete(key);
+    });
+    const timeout=setTimeout(()=>controller.abort(),4000);
+    for(const key of block.keys)this.ahead.set(key,{controller,done,patience:4100});
+    return done;
+  }
   private async fetch(req:Pending) {
     const {job,controller,id}=req;
     try {
+      const block=job.landmark&&this.parallel===undefined&&!this.transit&&this.blocks.get(job.key);
+      if(block&&!this.unavailable.has(block)&&!this.cache.has(job.key)&&!this.shared(job.key)&&
+        !block.keys.some(key=>this.ahead.has(key))){
+        let demand=0;
+        for(const [i,key] of block.keys.entries())
+          if(this.wanted.has(key)&&!this.resident.has(key)&&!this.cache.has(key)&&
+             (key===job.key||!this.busy.has(key)))demand+=block.sizes[i];
+        if(demand>=block.bytes*.95)this.startBlock(block);
+      }
       const early=this.ahead.get(job.key)??(this.cache.has(job.key)?undefined:this.shared(job.key));
       if(early){
         // One that began just before the connection dropped must not hold
@@ -510,6 +547,11 @@ export class Stream {
         if(!extra)usual++;
         if(job.cell&&!job.key.startsWith('paint/'))ground=true;
       }
+      // Siblings share one transfer. Leave them queued until the cache fills.
+      if(this.blocks.size&&this.ahead.has(this.queue[0].key)&&this.blocks.has(this.queue[0].key)){
+        const next=this.queue.findIndex(j=>!this.ahead.has(j.key));
+        if(next>0)this.queue.unshift(this.queue.splice(next,1)[0]);
+      }
       const extra=usual>=parallel;
       if(extra&&(ground||!this.queue[0].landmark||this.busy.size>=models))break;
       if(this.transit){
@@ -607,7 +649,7 @@ export class Stream {
     if(!this.needs(key))return pair;
     const distance=Math.hypot(x-c.target[0],y-c.target[1])/Math.max(m.radius,150,c.mpp*420);
     const priority=(distance<1.8&&pp>35?-4:pp>33?.9:4.5)+distance*.24-Math.min(2,pp/220);
-    this.queue.push({key,url:this.landmark(file),priority:key===this.preview?.focus?-98:priority+penalty,position:m.position,landmark:m.id,
+    this.queue.push({key,url:this.landmark(file),priority:key===this.preview?.focus?-98:priority+penalty+(this.blocks.size&&file===m.overview&&priority>=0?Math.min(2,distance*.65):0),position:m.position,landmark:m.id,
       roofHeight:!m.motion&&m.height>=45&&(m.group==='tower'||m.group==='building')?m.height:undefined,
       site:this.city.grounds&&{level:groundAt(this.city.relief,x,y)}});
     return pair;
@@ -695,6 +737,19 @@ export class Stream {
     if(this.pending){this.wander(c,budget);return;}
     if(document.hidden||!this.pace.roomy||(navigator as Navigator&{connection?:{saveData?:boolean}}).connection?.saveData)return;
     let left=budget===mobile?256000:1000000;
+    // One small adjacent block, charged to the same idle allowance as streets.
+    if(this.blocks.size&&budget!==mobile&&c.view.zoom<=16&&this.pace.window>=8){
+      const distance=(b:Block)=>Math.hypot(b.x-c.target[0],b.y-c.target[1]);
+      const candidate=[...new Set(this.blocks.values())].filter(b=>b.bytes<=48000&&
+        distance(b)<Math.max(c.width,c.height)*c.mpp&&!this.unavailable.has(b)&&
+        b.keys.every(k=>!this.wanted.has(k)&&!this.cache.has(k)&&!this.ahead.has(k)&&!this.resident.has(k)))
+        .sort((a,b)=>distance(a)-distance(b))[0];
+      if(candidate){
+        left-=candidate.bytes;
+        await this.startBlock(candidate,true);
+      }
+    }
+    if(!current()||this.pending)return;
     const list=around(c,budget);
     const next=async():Promise<void>=>{
       while(current()&&!this.pending&&left>0){
