@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/pier-45",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 45, known as the Christopher Street Pier, at the foot of Christopher and West 10th Streets in Hudson River Park. Measured: the outline, position and orientation of the pier (about 261 by 29.6 m) and of the small dock on its south side come from the city survey, simplified to straight edges. The surveyed deck elevation is 7.12 ft, or 2.17 m. The deck is drawn at 1.6 m and slopes to about 1 m over the last few metres because the map's esplanade is lower than the real one. Estimated: the interior layout was judged from the 2024 overhead photo as rough positions along the surveyed length, some first approximated by scaling the displayed image, then rounded and redrawn as original curves. It is not surveyed. This covers the lawn, seat walls, groves, canopies, lamps, benches and bollards. Heights are estimated from photos: canopy masts 7.6 m, fabric about 3.3 to 4 m, the pointed tent 8.2 m and lamps 7.3 m above the deck. Tree count, species and height, pile spacing, railings, colors, lighting, the spray jets and the dock's level and gangway slope are also estimates. Condition: the park trust reports new replacement canopy fabric in fiscal year 2026, so all three canopies are shown in place. The south boardwalk is shown complete, although the 2024 photo catches part of it with boards missing. The temporary fence, signs, banners and the number on the granite marker are left out. No building is replaced. The survey pier deck, trees and furniture inside the outline are masked.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12280000022.0",
+      "use": "Pier and dock outline, position, orientation and deck elevation.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC 2024 orthophoto: pointed tent at the river end, tree grove, wavy lawn with seat walls, seven-mast canopy, horseshoe canopy around a round court, timber south walk, paved north walk and south dock."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Hudson_River_Park_td_(2019-04-24)_089_-_Pier_45_Lawn.jpg",
+      "terms": "reference-only",
+      "use": "Seven masts with stays and fabric at about half height, concrete seat walls with timber tops, dark bands in the paving."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Hudson_River_Park_td_(2019-04-24)_079_-_Pier_45.jpg",
+      "terms": "reference-only",
+      "use": "Timber walk, mooring bollards, benches along the south rail, lawn curb and railing."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Hudson_River_Park_td_(2019-04-24)_117_-_Pier_45_Tree_Grove.jpg",
+      "terms": "reference-only",
+      "use": "Double-arm lamps, eastern grove and its relation to the horseshoe canopy."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Hudson_River_Park_td_(2019-04-24)_148_-_Pier_46,_Pier_45.jpg",
+      "terms": "reference-only",
+      "use": "North side in elevation: edge beam on closely spaced piles, tree groves at both ends."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Hudson_River_Park_td_(2019-04-24)_046_-_Pier_45.jpg",
+      "terms": "reference-only",
+      "use": "South side, dock with tall piles, and the pale pointed tent at the river end."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Hudson_River_Park_td_(2019-04-24)_053_-_Pier_45.jpg",
+      "terms": "reference-only",
+      "use": "Granite marker at the pier entrance, confirming the pier's identity."
+    },
+    {
+      "kind": "reference",
+      "url": "https://hudsonriverpark.org/app/uploads/2026/06/HRPT-Accomplishment-Report-FY-25-26.pdf",
+      "terms": "reference-only",
+      "use": "Current condition: replacement shade canopies installed at Pier 45 in fiscal year 2026."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/Christopher_Street_Pier",
+      "terms": "reference-only",
+      "use": "Identity, common name, location and 2003 reopening as parkland."
+    }
+  ]
+}
