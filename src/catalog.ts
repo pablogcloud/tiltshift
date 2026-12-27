@@ -145,7 +145,7 @@ export function sample(r:Region,x:number,y:number) {
   return distances(r).raw.charCodeAt(Math.floor((y-s)/(n-s)*height)*width+Math.floor((x-w)/(e-w)*width));
 }
 
-export function local(r:Region,p:LngLat):Point {
+export function local(r:Pick<Region,'origin'|'scale'>,p:LngLat):Point {
   return [spin(p[0]-r.origin[0])*r.scale[0],(p[1]-r.origin[1])*r.scale[1]];
 }
 
