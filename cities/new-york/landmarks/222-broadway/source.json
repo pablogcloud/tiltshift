@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/222-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "222 Broadway, the 1961 former Western Electric Building, now being converted to housing as Wrey. Measured from city data: street outline, bearing, setback planes and levels at 35.3, 42.8, 53.6, 57.6, 65.6, 70, 73.1, 79.5 and 89.2 m, and the 118.2 m shaft and slab (footprint roof field 117.65 m), simplified to straight edges. The city survey predates the conversion. The added 32nd floor is reported as built, but work was under a stop-work order from July 2026 and no later photo of the finished exterior was found. The silver infill (114.6 m), ribbed enclosure, pool deck, recladding and lower tank room follow published owner renderings, with sizes estimated by eye. The 131 m top interprets a reported height of roughly 430 ft. Also estimated: 2.04 m bays, 3.66 m storeys, pier depth, storefront and canopy sizes, fan positions, colors, lit rooms and the blank southeast party wall. Temporary scaffolding, sidewalk shed, planting, furniture, sign lettering and logos are omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 670392, BIN 1001245",
+      "use": "Street outline, position, bearing, 36 ft grade and 386 ft (117.65 m) roof check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000890012",
+      "use": "Confirm 222 Broadway address, single building, 31 floors and 1961 date",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 670392, pack 3/-3_-7/142",
+      "use": "Roof faces and elevations for every setback, the 118.2 m shaft, slab, lower rooftop rooms and mask centre",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "2024 NYC OTI overhead viewed at the site, before conversion: rectangular northwest shaft with four fans in a sunken well, narrower southeast slab with three fans, closely stepped Fulton terraces, broad Ann Street terrace and a canopy near mid-frontage. Nothing traced or measured."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.gfpre.com/properties/222-broadway",
+      "terms": "reference-only",
+      "use": "Owner renderings of the conversion: pale brick piers, taupe spandrels, one window per bay, glazed storeys under thin eaves, silver ribbon-window infill, ribbed plant enclosure, glazed top storey and pool deck."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.ebroadsheet.com/crack-problem/",
+      "terms": "reference-only",
+      "use": "Western Electric history, added floor for a rooftop pool, July 2026 stop-work order, and a pre-conversion Broadway view used to check bay and storey counts and the two-storey glazed base."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.enr.com/articles/63379-nyc-halts-second-office-to-residential-conversion-as-scrutiny-widens",
+      "terms": "reference-only",
+      "use": "Confirms the newly constructed 32nd floor and work halted 24 July 2026. Pre-conversion photo shows the plain northeast face of the slab."
+    },
+    {
+      "kind": "reference",
+      "url": "https://propmodo.com/playbook/how-222-broadway-became-a-blueprint-for-luxury-office-conversions/",
+      "terms": "reference-only",
+      "use": "Reported height of roughly 430 ft after the rooftop extension and partial recladding."
+    }
+  ]
+}
