@@ -1,4 +1,4 @@
-//! The model behind BL01: landmark files (BM02, BM03 and BM05) as triangles.
+//! The model behind BL01 through BL03: landmark files (BM02, BM03 and BM05) as triangles.
 //! The unzipped file keeps corners, colors and points in separate columns.
 //! This walks them together, one triangle at a time, so that each part can be
 //! predicted from the others. One walker serves both directions, as in
@@ -39,6 +39,55 @@ contexts! {
     FIELDN = 16*32;
 }
 
+/// Only these seven instruction families use sequence prediction. Keep
+/// their histories independent so that a change of paint does not interrupt
+/// a pattern of repeated corners.
+#[inline(always)]
+pub(crate) fn family(context: usize) -> usize {
+    static WHICH: [u8; CONTEXTS] = {
+        let mut entries = [u8::MAX; CONTEXTS];
+        let groups = [(CORNER2, SPOT2), (BACK, TINT), (TINT, PAINT), (PAINT, SPOT),
+                      (RANK, SIGN), (FIELD, FIELDN), (FIELDN, CONTEXTS)];
+        let mut k = 0;
+        while k < groups.len() {
+            let (mut i, end) = groups[k];
+            while i < end { entries[i] = k as u8; i += 1; }
+            k += 1;
+        }
+        entries
+    };
+    WHICH[context] as usize
+}
+
+/// Multiple instructions can produce exactly the same coordinate. BL01
+/// takes the first. BL02 prefers the highest frequency in the current
+/// paired distribution, with ties in original instruction order.
+#[cfg(feature = "enc")]
+#[inline]
+fn instruction<const CLOSE: bool, I: Io>(
+    io: &I, [a, b]: [usize; 2], optimize: bool,
+    matches: impl Fn(usize) -> bool,
+) -> Option<usize> {
+    let (models, map) = io.models();
+    let (a, b) = (&models[map[a] as usize], &models[map[b] as usize]);
+    // Only read the two boundaries of each matching symbol. Keep the
+    // per-context rounding of pair::mean.
+    let at = |i: usize| if i == 16 { 32768 } else { ((a[i] >> 1) + (b[i] >> 1)) as u32 };
+    let (mut best, mut weight) = (None, 0);
+    visit::<CLOSE>(|s| {
+        if !matches(s) { return false; }
+        if !optimize { best = Some(s); return true; }
+        let frequency = at(s + 1) - at(s);
+        if frequency > weight {
+            best = Some(s);
+            weight = frequency;
+            if weight >= 16384 { return true; }
+        }
+        false
+    });
+    best
+}
+
 type V = [i16; 3];
 /// Corners as distances back from the next new point, and the color.
 type T = ([i32; 3], u32);
@@ -69,13 +118,36 @@ const KEEP: usize = 128;
 impl Recent {
     fn touch(&mut self, v: i16) {
         if self.0.first() == Some(&v) { return; }
-        let p = self.0.iter().position(|x| *x == v).unwrap_or_else(|| {
+        let p = self.find(v).unwrap_or_else(|| {
             if self.0.len() == KEEP { KEEP - 1 } else { self.0.push(v); self.0.len() - 1 }
         });
         self.0.copy_within(0..p, 1);
         self.0[0] = v;
     }
-    fn find(&self, v: i16) -> Option<usize> { self.0.iter().position(|x| *x == v) }
+    fn find(&self, v: i16) -> Option<usize> { self.search::<false>(v) }
+    fn matches<const ADJACENT: bool>(x: i16, v: i16) -> bool {
+        if ADJACENT { x.wrapping_sub(v).unsigned_abs() == 1 } else { x == v }
+    }
+    #[cfg(not(target_feature = "simd128"))]
+    fn search<const ADJACENT: bool>(&self, v: i16) -> Option<usize> { self.0.iter().position(|&x| Self::matches::<ADJACENT>(x, v)) }
+
+    /// Scan in recency order. Only the first matching lane supplies the rank.
+    #[cfg(target_feature = "simd128")]
+    #[inline]
+    fn search<const ADJACENT: bool>(&self, v: i16) -> Option<usize> {
+        use core::arch::wasm32::*;
+        let (chunks, tail) = self.0.as_chunks::<8>();
+        let needle = i16x8_splat(v);
+        for (i, chunk) in chunks.iter().enumerate() {
+            // SAFETY: the chunk contains exactly the 16 bytes of one unaligned load.
+            let row = unsafe { v128_load(chunk.as_ptr().cast()) };
+            let hits = i16x8_bitmask(if ADJACENT {
+                i16x8_eq(i16x8_abs(i16x8_sub(row, needle)), i16x8_splat(1))
+            } else { i16x8_eq(row, needle) });
+            if hits != 0 { return Some(8 * i + hits.trailing_zeros() as usize); }
+        }
+        tail.iter().position(|&x| Self::matches::<ADJACENT>(x, v)).map(|i| 8 * chunks.len() + i)
+    }
     fn at(&self, r: u32) -> i16 { self.0.get(r as usize).copied().unwrap_or(0) }
 }
 /// How well the first guess has done lately, in eight steps.
@@ -88,6 +160,8 @@ impl Trust {
 
 /// Everything decoded so far.
 pub struct Solids {
+    #[cfg(feature = "enc")]
+    optimize: bool,
     points: Vec<V>,
     steps: Vec<V>,
     faces: Vec<T>,
@@ -139,8 +213,9 @@ fn paint<I: Io>(io: &mut I, seen: &mut Vec<u32>, c: usize, n: usize, v: u32) -> 
     let r = seen.iter().take(15).position(|p| *p == v).unwrap_or(15);
     let r = io.sym(c, r);
     if r < 15 && r < seen.len() {
-        let v = seen.remove(r);
-        seen.insert(0, v);
+        let v = seen[r];
+        seen.copy_within(..r, 1);
+        seen[0] = v;
         return v;
     }
     let mut out = 0;
@@ -168,11 +243,20 @@ impl Solids {
     pub fn new(size: usize) -> Self {
         let n = size / 14;
         Solids {
-            points: Vec::with_capacity(n), steps: Vec::with_capacity(n), faces: Vec::with_capacity(n),
-            tris: [Seen::new(n), Seen::new(n)], spots: [Seen::new(n), Seen::new(n)], axes: Seen::new(3 * n), twins: Seen::new(n), kinds: Vec::with_capacity(n), starts: Vec::with_capacity(n), bases: Vec::with_capacity(n),
-            places: [0; 3].map(|_| Recent(Vec::with_capacity(KEEP))), lengths: Recent(Vec::with_capacity(KEEP)), how: [2; 3], hows: Vec::with_capacity(n), ids: [0; 3], codes: 0, hits: 0, shape: [0; 3],
+            #[cfg(feature = "enc")]
+            optimize: false,
+            points: vec![], steps: vec![], faces: vec![],
+            tris: [Seen::new(n), Seen::new(n)], spots: [Seen::new(n), Seen::new(n)], axes: Seen::new(3 * n), twins: Seen::new(n), kinds: vec![], starts: vec![], bases: vec![],
+            places: [0; 3].map(|_| Recent(Vec::with_capacity(KEEP))), lengths: Recent(Vec::with_capacity(KEEP)), how: [2; 3], hows: vec![], ids: [0; 3], codes: 0, hits: 0, shape: [0; 3],
             paint: vec![], trust: Default::default(), past: [0; 2], sizes: [[0; 4]; 3], turn: [0; 8],
         }
+    }
+
+    /// Small files rarely repeat enough to pay for the additional search.
+    #[cfg(feature = "enc")]
+    pub fn optimize(mut self, enabled: bool) -> Self {
+        self.optimize = enabled;
+        self
     }
 
     /// One whole file of at most `limit` bytes. The encoder passes it as `src`.
@@ -189,6 +273,15 @@ impl Solids {
         out.extend((unit as u16).to_le_bytes());
         let [n, t] = [0, 1].map(|i| big(io, BIG + 34 * (1 + i), u32::from_le_bytes(r.take())) as usize);
         if n == 0 || t == 0 || n > 300_000 || t > 100_000 || out.len() + n * 6 + t * 7 > limit { return Err("Invalid model size"); }
+        // Use the exact validated counts. The decoder's arena only reclaims
+        // the abandoned buffers of a growing vector at the end of the file.
+        self.points.reserve_exact(n);
+        self.steps.reserve_exact(n);
+        self.kinds.reserve_exact(n);
+        self.bases.reserve_exact(n);
+        self.hows.reserve_exact(n);
+        self.faces.reserve_exact(t);
+        self.starts.reserve_exact(t);
         out.extend((n as u32).to_le_bytes());
         out.extend((t as u32).to_le_bytes());
         let turn: [u8; 8] = r.take();
@@ -275,9 +368,13 @@ impl Solids {
                 paint(io, &mut self.paint, TINT + (order.min(1) * 2 + (gc == tint_last) as usize) * 16 + (hit & 7), 0, want.1)
             };
             if hit & 8 != 0 && self.paint.first() != Some(&color) {
-                if let Some(p) = self.paint.iter().position(|p| *p == color) { self.paint.remove(p); }
-                self.paint.insert(0, color);
-                self.paint.truncate(64);
+                if let Some(p) = self.paint.iter().position(|p| *p == color) {
+                    self.paint.copy_within(..p, 1);
+                    self.paint[0] = color;
+                } else {
+                    self.paint.insert(0, color);
+                    self.paint.truncate(64);
+                }
             }
             out[tint + 4 * i..tint + 4 * i + 4].copy_from_slice(&color.to_le_bytes());
 
@@ -355,6 +452,13 @@ impl Solids {
                     next += 1;
                 }
             }
+            // The point and color columns have fixed offsets. Append each
+            // face now, while its absolute indices are still available.
+            for v in [face[0] - prev[0][0], face[1] - face[0], face[2] - face[0]] {
+                let mut x = (v << 1 ^ v >> 31) as u32;
+                while x > 127 { out.push(x as u8 | 128); x >>= 7; }
+                out.push(x as u8);
+            }
             self.faces.push((back, color));
             prev = [face, prev[0]];
         }
@@ -366,18 +470,6 @@ impl Solids {
                 out[p..p + 2].copy_from_slice(&d.to_le_bytes());
             }
             next += 1;
-        }
-        // Corners as the varints of the file.
-        let (mut q, mut last) = (0i32, 0i32);
-        for (back, _) in &self.faces {
-            let mut f = [0; 3];
-            for k in 0..3 { f[k] = q - back[k]; q = q.max(f[k] + 1); }
-            for v in [f[0] - last, f[1] - f[0], f[2] - f[0]] {
-                let mut x = (v << 1 ^ v >> 31) as u32;
-                while x > 127 { out.push(x as u8 | 128); x >>= 7; }
-                out.push(x as u8);
-            }
-            last = f[0];
         }
         r.p = faces;
         self.extras(io, version, &mut r, &mut out, limit)?;
@@ -443,9 +535,16 @@ impl Solids {
                     13 => Some(base[k].wrapping_add(size[0])),
                     _ => twin.map(|t| self.points[t][k].wrapping_add(self.bases[t][k]).wrapping_sub(base[k])),
                 };
-                let s = if I::DEC { 0 } else { (0..15).find(|&s| to != not && known(s) == Some(to)).unwrap_or(15) };
                 let was = twin.map_or(16, |t| self.kinds[t] as usize >> (4 * k) & 15);
-                let s = io.pair(AXIS + ((k * 17 + was) * 16 + kind) * 2 + (own.is_some()) as usize, AXIS2 + ((k * 4 + role) * 16 + self.ids[k]) * 16 + hit * 2 + (twin.is_some()) as usize, s);
+                let a = AXIS + ((k * 17 + was) * 16 + kind) * 2 + own.is_some() as usize;
+                let b = AXIS2 + ((k * 4 + role) * 16 + self.ids[k]) * 16 + hit * 2 + twin.is_some() as usize;
+                #[cfg(feature = "enc")]
+                let s = if I::DEC { 0 } else {
+                    instruction::<false, _>(io, [a, b], self.optimize, |s| to != not && known(s) == Some(to)).unwrap_or(15)
+                };
+                #[cfg(not(feature = "enc"))]
+                let s = 0;
+                let s = io.pair(a, b, s);
                 self.ids[k] = s;
                 kind = s;
                 kinds |= s << (4 * k);
@@ -488,20 +587,75 @@ impl Solids {
     /// A coordinate or a length from anywhere before, or else a number.
     fn fresh<I: Pair>(&mut self, io: &mut I, k: usize, role: usize, v: i16, base: i16, twin: Option<usize>, hows: &mut u16, close: &[Option<i16>; 11]) -> i16 {
         let e = v.wrapping_sub(base);
-        let (mut how, mut rank) = (if e == i16::MIN { 3 } else { 2 }, 0);
-        if !I::DEC {
-            if let Some(i) = close.iter().position(|c| *c == Some(v)) { how = 5 + i; } else {
-                let a = self.places[k].find(v);
-                let b = self.lengths.find(e.wrapping_abs());
-                if let Some(r) = a { (how, rank) = (0, r); }
-                if let Some(r) = b && a.is_none_or(|a| r + 2 < a) { (how, rank) = (1, r); }
-                if how == 2 && let Some(r) = self.lengths.0.iter().position(|x| x.wrapping_sub(e.wrapping_abs()).unsigned_abs() == 1) { (how, rank) = (4, r); }
-            }
-        }
         let was = twin.map_or(16, |t| self.hows[t] as usize >> (4 * k) & 15);
-        let how = io.pair(NEW + ((k * 2 + (role > 0) as usize) * 16 + self.how[k]), NEW2 + (k * 17 + was) * 8 + self.trust[1].level(), how);
+        let a = NEW + (k * 2 + (role > 0) as usize) * 16 + self.how[k];
+        let b = NEW2 + (k * 17 + was) * 8 + self.trust[1].level();
+        #[cfg(feature = "enc")]
+        let (how, rank) = if I::DEC { (0, 0) } else {
+            self.choose(io, [a, b], k, v, base, close)
+        };
+        #[cfg(not(feature = "enc"))]
+        let (how, rank) = (0, 0usize);
+        let how = io.pair(a, b, how);
         *hows |= (how as u16) << (4 * k);
         self.how[k] = how;
+        self.value(io, k, e, base, close, how, rank)
+    }
+
+    /// The recent place, length or rounded length and a short signed delta
+    /// may describe the same point. Price the complete operands against the
+    /// current distributions without adapting them. Only the winner is coded.
+    #[cfg(feature = "enc")]
+    fn choose<I: Io>(
+        &self, io: &I, pair: [usize; 2], k: usize, v: i16, base: i16, close: &[Option<i16>; 11],
+    ) -> (usize, usize) {
+        if let Some(how) = instruction::<true, _>(io, pair, self.optimize, |s| close[s - 5] == Some(v)) {
+            return (how, 0);
+        }
+        let e = v.wrapping_sub(base);
+        let length = e.wrapping_abs();
+        let place = self.places[k].find(v);
+        let exact = self.lengths.find(length);
+        let adjacent = if place.is_none() && exact.is_none() && e != i16::MIN {
+            self.lengths.search::<true>(length)
+        } else { None };
+        // Retain the original ranking rule for the original writer.
+        let mut choice = (if e == i16::MIN { 3 } else { 2 }, 0);
+        if let Some(r) = place { choice = (0, r); }
+        if let Some(r) = exact && place.is_none_or(|p| r + 2 < p) { choice = (1, r); }
+        if let Some(r) = adjacent { choice = (4, r); }
+        // The signed minimum has a dedicated instruction. It cannot be
+        // expressed by the positive magnitude of a regular delta.
+        if !self.optimize || e == i16::MIN { return choice; }
+        let delta = e.unsigned_abs() <= 256 || adjacent.is_some();
+        if !(place.is_some() && exact.is_some() || delta && choice.0 != 2) { return choice; }
+
+        use crate::rans::enc::{Price, cost};
+        let m = io.models();
+        let [a, b] = pair.map(|c| &m.0[m.1[c] as usize]);
+        let distribution = crate::pair::mean(a, b);
+        let preferred = choice.0;
+        let mut best = f32::INFINITY;
+        let mut offer = |how: usize, rank: usize| {
+            let mut price = Price { m, t: cost(&distribution, how) };
+            self.value(&mut price, k, e, base, close, how, rank);
+            // Changing the symbol affects later predictions. Prefer the
+            // original choice when the saving is under a quarter bit.
+            let bits = if how == preferred { price.t } else { price.t + 0.25 };
+            if bits < best { best = bits; choice = (how, rank); }
+        };
+        if let Some(r) = place { offer(0, r); }
+        if let Some(r) = exact { offer(1, r); }
+        if let Some(r) = adjacent { offer(4, r); }
+        if delta { offer(2, 0); }
+        choice
+    }
+
+    /// Shared by the actual reader, the writer and its dry-run price estimates.
+    #[inline]
+    fn value<I: Io>(
+        &self, io: &mut I, k: usize, e: i16, base: i16, close: &[Option<i16>; 11], how: usize, rank: usize,
+    ) -> i16 {
         match how {
             0 => { let r = unum(io, RANK + 16 * k, rank as u32); self.places[k].at(r) }
             1 | 4 => {
@@ -587,4 +741,44 @@ fn field<I: Io>(io: &mut I, f: usize, v: i16, seen: &mut [i16; 2]) -> i16 {
     *older = *last;
     *last = v;
     v
+}
+
+#[cfg(all(test, feature = "enc"))]
+#[test]
+fn signed_distance_search_preserves_the_first_rank() {
+    let values = Recent(vec![0, 5, -5, 8, 9, 10, 11, 12, 13, i16::MAX, i16::MIN, 4]);
+    assert_eq!(values.find(13), Some(8));
+    assert_eq!(values.search::<true>(4), Some(1));
+    assert_eq!(values.search::<true>(9), Some(3));
+    assert_eq!(values.search::<true>(i16::MIN), Some(9));
+    assert_eq!(values.search::<true>(i16::MAX), Some(10));
+    assert_eq!(values.search::<true>(16), None);
+}
+
+/// Constant operands let the encoder resolve each match arm at build time.
+/// Axis instructions are 0..15 and nearby alternatives are 5..16. Visit in
+/// the original order and stop as soon as no other candidate can win.
+#[cfg(feature = "enc")]
+#[inline(always)]
+fn visit<const CLOSE: bool>(mut offer: impl FnMut(usize) -> bool) {
+    macro_rules! check {
+        ($($s:literal),+) => { $(if offer($s) { return; })+ };
+    }
+    if !CLOSE { check!(0, 1, 2, 3, 4); }
+    check!(5, 6, 7, 8, 9, 10, 11, 12, 13, 14);
+    if CLOSE { offer(15); }
+}
+
+#[cfg(all(test, feature = "enc"))]
+#[test]
+fn visit_keeps_instruction_order_and_stops_at_the_winner() {
+    for end in 0..=16 {
+        let mut axis = Vec::new();
+        visit::<false>(|s| { axis.push(s); s == end });
+        assert_eq!(axis, (0..15.min(end + 1)).collect::<Vec<_>>());
+        let mut close = Vec::new();
+        visit::<true>(|s| { close.push(s); s == end });
+        let limit = if end < 5 { 16 } else { 16.min(end + 1) };
+        assert_eq!(close, (5..limit).collect::<Vec<_>>());
+    }
 }

@@ -61,7 +61,7 @@ async function decode(job:Work) {
     }
     let raw=data;
     if (new Uint8Array(raw)[0]===31)raw=await gunzip(raw);
-    if(position&&magic(raw)==='BL01'){
+    if(position&&/^BL0[123]$/.test(magic(raw))){
       const model=unpacker?.unpack(raw);
       if(!model){self.postMessage({id,plain:true});return;}
       raw=model;
@@ -82,7 +82,7 @@ async function decode(job:Work) {
       }
       raw=withoutSurveyLawn(raw,surveyBounds);
     }
-    let mesh=overview?kernel?.overview(raw):position?kernel?.model(raw,position):kernel?.tile(raw,masks);
+    let mesh=overview?kernel?.overview(raw):position?kernel?.model(raw,position,true):kernel?.tile(raw,masks);
     if(!mesh&&!overview&&!position&&packed(raw)){
       // Damaged on the way, or more than the module can take. The plain copy
       // of the same tile suits both decoders.
@@ -92,8 +92,9 @@ async function decode(job:Work) {
     if(!mesh){
       mesh=overview?decodeOverview(raw):position?decodeModel(raw,position,terrain):decodeTile(raw,masks,terrain,replaced);
       narrow(mesh);
+      if(position&&!overview)shareCorners(mesh);
     }
-    if(position&&!overview){shareCorners(mesh);if(job.roofHeight)findRoofs(mesh,job.roofHeight);}
+    if(position&&!overview&&job.roofHeight)findRoofs(mesh,job.roofHeight);
     send(id,mesh);
   } catch (error) {
     if(error===outside){

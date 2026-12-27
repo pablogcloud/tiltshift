@@ -1,4 +1,4 @@
-import type {Geometry,Label} from './mesh';
+import {shareCorners,type Geometry,type Label} from './mesh';
 import type {Relief} from './terrain';
 import type {Mask,Vec3} from './types';
 
@@ -14,6 +14,7 @@ interface Exports {
   unpack(at:number,bytes:number):number;
   overview(at:number,bytes:number):number;
   model(at:number,bytes:number):number;
+  shared_model?(at:number,bytes:number):number;
 }
 /** The bits which lib.rs reads. A new layer has to be added on both sides. */
 const layers:Record<Mask['layers'][number],number>={building:1,tree:2,furniture:4,cut:8,road:16,shell:32,overpass:64,outline:128,rail:256,water:512,pier:1024};
@@ -143,8 +144,18 @@ export class Kernel {
     if(mesh)mesh.groundIndices??=0;
     return mesh;
   }
-  model(data:ArrayBuffer,position:Vec3) {
-    return this.run(position,data,(wasm,at)=>wasm.model(at,data.byteLength));
+  model(data:ArrayBuffer,position:Vec3,share=false) {
+    let shared=false;
+    const mesh=this.run(position,data,(wasm,at)=>{
+      if(share&&wasm.shared_model){
+        shared=true;
+        return wasm.shared_model(at,data.byteLength);
+      }
+      return wasm.model(at,data.byteLength);
+    });
+    // An older cached module still expects the host to share corners.
+    if(mesh&&share&&!shared)shareCorners(mesh);
+    return mesh;
   }
   /** Place the numbers and then the file in memory, call, and copy the mesh. */
   private run(head:number[],data:ArrayBuffer,call:(wasm:Exports,at:number)=>number):Geometry|undefined {

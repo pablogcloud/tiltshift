@@ -5,6 +5,7 @@ import {readFileSync} from 'node:fs';
 import {json,bytes,source} from '../modules.mjs';
 
 export const {decodeTile,decodeOverview,decodeModel,SIZES}=await source('src/decode.ts');
+const {shareCorners}=await source('src/mesh.ts');
 export const {narrow}=await source('src/tiles/clusters.ts');
 export const {parseRelief}=await source('src/terrain.ts');
 export const {Kernel}=await source('src/wasm.ts');
@@ -48,8 +49,16 @@ export const same=(kernel,data,masks,terrain,ways,declined)=>
   agree(()=>typescript(data,masks,terrain,ways),kernel.tile(data,masks),declined);
 export const sameOverview=(kernel,data,declined)=>
   agree(()=>{const mesh=decodeOverview(data);narrow(mesh);return mesh;},kernel.overview(data),declined);
-export const sameModel=(kernel,data,position,terrain,declined)=>
-  agree(()=>{const mesh=decodeModel(data,position,terrain);narrow(mesh);return mesh;},kernel.model(data,position),declined);
+export function sameModel(kernel,data,position,terrain,declined) {
+  const got=kernel.model(data,position);
+  const want=agree(()=>{const mesh=decodeModel(data,position,terrain);narrow(mesh);return mesh;},got,declined);
+  if(got) {
+    // Shared and unshared entry points must agree with the same reference.
+    shareCorners(got);
+    assert.equal(difference(got,kernel.model(data,position,true)),undefined);
+  }
+  return want;
+}
 export function city(id) {
   const doc=json(`tiles/${id}/city.json`);
   const terrain=doc.terrain?parseRelief(bytes(`tiles/${id}/${doc.terrain}`)):undefined;

@@ -1,7 +1,7 @@
 //! Port of the Mesh class in mesh.ts. Vertices are written in their final
 //! layout, so a compact mesh never stores the attributes it drops.
 use crate::arena::{Arena, Buf};
-use crate::math::{ceil, floor, hypot, length, max, min, round};
+use crate::math::{ceil, floor, hypot, length, max, min, round, sqrt};
 use crate::terrain::Relief;
 use core::arch::wasm32::*;
 
@@ -13,6 +13,21 @@ pub const fn pack(a: u32, b: u32, c: u32, d: u32) -> u32 {
 }
 #[inline(never)]
 pub fn norm(a: f64, b: f64, c: f64) -> u32 {
+    // As in norm_wall, the result is three rounded bytes. In this
+    // range a sum of three squares has no cancellation or overflow.
+    // Even a relative error of 1e-12 in its length moves a scaled
+    // component by less than 2e-10. Keep the reference calculation
+    // within 1e-9 of a rounding boundary, and for extreme inputs.
+    let d = a * a + b * b + c * c;
+    if (1e-100..1e100).contains(&d) {
+        let f = 127.0 / sqrt(d);
+        let [x, y, z] = [a, b, c].map(|n| n * f + 0.5);
+        let [i, j, k] = [x, y, z].map(floor);
+        let far = |r: f64| r > 1e-9 && r < 1.0 - 1e-9;
+        if far(x - i) && far(y - j) && far(z - k) {
+            return pack(i as i32 as u32 & 255, j as i32 as u32 & 255, k as i32 as u32 & 255, 0);
+        }
+    }
     let f = 127.0 / length([a, b, c]);
     let [a, b, c] = [a, b, c].map(|v| round(v * f) as i32 as u32 & 255);
     pack(a, b, c, 0)
@@ -411,10 +426,29 @@ impl<'a> Mesh<'a> {
         // Keep the model drape flag in normal.w for the selection shader.
         let n = norm(v * z - w * y, w * x - u * z, u * y - v * x) | ((material & 128) << 23);
         let material = material & !128;
-        let first = self.plain(a[0], a[1], a[2], n, material);
-        let second = self.plain(b[0], b[1], b[2], n, material);
-        let third = self.plain(c[0], c[1], c[2], n, material);
-        self.tri(first, second, third);
+        let kind = material & 255;
+        let first = if !self.drape && !self.follow_slope && !self.compact && kind >= 64 {
+            // Three model corners at their final elevations. The same flags
+            // and attributes as three calls to plain(), with a single test.
+            self.wet |= kind == 68;
+            self.clear |= kind == 111;
+            self.flat_z = c[2];
+            let rest = [material, 0, 0, 0];
+            let first = (self.verts.len() / 2) as u32;
+            let point = |p: Vec3| {
+                let [x, y, z] = p.map(|v| (v as f32).to_bits());
+                [x, y, z, n]
+            };
+            self.verts.extend([point(a), rest, point(b), rest, point(c), rest]);
+            self.raw(first, first + 1, first + 2);
+            first
+        } else {
+            let first = self.plain(a[0], a[1], a[2], n, material);
+            let second = self.plain(b[0], b[1], b[2], n, material);
+            let third = self.plain(c[0], c[1], c[2], n, material);
+            self.tri(first, second, third);
+            first
+        };
         if material & 255 == 88 && !self.compact {
             // Give a curved glass face a fixed window grid before smoothing.
             let (tx, ty) = (w * x - u * z, w * y - v * z);

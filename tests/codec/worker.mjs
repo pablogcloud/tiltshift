@@ -96,6 +96,7 @@ if(task==='packed-cities') {
 
   const options={
     module:{},
+    cached:{},
     plain:{answer:()=>new Response(binary)},
     missing:{wasm:false},
     blocked:{async compile(){throw new WebAssembly.CompileError('blocked by CSP');}},
@@ -114,7 +115,8 @@ if(task==='packed-cities') {
       get exports() {
         const e=super.exports,wrap=fn=>(...args)=>{built++;return e[fn](...args);};
         done();
-        return {...e,decode:wrap('decode'),overview:wrap('overview'),model:wrap('model')};
+        return {...e,decode:wrap('decode'),overview:wrap('overview'),model:wrap('model'),
+          shared_model:name==='cached'?undefined:wrap('shared_model')};
       }
     }
     const globals={WebAssembly:wasm?{Instance,compile:c=>real(c).then(()=>compile(c)).catch(e=>{done();throw e;})}:undefined,
@@ -124,7 +126,7 @@ if(task==='packed-cities') {
       }};
     if(!wasm||!send)done();
     const replies=await runWorker(globals,send,messages,settled);
-    assert.equal(built,['module','plain'].includes(name)?6:0,name);
+    assert.equal(built,['module','cached','plain'].includes(name)?6:0,name);
     assert.equal(fetched,['missing','blocked','unknown'].includes(name)?0:1,name);
     for(const {id,want} of jobs)
       assert.equal(difference(structuredClone(want),structuredClone(replies.find(m=>m.id===id).mesh)),undefined,name);
@@ -159,20 +161,23 @@ if(task==='packed-cities') {
   parentPort.postMessage({decoded,declined,traps:kernel.traps});
 } else if(task==='packed-models-cities') {
   const {Unpacker}=await source('src/models.ts');
+  const {shareCorners}=await source('src/mesh.ts');
   const [pack,unpacker,kernel]=await Promise.all([packer(),Unpacker.load(async()=>readFileSync('wasm/models.wasm')),Kernel.load(binary)]);
   const place=[120.5,-80.25,3];
   let before=0,after=0,kept=0;
   for(const file of items) {
     const zipped=readFileSync(file),small=pack(zipped,true);
     before+=zipped.length;after+=(small??zipped).length;
-    if(!small){kept++;continue;}
-    const raw=gunzipSync(zipped),got=unpacker.unpack(exact(small));
+    if(!small)kept++;
+    const raw=gunzipSync(zipped),got=small?unpacker.unpack(exact(small)):exact(raw);
     assert.ok(got&&raw.equals(Buffer.from(got)),file);
     const want=kernel.model(exact(raw),place),mesh=decodeModel(got,place);
     narrow(mesh);
     assert.ok(want,file);
     assert.equal(difference(want,kernel.model(got,place)),undefined,file);
     assert.equal(difference(want,mesh),undefined,file);
+    shareCorners(mesh);
+    assert.equal(difference(mesh,kernel.model(got,place,true)),undefined,file);
   }
   parentPort.postMessage({before,after,kept});
 } else if(task==='packed-models-fuzz') {

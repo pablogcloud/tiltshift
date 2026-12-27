@@ -216,6 +216,14 @@ impl<'a, T: Copy> Buf<'a, T> {
         unsafe { self.at.as_ptr().add(self.len).write(v) };
         self.len += 1;
     }
+    /// Append one fixed-size group, growing at most once.
+    #[inline(always)]
+    pub fn extend<const N: usize>(&mut self, items: [T; N]) {
+        if N > self.cap - self.len { self.grow(N); }
+        // SAFETY: room for all N, the source array is a local value.
+        unsafe { ptr::copy_nonoverlapping(items.as_ptr(), self.at.as_ptr().add(self.len), N) };
+        self.len += N;
+    }
     /// Drop all items past the first `n`.
     #[inline(always)]
     pub fn truncate(&mut self, n: usize) {

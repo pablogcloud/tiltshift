@@ -16,10 +16,15 @@ const base='/tiles/new-york/',dense='-73.981,40.7546,15.1,61,-10',quiet='-73.953
 const damage=[
   b=>b.subarray(0,b.length>>1),
   b=>{b[b.length>>1]^=64;return b;},
-  b=>{b[3]=50;return b;}, // BL02, a version from the future
+  b=>{b[3]=52;return b;}, // BL04, a version from the future
   b=>b.subarray(0,0),
   b=>b.fill(0),
-  b=>{b[6]^=1;return b;}, // the checksum
+  b=>{ // The checksum follows the size in BL01 and ends the file in BL02 and BL03.
+    let p=4;
+    while(b[p++]&128){}
+    b[b[3]===49?p:b.length-1]^=1;
+    return b;
+  },
 ];
 /** What each case asks for. `reader` says if the module should be fetched. */
 const cases={
@@ -30,7 +35,7 @@ const cases={
   missing:{reader:true,gone:true},
   dropped:{reader:true,packed:true,cut:n=>n>=12&&n<18}, // every download at that moment
   blocked:{reader:true,cut:()=>true},
-  future:{format:MODELS+1,reader:false},
+  future:{format:4,reader:false},
   'no module':{reader:true,module:404},
   'not a module':{reader:true,module:'<!doctype html>'},
   'another module':{reader:true,module:readFileSync('dist/mesh.bin')},

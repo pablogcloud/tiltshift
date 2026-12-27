@@ -31,24 +31,64 @@ pub fn fit(p: &[(i32, i32)], q: f64) -> Option<Grid> {
     turned(p, q)
 }
 #[cfg(feature = "enc")]
+// Screen candidates with a small circle lookup. Rounding the phase
+// to the nearest sample moves each unit vector at most PI / STEPS. The
+// triangle inequality gives the same bound on the magnitude of their mean.
+// Only the exact score can advance the search. A tie keeps the first grid.
+#[inline]
+fn competitive(p: &[(i32, i32)], f: (f64, f64), best: f64) -> bool {
+    const STEPS: usize = 2048;
+    static CIRCLE: std::sync::OnceLock<Vec<(f64, f64)>> = std::sync::OnceLock::new();
+    let circle = CIRCLE.get_or_init(|| (0..STEPS).map(|i| {
+        let a = TAU * (i as f64 / STEPS as f64);
+        (a.cos(), a.sin())
+    }).collect());
+    // Slack for floating point arithmetic. The encoder passes only signed
+    // 16-bit coordinates at scales 8 and 16. At these phases, rounding a
+    // value within a few ulps of a bin edge can pick either adjacent bin.
+    if f.0.abs() > 1. || f.1.abs() > 1. { return true; }
+    let need = (best - 4.0 / STEPS as f64) * p.len() as f64;
+    if need <= 0. { return true; }
+    let (mut c, mut s) = (0., 0.);
+    for &(x, y) in p {
+        let a = f.0 * x as f64 + f.1 * y as f64;
+        let i = (a * STEPS as f64).round_ties_even() as i32 as usize;
+        let (u, v) = circle[i & (STEPS - 1)];
+        c += u;
+        s += v;
+    }
+    c * c + s * s >= need * need
+}
+
+#[cfg(feature = "enc")]
 pub fn turned(p: &[(i32, i32)], q: f64) -> Option<Grid> {
     if p.len() < 16 { return None; }
+    let bounded = matches!(q, 8. | 16.) && p.iter().all(|&(x, y)| {
+        i16::try_from(x).is_ok() && i16::try_from(y).is_ok()
+    });
     let some: Vec<_> = p.iter().step_by((p.len() / 96).max(1)).copied().collect();
-    let few: Vec<_> = some.iter().take(48).copied().collect();
+    let few = &some[..some.len().min(48)];
     let mut best: Option<(usize, Grid)> = None;
     for step in [1.2192, 0.6096] {
+        // No fit can match more trees than the tile contains.
+        // The score must beat both the grid overhead and the previous fit.
+        let per_tree = 2. * (step * q).log2() - 0.5;
+        if p.len() as f64 * per_tree <= 260. || best.is_some_and(|b| b.0 == p.len()) { continue; }
         let mut axes = [(0f64, 0f64); 2];
         let mut ok = true;
         for axis in 0..2 {
             let mut top = (0., (0., 0.));
-            let turns = if step == 1.0 { 0 } else { 60 };
-            for r in -turns..=turns { for k in -5..=5i32 {
-                let l = (1. + k as f64 * 0.0008) / (step * q);
+            for r in -60..=60 {
                 let t = r as f64 * 0.0008;
-                let f = if axis == 0 { (l * t.cos(), l * t.sin()) } else { (-l * t.sin(), l * t.cos()) };
-                let s = score(&few, f).0;
-                if s > top.0 { top = (s, f); }
-            } }
+                let (cs, sn) = (t.cos(), t.sin());
+                for k in -5..=5i32 {
+                    let l = (1. + k as f64 * 0.0008) / (step * q);
+                    let f = if axis == 0 { (l * cs, l * sn) } else { (-l * sn, l * cs) };
+                    if bounded && !competitive(few, f, top.0) { continue; }
+                    let s = score(few, f).0;
+                    if s > top.0 { top = (s, f); }
+                }
+            }
             // Climb to the peak on more points.
             let mut h = 0.0003 / (step * q);
             top.0 = score(&some, top.1).0;
@@ -56,6 +96,7 @@ pub fn turned(p: &[(i32, i32)], q: f64) -> Option<Grid> {
                 let mut moved = false;
                 for (a, b) in [(h, 0.), (-h, 0.), (0., h), (0., -h)] {
                     let f = (top.1.0 + a, top.1.1 + b);
+                    if bounded && !competitive(&some, f, top.0) { continue; }
                     let s = score(&some, f).0;
                     if s > top.0 { top = (s, f); moved = true; }
                 }
@@ -99,9 +140,31 @@ pub fn turned(p: &[(i32, i32)], q: f64) -> Option<Grid> {
         grid.copy_from_slice(&[fix(o.0), fix(o.1), fix(m[0]), fix(m[1]), fix(m[2]), fix(m[3])]);
         let n = p.iter().filter(|&&p| index(&grid, p).is_some()).count();
         // Each point on the lattice saves about seven bits, and the table costs 24 bytes.
-        let gain = n as f64 * (2. * (step * q).log2() - 0.5);
+        let gain = n as f64 * per_tree;
         if gain > 260. && best.as_ref().is_none_or(|b| n > b.0) { best = Some((n, grid)); }
     }
     best.map(|b| b.1)
 }
 
+
+#[cfg(all(test, feature = "enc"))]
+#[test]
+fn screening_never_eliminates_an_equal_or_better_score() {
+    // A candidate must survive when the previous best is its own exact
+    // score. Smaller thresholds can only make this check more permissive.
+    let mut seed = 5u32;
+    let mut next = || {
+        seed = seed.wrapping_mul(1664525).wrapping_add(1013904223);
+        (seed >> 16) as i16 as i32
+    };
+    for n in [16, 48, 96, 191] {
+        let mut points = vec![(32767, -32768), (-32768, 32767), (0, 0), (-1, 1)];
+        points.extend((4..n).map(|_| (next(), next())));
+        for i in -256..=256 {
+            let a = (i as f64 + 0.5) / 2048.;
+            for f in [(a, 0.), (0., a), (a, 0.08), (0.205, -a)] {
+                assert!(competitive(&points, f, score(&points, f).0));
+            }
+        }
+    }
+}

@@ -1,7 +1,10 @@
-//! The writing half of BK03/BP03 and BL01. It compiles the same models as the
+//! The writing half of BK03/BP03 and BL01 through BL03. It compiles the same models as the
 //! decoders, so the two can't drift apart. scripts/pack.mjs runs this as
 //! pack.wasm. train.rs and train_models.rs learn the priors.
 extern crate alloc;
+
+#[path = "../../src/history.rs"]
+mod history;
 
 #[path = "../../src/lattice.rs"]
 pub mod lattice;
@@ -30,7 +33,7 @@ pub mod math {
 use lattice::Grid;
 use packed::Prior;
 use rans::enc::Enc;
-use stream::{Tile, crc, halves, trees};
+use stream::{Tile, halves, trees};
 
 /// What training wants to know besides the file.
 pub struct Report {
@@ -50,7 +53,7 @@ pub fn grid(raw: &[u8]) -> Option<Grid> {
 pub fn encode(raw: &[u8], grid: Option<Grid>, prior: &Prior, log: bool) -> Result<(Vec<u8>, Report), &'static str> {
     let mut m = prior.m.clone();
     let mut e = Enc { ops: vec![], m: &mut m, map: &prior.map, rate: &prior.rate, log: log.then(Vec::new) };
-    let mut t = Tile::new(raw.len(), Some(raw));
+    let mut t = Tile::new(raw.len(), Some(raw), &prior.checksum);
     t.open(halves(raw));
     t.grid = grid;
     t.walk(&mut e)?;
@@ -62,7 +65,7 @@ pub fn encode(raw: &[u8], grid: Option<Grid>, prior: &Prior, log: bool) -> Resul
         n >>= 7;
     }
     out.push(n as u8);
-    out.extend(crc::sum(raw).to_le_bytes());
+    out.extend(prior.checksum.sum(raw).to_le_bytes());
     let log = e.log.take().unwrap_or_default();
     out.extend(e.finish());
     Ok((out, Report { log }))
@@ -97,10 +100,23 @@ mod host {
     }
     /// As `pack`, for a landmark.
     #[unsafe(no_mangle)]
-    pub extern "C" fn pack_model() -> usize {
+    pub extern "C" fn pack_model() -> usize { landmark(packed_models::Format::First) }
+
+    /// The publisher opts into the new immutable format explicitly.
+    #[unsafe(no_mangle)]
+    pub extern "C" fn pack_model_v2() -> usize { landmark(packed_models::Format::Compact) }
+
+    #[unsafe(no_mangle)]
+    pub extern "C" fn pack_model_v3() -> usize { landmark(packed_models::Format::History) }
+
+    fn landmark(format: packed_models::Format) -> usize {
         thread_local! { static PRIOR: Prior = packed_models::prior().unwrap(); }
         STATE.with_borrow_mut(|(_, data)| {
-            *data = PRIOR.with(|p| models::encode(data, p, false)).map(|r| r.0).unwrap_or_default();
+            *data = PRIOR.with(|p| match format {
+                packed_models::Format::First => models::encode(data, p, false).map(|r| r.0),
+                packed_models::Format::Compact => models::compact(data, p),
+                packed_models::Format::History => models::history(data, p),
+            }).unwrap_or_default();
             data.len()
         })
     }

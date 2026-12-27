@@ -1,6 +1,8 @@
 # Packed landmarks
 
-A published release also has two copies of each landmark model. `p/ID/CITY/landmarks/X.bkm` is the original, which is gzip and suits every browser. `l/1/ID/CITY/landmarks/X.bkm` holds the same model in about 30% fewer bytes. Nothing is lost: the decoder returns the original file byte for byte, so the mesh builder does not change.
+This page describes the original BL01 layout. Current releases use [version 3 folders](../integration/landmark-rollout.md) with [a mix of encodings](architecture-reuse.md).
+
+The original release has two copies of each landmark model. `p/ID/CITY/landmarks/X.bkm` is the original, which is gzip and suits every browser. `l/1/ID/CITY/landmarks/X.bkm` holds the same model in about 30% fewer bytes. Nothing is lost: the decoder returns the original file byte for byte, so the mesh builder does not change.
 
 ## How it gets smaller
 

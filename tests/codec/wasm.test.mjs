@@ -130,7 +130,7 @@ test('a mask with a layer from a newer city is left to TypeScript',async()=>{
 
 test('the worker draws the same map with, without and before the module',async()=>{
   const tileFiles=['0','2','3','paint'].map(level=>({level,file:sampleNames(fixture,level,1)[0]}));
-  const names=['module','plain','missing','blocked','absent','page','offline','unknown'];
+  const names=['module','cached','plain','missing','blocked','absent','page','offline','unknown'];
   const chunks=await runPool(codecWorker,names,{task:'wasm-worker-runs',fixture,tileFiles},8);
   const runs=Object.fromEntries(chunks.flat().map(r=>[r.name,r.errors]));
   for(const [name,errors] of Object.entries(runs))

@@ -6,6 +6,9 @@
 
 extern crate alloc;
 
+#[path = "../../src/history.rs"]
+mod history;
+
 #[path = "../../src/arena.rs"]
 #[allow(dead_code)]
 mod arena;

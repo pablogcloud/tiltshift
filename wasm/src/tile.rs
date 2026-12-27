@@ -597,13 +597,13 @@ pub fn decode<'a>(arena: &'a Arena, state: &'a State, masks: &[Mask], input: &'a
     }
 
     let edge = ([ox - size / 2.0, oy - size / 2.0], size);
-    let result = seal(arena, m, (d > 1 && !overlay).then_some(3.5), Some(edge))?;
+    let result = seal(arena, m, (d > 1 && !overlay).then_some(3.5), Some(edge), false)?;
     Some(Tile { labels: &labels[..kept], ..result })
 }
 
 /// Mesh.finish() in mesh.ts, then cluster() with the west and south edge and
 /// the size of a tile, and narrow(). `field` is the spacing of a height field.
-pub fn seal<'a>(arena: &'a Arena, mut m: Mesh<'a>, field: Option<f64>, area: Option<(Point, f64)>) -> Option<Tile<'a>> {
+pub fn seal<'a>(arena: &'a Arena, mut m: Mesh<'a>, field: Option<f64>, area: Option<(Point, f64)>, share: bool) -> Option<Tile<'a>> {
     // No survey has panes on a compact building. TypeScript sorts those by
     // whatever lies in the compacted buffer.
     if m.broken || m.compact && m.clear { return None; }
@@ -626,6 +626,7 @@ pub fn seal<'a>(arena: &'a Arena, mut m: Mesh<'a>, field: Option<f64>, area: Opt
         for v in verts.iter_mut() { v[3] |= 128; }
     }
     let panes = tris.len() - opaque;
-    let packed = cluster::finish(arena, verts, if compact { 1 } else { 2 }, tris, area.filter(|_| panes == 0), spans);
+    let share = share && !compact && spans.is_empty();
+    let packed = cluster::finish(arena, verts, if compact { 1 } else { 2 }, tris, area.filter(|_| panes == 0), spans, share);
     Some(Tile { packed, field, spans, water, labels: &[], objects, buildings, panes, compact, ground: 0, wires: &[] })
 }
