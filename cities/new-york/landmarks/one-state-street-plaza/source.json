@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/one-state-street-plaza",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "One State Street Plaza (tax-lot address 34 Whitehall Street, also 1 State Street and the former Schroder Building) is the 1969-70 Emery Roth & Sons office tower. Measured inputs: the six main footprint corners and shallow western notch, 134.8 m roof height, 138.9 m penthouse, 138.6 m bulkhead and the cooling tower plan. Estimates: 7.2 m lobby, 32 equal upper stories, 1.49 m facade bays, spandrel depth, louver story positions, cooling tower and conical cap heights, and the 140.95 m top of the open roof framework. Bay spacing on the north, east and west faces repeats the 25-bay south front. The ground floor is simplified because a clear current view of it was not available. The roof framework, conical cap, white membrane and small equipment were placed by eye relative to surveyed housings. The public plaza, trees, pool, adjoining Watson House and Seton shrine stay with the city survey. All lettering is omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 406519, BIN 1000018",
+      "use": "Exact exterior outline, position, bearing, 442.25 ft roof height, 6 ft ground elevation and replacement mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000090001",
+      "use": "Lot address 34 WHITEHALL STREET, 34 floors, one building, year 1970.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 406519, five roof faces in local tile 3/-4_-8 building 1",
+      "use": "Main roof level plus outlines and tops of the penthouse and the small bulkhead.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-cooling",
+      "record": "BIN 1000018, source_id 1212000232",
+      "use": "Position, bearing and plan size of the rooftop cooling tower.",
+      "url": "https://data.cityofnewyork.us/d/x748-37q7",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto, inspected at level 20 around the site. Shows the west notch, pale perimeter curb, tan deck, white southeast membrane, five-fan cooling tower, square penthouse, diagonal steel framework, round conical cap and western window-washing rig. Exact flight date is not stated by the service. Used for visual checks only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:South_Ferry_td_(2018-03-27)_26_-_1_State_Street_Plaza.jpg",
+      "terms": "reference-only",
+      "use": "South front: 25 window bays, projecting black mullions, gray spandrels, plain fascia and two louver stories."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:South_Ferry_td_(2019-07-07)_19_-_17_State_Street,_One_State_Street_Plaza.jpg",
+      "terms": "reference-only",
+      "use": "Tower identity beside 17 State Street, facade tone, louver band and flat roofline."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:South_Ferry_td_(2023-06-17)_007_-_17_Street_Street,_One_State_Street_Plaza.jpg",
+      "terms": "reference-only",
+      "use": "2023 condition. The west face repeats the same dark curtain wall."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.skyscrapercenter.com/building/one-state-street-plaza/9988",
+      "terms": "reference-only",
+      "use": "Search summary only, page access was refused. Name, former Schroder Building name, 33 floors, 1969 completion and Emery Roth & Sons."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "new-york/pier-78",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 78 at 455 Twelfth Avenue, the privately owned tour-boat pier at West 38th Street. It is a separate site from the West Midtown Ferry Terminal on Pier 79 to the north and from Pier 76 to the south. Shown as it stood in the 2024 overhead photo and the state permit file of June 2024. The larger landing barge, raised platform and new gangways proposed in that file are left out because no evidence was found that they were built. Measured from city data: the pier outline, the floating landing and gangway plan, the bulkhead line, and the outlines and heights of the main building (6.44 m above ground), kiosk (4.67 m) and ramp canopy. The canopy top is about 7.4 m above street grade, from its surveyed height of 32.3 ft over a base recorded at -1 ft. Stated in the permit file: deck levels of 8.4 to 10.6 ft and street grade of 7 ft NAVD88, a 20 by 20 ft landing, a 40 ft gangway, an 18 ft wide ramp and a fender system reaching 177.5 ft from the bulkhead. The map's shore is flatter than the real one, so the deck is drawn 1.05 m above the river and slopes to 0.52 m at the sidewalk. Heights of the buildings above the deck are kept. Estimated: facade openings, doors, awning and wall colors of the main building and kiosk, for which no clear permitted photo was found; the ridge shape and eave height; the small booth by the street gate; roof vent and wall unit; the submerged slope of the ramp; pile and post spacing; the fender rack, turf, tables, fence, blank notice panel and night lighting, all placed by eye. Furniture and turf are movable and may differ today. All lettering, logos and vessels are left out. Sign panels are blank.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12280000092",
+      "use": "Plan outline of the pier deck, the rail ramp slab and the northwest corner landing.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1087585, 1089467 and 1089469",
+      "use": "Outlines and roof heights of the one-story building, the kiosk and the canopy over the ramp.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-shore",
+      "record": "source_id 21390000002",
+      "use": "Bulkhead line where the pier meets the shore.",
+      "url": "https://data.cityofnewyork.us/d/59xk-wagz",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC OTI 2024 orthophoto, exact flight date not stated: pale low-gable roof with ribs and one vent on the south slope, dark roofs on the kiosk and gate booth, white fabric canopy over the ramp, two fender rows with pale capped ends, landing, gangway, detached fender rack, green turf at the river end and a green screen on the north rail."
+    },
+    {
+      "kind": "reference",
+      "url": "https://dos.ny.gov/system/files/documents/2024/08/f-2024-0486.pdf",
+      "terms": "reference-only",
+      "use": "Identity, address, ownership, stated dimensions and levels, and site photos of November 2023 and February 2024: asphalt deck, white timber rails with wire mesh, timber fender piles, concrete ramp, arched canopy with roll-up door. Drawings were read for stated figures and not traced."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tickets.nywaterway.com/",
+      "terms": "reference-only",
+      "use": "Current use of Pier 78 at 455 12th Avenue for harbor tours."
+    },
+    {
+      "kind": "reference",
+      "url": "https://indigoriver.com/portfolio/pier-78-vessel-berthing/",
+      "terms": "reference-only",
+      "use": "Describes the existing timber landing and the larger barge as a proposal."
+    }
+  ]
+}

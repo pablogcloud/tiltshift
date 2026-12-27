@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "new-york/tin-building",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Tin Building at 96 South Street (tax lot address 95 Marginal Street), the 1907 Fulton Fish Market hall taken down and rebuilt slightly east of its old site beside Pier 17, completed 2022. It is shown as rebuilt. The food hall closed in February 2026 and the Balloon Museum opened inside in August 2026; no dated 2026 exterior photo was found, so later exterior changes other than signs would not be shown. Measured from city survey data: position, orientation, the 65.4 by 26.9 m main block, the 5.9 m deep enclosed market front with its shorter north end, three floors, and the recorded roof height of 59 ft (17.98 m). Estimated: the survey height is taken as the peak of the street gables, which puts the cornice near 15.2 m and the flat roof near 14.5 m. Floor levels, window sizes, pilasters, the 2.6 m canopy overhang, broad steps, north ramp, two river-side entrance canopies, raised market floor of 1.05 m, colors and night lighting are judged from photos. Rooftop machinery is a simplified arrangement of the main units placed by eye with estimated heights. The map's esplanade is flat, so the real slope from South Street up to the river side is not shown. All lettering, painted emblems, the hanging clock sign and gable relief ornament are left out and sign panels are blank. The survey pier deck stays in place. Pier 17, the ticket booth, kiosk and street furniture are not part of this object.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1090738 (DOITT ID 1298611)",
+      "use": "Site, orientation, outlines of the main block and the enclosed market front, 59 ft height and 2022 year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000730011 (95 Marginal Street)",
+      "use": "Three floors and lot identity.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, City of New York 2024 orthophoto: pale flat roof packed with fan units and ducts, one green and one tan unit near the middle, three gables along the street edge, ribbed pale canopy along the whole street side, two small flat canopies on the river side."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer",
+      "terms": "reference-only",
+      "use": "Second overhead check, City of New York 2022 orthophoto: same roof layout and canopy when the building opened."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:US-NY-NY-95-Marginal-St-SE-Corner.jpg",
+      "terms": "reference-only",
+      "use": "River side and south end: 18 window columns with one narrow column, low door level, two dark canopies, four window columns at the end."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:View_from_Brooklyn_Bridge,_New_York_City,_20231005_0946_2168.jpg",
+      "terms": "reference-only",
+      "use": "North end and roof in October 2023: gables with short dark metal roofs, machinery, guard rail, glazed service entrance, north door and ramp."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.6sqft.com/tin-building-food-hall-closes-to-be-replaced-by-balloon-museum/",
+      "terms": "reference-only",
+      "use": "South and street sides: cream ribbed metal, dark green trim, pilasters, bay rhythm, canopy, steps; closure of the food hall in February 2026."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tribecacitizen.com/2026/02/23/the-tin-building-is-closing-to-become-balloon-museum/",
+      "terms": "reference-only",
+      "use": "Street side from the south: three gables, seven bays, canopy brackets and pendant lamps; planned new use."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.wsp.com/en-id/projects/the-tin-building-by-jean-georges",
+      "terms": "reference-only",
+      "use": "Street side from the north and roof equipment: canopy columns, roll-up doors, raised floor and move of more than 30 ft."
+    },
+    {
+      "kind": "reference",
+      "url": "https://downtownny.com/news/balloon-museum-downtown-nyc/",
+      "terms": "reference-only",
+      "use": "Current use: Balloon Museum opened in the building on August 7, 2026."
+    },
+    {
+      "kind": "reference",
+      "url": "https://6tocelebrate.org/site/tin-building/",
+      "terms": "reference-only",
+      "use": "1907 origin, corrugated metal facade and two-story sheet metal pilasters."
+    }
+  ]
+}

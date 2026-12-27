@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/45-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "45 Broadway, also listed as 45 Broadway Atrium, by Fox & Fowle, 1983. Separate from 45 Broad Street. Measured: NYC footprint, 122.55 m roof above the 25 ft survey ground, and from USGS returns the four tower corners toward Broadway and three toward Trinity Place, terraces near 26.1, 33.5, 40.9 and 55.8 m, 1 m parapets, the open rooftop screen at 130.4 m and the tank peak at 132.1 m. Both detail levels keep these heights. Published counts differ, 31 floors in PLUTO and 32 elsewhere. The 26 tower storeys of 3.71 m are inferred from the measured terraces. Estimated: spandrel and pane heights, mullion spacing, arcade depth and soffits, the curve of the second level, column spacing, entrances, colors and small roof equipment. The south wall and the podium's north wall are blank where they meet the neighbors, and any exposed openings there are unconfirmed. The map's terrain is about 3 m below the surveyed Broadway sidewalk, so the Broadway arcade is roughly 1.7 m taller than built. Of 874 ribbon-window rooms, 130 (15%) are lit at both detail levels. 3,557 triangles near and 2,401 far. No signs, atrium interior or art are modeled.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 436086, BIN 1000804, base BBL 1000200009",
+      "use": "Exact lot-line plan, orientation, site, 402.05 ft roof, 25 ft ground elevation, 1983 year and replacement mask. Adjacent BINs 1000803 and 1000805 checked for the shared walls.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000200009, 45 BROADWAY",
+      "use": "Confirm address, one building on the lot, 1983 and 31 floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT, all returns within 45 m of -74.0132650, 40.7065518",
+      "use": "Setback positions, terrace levels, parapets, rooftop screen, tank, cooling tower and plant heights.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://wikimapia.org/21826705/45-Broadway-Atrium",
+      "terms": "reference-only",
+      "use": "Two exterior views and text. Light tan brick alternating with ribbon glass, serrated corners, curved second level, steel columns, marble north wall, four round Trinity Place columns, three ribbon floors on the podium. Facts only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://apops.mas.org/pops/m010022/",
+      "terms": "reference-only",
+      "use": "Building name, architect, 1983 completion, Broadway arcade with planters, Trinity Place shopping arcade. Street photo checked for columns and soffit. Facts only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://newyorkbefore.com/place.php?building=45_broadway_atrium",
+      "terms": "reference-only",
+      "use": "Fox & Fowle Architects, 1983, 32 floors, Broadway to Trinity Place."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "2024 NYC OTI overhead. Stepped northeast and northwest corners, pale roof edge with tan ballast, brick screen holding one round tank at the southwest and three fans along the north, roofed room at the southeast. Visual check only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer",
+      "terms": "reference-only",
+      "use": "2018 NYC OTI overhead. Same roof layout with clearer light, confirming that the tank, fans and notches are unchanged by 2024. Visual check only."
+    }
+  ]
+}

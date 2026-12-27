@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "new-york/pier-66a-float-bridge",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 66a at West 26th Street, the restored Baltimore and Ohio Railroad float transfer bridge: three timber Howe trusses, two track bays, plank apron, side walks and the two ramps at the river end. Measured from the city pier record: site and bearing, the river end and overall width of the bridge, the apron at the bulkhead, the south walk's outer edge, the north fender walk and its extension, and the length of the ramp gap. The survey deck elevation of 11.7 ft covers the whole complex and is not used as a deck height. The deck is drawn at 1.15 m because the map's shore is flatter than the real one. Estimated by eye from photos and the overhead view: 3.9 m from deck to top chord, truss length of about 30 m, 14 panels per truss, truss thickness and spacing, timber and rod sizes, inner edges of the walks, ramp positions and width, pile spacing, mooring pile positions and heights, railings, cross ties, lamps, colors and night lighting. Standard track gauge is assumed. No lidar height was sampled. Left out: the railroad barge and its caboose, Frying Pan, John J. Harvey, Pier 66 and its boathouse, bikes, bins and all lettering. One freestanding sign is a blank panel. The surveyed barge deck stays as the map's own flat pier surface. No building is replaced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12280000129",
+      "use": "Plan outline of the bridge, apron, side walks and gangway openings, for placement and dimensions.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC 2024 orthophoto: three parallel trusses with open lattice, two decks between them, plank apron with track lines, dark boards on the south walk, water gaps beside the outer trusses, north fender walk running past the bridge, two ramps to the barge and slim ties near the river end. Exact flight date not stated by the service."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Hudson_River_Park_August_2024_001.jpg",
+      "terms": "reference-only",
+      "use": "Condition in August 2024: trusses standing, X-braced panels, bolt groups on the top chord, raked pale railing posts, pale pipe along the south edge, pile bents and walers, mooring piles."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:North_River_Pier_66,_Manhattan,_New_York,_US.jpg",
+      "terms": "reference-only",
+      "use": "Apron in 2009: triple end posts, projecting top chords, embedded rails, board directions and lamps on the north truss."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Pier_66a_floating_tracks_jeh.jpg",
+      "terms": "reference-only",
+      "use": "Track bay looking west in April 2011: single track, lengthwise planks, iron rods, bearing blocks, caged lamps and the ramp."
+    },
+    {
+      "kind": "reference",
+      "url": "https://hudsonriverpark.org/locations/pier-66a/",
+      "terms": "reference-only",
+      "use": "Identity as the Baltimore and Ohio Railroad Float Transfer Bridge at Pier 66a, restored by the state and the park trust. Read through search excerpts because the page refused direct access."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/Car_float",
+      "terms": "reference-only",
+      "use": "West 26th Street bridge described as the last wood Howe truss float bridge in New York Harbor."
+    },
+    {
+      "kind": "reference",
+      "url": "https://hudsonriverpark.org/app/uploads/2020/03/REDACTED_-_C4963_-_Addendum_No._1_02252019_.pdf",
+      "terms": "reference-only",
+      "use": "Structural restoration of Pier 66A put out to bid in February 2019."
+    }
+  ]
+}

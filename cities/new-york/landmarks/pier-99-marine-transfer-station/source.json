@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/pier-99-marine-transfer-station",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Active West 59th Street Marine Transfer Station on Pier 99, separate from the Con Edison pier to the south. City footprint and pier records with USGS lidar flown in spring 2014 give a 99 by 29 m main shed with ridge 20.4 m and roof monitor 22.7 m above deck, a truck shed whose ridge falls from about 16 to 11.2 m, and an operations gable 11.3 m above deck. All levels are lowered 0.6 m together so the deck meets the map street. It stands about 1.4 m above the map water at the river end, where the survey shows about 2.5 m. Covered berth height, south wall openings, window spacing, panel joints, interior, piles, fences, lamps and colors are estimates from photographs. The 1990 neon artwork, city seal, flag, lettering, barges, trucks and the removed entrance arch are left out, with plain discs where the seal stood. Orange equipment on the south apron is omitted because its form was unclear.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1076222, DOITT 784954, BBL 1011090099",
+      "use": "Shed, ramp and operations building outline, orientation and 1986 construction year. Recorded roof height 77.54 ft agrees with the lidar ridge.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "SOURCE_ID 13280000028.0",
+      "use": "Deck outline, rounded apron ends, barge slip notch and forecourt edge.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT, all nodes to depth 9 within EPSG:3857 x -190 to +190 m, y -170 to +150 m of -73.99505, 40.77355",
+      "use": "Deck, eave, ridge and monitor levels, ramp shed slope, roof edges and gatehouse height.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYS ITS Geospatial Services 2024 orthoimagery, exported over the pier; exact capture day not given. White main roof with long gray monitor, stepped northwest bay, gray ramp shed roof, separate gabled operations roof, forecourt with small gatehouse, narrow south apron with rounded ends, no moored barge and no freestanding entrance arch. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.westsiderag.com/2021/12/26/a-visit-to-the-disco-dump-shows-how-the-upper-west-sides-recycled-paper-is-reborn",
+      "terms": "reference-only",
+      "use": "Active DSNY paper transfer station on Pier 99, two sheds and two barge slips, entrance arch removed about 2013-2014, neon is a separate 1990 artwork by Stephen Antonakos and is omitted. Truck portal, gray corrugated gables, white window panels, red doors and high north windows."
+    },
+    {
+      "kind": "reference",
+      "url": "https://michaelminn.net/newyork/urban-renewal/60th-street-railyard/pier-99/index.html",
+      "terms": "reference-only",
+      "use": "2001 and 2008 north shore views: pale upper cladding, gray lower level with runs of openings, high window strip, roof monitor and ramp shed base rising toward the river."
+    },
+    {
+      "kind": "reference",
+      "url": "https://culturenow.org/site/60818be2-ef60-4bbc-abfb-0c37b348833e",
+      "terms": "reference-only",
+      "use": "Steel frame clad in metal panels with large translucent fiberglass window walls."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.tylin.com/work/projects/west-59th-street-marine-transfer-station-refurbishment",
+      "terms": "reference-only",
+      "use": "Built in the 1930s, redesigned in 1984, later refurbishment of the same station."
+    }
+  ]
+}

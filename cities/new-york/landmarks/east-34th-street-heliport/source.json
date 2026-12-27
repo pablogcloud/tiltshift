@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/east-34th-street-heliport",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "East 34th Street Heliport (FAA 6N5), 499 East 34th Street: the riverside landing deck and its two low passenger terminals under the FDR Drive. City-owned and still operating in 2026 under Atlantic Aviation. Measured: the bulkhead line with its step at the north end, the FDR Drive edge that bounds the deck, both terminal outlines and the 11 ft (3.35 m) roof height come from city survey data. The north fence line continues the surveyed bulkhead step inland, and the south edge is drawn square to the bulkhead. The surveyed terminals BIN 1090870 and 1022058 are replaced. The FDR Drive, the lawn to the north and the plaza to the south stay with the map. Adjusted: the deck is drawn 0.25 m above the map's ground, lower than its surveyed elevation, because the map's shore is flatter. The map's viaduct also ramps down lower than the real one, so the south terminal is drawn 17 m long instead of the surveyed 27.6 m to keep its roof from cutting through the roadway. Its full outline is masked. Estimated: five landing positions spaced evenly along the bulkhead, all painted markings, the seam between concrete and asphalt, barrier and fender sizes, fences, windows, doors, porches, the ramp, roof units, fuel cabinet, lamps, wind indicator position, colors and night lighting. The fence is set at the 8 ft (2.44 m) stated in the 2017 permit review. The parked helicopter is a plain generic twin-engine type with no registration or livery, added to show the use. Overhead check: the NYC 2024 orthophoto. It shows drinks advertising painted on the pads, which 2025 and 2026 photos no longer show. All lettering, logos and advertising are left out, with blank panels on the south porch and the north fence. The electric aircraft chargers announced for the site are not modeled because no source checked shows them installed.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1090870 and 1022058",
+      "use": "Outlines, 11 ft roof heights and positions of the north and south terminal trailers.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-shore",
+      "record": "source_id 21390000002",
+      "use": "Bulkhead line, including the platform step at the north end.",
+      "url": "https://data.cityofnewyork.us/d/59xk-wagz",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12282000069",
+      "use": "Cross-check of the bulkhead edge and its surveyed elevation of 4.99 ft.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-roadbed",
+      "record": "source_id 12350001682 and 12350004142",
+      "use": "FDR Drive edge used as the inland side of the deck.",
+      "url": "https://data.cityofnewyork.us/d/i36f-5ih7",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC OTI 2024 orthophoto: five yellow approach lines with crossbars, double arrows and ladder boxes between them, hatched walkway, light concrete beside dark asphalt, red and white edge barrier, striped north barrier, fences at both ends, terminals mostly hidden under the FDR Drive."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nyc.gov/assets/planning/download/pdf/about/cpc/170158.pdf",
+      "terms": "reference-only",
+      "use": "City Planning Commission report, June 2017: address, two trailers used as north and south terminals, five pads named 1, 2, 3, T and 4, 8 ft non-opaque fence."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.airnav.com/airport/6N5",
+      "terms": "reference-only",
+      "use": "Pad count and asphalt surface, wind indicator, green perimeter lights and a white, green and yellow beacon above an office trailer below the highway."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:East_34th_Street_Heliport_February_2025-1.jpg",
+      "terms": "reference-only",
+      "use": "February 2025: dark terminal with stacked floodlights, wheeled extinguisher, hatched walkway, arrows and edge barrier."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:East_34th_Street_Heliport_February_2025-2.jpg",
+      "terms": "reference-only",
+      "use": "February 2025: north terminal with pale lobby, steps and ramp, bollards, fuel cabinet with canopy, deck markings, barrier colors and perimeter lamps."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Helicopter_landing_E_34th_St_heliport_NYC.jpg",
+      "terms": "reference-only",
+      "use": "Earlier view: timber fender piles outside the edge barrier, and terminal heights against the viaduct."
+    },
+    {
+      "kind": "reference",
+      "url": "https://dronexl.co/2026/05/02/joby-aviation-manhattan-demo-wiesenthal/",
+      "terms": "reference-only",
+      "use": "May 2026 condition: charcoal south terminal with deep eave, porch and roof beacons, plain pads without the earlier advertising, north fence with blue screens."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/East_34th_Street_Heliport",
+      "terms": "reference-only",
+      "use": "City ownership, operator, October 2024 renewal and May 2026 demonstration flight. Facts only, no coordinates used."
+    }
+  ]
+}

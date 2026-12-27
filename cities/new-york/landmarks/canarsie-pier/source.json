@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/canarsie-pier",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of the National Park Service fishing pier, with its comfort station, entry gate, parking field, open brick stage and playground. Measured from NYC and USGS records: 122 by 183 m deck, about 3.2 m above the water at the survey; station outline, 4.5 m eaves and 7.2 m ridge above the deck; asphalt limits; tree positions and 2014 heights; 4.55 m parapet pier spacing on the long sides; 16 m lot lights; a 19.2 m yardarm mast. Estimated: tree growth of 1 m since 2014, the flagpole height, end parapet and lamp spacing where returns are sparse, facade and railing detail, brick panels, benches, stage seats, playground equipment, stall lines and the wall below the deck edge. The deck is level as surveyed, so it stands above the map's sloping terrain and is feathered into the shore. The former restaurant, demolished in 2013, is left out, as are cars, gate lettering and gate ornaments.",
+  "sources": [
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI overhead photo, 2024 (day not given). Checked that the restaurant is gone and the green-roofed station, central parking field, open brick stage with two masts, four-headed lot lights, fenced playground, brick panels between tree rows, pale promenade and entry fence are present. Not traced or measured"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nps.gov/gate/learn/historyculture/canarsie-pier.htm",
+      "terms": "reference-only",
+      "use": "Current facilities, and a photo showing granite parapet piers, teal rails and gooseneck lamps"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nps.gov/gate/learn/management/upload/canarsie_rfei-2.pdf",
+      "terms": "reference-only",
+      "use": "600-foot length, 350 parking places, concrete pilings and the former restaurant"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.brooklynpaper.com/pier-destruction-old-abbracciamentos-building-gone-for-good",
+      "terms": "reference-only",
+      "use": "Restaurant demolished in November 2013"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nps.gov/articles/renovation-of-canarsie-pier-playground.htm",
+      "terms": "reference-only",
+      "use": "Playground renewal, equipment colors and teal fence"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Canarsie_Pier_jeh.JPG",
+      "terms": "reference-only",
+      "use": "Station porch, brick columns, white gable with fanlight and green seamed roof"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Canarsie_Pier_vc.jpg",
+      "terms": "reference-only",
+      "use": "Brick gateposts, steel entry arches, yardarm mast and flagpole. Lettering and ornaments left out"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 20282000017.0",
+      "use": "Pier edge, 122 by 183 m deck outline and bulkhead alignment",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3397725, DOITT ID 420286",
+      "use": "Comfort station outline, position and 23 ft roof height",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-roadbed",
+      "record": "source_id 20350008103.0 and 20350008104.0",
+      "use": "Entry road position and width at the traffic circle",
+      "url": "https://data.cityofnewyork.us/d/i36f-5ih7",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-sidewalk",
+      "record": "source_id 20380001621.0",
+      "use": "Paved approach beside the entry",
+      "url": "https://data.cityofnewyork.us/d/52n9-sdep",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT, returns within -73.8860,40.6274,-73.8823,40.6301, flown March to April 2014",
+      "use": "Deck, water, roof, mast, lamp, fence and tree heights. Asphalt limits from return intensity. Parapet pier spacing",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-dem",
+      "record": "n41w074",
+      "use": "Map terrain under the pier used to level the deck and feather the shore",
+      "url": "https://data.usgs.gov/datacatalog/data/USGS%3A3a81321b-c153-416f-98b7-cc8e5f0e17c3",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "id": "new-york/7-dey",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "7 Dey Street, also addressed as 185 Broadway. The footprint survey supplies the location, bearing, stepped plan over the corner pavilion and the 123.44 m maximum height. Estimated by eye: 26.4 m podium, 86 m Dey Street wing, 101.5 m loggia floor, 107.8 m roof deck, storey and window spacing, tower rear line, and the size of rooftop equipment. The west part of the tower is the least certain because the available photos hide it. Architect images are pre-completion renderings, so finishes are approximate. The neighboring low subway pavilion (BIN 1088675) remains a survey building. Signs and street numbers are omitted. Room lighting is invented.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1294942, BIN 1090952",
+      "use": "Position, bearing, plan steps, overhang and replacement mask. Survey roof height 405 ft (123.44 m), built 2021.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1257096, BIN 1088675",
+      "use": "Extent and 37 ft height of the separate corner subway pavilion, which stays on the map.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000637501",
+      "use": "Lot address 185 BROADWAY, one building, year and floor count check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.fxcollaborative.com/projects/214/185-broadway",
+      "terms": "reference-only",
+      "use": "Architect's page and renderings. Building identity, 2021 completion, brick and glass, retail and office podium, setbacks, two-story loggia below a roof deck. Facts and proportions by eye."
+    },
+    {
+      "kind": "reference",
+      "url": "https://newyorkyimby.com/2022/05/7-dey-street-completes-construction-in-financial-district-manhattan.html",
+      "terms": "reference-only",
+      "use": "Read as a search summary because the page refused access. Current name, 34 floors, completed exterior, dark metal panels on the mostly blank south wall."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto, inspected top down. Roof deck with seating toward Broadway, twin fans in an open well at center west, steel roof frame, lower Dey Street roofs and a narrow setback on Broadway. Visual check without measurement or tracing. The Dey Street side is in shadow."
+    }
+  ]
+}

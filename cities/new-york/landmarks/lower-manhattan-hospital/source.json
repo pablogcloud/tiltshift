@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/lower-manhattan-hospital",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "NewYork-Presbyterian Lower Manhattan Hospital, 170 William Street, on the tax lot labelled 52 Beekman Street. Earlier names include Beekman Downtown Hospital, New York Infirmary-Beekman Downtown Hospital, New York Downtown Hospital and NYU Downtown Hospital. The concrete Gold Street block was the Albert H. Wiggin Memorial Pavilion. City survey data supplies the outline, orientation and roof tiers: 4.8 m canopy and street blocks, 8.3 m court, 15.4 m Beekman wing, 24.3 m pavilion, 27.8 and 30.6 m William Street wing, 33.5 m stair, 36.5 m concrete core and 43.7 m high point. The footprint file lists a 41.4 m roof. Photos supply the twelve by four bay concrete grid, solid ends, wedge canopy, ambulance bay, white brick and strip windows. Estimates: floor spacing, window sizes, recess depth, parapets, the Beekman stair height, the open screen and tank inside the surveyed high volume, the plant deck below the cooling towers, all other roof equipment, court and Spruce Street openings, the entrance canopy, colors and lit rooms. Banners are blank and all lettering is omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 314602, BIN 1001352",
+      "use": "Site, outline, orientation, 135.74 ft roof height and neighboring outlines for the mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 314602, New York tile 3/-3_-7 building 161",
+      "use": "Roof tier outlines and heights from 4.8 to 43.7 m.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001000001, 52 Beekman Street",
+      "use": "Lot address, one building, eight floors and 1968 date.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/NewYork-Presbyterian_Lower_Manhattan_Hospital",
+      "use": "Current name, 170 William Street address and earlier names."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://nyp.org/patient-guides/lower-manhattan-during-your-stay/finding-your-way-around",
+      "use": "Official address, bounding streets and the 170 William Street and 83 Gold Street entrances."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:NewYork-Presbyterian_Lower_Manhattan_Hospital_(55314254005).jpg",
+      "use": "May 2026 view from Gold and Beekman streets. Current condition, bay count, canopy, blank corner, stair, white Beekman wing and roof stacks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Beekman_Downtown_Hosp_jeh.JPG",
+      "use": "August 2008 Gold Street front. Pavilion name, ambulance bay, glazed lobby and columns."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:New_York_Presbyterian_Lower_Manhattan_Hospital_004.jpg",
+      "use": "September 2024 view of the Spruce Street end, solid corner and strip windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_2025_056.jpg",
+      "use": "January 2025 view of the tall windowless concrete core."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:New_York_Presbyterian,_Lower_Manhattan_Hospital.jpg",
+      "use": "December 2023 plaza entrance. White brick, dark metal panels, canopy, glazed lobby and flag."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "use": "New York State 2024 orthophoto, exact day not listed. Overhead check of the court, three-fan cooling tower, round water tank in a walled enclosure, core, pavilion ductwork and stepped William Street roof."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2018/MapServer",
+      "use": "New York State 2018 orthophoto, exact day not listed. Sunlit view of the same roof tiers and the canopy skylights."
+    }
+  ]
+}

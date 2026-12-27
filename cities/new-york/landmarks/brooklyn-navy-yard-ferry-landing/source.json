@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "new-york/brooklyn-navy-yard-ferry-landing",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Floating NYC Ferry landing and gangway at Dock 72, Brooklyn Navy Yard. Opened May 2019. The model supplies only the barge, its fittings, the gangway with its shore seat, and the mooring piles. The Dock 72 promenade, tower and other shore structures stay as they are, and no boats are added. Measured: the barge plan (about 27.4 by 10.6 m), its heading and position, and the gangway line, width and shore end come from one city hydrography structure polygon. The survey gives one elevation, 7.2 ft (2.19 m), for the whole structure. The map water and shore are simplified, so the deck is drawn 0.95 m above map water and the gangway climbs to 1.25 m. A small estimated abutment and 5 m slope ease it down to the map's flat shore. Estimated by eye from the 2024 overhead view and one river photograph: number and positions of the 13 piles, pile height (about 8 m above water), pile diameter, both boarding ramps and their lifting frames, fender panels, railings, truss pattern, equipment housings, colors and night lighting. No close street-level photograph with suitable terms was found. Signs, lettering and logos are left out.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "Feature code 2800, status New, source_id 0.0, polygon first vertex -73.9734908, 40.7017585, shape_area 3857.22119659",
+      "use": "Plan outline, size, orientation and position of the floating landing and its gangway.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC OTI 2024 orthophoto (exact capture day not stated): barge parallel to the promenade edge, one straight gangway, two pale ramps toward the river, dark-topped housings at the southwest end, guide piles on the barge edges and eight free-standing piles."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.rudin.com/sites/default/files/2025-12/offices-Dock-71-new-york-rudin-1.jpeg",
+      "terms": "reference-only",
+      "use": "River view of the landing: white pile sleeves over dark lower piles, dark ramp sides, striped fender panels and pile height relative to the deck."
+    },
+    {
+      "kind": "reference",
+      "url": "https://brooklyneagle.com/articles/2019/05/20/navy-yard-ferry-service-now-open/",
+      "terms": "reference-only",
+      "use": "Opening in May 2019 and location outside Dock 72. Read as a search summary because the page refused direct access."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.ferry.nyc/routes-and-schedules/astoria/",
+      "terms": "reference-only",
+      "use": "The landing is listed as a stop on the Astoria route. Read as a search summary."
+    }
+  ]
+}

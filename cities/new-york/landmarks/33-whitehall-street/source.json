@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "new-york/33-whitehall-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "33 Whitehall Street, also known as Broad Financial Center, a 30-storey office tower of 1986. Measured from city data: the footprint, position and 128.86 m roof height. Footprint vertices within 0.9 m of a straight run or sheared corner were merged, so eleven flat facades remain. The survey height is applied to the top of the glass screen. Estimates: 62 equal glazing rows (two per storey), panes about 1.48 m wide, the height, depth and number of recessed entrance bays on Whitehall and Pearl Streets, the Bridge Street service door, colours, roof levels, and every rooftop item, which was arranged by eye. No building name or tenant lettering is modelled. The street-level Pearl Street bays beyond the Whitehall corner and the Broad Street base were not seen clearly. Lit rooms are a fixed decorative pattern.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 384935, BIN 1000023, base BBL 1000100014",
+      "use": "Position, outline, replacement site, construction year 1986 and roof height 422.77 ft (128.86 m).",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000100014",
+      "use": "Confirm the address 33 WHITEHALL STREET, 30 floors, one building and year 1986.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "2024 NYC OTI orthophoto, opened at zoom 20. Sheared corners and north-west notch, bright parapet around sunken yards, tan plant roof around a well with one large round fan, two pairs of cooling cells at the south-west, slatted platform and eastern air handlers. Exact flight date not stated. No measurements taken."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commercialobserver.com/2025/08/levi-korsinsky-lease-33-whitehall-street/",
+      "terms": "reference-only",
+      "use": "Continued office use in 2025. Photo checked for the flush blue mirrored skin, pale glazing bars, sheared corner and lack of setbacks."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:NYC-19.jpg",
+      "terms": "reference-only",
+      "use": "Whitehall Street base: two tall recessed bays between glass piers, sheared corner and a recess on Pearl Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Manhattan_-_New_York_City_(4855465038).jpg",
+      "terms": "reference-only",
+      "use": "About eleven panes across a short face and three across a sheared corner. Building name confirmed. Lettering omitted."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Bridge_Street_east_2024_jeh.jpg",
+      "terms": "reference-only",
+      "use": "Service door and louvre on Bridge Street in 2024, beside the low neighbour."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cbre.com/properties/properties-for-lease/office/details/US-SMPL-2304/33-whitehall-street-new-york-ny-10004",
+      "terms": "reference-only",
+      "use": "Broad Financial Center alias, pale-blue mirrored facade and atrium lobby."
+    }
+  ]
+}

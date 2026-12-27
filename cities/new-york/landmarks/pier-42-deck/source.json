@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/pier-42-deck",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 42 recreation deck, opened in November 2022 on the former cargo wharf at 42 South Street: a synthetic turf soccer field, four tennis courts, four basketball half courts, an adult fitness area and the red steel frame kept from the old shed. Deck only. The upland park, playgrounds, comfort station and trees beside it stay with the map, and nothing is replaced. Measured from city survey data: the river edge of the deck, about 193 m long, its upriver return and northeast corner, the west boundary with the maintenance yard, and the outline of the field, about 99 by 51 m. Published figures: 4.9 m (16 ft) and 2.4 m (8 ft) chain-link fences come from the February 2020 concept for the community board, which may differ from what was built. Tennis courts use the regulation 10.97 by 23.77 m, and soccer, goal and hoop markings use standard sizes. Estimated by eye from photos and the overhead view: the north edge of the deck west of the field, court positions, half-court size, the 3 m inner fences, the frame (about 7.6 m at the eaves and 9.6 m at the ridge above the deck, four bents), purlin count, soccer field line placement, ramps, terrace depth, benches, tables, bollards, fitness equipment, wharf bents and all colors. The deck is drawn 0.85 m above the lawn because the map's shore is flat and close to the water. The real deck stands about 2.6 to 3.3 m above the survey datum in the 2020 concept. Chain link is drawn as posts, rails and a few fine lines. No lights are added, since a 2026 court listing says there are none. Signs, logos and lettering are left out.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-fields",
+      "record": "system M369-SYNTURF-0134 (Pier 42 Soccer 1)",
+      "use": "Outline, placement and orientation of the synthetic turf field.",
+      "url": "https://data.cityofnewyork.us/d/weh8-3ujf",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-shore",
+      "record": "source_id 21390000002",
+      "use": "River edge of the deck: south and east faces and the northeast corner.",
+      "url": "https://data.cityofnewyork.us/d/59xk-wagz",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-park",
+      "record": "gispropnum M369",
+      "use": "West boundary with the maintenance yard, park name and address.",
+      "url": "https://data.cityofnewyork.us/d/enfh-gkve",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, New York State orthophoto, spring 2024: four green tennis courts on gray, four green half courts with dark keys, full turf field, gray upriver strip with a small terrace of tables, benches along the river, and the open red frame over a red fitness surface. Not traced or measured."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nyc.gov/html/mancb3/downloads/calendar/2020/2020.02.12_CB3_ConceptualDeck%20FINAL.pdf",
+      "terms": "reference-only",
+      "use": "Program, fence heights, deck levels and retained frame in the February 2020 concept. Checked against later photos. Not traced."
+    },
+    {
+      "kind": "reference",
+      "url": "https://galvinbrothers.com/?property=nyc-pier-42-2022",
+      "terms": "reference-only",
+      "use": "Builder's photos of the finished deck: colors, shallow gable of the frame, hoops on the fence line, goals, wharf bents, benches and black fencing."
+    },
+    {
+      "kind": "reference",
+      "url": "https://edc.nyc/press-release/nycedc-and-nyc-parks-open-final-phase-pier-42-delivering-8-acres-waterfront-open",
+      "terms": "reference-only",
+      "use": "Search summary only, the page blocked automated reading: one soccer field, four tennis courts, four half-sized basketball courts and fitness equipment, opened November 2022."
+    },
+    {
+      "kind": "reference",
+      "url": "https://evgrieve.com/2022/12/the-new-recreation-space-at-pier-42.html",
+      "terms": "reference-only",
+      "use": "Opening in late 2022, turf field and tennis courts on a separate deck from the upland park."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.doyouplayapp.com/pier-42-102",
+      "terms": "reference-only",
+      "use": "Current condition in 2026: four hard courts in use on the deck, no lights."
+    }
+  ]
+}

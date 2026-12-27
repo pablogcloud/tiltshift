@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "id": "new-york/governors-island-yankee-pier",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Yankee Pier on the Buttermilk Channel side of Governors Island, at the foot of Division Road, with its floating NYC Ferry landing. Period: the model shows the last documented working layout, from the 2024 city aerial. It is not the present service condition. NYC Ferry moved to Pier 101 on November 2, 2026, and the Trust for Governors Island said preparation for demolition would begin in October 2026. No source found on the check date says whether the deck, tent or barge is still standing, and the replacement pier has no published dimensions, so neither is shown. Recheck the site before release and replace this model when the new pier opens. Measured: the outline and position of the fixed deck come from the city pier record. The surveyed deck elevation is 6.32 ft (1.93 m, assumed to be NAVD88). It is drawn at 1.5 m because the map's shore is flatter than the real one. Estimated: the city record still holds the earlier landing, reached from the outer arm, which is masked out. The current barge, its gangway from the inner arm and the white tent were placed and proportioned by eye after viewing the 2024 aerial, not traced or measured from it. The barge is drawn 27.4 by 10.7 m, using the 90 by 35 ft size published for another NYC Ferry landing. No ground photo was found, so every height above the deck is an estimate, as are the canopy curve, railings, lamps, bollards, fender and pile spacing, mooring piles, boarding frames, benches under cover, colors and night lighting. Left out: the uncanopied spare float moored on the channel side in 2024, all vessels, the welcome kiosk on shore, signs and lettering. No building is replaced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 19280000039",
+      "use": "Plan outline and elevation of the fixed deck, and the extent of the earlier landing that is masked out.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC 2024 orthophoto (city aerial, exact flight date not checked): elbow plan, white-canopied barge with about eight fabric bays, gangway from the inner arm, two mooring piles at the shore end, two boarding platforms on the outer side, white tent on the outer arm, railings set in from the channel edge and fender piles."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead comparison, NYC 2022 orthophoto: the earlier uncanopied landing reached from the outer arm, matching the city pier record."
+    },
+    {
+      "kind": "reference",
+      "url": "https://ferry.nyc/service-alerts-2",
+      "terms": "reference-only",
+      "use": "Replacement of the Yankee Pier barge was scheduled to start January 2, 2024."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.govisland.com/blog/trust-for-governors-island-begins-rebuild-of-yankee-and-lima-piers-paving-the-way-for-expanded-ferry-access",
+      "terms": "reference-only",
+      "use": "October 21, 2026 notice: pier about 60 years old, demolition preparation, closure and the move to Pier 101."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.govisland.com/plan-your-visit/ferry",
+      "terms": "reference-only",
+      "use": "NYC Ferry operating from Pier 101 because of construction at Yankee Pier, read December 27, 2026."
+    },
+    {
+      "kind": "reference",
+      "url": "https://dos.ny.gov/f-2026-0372",
+      "terms": "reference-only",
+      "use": "Published 35 by 90 ft size of the Hunters Point South ferry barge, used only as a typical size."
+    }
+  ]
+}

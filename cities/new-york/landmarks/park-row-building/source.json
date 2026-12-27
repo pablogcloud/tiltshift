@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "new-york/park-row-building",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Park Row Building, 15 Park Row (R. H. Robertson, 1896-99), also known as the Syndicate Building, 13-21 Park Row, 3 Theatre Alley and 13 Ann Street. Measured: the outer footprint, 18.905 degree bearing and 118.9 m (390 ft) top come from the city footprint record; the lantern finials meet that height. Estimated: the 97.6 m cornice line, 101.4 m front roof, 95.4 m rear wings, equal upper storey heights, 0.7 m middle recess, end pier widths, tower diameters, lantern proportions, elevator housing, rooftop equipment, the triangular court on the Ann Street side and strut spacing. The bay and storey rhythm follows the published landmark description. Windows on the east lot line are left out where 25 Park Row conceals them. Balustrades, brackets, statues and ornament are plain simplified forms, and the blank shop panels carry no lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001249, DOITT 291494",
+      "use": "Outline, position, bearing, roof height 390 ft (118.9 m) and replacement centroid.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000907501",
+      "use": "Address (15 PARK ROW), year 1899 and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2024.pdf",
+      "terms": "reference-only",
+      "use": "Identity, 391 ft reported height, facade divisions, bay counts, balcony and cornice storeys, materials, 1930 shopfronts, 1940 elevator housing and eight struts in each court."
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "terms": "reference-only",
+      "use": "Spring 2024 New York State overhead photo, NYS ITS Geospatial Services. Two dark domes with green lanterns over the end piers, a west-facing court, a triangular court near Theatre Alley, a rounded elevator housing on the east side and fans on the alley wing. 25 Park Row adjoins on the east."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:15_Park_Row_3.JPG",
+      "terms": "reference-only",
+      "use": "Park Row front: window rhythm, balconies, columns and stone color."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:15_Park_Row.JPG",
+      "terms": "reference-only",
+      "use": "Skyline proportions, red brick side wall, stepped rear roof and cupolas."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:15ParkRowTower.jpg",
+      "terms": "reference-only",
+      "use": "Cupola composition: diagonal piers, three bays per side, round windows, ribbed dome and open lantern."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Civic_Center_NYC_Aug_2022_351.jpg",
+      "terms": "reference-only",
+      "use": "August 2022 condition, west wall windows, curved court struts and blank wing wall."
+    }
+  ]
+}

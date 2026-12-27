@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "new-york/fdny-marine-company-1",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "FDNY Marine Company 1, the fireboat station on Pier 53 at the end of Bloomfield Street, occupied since October 2011. Identity follows its zinc shed form, red apparatus door and offshore footprint; the current orthophoto shows it still standing. The model supplies the station and Pier 53 only. Gansevoort Peninsula, its park and the fireboats are left out. Measured: footprint and pier outlines, roof planes fitted to 2017 lidar with residuals near 4 cm, and terrace and deck levels. The roof rises from about 13 m on the north side to 19.8 m NAVD88 at the southwest tip, 17.7 m above the pier deck, matching the recorded 57 ft height. The deck, surveyed near 2.1 m, is drawn 1.1 m above the map's river, with the building moved to match, and the last 6 m of the street approach slopes down to the flatter map shore. The footprint record's 1910 construction year is wrong for this building. Estimated by eye from photos: overhang height near 4.3 m above the deck, folded southwest corner, window positions, recessed north balcony, doors, block base setback, louvre, vents, railings, gangway, lamps, flagpole, pile spacing, colors and night lighting. Wave screen and mooring pile positions are approximate, from lidar returns. A second small float west of the gangway in older survey data is omitted because the current photo shows open water. Lettering, badges and emblems are left out.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1260390, BIN 1086681",
+      "use": "Station footprint, 57 ft roof height and replacement of the generated building. Recorded 1910 year excluded.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12280000132 and 12280000046",
+      "use": "Pier 53 deck, mooring finger and float outlines, deck elevation and building outline.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-lidar",
+      "record": "NOAA Digital Coast 9306, 20170504_980207.copc.laz, EPSG:6347 within 70 m of 583426.24, 4510435.80",
+      "use": "Roof planes, southwest tip, terrace, deck, wave screen and mooring pile heights. 2017 survey, unsuitable for critical use.",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/index.html",
+      "terms": "NOAA-9306",
+      "termsUrl": "https://www.fisheries.noaa.gov/inport/item/64728"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/Latest/MapServer",
+      "terms": "reference-only",
+      "use": "NYS ITS Geospatial Services overhead orthoimagery, latest mosaic of 2022 to 2025, exact capture date not shown. Extent -74.0128,40.7402 to -74.0112,40.7411. Trapezoid zinc roof with a lighter south triangle, dark louvre near the west edge, small vents to the northeast, triangular west terrace, mooring finger, L-shaped wave screen and one float to the south. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://metalconstruction.org/index.php/case-studies/fire-department-of-new-york-marine-company-01-firehouse-new-york-ny",
+      "terms": "reference-only",
+      "use": "Zinc standing seam roof and flatlock walls, drive-through garage, third-floor watch room and photos of the southeast side and window pattern."
+    },
+    {
+      "kind": "reference",
+      "url": "https://urbanomnibus.net/fighting-fire-on-the-water",
+      "terms": "reference-only",
+      "use": "Architect, 8,500 square feet, stacked floors, red garage door, and photos of the north, south and street sides."
+    },
+    {
+      "kind": "reference",
+      "url": "https://my.firefighternation.com/video/new-quarters-of-fdny-marine-1",
+      "terms": "reference-only",
+      "use": "Search summary only: October 14 ribbon cutting for the new quarters."
+    }
+  ]
+}

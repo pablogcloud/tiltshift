@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/100-maiden-lane",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original interpretation of 100 Maiden Lane, Clinton & Russell's 1929-30 white brick setback tower joined to their older eight-storey wing, since converted to apartments. Aliases checked: 96-106 Maiden Lane, 1-7 Cedar Street, 187-197 Pearl Street and the former Union Indemnity Company Building. Measured from NYC roof faces: setback corners, terraces at 39.8, 46.3, 56.8, 62.5, 75.4, 77.3 and 80.9 m, wings at 32.5, 40.3, 50.9 and 53 m, and bulkheads at 86.5, 87.4 and 91.4 m. The footprint roof field gives 90.8 m. Estimated: storey heights, bay widths, spandrel ribs, piers, base and cornice profiles, party-wall and Cedar Street windows, parapets, skylight and fan sizes and positions, canopy, flagpoles, colours and night occupancy. Signs and flags are blank or omitted. Overhead photos were inspected for facts only and nothing was traced or measured from them.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001014, DOITT 702020",
+      "use": "Site identity, outline, street frontages, 1930 year and 298.05 ft roof cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000420001",
+      "use": "100 Maiden Lane address, single building, 24 floors, 1984 and 2005 alterations",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 702020, pack 3/-3_-7/20",
+      "use": "Sixteen roof faces for the setback rings, wings, bulkheads, their elevations, placement and mask",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 overhead orthophoto. Checked four pale nested terraces on three streets, clipped crown corners, two bulkheads, ribbed Cedar Street plant enclosure, fan row toward Maiden Lane, hipped skylight and low block on the older wing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/Latest/MapServer",
+      "use": "NYS ITS overhead orthophoto, 2022-2025 composite with exact site date not stated. Second view confirming the same roof layout and separate neighbours at 90-94 Maiden Lane."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/Category:100_Maiden_Lane_(Manhattan)",
+      "use": "Address aliases, former name, architects, two building campaigns and BIN. A 1931 aerial shows five paired bays on Pearl Street and the September 2025 street view shows the brown brick wing with four paired bays, cornice and pale party wall."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://wikimapia.org/21896217/100-Maiden-Lane",
+      "use": "Facade descriptions and corner photos: glazed white brick, four Cedar Street bays, reclad stone base, double-height shopfronts, round pier medallions, navy canopy and later upper floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/financial-district/100-maiden-lane/44831",
+      "use": "Clinton & Russell attribution, residential conversion, atrium skylight and Maiden Lane photo of ribbed spandrels, paired sash and flagpoles."
+    }
+  ]
+}

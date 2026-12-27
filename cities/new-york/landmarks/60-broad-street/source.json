@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/60-broad-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original stylized model of 60 Broad Street, the 1962 office tower by Emery Roth & Sons and former Drexel Burnham Lambert headquarters. Measured: NYC footprint outline; CityGML terraces at 20.2, 39.0, 54.6, 69.2, 98.1 and 144.4 m and the roof house at 151.8 m. CityGML plan edges were moved 0.9 m north to meet the footprint and rounded to 0.1 m. Small differences between neighboring terraces were merged: 39.0 and 40.0 m, 54.3 and 54.9 m, 69.1 and 69.3 m. The footprint height is 143.3 m. The survey also has a flat 147.9 m plane over the west part of the tower roof. City photos show separate equipment there, so it is drawn as units reaching about 147 to 148 m, not a solid storey. Estimated by eye: 3.2 m bay pitch, window and spandrel heights, storey heights, 6.6 m ground storey, ground pier spacing, lobby position on Broad Street, colors, all equipment positions and sizes, and lit rooms. PLUTO lists 38 floors, which the model follows. Trade sources say 39. No clear view of the north lot-line wall or New Street front was found, so the blank north wall and matching west bays are assumptions. Address lettering and the lobby mural are left out.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 43141, BIN 1000817",
+      "use": "Exact ground outline, site, street orientation and 470 ft roof height cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000240001",
+      "use": "60 Broad Street address, 38 floors, one building and 1961 year built",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 43141, new-york/3/-4_-8/61",
+      "use": "Survey roof tiers, setbacks, bulkhead heights and the representative point for placement and removal",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "Required overhead photo. NYC OTI, flown 14 to 24 March 2024. Checked the stepped terraces, tan lower roofs, dark west roof, pale upper terraces, open equipment deck with twin-fan units, two round tanks, roof house and join with the Broad Exchange Building. No tracing or measuring."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer",
+      "use": "Second overhead photo, NYC OTI, flown 14 April to 2 May 2018. Same roof layout with less shadow, plus rows of small units on the upper south terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.prod.website-files.com/67a671cb904858517fd3f17f/682f7c23bdbe0bc9d99a6f2f_New%20York_60%20Broad_Exterior%20View.jpg",
+      "use": "Owner's exterior photo. Metal piers, paired windows, dark spandrels, dark crown and setbacks seen from Broad and Beaver streets. Visual check only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.prod.website-files.com/67a671cb904858517fd3f17f/6808f744f17abd7d0bb56b6e_New%20York_60%20Broad_Exterior%20View%20into%20Lobby.jpg",
+      "use": "Owner's entrance photo. Metal-clad piers, tall lobby glazing, door-height band and revolving door. Lettering and mural excluded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://culturenow.org/site/60-broad-street",
+      "use": "Name, architect, 1962 date and former Drexel Burnham Lambert identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.piedmontreit.com/properties/60-broad",
+      "use": "Current name, office use and recent lobby renovation."
+    }
+  ]
+}

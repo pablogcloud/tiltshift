@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "id": "new-york/pier-7-brooklyn",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 7 at the foot of Atlantic Avenue, the northernmost finger pier of the Brooklyn Marine Terminal. It supplies the pier deck and the 1931 cargo shed (BIN 3397716) that stands on it and runs inland, leased to a beverage distributor. The request mentions Atlantic Basin, but that inlet is about 1 km south beside Piers 11 and 12. The Atlantic Avenue pier is the one modeled. Current condition: standing and in use, rated Fair/Good by the city's October 2024 boards. A park is planned here and is not shown. Measured from city data: pier and shed outlines and orientation. Measured from USGS lidar, relative to the deck: three gables 24.6 m wide, eaves 7.4 m, valleys 7.6 m, ridges 11.6 m, headhouse eaves 12.05 m and ridge 16.3 m, truck lean-to, open equipment bay, corner annex, 13 ridge ventilators and the smaller roof vents. The city footprint sits 1 to 2 m north of the lidar walls, so the lidar lines are used. The city's 12.1 m building height matches the main ridge, not the headhouse. The survey deck is 2.65 m, about 0.7 m above the yard and 3 m above the surveyed water. It is drawn 0.9 m above the map's flat ground, which sits close to the water, so visible freeboard is lower than in reality. Estimated from photos and the overhead view: door sizes and spacing, facade glazing, block screen, entrance canopy, blades and trim, skylight count and size, bollard and pile spacing, apron ramps, colors, lamps and the mast. No photo of the river end was found, so its doors are an estimate. All lettering and branding are left out and the sign panel is blank. Vessels, trucks, kegs, pallets and other stored goods are left out.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 19280000049, 19282000120",
+      "use": "Pier 7 deck outline, bulkhead edge and deck elevation.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3397716, DOITT 1162228",
+      "use": "Shed outline, orientation, 1931 construction year and replaced building.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT, octree depth 9, Pier 7 extent",
+      "use": "Eave, valley and ridge heights and lines, headhouse, lean-to, equipment bay, annex, ventilator positions, deck, yard and water levels.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/Latest/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYS ITS Geospatial Services, 2024 layer, exact flight date not published in the service: three parallel gables, plainer sheeting over the water and skylit older sheeting inland, taller headhouse, lean-to, condenser bay, ridge ventilators, yellow bollards and rust-stained south apron."
+    },
+    {
+      "kind": "reference",
+      "url": "https://edc.nyc/sites/default/files/2024-10/NYCEDC-BMT-Public-Workshop-1-Info-Boards-Final.pdf",
+      "terms": "reference-only",
+      "use": "Pier identity, tenant, Fair/Good condition, and photos of the headhouse, paired roll-up doors, blue siding, timber piling and south apron (pages 15 to 17)."
+    },
+    {
+      "kind": "reference",
+      "url": "https://edc.nyc/sites/default/files/2026-11/BMT-Virtual-Public-Meeting-Presentation_11.05.26.pdf",
+      "terms": "reference-only",
+      "use": "November 2026 status, terminal limit at Pier 7 on Atlantic Avenue: the Pier 7 park is still a conceptual plan."
+    }
+  ]
+}

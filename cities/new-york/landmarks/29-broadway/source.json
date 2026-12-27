@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/29-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of the 1931 Art Deco office tower by Sloan & Robertson at Broadway and Morris Street, with its low Broadway wing. Measured: exact NYC footprint, 24.4 degree Morris Street alignment, setback outlines from the city roof survey rounded to about 0.1 m with small jogs simplified, and terrace levels from USGS lidar taken above the footprint's 23 ft ground (about 63, 73, 87, 97, 103 and 111 m, 23 m wing deck). Summit is 115.65 m from the footprint record. The lidar and roof survey sit up to 2 m off the footprint, so tiers were fitted to the footprint. Estimated by eye or from floor counts: 3.32 m storeys, bay counts and widths, striped brick and limestone bands, ribs, stepped parapets, shopfronts, entrance, flag, roof tank and small units. Trinity Place and court elevations were not seen clearly and are inferred. PLUTO lists 1925 while the footprint record and architectural sources give 1931. Lit rooms are illustrative. Lettering is omitted and the shop sign panel is blank.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 363122, BIN 1000802, base BBL 1000200001",
+      "use": "Exact ground outline, orientation, placement and 379.41 ft roof height above 23 ft ground.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000200001, 29 BROADWAY",
+      "use": "Address, single building on the lot and 31 floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 363122, tile 3/-4_-8, building 13, 16 faces",
+      "use": "Setback outlines, low wing, bulkheads and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity returns within 60 m of -74.0135897, 40.7061613, all octree depths",
+      "use": "Terrace heights, wing deck, plant heights and street fall. Data available from U.S. Geological Survey, National Geospatial Program.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Required overhead photo. NYC OTI orthoimagery, 2024, exact day not stated. Stepped terraces along Morris Street and Trinity Place, projecting middle bay, L-shaped bulkhead at the north party wall, small tank beside it, low wing in shadow. Viewed only, not traced or measured."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI orthoimagery, captured April 14 to May 2, 2018. Same roof layout, with white plant on the low wing near Broadway."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.mindfulwalker.com/wordpress/explore-new-york/the-art-deco-pleasures-of-29-broadway",
+      "terms": "reference-only",
+      "use": "Cream walls, dark window bands, vertical window bay over the entrance, ribbed portal and upper setbacks."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.manhattanoffices.com/manhattan-sublet-office-rentals/property-details/88026/29-broadway-29th-floor-office",
+      "terms": "reference-only",
+      "use": "Photos taken July 2015. Paired windows, vertical middle bay on Morris Street, tall base openings, granite shopfront, flagpoles and street slope."
+    },
+    {
+      "kind": "reference",
+      "url": "https://geographicguide.com/united-states/nyc/antique/broadway/lower-broadway/29-broadway/29-broadway.htm",
+      "terms": "reference-only",
+      "use": "Identity: Art Deco tower at the northwest corner of Morris Street, completed 1931. Seen in a search summary only."
+    }
+  ]
+}

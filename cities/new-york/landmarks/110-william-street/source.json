@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "new-york/110-william-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original interpretation of 110 William Street, BIN 1001186. NYC roof faces supply the 78.2 m corner block, the eight-step William and John Street setback flights and bulkheads up to 129.3 m. The NYC footprint supplies the outline and a 128.2 m height cross-check. PLUTO lists 31 floors, while published accounts say 32. Bay width, 3.66 m storeys, base height, entrance position, shop divisions, east wall windows, cooling equipment, finishes and room occupancy are estimates. The William Street number, tenant signs and banners are omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001186, DOITT 49846",
+      "use": "Site outline, street alignment, replacement mask and 420.74 ft (128.2 m) roof height cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000770008",
+      "use": "110 WILLIAM STREET lot address, 31 floors and 1956 year",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 49846, pack 3/-3_-7/83",
+      "use": "Roof polygons and elevations for the corner block, both setback flights and rooftop bulkheads, up to 129.3 m",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "2024 NYC OTI overhead view, opened for a visual check. It shows the long William Street steps, shorter John Street steps, raised dark slab on the corner roof, a pale faceted structure and two small units beside it, four round cooling fans in a row and one larger fan by a green rooftop unit. No pixels measured or traced."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer",
+      "use": "2018 NYC OTI overhead view. Same roof arrangement as 2024."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://wikimapia.org/9442479/110-William-Street",
+      "use": "Building description and four user photographs. Silver metal and glass on three sides, grooved spandrels, beige brick north side in three-window bays with four at the east end, black granite base, three-storey William Street entrance with pale green glass and an eastern garage door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.metro-manhattan.com/buildings/110-william-street/",
+      "use": "Address, 32 floors, International Style and conflicting 1918, 1957 and 1959 building dates. Text only."
+    }
+  ]
+}

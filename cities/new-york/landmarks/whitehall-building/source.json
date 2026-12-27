@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/whitehall-building",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original rendering of the Whitehall Building (1902-04) and Greater Whitehall (1908-10), one footprint under BIN 1082634. Measured: NYC footprint, 54.9 m Battery Place front and 92.3 m West Street front, squared by up to 0.2 m, and 441 ft (134.4 m) survey crest applied to the arched parapet. Main roof levels follow published 259 ft and 416 ft heights. Estimated: division of the shared footprint, recess and curved link radius, 88 m link height, floor spacing, cornices, colors, window sizes, roof equipment positions and heights, and occupancy. The survey name 1 Western Union Plaza belongs to the separate neighboring tower at 2 Washington Street, BIN 1087080, which is not modeled or masked here. Overhead images were compared by eye without tracing or pixel measurement. All lettering and figural sculpture are omitted or reduced to plain blocks.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 99901, BIN 1082634",
+      "use": "Site, footprint outline, replacement position and 441 ft crest height",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000157501",
+      "use": "Confirmed 17 Battery Place, two buildings on the lot, 31 floors and 1902 lot year",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2056.pdf",
+      "use": "LPC designation: story divisions, bay counts, brick colors, court, curved cast-iron link, arcade, parapets and water tower."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/17_Battery_Place",
+      "use": "Address aliases, 259 ft and 416 ft roof heights, and separate identity of 2 Washington Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/Latest/MapServer",
+      "use": "NYS ITS Geospatial Services overhead orthoimagery, latest mosaic of 2022 to 2025, exact capture date not stated. Shows west court, lower east link, long dark penthouses, round tank near the south end, pale west roof terrace and brown east deck."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2018/MapServer",
+      "use": "NYS ITS overhead orthoimagery, 2018 service. Confirms the same penthouse and tank layout and earlier rooftop equipment."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Beaux-Arts_-_New_York,_NY_-_Whitehall_Building_(1).jpg",
+      "use": "Visual check of recent southwest facades, street link arch, crown and material colors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Battery_Tunnel_Entrance_Next_to_Whitehall_Bulding,_as_Seen_from_Battery_Park,_Manhattan_(7237078642).jpg",
+      "use": "Visual check of east facade, front gable and neighboring dark glass tower."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Lower_Manhattan_and_Battery_Park_at_dusk.jpg",
+      "use": "2018 oblique visual check of massing, link height relationship and roof features."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2026/04/moinian-group-conversion-office-17-battery-place/",
+      "use": "2026 condition: residential conversion under way, with no announced change to the building envelope beyond a roof terrace and lobby."
+    }
+  ]
+}

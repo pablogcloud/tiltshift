@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "id": "new-york/pier-98",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 98, Con Edison's working utility pier at the foot of West 58th Street, between Pier 97 and the Pier 99 sanitation building. It replaces the survey pier deck and the one generated building on it, BIN 1070115. Measured from city data: the pier outline (about 172 by 18 m), its bearing, the pump house outline and the 38 ft (11.6 m) roof height. Estimated by eye from photos and the overhead view: the 0.8 m deck height above the map's river (lower than the real deck so that it meets the map's flat shore), the split of the surveyed building into a flat hall, a sloped wedge and a low white enclosure, their lower roof heights, the pipe gallery, the gantry (about 13.5 by 9 m and 11 m high), pipe routes and sizes, platforms, light masts up to 12.6 m above the deck, piles, colors and night lighting. The tall masts are higher than the surveyed roof. Left out: moored barges, the floating boom, the free-standing mooring piles off the tip, vehicles, signs and lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 13280000114 and 13280000029",
+      "use": "Pier outline, width, bearing and shore end.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1070115 (DOITT ID 1238574)",
+      "use": "Pump house outline, 38 ft roof height and replacement mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, New York State ITS Geospatial Services orthophoto, spring 2024: timber apron on the south side, long dark gallery roof, reddish hall roof, dark wedge and white enclosure, white gantry near the shore, pipes to the bulkhead, small hut on the north walkway. A barge was moored on the south side."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Con_Edison_Rohrleitungsbr%C3%BCcke_beim_Hudson_River,_Hell%27s_Kitchen,_New_York_City_20250928-jag9889.jpg",
+      "terms": "reference-only",
+      "use": "Condition on 28 September 2025: tan brick wedge with a sheer east end, cross-braced white gantry, silver mains, white cabinet, guard booth, twin floodlight mast and timber deck edge."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.westsiderag.com/2022/06/02/not-all-piers-are-for-play-keeping-the-steam-up-and-the-lights-on",
+      "terms": "reference-only",
+      "use": "Location at West 58th Street, fuel dock and river-water cooling use, red and silver pipes, roof railing, light masts and access platforms."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.westsiderag.com/2024/04/11/oil-leak-from-uws-con-ed-steam-plant-reaches-hudson-river",
+      "terms": "reference-only",
+      "use": "Con Edison's continuing use of Pier 98 in April 2024."
+    }
+  ]
+}

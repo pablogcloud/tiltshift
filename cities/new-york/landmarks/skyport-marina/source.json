@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/skyport-marina",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Skyport Marina at the foot of East 23rd Street: the 1962 split-level garage over the East River, its two round ramps, and the fixed pier and floats beside it. City records name no pier number, so the site is identified by BIN 1086214 and pier record 12280000024. It is not the East 34th Street Heliport. Measured: garage outline and position from the city footprint, fixed pier and dock outlines from the city hydrography structures, and from 2017 lidar the slopes of both roof halves (14.1 to 12.7 m and 11.2 to 12.7 m NAVD88), parapets, ramp radii, lookout roof, stair houses, light masts, flagpole tip and fixed deck. The map's shore is flatter than the real one, so the garage stands at the correct height above the street while the fixed deck is drawn about 0.7 m high to clear the water. A sheet of water covers the shore polygon that the base map draws under the garage, because the real building stands on columns over the river. Estimated from photos: band and opening heights, metal panel count and lower edge, columns, brick office, lookout glazing, stripe, railings, gangways, pier lamps, mooring piles, stall lines, night lighting and colors. The seaplane float uses the published 30 by 40 ft size at its 2017 lidar position. The narrow blue float by the river ramp is placed by eye from the 2024 overhead photo. Parked cars are illustrative. Boats, aircraft, letters and logos are left out. The two timber docks farther north stay in the city survey layer. Garage repairs were listed as completed in December 2025. A longer seaplane float and new marina were proposed in 2024, but no evidence that they were built was found, so the earlier layout is shown.",
+  "sources": [
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "use": "New York State ITS orthoimagery, 2024 service. Overhead check: rectangular parking roof with a half-round ramp at each end, a storey step on the center line that closes at the river end, a dark stair house in each ramp well, masts on the center wall, the L-shaped fixed pier, floating fingers, timber docks by the bulkhead, the square seaplane float and a narrow blue float. Viewed only, not traced or measured."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.mfsengineers.com/projects/nycedc-skyport-garage-and-marina-rehabilitation",
+      "use": "Engineer's page and photos for the NYCEDC garage repairs, listed as completed in December 2025. Existing concrete bands, removed letters, metal siding with an orange stripe, chain-link fences, exposed-aggregate pier deck, timber floats and columns in open water under the garage. Marina replacement was designed, not shown as built."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:E23_Marine_%26_Aviation_jeh.jpg",
+      "use": "Street view of the west end. Three concrete bands, column rhythm, brick office with glazed doors, curved lookout with a flat canopy, brick tower, flagpole, and side walls that stand higher on the north half. Lettering and logos omitted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Tailwind_Air_seaplane_leaving_dock_New_York_Skyport.jpg",
+      "use": "Gray seaplane float with yellow edges and cleats, and dark and rusty steel mooring piles. The aircraft is omitted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/html/mancb3/downloads/calendar/2013/Single%20Operator%20RFP.pdf",
+      "use": "City request for proposals, Skyport Marina section and map: four-storey garage, marina and seaplane dock at the end of East 23rd Street, five floating docks and one fixed concrete pier. No pier number is given."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/New_York_Skyports_Seaplane_Base",
+      "use": "Opening on April 18, 1962, 500-car garage on a pier, existing 30 by 40 ft float, and the replacement proposed in 2024."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://comptroller.nyc.gov/wp-content/uploads/documents/FM08_094A.pdf",
+      "use": "City audit confirming one leased site: garage over the East River, marina, seaplane base and gas station between East 18th and East 23rd Streets."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1086214, DOITT 790559, BBL 1009910050",
+      "use": "Garage outline with both round ramps, position, orientation and the 33.98 ft roof height. Tightly bounds the replacement mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12280000024",
+      "use": "Plan outline of the fixed pier, its river arm, the floating fingers and the timber docks. Bounds the pier cut.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-lidar",
+      "record": "20170504_990205.copc.laz, returns within about 100 m of E 586649.78 N 4509902.13 (EPSG:6347)",
+      "use": "2017 heights of the split roof decks, parapets, ramps, canopy, towers, flagpole, light masts, street, fixed pier and floats, and the ramp radii. Historical samples only, unsuitable for critical use.",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/index.html",
+      "terms": "NOAA-9306",
+      "termsUrl": "https://www.fisheries.noaa.gov/inport/item/64728"
+    }
+  ]
+}

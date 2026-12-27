@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "new-york/trinity-commons",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Trinity Commons, 76 Trinity Place, also listed as 68-74 Trinity Place and 107 Greenwich Street. The podium outline, orientation and 131.98 m (433 ft) maximum height come from the NYC footprint record. The architect lists 445 ft, which is not used. Estimated by eye: the tower outline and setbacks, 32.4 m podium, terrace levels, 4.15 m floor spacing, shoulder height, corner notches, crown depth, bay counts, west and south facade details, roof equipment sizes and plantings. The base continues 3.5 m below Trinity Place for the lower Greenwich Street side. The public footbridge (BIN 1795013) is a separate structure and is not modeled. The sign band is blank.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1288351, BIN 1090830, .cache/nyc/footprints.json",
+      "use": "Site, podium outline, orientation, 433 ft roof height, 20 ft ground elevation and replacement mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000517501, 68 TRINITY PLACE, .cache/nyc/lots.json",
+      "use": "Confirm the lot label, one building and 27 floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://pcparch.com/work/trinity-commons",
+      "terms": "reference-only",
+      "use": "Identity, 27 stories, completion in 2020, copper to bronze aluminum piers in a tartan grid. Photos checked for podium steps, bay rhythm, the taller hall windows, copper east field, glass corners, north shoulder and finned crown."
+    },
+    {
+      "kind": "reference",
+      "url": "https://sbjgroup.com/i-trinity-commons.html",
+      "terms": "reference-only",
+      "use": "27 stories, podium use, two street lobbies, terrace, patterned frit and metal sunshades."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/76-trinity-receives-beautiful-facade-see-new-renderings-photos/25021",
+      "terms": "reference-only",
+      "use": "Bronze-colored aluminum podium and the Greenwich Street bay pattern during construction in 2018."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.fieldcondition.com/blog/2018/10/12/construction-update-76-trinity-place",
+      "terms": "reference-only",
+      "use": "76 Trinity Place identity and the vertical arrangement of uses."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.metro-manhattan.com/buildings/107-greenwich-street-trinity-commons-office-space/",
+      "terms": "reference-only",
+      "use": "107 Greenwich Street alias. Text only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "2024 NYC OTI overhead, zoom 20 around x 308709, y 394261. Two round tanks at the northwest, a two-fan cooling tower at the east, a pale southwest penthouse, a long unit at the south, an open roof screen, notched east corners, planters along Trinity Place and a stepped northeast terrace."
+    }
+  ]
+}

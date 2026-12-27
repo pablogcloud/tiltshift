@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "id": "new-york/pier-i",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier I in Riverside Park South, the narrow recreation pier at the foot of West 70th Street, open to the public since 2001 and in use in 2026. It replaces only the survey's flat pier deck and no building. Measured: the deck outline, including the scalloped south edge, the skewed outer end and the round overlook, comes from the city pier record, about 226 m from east to west and 3,300 square metres. The survey gives one deck elevation, 6.95 ft (2.1 m). The real deck is close to level with the shore, but the map's ground climbs to 5.2 m there, so the deck is drawn at 2.6 to 3.4 m and its last 32 m slope up to join the park. Estimated from photos and the overhead view: the two short flights and ramps and their 0.42 m rise, walk width, paving pattern, seat walls, railings, 15 lamps and their 5.5 m height, seats and the way they face, bins, bollards, deck thickness, pile spacing, colors and night lighting. Left out: lamp post banners, all signs and lettering, the seasonal event tent and movable cafe furniture. The West 69th Street transfer bridge and the shore esplanade are separate and are not part of this model.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 13280000013",
+      "use": "Deck outline, scalloped south edge, round overlook, skewed outer end and surveyed deck elevation.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYS ITS spring 2024 orthophoto: reddish paving inside a pale walk, scalloped south edge, round overlook, two pale diagonal flights with ramps, 15 lamps and paired seats along the north side, two seat rows at the outer end and three bollards at its south edge. The 2025 service returned a blank image here."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.westsiderag.com/2023/07/02/fish-tales-a-post-industrial-structure-provides-a-haven-for-anglers",
+      "terms": "reference-only",
+      "use": "Rebuilt on the old foundations, narrower than the freight pier. Photos show the pipe rail with mesh panels, dish lamps, low walls beside the ramp, unit paving and separate mesh seats."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.westsiderag.com/2023/10/24/why-a-sliver-of-pier-i-in-riverside-park-is-closed-and-when-its-reopening",
+      "terms": "reference-only",
+      "use": "Outer end reopened in November 2023 with three replaced light bollards. Photos show their caged tops, the concrete walk and the red and gray pavers."
+    },
+    {
+      "kind": "reference",
+      "url": "https://riversideparknyc.org/riverside-park-history/",
+      "terms": "reference-only",
+      "use": "Identity and location at 70th Street, stated length of 795 ft and greatest width of about 55 ft, skewed plan, April 2001 opening."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.westsiderag.com/2026/10/13/at-last-riverside-park-south-turf-fields-almost-ready-to-open-on-the-upper-west-side",
+      "terms": "reference-only",
+      "use": "The first phase of the park, which includes the pier, opened 25 years ago."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.westsiderag.com/2026/04/15/openings-aristo-paws-pure-green-collars-molly-tea-upside-deli-prestige-cafe-lasher-and-northrup-campaign-offices",
+      "terms": "reference-only",
+      "use": "The seasonal cafe by the pier reopened on April 14, 2026."
+    }
+  ]
+}

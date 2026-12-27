@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/120-wall-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of 120 Wall Street, Ely Jacques Kahn's stepped office tower of 1930. Measured: ground outline from the city footprint, setback lines, terrace levels, Pine Street recesses and crown from the city 3-D model. The crown tops out at 132.4 m against 131.4 m in the footprint record. Paired front setbacks are averaged by up to 0.8 m so the wings align, and survey roof lines are shifted about 0.9 m to meet the footprint. Counted from photos: 22 bays on South Street, 34 storeys, five-storey limestone base, two paired-window shafts and serrated crown. Estimated: 3.62 m storeys, Wall Street, Pine Street and rear bay layout, ground-floor openings, position of the Wall Street portal, stone ornament, colours, rooftop units and occupied rooms. The rear party wall is blank where the neighbouring tower adjoins it. Address numerals, tenant signs and the temporary sidewalk shed are omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 463235, BIN 1000871",
+      "use": "Exact ground outline, placement, replacement mask and a height_roof of 431 ft (131.4 m) as a height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 463235, 29 roof faces in new-york/3/-3_-8/20",
+      "use": "Setback lines, terrace heights from 39.5 to 122.9 m, Pine Street recesses, 128.4 m shoulder and 132.4 m crown.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000370001",
+      "use": "Confirm the 120 Wall Street address, one building on the lot, 33 floors and year 1929.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer/export?bbox=-74.00655,40.7043,-74.0053,40.7053&bboxSR=4326&imageSR=2263&size=1300,1370&format=jpg&f=image",
+      "use": "NYS ITS orthoimagery, 2024 service, exact flight day not stated. Straight-down view: stepped terraces on Wall, South and Pine Streets, blank rear edge, serrated rectangular crown, dark central roof hatch, two pale units, long grey deck on the western terrace, sidewalk shed on Wall Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2018/MapServer/export?bbox=-74.00655,40.7043,-74.0053,40.7053&bboxSR=4326&imageSR=2263&size=1300,1370&format=jpg&f=image",
+      "use": "NYS ITS orthoimagery, 2018 service. Confirms the same terraces and crown without the shed, and the two projecting shafts on South Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:120_Wall_Street.jpg",
+      "use": "River view. South Street bay and storey counts, shafts, centre setbacks, pale bands, five-storey base and portal toward Pine Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:120_Wall_Street_as_seen_from_East_River.jpg",
+      "use": "Wall Street setbacks and bay rhythm, plain corner bays, crown profile."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:120_Wall_Street_April_2022.jpg",
+      "use": "2022 condition, buff brick piers, recessed spandrels, narrow bays beside the shafts, serrated finials."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:National_Urban_League_120_Wall_jeh.JPG",
+      "use": "Red granite portal, brass grille, curved dark marquee, storefront layers and angled flagpole."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/120_Wall_Street",
+      "use": "Name, architect, opening year, 34 floors, setbacks on three sides, limestone base and red granite at street level."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://old.skyscraper.org/EXHIBITIONS/WALL_STREET/120_wall.php",
+      "use": "Independent check of name, architect, 1930 completion and stepped zoning envelope."
+    }
+  ]
+}

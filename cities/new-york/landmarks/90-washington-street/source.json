@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/90-washington-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of 90 Washington Street, marketed as 90W. Survey data sets the footprint, the 44.5 m setback, the 95.2, 98.9 and 102.2 m roof tiers, the 108.2 m service core and the cooling tower plan. The footprint record gives 352 ft (107.3 m) for the roof. Survey tier outlines were shifted 0.8 m north to meet the footprint. A May 2024 photo shows the lower West Street front finished white, replacing the brown brick and white piers of 2012, so the white finish is extended to the upper floors and other faces as an estimate. Floor spacing, window sizes, north and east window layouts, blank wall details, ground floor, garage and entrance positions, parapets, tank and equipment heights and terrace planting are estimates. The temporary sidewalk shed, the plaza east of the footprint and all signs are left out.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 50756, BIN 1000793",
+      "use": "Plan, orientation, placement, 352 ft roof check, 1969 date and replacement mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000170029, 90 Washington Street",
+      "use": "Confirm address, 27 floors, one building and 1969.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 50756 (3/-4_-7/26)",
+      "use": "Six roof levels at 44.5, 95.2, 98.9, 102.2, 103.6 and 108.2 m, and the plan of each tier.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-cooling",
+      "record": "Source 1212001787, BIN 1000793",
+      "use": "Cooling tower outline and position.",
+      "url": "https://data.cityofnewyork.us/d/x748-37q7",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2012/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead photo, New York State ITS Geospatial Services, 2012 layer. Stepped roof, round tank in a square curb, two-fan cooling tower, southeast core roof, divided west tier and planted terraces."
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/Latest/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead photo, New York State ITS Geospatial Services, 2024 and 2022 layers. Same roof arrangement remains, with 50 West Street against the south lot line and sidewalk sheds at street level."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:2024-05-20_14_58_42_View_north_along_the_northbound_lanes_of_New_York_State_Route_9A_(West_Side_Highway)_from_the_West_Thames_Street_Pedestrian_Bridge_in_Manhattan,_New_York_City,_New_York.jpg",
+      "terms": "reference-only",
+      "use": "May 2024 street view. White lower west front, wide divided windows, narrow north bay and temporary sidewalk shed."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Buildings_Along_West_Street,_Manhattan,_New_York_(7237113938).jpg",
+      "terms": "reference-only",
+      "use": "May 2012 view before 50 West Street. Five lower and four upper west bays, window rows, blank south wall, dark slot and projecting core."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/financial-district/90w-90-washington-street/review/27461",
+      "terms": "reference-only",
+      "use": "Building name, office origin, apartment conversion, 27 stories and 13th-floor setback."
+    }
+  ]
+}

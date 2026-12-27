@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/40-rector-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of 40 Rector Street, the former Barrett Building, also addressed 57-69 or 60 West Street. City data supplies the simplified outline, orientation and roof planes at 29.8, 43.2, 50.1, 61.2, 64.7, 66.2, 66.8, 67.7, 68.9 and 70.7 m, with the highest rooftop unit at 76.5 m. The footprint roof height is 226 ft (68.9 m), which matches a lower penthouse. Street bays and storeys were counted by eye. Storey heights, window sizes, base and loggia levels are estimates. The projecting copper cornice is modelled on the north side and its short west return, following a June 2026 photograph; the south cornice is assumed stripped like the west. No permitted close photographs of the Washington Street side, the wing or current Rector Street entrance were found, so their bays, colours and canopies are estimated, partly from a written description. City aerials from 2018, 2022 and 2024 show which roof equipment is present. Small units are schematic, spaced evenly within the surveyed roof tiers, so they do not match exact positions. The 72.5 m northeast enclosure fills a gap between surveyed roof outlines, and its height is an estimate. The 2024 aerial shows a twin-fan unit where the survey has an earlier enclosure; its 76.5 m top is retained. Temporary sidewalk sheds, tenant banners and all lettering are left out.",
+  "sources": [
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York overhead photograph, 2024. Pale penthouse roofs, twin-fan cooling unit, square northeast enclosure, narrow north slot, clerestories and equipment on the lower southeast wing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer",
+      "use": "City of New York overhead photograph, 2022. Checked terrace, roof setbacks and the earlier slatted rooftop unit."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer",
+      "use": "City of New York overhead photograph, 2018. Checked unshaded west terrace, penthouse divisions and southeast wing roof."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:West_Thames_Park_td_(2019-01-29)_026_-_40_Rector_Street.jpg",
+      "use": "West facade in 2019: sixteen bays, seventeen storeys, brown brick, dark spandrels, stone base and loggia."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_June_2026_05.jpg",
+      "use": "June 2026 condition: copper cornice remains on the north side and northwest corner, with plain stone on the west. North pipes and window trim."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:MCNY_Manhattan_Campus_Exterior_60_West_Street.jpg",
+      "use": "Rusticated street arches, dark window frames, louvres and columned West Street entrance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.nypl.org/index.php?id=806085&t=w",
+      "use": "Architecture and Building, April 1922. Rector Street has the same arcade, end bays and loggia. Building name, address and architects Warren & Wetmore."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://wikimapia.org/21881994/40-Rector-Street",
+      "use": "Written description of the eight-storey wing, three Washington Street arches, plain tan addition and altered entrances."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.optimalspaces.com/rent-office-40-rector-street/",
+      "use": "Barrett Building name, 1921 date, office use and renovated top floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/Category:40_Rector_Street",
+      "use": "Alternate West Street addresses and BIN 1088750."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 532224, BIN 1088750",
+      "use": "Outline, street orientation, placement and 226 ft roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000557501",
+      "use": "40 Rector Street address, 18 floors and 1921 construction year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 532224, tile 3/-4_-7 building 40",
+      "use": "Packed CityGML roof planes from 29.8 to 76.5 m and the replacement position.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}

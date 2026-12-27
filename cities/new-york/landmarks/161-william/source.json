@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "id": "new-york/161-william",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of the 22-story stepped office building at William and Ann Streets, also recorded as 61-69 Ann Street. The base uses the NYC footprint. City survey roof faces set the terraces and the 84.7 m bulkhead, moved 0.11 m west and 0.93 m north to align with the footprint. Parapets, story spacing between surveyed levels, window module, black glass base, doors, roof hatches, cooling tower height, flagpole height and night occupancy are estimates. The rear and western party walls are left plain because no permitted view showed their openings. Signs, banners and display panels are blank. The 57 Ann Street garage to the west collapsed in 2023 and is outside this model.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001269, DOITT 21855",
+      "use": "Exact street and party-wall outline, 1951 date, 276.26 ft roof height, and local anchor",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 21855, tile 3/-3_-7 building 178",
+      "use": "Roof tiers at 28.5, 38.3, 48.4, 51.4, 58.8, 69.0, 72.1, 75.8 and 84.7 m with their setback outlines",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000927502",
+      "use": "Confirm 161 William address, 22 floors, 1951 and one building on the lot",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-cooling",
+      "record": "BIN 1001269, source_id 1212001866",
+      "use": "Cooling tower outline on the rear roof",
+      "url": "https://data.cityofnewyork.us/d/x748-37q7",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC 2024 orthophoto, viewed only. Five nested street terraces, plain rear roof with fan cooling tower, penthouse, angled bulkhead, light parapet lines and small hatches. No pixels measured or reused.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer",
+      "use": "NYC 2022 orthophoto, viewed only. Same roof arrangement before the neighboring garage collapse.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://resnicknyc.com/commercial_building/161-william-street/",
+      "use": "Owner photographs. Pale brick bands, dark sash windows grouped between ribbed panels, two-story black glass corner, recessed entrance, blank bulkhead and flagpole.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://resnicknyc.com/wp-content/uploads/2019/09/161-William-Building-Specs-3.pdf",
+      "use": "22 floors, floor groups between setbacks and approximate story spacing.",
+      "terms": "reference-only"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "new-york/95-wall-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of 95 Wall Street, also listed as 96 Front Street and 97 Water Street and marketed at its conversion as Dwell on Wall by Yoo. The exact NYC footprint is reduced to its eight real corners (removed vertices lie within 5 cm) and rotated 43.4 degrees. Measured: 87.5 m apartment roofs, 91.5 m raised plant floor, 96.9 m roof screen, 98.3 m lift bulkheads, tank and cooling tower positions. Survey roof coordinates were shifted 0.4 m along and 0.9 m across the building to match the footprint. Bay counts on Gouverneur Lane (12) and floor rows are counted from a photograph. Bays on Water Street (22), Front Street (16) and Wall Street (6) are estimated at the same spacing. Storey spacing of 3.88 m, the 6 m arcade, shop recesses, mullion depth, party walls, garage bays, colors, terrace furniture and lighting are estimates. The Front Street and Wall Street elevations were not seen in a photograph. Residents' room lighting is an invented pattern, lit in about 13% of rooms. Sign panels are blank.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1000864, DOITT 553840, base BBL 1000330011",
+      "use": "Exact plan and notch, rotation, placement and 285.63 ft (87.06 m) main roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000330011, version 26v3",
+      "use": "Confirm 95 Wall Street address, 1969 construction, 2007 alteration, 22 floors, D5 elevator apartment class and one building on the lot.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 553840, 9 roof planes in new-york/3/-3_-8/19",
+      "use": "Raised plant floor (91.7 m), lower roof decks (87.6 and 87.8 m), lift penthouse and bulkheads.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-lidar",
+      "record": "NOAA Digital Coast 9306, 20170504_980195.copc.laz, 45 m each side of 40.7046934, -74.0075790",
+      "use": "Heights and extents of the hollow roof screen (96.9 m), inner steel frame, cooling tower and fans, tank and bulkheads, relative to 2.6 m median class 2 ground.",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/index.html",
+      "terms": "NOAA-9306",
+      "termsUrl": "https://www.fisheries.noaa.gov/inport/item/64728"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer",
+      "use": "Overhead photograph, NYC 2018 orthoimagery, inspected near 40.70469, -74.00758. White steel gantry inside the street edges, twin-fan cooling tower on the lower south-west roof, painted court beside it, central penthouse, round tank and planted Wall Street terrace. Not traced or measured."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "Overhead photograph, NYC 2024 orthoimagery. Confirms the building, roof levels, tank, penthouse, gantry and both fans remain. The south-west deck is in shadow, so the court could not be confirmed there."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/financial-district/95-wall-street/review/44791",
+      "use": "Street aliases, Emery Roth & Sons design, office to rental conversion, bronze glass and arcade. Exterior dusk photograph checked for the 12-bay end, floor rows, clear upper screen, fascia, two-bay piers and irregular lit rooms."
+    }
+  ]
+}

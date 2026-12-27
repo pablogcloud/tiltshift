@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "new-york/nyc-ferry-homeport",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "NYC Ferry Homeport on Pier C in the Brooklyn Navy Yard, the overnight berth, fueling and maintenance base of the NYC Ferry fleet. Dock 72 and its public ferry landing are separate and are not modeled. The object replaces the survey pier deck and the small survey building on it, and leaves the yard, streets and neighboring buildings alone. Measured from city survey data: the deck outline (24.9 m wide and about 194 to 211 m long because the yard end is cut on a slant), the 11 m wide haul-out slip, the positions and size of the finger floats (about 25.7 by 3.1 m) and the warehouse outline. The survey lists six west floats. All six appear in the 2022 state orthophoto, but the 2024 city orthophoto shows only piles at the third west berth from the river, so only its piles are drawn. That may have been temporary. Estimated: every height, because the survey gives no roof height for the warehouse and its deck elevation (4.65 ft) does not show the raised deck described by the builder. The deck is drawn 2.3 m above the map's river, the warehouse is 5 m tall, the boat hoist 11.2 m, lamps 9 m and mooring piles 5.9 m. Also estimated: pile and fender spacing, gangway length and slope, the hoist's parked position and framing, warehouse doors and windows, colors, night lighting, and the placement of containers, tanks, shelter, crates and shore power boxes, which follow the general layout seen in the 2024 orthophotos. Containers use standard 40 ft dimensions. Movable items may have changed since 2024. No clear, permitted street-level photo of the pier was found, so side elevations are simplified. Berths are empty: ferries, work barges, vehicles, signs, lettering and logos are left out.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 19280000055",
+      "use": "Pier deck, haul-out slip and finger float outlines, and placement.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3427261",
+      "use": "Outline of the warehouse at the yard end and its replacement mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, City of New York 2024 orthophoto (exact flight date not shown): slip at the river end, 16 east floats, five west floats and a sixth west berth with piles only, blue boat hoist, one row of containers, four long tanks on the west edge, white-roofed building at the yard end and lamps with four heads. Viewed for facts, not traced or measured."
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, New York State ITS Geospatial Services, spring 2024: position of the pier in the Navy Yard basin and separation from Dock 72 and its ferry landing."
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2022/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, New York State ITS Geospatial Services, 2022: six west floats, the same warehouse, tanks and container row, and the hoist standing over the slip."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.hrcg.com/projects/brooklyn-navy-yard-nyc-ferry-homeport-pier-c/",
+      "terms": "reference-only",
+      "use": "Builder's account: Pier C is the homeport, completed 2018. Pipe piles, precast caps and planks, concrete deck, 24-inch monopiles, timber fenders, gangways, marine warehouse and field office, fueling and shore power."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.enr.com/articles/50637-award-of-merit-specialty-construction-nyc-ferry-homeport-pier-c-redevelopment-citywide-ferry-program",
+      "terms": "reference-only",
+      "use": "Replacement of the 81 by 690 ft timber pier, 30-inch pipe piles and a deck 6 ft higher than the old one."
+    },
+    {
+      "kind": "reference",
+      "url": "https://citymeetings.nyc/city-council/2024-09-10-1030-am-committee-on-transportation-and-infrastructure/chapter/vessel-construction-maintenance-and-repair-locations-for-nyc-ferry",
+      "terms": "reference-only",
+      "use": "September 2024 council testimony: the Navy Yard site is in use for maintenance and has a travel lift."
+    }
+  ]
+}

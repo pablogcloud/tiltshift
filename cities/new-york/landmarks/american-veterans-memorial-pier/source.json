@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "new-york/american-veterans-memorial-pier",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "American Veterans Memorial Pier, the public concrete pier at the foot of 69th Street in Bay Ridge, Brooklyn. Measured from the city pier survey: position, orientation, length of about 180 m, width of about 18 m and the place where the ferry gangway meets the deck. The survey puts the deck at 6.88 ft (2.10 m). It is drawn level within about 0.1 m of that height on the map, and the last 6.6 m ease to the map's shore. Estimated from photos and the overhead view: slab depth, pile layout, railing height and spacing, 9 m lamps, flagpole height, furniture sizes and which way benches face, bin positions, colors, scored joints and night lighting. Furniture, lamps, colored diamonds and the three red octagons follow an even rhythm set from counts, so single pieces can sit a few metres from their real spots. Left out: Beacon, Robert Ressler's 2005 memorial sculpture, with its base, because it is recent artwork. The ferry landing, its gangway and the Eco Dock are also left out, and the map keeps its plain survey deck where the landing stands. The ferry gate is drawn closed with blank panels. All signs, banners and lettering are omitted. The red steel frame on the shore is outside the pier and is not modeled. No building is replaced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 19280000015",
+      "use": "Pier outline, orientation, both ends and sides, gangway joint and deck elevation.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC 2024 orthophoto (exact capture day not stated): pale west third, gray band and sand-colored east part, three red octagons, six pairs of picnic tables, eight benches a side, lamps along both rails and the ferry gangway on the north side."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:69th_St_pier_end_jeh.JPG",
+      "terms": "reference-only",
+      "use": "August 2008 view from the water: deep concrete edge on square piles, six pairs of lamps bending inward, and a flagpole at the outer end."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:American_Veterans_Memorial_Pier.jpg",
+      "terms": "reference-only",
+      "use": "March 2023 condition: picnic tables in pairs, backed benches by the rails, lamp shape and concrete lamp bases."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:9-11-2001_memotial_on_American_Veterans_Memorial_Pier.jpg",
+      "terms": "reference-only",
+      "use": "March 2023: colored concrete, scored joints, mesh railing and the position of the sculpture that is left out."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_American_Veterans_Memorial_Pier.jpg",
+      "terms": "reference-only",
+      "use": "March 2023: ferry gate frame, side panels and railing pattern."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nyc.gov/html/om/html/99a/pr223-99.html",
+      "terms": "reference-only",
+      "use": "City announcement of the reconstruction: 600-foot length, three-color scored concrete deck, new lights, benches and picnic tables."
+    },
+    {
+      "kind": "reference",
+      "url": "https://6tocelebrate.org/site/american-veterans-memorial-pier/",
+      "terms": "reference-only",
+      "use": "Name, location at Bay Ridge Avenue and Shore Road, and history as the former ferry pier."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "new-york/15-beekman",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "15 Beekman, the Pace University academic and residence tower opened in 2023. 126 Nassau Street is the tax-lot label for the same building (formerly 126-132 Nassau Street). Measured: the four NYC footprint vertices give the podium outline, bearing and position, and the 338 ft (103.02 m) municipal roof value is used as the flat parapet top. PLUTO gives 27 floors; Pace describes 26 stories. Estimated by eye from reference views: about 3.2 m terrace setback on both streets, 28 m podium top, storey heights, the 91.9 m lower southwest shoulder, bay widths and counts, pier depth, colours, canopy size, planting, rooftop equipment sizes and positions, and room occupancy. The two lot-line walls (southeast and southwest) had no clear reference photograph, so their flat panels and sparse window columns are inferred. Rooftop equipment is kept below the parapet because it does not show above it in the university's skyline view. All signs are left blank.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1298488, BIN 1091002",
+      "use": "Podium outline, bearing, position, replacement centre and 338 ft roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000927503",
+      "use": "Confirm the 126 Nassau Street lot label, one building and 27 floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.pace.edu/sites/default/files/2023-07/parents-and-families-virtual-tour-of-15-beekman.pdf",
+      "terms": "reference-only",
+      "use": "Skyline view from the west and massing diagram: eight Nassau Street bays, five of them full height and three on the lower shoulder, tall louvred top storey, mid-height dark plant belt, planted terrace over a five-storey podium."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.pace.edu/sites/default/files/2026-04/redefining-downtown-interior-hero-beekman.jpg",
+      "terms": "reference-only",
+      "use": "Built street corner: dark ground-floor columns, recessed shopfront, column-free glass corner, pale metal piers and dark spandrels, entrance canopy on Beekman Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.meweng.com/portfolio/aluminum,curtain-wall,glass/15-beekman",
+      "terms": "reference-only",
+      "use": "Completed facade views: pier and spandrel rhythm, offset mullions, corner glazing and terrace edge."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.aro.net/pace-university-15-beekman-street",
+      "terms": "reference-only",
+      "use": "Name, 26 stories, eleven academic floors below the residence hall."
+    },
+    {
+      "kind": "reference",
+      "url": "https://newyorkyimby.com/2023/09/pace-universitys-campus-expansion-opens-at-15-beekman-street-in-financial-district-manhattan.html",
+      "terms": "reference-only",
+      "use": "Search summary only: opening in 2023, 27 stories, 338 ft and the 126-132 Nassau Street alias. The page itself was not accessible."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "2024 NYC OTI overhead visual check: terrace on both street sides, three cooling tower fans along Nassau Street, two round water tanks toward Beekman Street, pale L-shaped bulkhead at the south, and a ribbed enclosure on the lower southwest roof. Nothing traced or measured."
+    }
+  ]
+}

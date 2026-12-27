@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/80-pine-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "80 Pine Street, 1960, by Emery Roth & Sons. The NYC geocoder gives BIN 1000880 and BBL 1000397502 to 80 Pine Street. The lot table calls the lot 130 Water Street, but that address belongs to the 12-story building at BIN 1000884. The footprint record's name, 1 Wall Street Plaza, does not match this building; Wall Street Plaza is the name on 88 Pine Street. Measured: footprint, 149.9 m record height, terrace levels at 9, 36.1, 42.7, 49.8, 64.2, 72.2 and 83.2 m, tower outline, 150.5 m slab roof, 151.8 m plant parapet, roof wells and tank room. The older 3-D survey sits 0.9 m south of the current footprint, so its tiers are moved 0.92 m north. Two tiny corner clips under 0.3 m are squared. Estimated by eye from photos: 1.53 m mullion spacing, spandrel and vent sizes, louver bands, colors, storefront bays, the 23rd-floor pergolas and planters, and the size of fans, silver dome and timber tank. The broad entrances are placed on Pearl Street and Maiden Lane and a smaller one on Pine Street from published descriptions; exact positions and the Maiden Lane and Pine Street designs are estimates. Lit rooms are illustrative. All sign lettering is omitted. The near file is about 20 KB, over the 17 KB target, because this full-block building has about 39 levels of curtain wall on seven stepped outlines, and the raised mullions and alternating vents are its main character. Triangles stay under both targets.",
+  "sources": [
+    {
+      "kind": "reference",
+      "url": "https://geosearch.planninglabs.nyc/v2/search?text=80%20Pine%20Street%2C%20Manhattan",
+      "terms": "reference-only",
+      "use": "NYC Planning geocoder. 80 Pine Street is BIN 1000880, BBL 1000397502. 130 Water Street is BIN 1000884 and 88 Pine Street is BIN 1000876."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.80-pine.com/wp-content/uploads/2021/03/RUD_80Pine_FactSheet_2020.11.06.pdf",
+      "terms": "reference-only",
+      "use": "Owner fact sheet. Architect, 1960, renovation, setbacks at floors 3, 10, 14, 18, 20 and 23, elevator floors to 39."
+    },
+    {
+      "kind": "reference",
+      "url": "https://80-pine.com/",
+      "terms": "reference-only",
+      "use": "Current office use, entrances on three sides and the landscaped 23rd-floor terrace. Terrace rendering checked for planters and pergolas."
+    },
+    {
+      "kind": "reference",
+      "url": "https://fogartyfinger.com/work/80-pine",
+      "terms": "reference-only",
+      "use": "Renovated entrance photos and description. Three limestone-framed bays, luminous glass, metal bands, black granite and glazed lobby."
+    },
+    {
+      "kind": "reference",
+      "url": "https://newyorkoffices.com/building/80-pine-street/",
+      "terms": "reference-only",
+      "use": "Entrances on Pearl Street, Maiden Lane and Pine Street. Main frieze faces the end of Cedar Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:80_Pine_Street,_Manhattan,_New_York,_US.jpg",
+      "terms": "reference-only",
+      "use": "June 2025 photo. Corner notches, dark crown, louver band, mullions and alternating vents."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:80_Pine_Street.jpg",
+      "terms": "reference-only",
+      "use": "December 2025 photo. Building standing, blue-grey spandrels and pale mullions."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_2025_394.jpg",
+      "terms": "reference-only",
+      "use": "April 2025 photo from the Water Street side. Stepped terraces, wing, trees on the terrace, dark crown and lower louver band."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Wall_Street_Plaza_side_view_March_2025.jpg",
+      "terms": "reference-only",
+      "use": "Wall Street Plaza is the neighboring building at 88 Pine Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYS ITS Geospatial Services, spring 2024, exact day not listed. Overhead photo. Concentric terraces, long roof slab with one hatch, four large fans, silver dome at the north end, small unit at the south end, timber tank in its enclosure and two pergolas on a pale wing terrace."
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2022/MapServer",
+      "terms": "reference-only",
+      "use": "NYS ITS Geospatial Services, 2022, exact day not listed. Same roof layout before the wing terrace was finished."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 417769, BIN 1000880",
+      "use": "Exact outline, placement and 491.74 ft record height. Neighboring outlines checked for the mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000397502, 130 WATER STREET lot label",
+      "use": "38 floors, 1961 lot year and single building on the lot.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 417769, New York tile 3/-3_-8 building 69, 17 roof faces",
+      "use": "Terrace outlines and levels, tower and wing outlines, roof slab, plant parapet, tank room and roof hatch.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}

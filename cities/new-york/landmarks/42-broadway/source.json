@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "id": "new-york/42-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of 42 Broadway (36-42 Broadway, through to New Street), Henry Ives Cobb, 1904. Measured: NYC Open Data footprint and CityGML roof planes. Street roofs at 79.0 m, north New Street wing at 83.5 m, penthouse at 89.6 m, lift house at 88.2 m, New Street light court roofed at 16.0 m and south light well at 69.7 m. The footprint record gives a single 86.2 m roof height. Estimated: equal 3.8 m upper floors, base height, bay widths, frontispiece projections, colors, shopfronts, room lighting, water tank and condenser sizes and all minor roof equipment. New Street and court window layouts are simplified estimates since no permitted clear photo was found. The present Broadway entrance with black granite and a surviving arch is shown, without its lettering or the lost portico and corner lanterns.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 295448, BIN 1000812",
+      "use": "Street and party wall outline, orientation and roof height cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 295448, new-york/3/-4_-8/12",
+      "use": "Roof levels, light courts, New Street wings and rooftop volumes",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000220020",
+      "use": "Address, 21 floors and 1904 construction",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-tanks",
+      "record": "BIN 1000812, reporting year 2024, tank 1",
+      "use": "One rooftop drinking water tank, inspected April 2024",
+      "url": "https://data.cityofnewyork.us/d/gjm4-k24g",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2012/07/henry-ives-cobbs-1903-no-42-broadway.html",
+      "use": "Identity, architect and history. Alice Lum photos and an early postcard for 13 bays, 20 visible floors, quoined ends, six-storey stepped frontispiece, terra cotta crown, black granite portal and materials."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/42-broadway/11966",
+      "use": "Address, 21 floors and 85.7 m height cross-check."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC 2024 overhead orthophoto. Roof arrangement: New Street court, south well, water tank, pale louvred cooling tower, condenser banks on the front and south wings, ribbed shed, copper-green edge on the north wing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer",
+      "use": "NYC 2018 overhead orthophoto. Confirms the court, wings and tank, and that the louvred cooling tower is a later change."
+    }
+  ]
+}

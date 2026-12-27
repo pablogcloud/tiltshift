@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/battery-park-city-ferry-terminal",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "The floating Battery Park City (Brookfield Place) ferry terminal at the foot of Vesey Street, with its two gangways to the esplanade. It replaces only the flat survey deck of the same structure. Measured: the barge and gangway outline and the rotation come from the city pier survey. Spring 2014 lidar supplies the three roof peaks (14.8 m), low nodes (8.8 to 9.0 m), high corners (12.4 m), glazed ridges (13.8 m), 7 m canopies, 1.5 m barge deck, 3 m esplanade, lightning mast (21.5 m) and four inner mooring piles. Every height is drawn 0.75 m below its survey value because the map's shore is flatter than the real one. Estimated from photos: tube, column and truss sizes, glass kinks and mullions, the collars and anchor piles between slips, fenders, ramps, waiting room fittings, colors, rust, night lighting and the two outermost mooring piles, which lie outside the lidar returns. The gangway decks slope down to the lower shore, and short paving strips join them to the promenade. An outdated path strip across the water and the trees on the two landings are masked. The curve of each roof bay is a smooth fit to the lidar heights. Photos from May 2026 show the same roof, slips and gangways in place with rust on the barge. The overhead check used the state's spring 2024 orthophoto. Slip numbers, sign lettering and ferry branding are left out, with a blank panel over each gangway. No ferries are modeled.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "Hydrography Structures record with sub_code 280040, feat_code 2800, status New, shape_area 33744.68, at -74.0178, 40.7150",
+      "use": "Hull, gangway and shore-edge outline, placement and rotation. Deck elevation cross-check.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity, full-depth returns inside -74.0187, 40.7144 to -74.0163, 40.7156",
+      "use": "Heights and plan positions of the roof peaks, edges, glazed ridges, mast, gangway and slip canopies, decks, river level and four of the mooring piles.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYS ITS Geospatial Services, spring 2024 natural color orthophoto: three white bays with a crown each, dark glazed wedges widening to both ends, two gangways on the east side, bow slips north and south, and three mooring piles off each end. One ferry was docked and is left out."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:2026-05-03_Hudson_River_-_221.jpg",
+      "terms": "reference-only",
+      "use": "Current condition on 3 May 2026 from the river: roof shape, center post, leaning columns, two side slips, black fenders and rust on the hull."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:2026-05-03_Hudson_River_-_222.jpg",
+      "terms": "reference-only",
+      "use": "Second view on 3 May 2026: glass screens, slip canopies and river side fender rhythm."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Battery_Park_City_Ferry_Terminal.jpg",
+      "terms": "reference-only",
+      "use": "July 2014 view of the south end: kinked glass gables, tie tubes, braced fender frames and bumper collar."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Battery_Park_City_Ferry_Terminal_003.jpg",
+      "terms": "reference-only",
+      "use": "May 2022 close view: gable mullions, barge corner deck, ventilator, bitts and anchor piles."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Battery_Park_City_Ferry_Terminal_005.jpg",
+      "terms": "reference-only",
+      "use": "January 2023 view: raised floor edge, glass screens, leaning column and gangway side."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Ferry_Terminal_at_Battery_City,_NYC.jpg",
+      "terms": "reference-only",
+      "use": "April 2018 view of a gangway from the esplanade: two lanes, glass canopies, steel portal and sign panel position."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.severud.com/special-structures/battery-park-city-brookfield-place-ferry-terminal/",
+      "terms": "reference-only",
+      "use": "Barge supported tubular steel and tensile membrane enclosure, glazed wind screens, ramps and gangways that follow the tide."
+    },
+    {
+      "kind": "reference",
+      "url": "https://birdair.com/projects/battery-park-city-ferry-terminal",
+      "terms": "reference-only",
+      "use": "PTFE fiberglass canopy of about 24,000 square feet, glass windscreens, opening on 18 March 2009."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/Battery_Park_City_Ferry_Terminal",
+      "terms": "reference-only",
+      "use": "Identity, alternate names, Vesey Street location, four bow slips and side loading points."
+    }
+  ]
+}

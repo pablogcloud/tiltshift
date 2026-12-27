@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "new-york/80-broad-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of 80 Broad Street, the 1931 Art Deco Maritime Exchange Building by Sloan & Robertson. The city records give 1935 as the year and 37 floors; other references give 35 or 36. Exact NYC footprint. Measured from USGS lidar above local ground: light court deck 27.8 m, front terraces 53.9, 57.2, 70.6, 84.1, 97.5 and 111 m, main roof 117.9 m, penthouse 126.9 m, tanks 129.4 m and cooling towers about 132.6 m (fan guards 133.2 m). The city roof height of 126.2 m agrees with the penthouse. Terrace edges are fitted to straight lines. A few isolated returns up to 137.6 m near the west wall are unexplained and omitted. Fourteen Broad Street bays and ten South side bays are counted from a photograph. Floor spacing, window sizes, colors, the upper light court elevation, north and west window layout, louvers, small equipment, flagpole size and night occupancy are estimates. Residential conversion was planned in 2026, with no exterior change evidenced, so the existing office exterior is shown. Shop signs are blank, and the sea horse reliefs at the entrance are plain panels.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1000038, DOITT 410507",
+      "use": "Exact ground outline, 414.01 ft roof height, 9 ft ground elevation and lot match",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000110021",
+      "use": "Street address, 37-floor count, single building on the lot",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT, all nodes within 38 m of -74.0118674, 40.7043212",
+      "use": "Setback offsets, light court, terrace decks, parapets, penthouse and equipment heights above median 2.32 m ground returns",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI overhead orthophoto, 2024, exact flight day not stated. Level 20 tiles around row 394277, column 308712. Shows four stepped terraces on each Broad Street wing, the open light court, pale main roof, west penthouse with two fan cooling towers, two round tan tanks at the southwest and lower northwest roof. Visual check only. No tracing, pixel measurement or texture use."
+    },
+    {
+      "kind": "reference",
+      "url": "https://propmodo.com/playbook/80-broad-street-joins-the-next-wave-of-financial-district-conversions/",
+      "terms": "reference-only",
+      "use": "Owner-supplied street photograph and article. Limestone front, grey brick sides, bay counts, paired dark strips, tall lower windows, glass shop fronts, black portal, architect and 2026 conversion plan."
+    },
+    {
+      "kind": "reference",
+      "url": "https://untappedcities.com/2019/06/12/10-buildings-connected-with-nycs-maritime-past/10/",
+      "terms": "reference-only",
+      "use": "Building name, 1930-1931 construction, 35 floors, stepped black granite portal, four entrance panels and two flagpoles."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/financial-district/80-broad-street/193474",
+      "terms": "reference-only",
+      "use": "Aliases 78, 78-86, 82, 84 and 86 Broad Street, Maritime Exchange Building name, 1931 date and planned conversion."
+    }
+  ]
+}

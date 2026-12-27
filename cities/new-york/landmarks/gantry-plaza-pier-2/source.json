@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "id": "new-york/gantry-plaza-pier-2",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 2, the cafe pier, at Gantry Plaza State Park in Long Island City. Only this pier is modeled. The other three piers, the gantries, the esplanade bridge and the plaza stay with the map. Measured: the deck outline and position come from the city's pier record 10280000028, about 60 m long with a surveyed area of about 465 sq m. The round river end keeps the surveyed curve with fewer points. The surveyed deck elevation is 6.46 ft, about 1.97 m. The deck is drawn at 1.5 m because the map's shore is flatter than the real one. Estimated by eye from photos and the overhead view: the curved trellis, its columns and height, the counter, stools, four dish lamps, railings, bench, bin, granite entry posts, pile spacing and bracing, plank rhythm, colors and night lighting. A short sloped stone threshold is added at the shore to meet the map's lower plaza. The real entry is level. The lettering on the entry post and all park signs are left out, and the post keeps a blank panel. Condition: the state orthophoto from 2024 shows the pier complete, and the state park page checked on 2026-12-27 lists no pier closure. No newer photo of the deck was reviewed, so small later repairs could be missing.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 10280000028",
+      "use": "Deck outline, location and surveyed deck elevation of Pier 2.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "use": "New York State ITS orthoimagery, 2024 service, exact capture day not recorded here. Overhead check: second pier from the north, round river end, curved trellis and counter open to the north, four lamps along the south edge of the walk, wider walk ending in a notch beside the gantry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/Category:Gantry_Plaza_State_Park_Pier_2",
+      "use": "Photos from 2019: timber deck and top rail, mesh panels, dish lamps, twin steel columns, curved trellis, counter, perforated stools, slatted bench and pile bents."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Gantry_Plaza_td_(2019-05-11)_005_-_Pier_2.jpg",
+      "use": "Identity of Pier 2 at its entrance beside the gantry, and the two granite entry posts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.amny.com/lifestyle/nyc-piers-a-guide-to-the-city-s-waterfronts-1.11870711",
+      "use": "Pier numbers. Pier 2 is the cafe pier with raised tables and bar stools."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://parks.ny.gov/visit/state-parks/gantry-plaza-state-park",
+      "use": "Park has four piers. No pier closure listed on the review date."
+    }
+  ]
+}

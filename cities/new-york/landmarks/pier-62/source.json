@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/pier-62",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 62 in Hudson River Park: the paved deck, the raised timber platform, three wedge planters and the open carousel pavilion under its folded green roof. It replaces only the plain survey deck and removes no building. Measured: the deck outline comes from the city pier record. Lidar flown in 2017, after the pavilion opened in 2010, gives the deck (2.68 m NAVD88), the timber platform (3.02 m), planter outlines and heights, the roof outline and folds, ten light standards and the main tree crowns. The highest point of the roof is 10.9 m NAVD88, 7.9 m above the platform. The 29 roof facets match the lidar returns with a median error of 0.11 m, and 90 percent are within 0.28 m. The deck is drawn at 0.85 m because the map's shore is lower than the real one, and a short paved apron at the east end meets the land. The apron is a fitting piece, not a surveyed feature. All other heights keep their survey offset from the deck. Estimated from photographs and the overhead view: post positions, truss layout and panel spacing, the 13 m grille and its 3.75 m height, benches, tables, railings, fenders, piles, shrubs, plank rhythm, colors and night lighting. The current tree crowns may have grown since the survey. Left out: the carved carousel animals and painted panels, all lettering and graphics, the skatepark and gardens on land to the east, the floating dock along the south side, boats and adjacent piers. The sign frame and door panel are blank. Current condition: the 2024 city orthophoto shows the same layout, and the park operator lists the carousel as open. No later survey was found.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12280000097",
+      "use": "Plan outline, bearing and position of the pier deck. The recorded elevation is not used.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-lidar",
+      "record": "2017 NYC topobathymetric lidar, tile 20170504_980210, returns within 40.7483 to 40.7492 N, 74.0113 to 74.0085 W",
+      "use": "Deck, timber platform and planter heights, folded roof outline and heights, light standard positions and tree crowns.",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/index.html",
+      "terms": "NOAA-9306",
+      "termsUrl": "https://www.fisheries.noaa.gov/inport/item/64728"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "All records within 40.7462 to 40.7495 N, 74.0130 to 74.0070 W",
+      "use": "Checked that no building record stands on Pier 62.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC DoITT 2024 orthophoto (exact flight date not stated on the service): three wedge planters, folded sedum roof with an open frame at its southwest side, timber platform, tables at the west end, floating dock along the south edge and the skatepark on land to the east."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Hudson_River_Park_td_(2018-11-27)_043_-_Pier_63,_Pier_62_Carousel.jpg",
+      "terms": "reference-only",
+      "use": "Pavilion from the northeast in November 2018: valley and peaks of the north eave, truss frame, paired posts, green roof, timber fenders and rail."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Hudson_River_Park_td_(2018-11-27)_055_-_Pier_62_Carousel.jpg",
+      "terms": "reference-only",
+      "use": "Round open grille, blue-gray steel, pale ceiling, sign frame and timber boards. Lettering is not modeled."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Hudson_River_Park_td_(2018-11-27)_052_-_Pier_62.jpg",
+      "terms": "reference-only",
+      "use": "North walk, paving, light standards, planters and railing."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Pier_62.jpg",
+      "terms": "reference-only",
+      "use": "Continuous slatted bench against a planter and the pier paving."
+    },
+    {
+      "kind": "reference",
+      "url": "https://culturenow.org/site/hudson-river-park-pier-62-carousel",
+      "terms": "reference-only",
+      "use": "Pavilion by CR Studio Architects, faceted roof opening north, timber deck running into the pavilion and roll-down grilles."
+    },
+    {
+      "kind": "reference",
+      "url": "https://metropolismag.com/programs/an-architectural-merry-go-round/",
+      "terms": "reference-only",
+      "use": "Pavilion carried by five steel trusses of different sizes."
+    },
+    {
+      "kind": "reference",
+      "url": "https://hudsonriverpark.org/?p=35",
+      "terms": "reference-only",
+      "use": "Search listing for the park operator page states that the carousel is open for the season. The page itself refused automated access."
+    }
+  ]
+}

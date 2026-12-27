@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/south-brooklyn-marine-terminal-35th-street-pier",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "The 35th Street Pier of the South Brooklyn Marine Terminal in Sunset Park, a filled pier in Gowanus Bay rebuilt for offshore wind staging and shown as it stood in October 2026. It replaces no building or map deck. Measured from the city shoreline: position, bearing, the 114 m width, both long edges, the basin corner at the root and the extent of the former cofferdam. Written permit dimensions, not as-built measurements, set the north wharf: 100 ft square, its 16 ft dolphins and the walkway spacing. The overhead image shows that wharf in place. The permitted heavy lift platform at the bay end is left out because the same image shows a stone slope there instead. Reported in text: blade length of 379 ft and nacelles about 70 ft long and 40 ft high. Estimated by eye: the wharf's position along the pier, the exact deck line at the bay end, stone slope shape, positions of the two blade sets, six nacelles and transport frames, blade and nacelle shapes, light pole count and their 29 m height, barriers, planting, paint, colors and lighting. Staged turbine parts are temporary and will change. The deck is drawn 1.5 m above the map's flat shore and ramps down at the root to meet it. The permit gives about 2.1 m above mean high water for the wharf. The terminal yard, operations building, 39th Street pier with its ring crane, floating crew dock, moored ships, lettering and logos are left out.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-shore",
+      "record": "source_id 19390000017.0, vertices between 32 and 39 Street",
+      "use": "Pier outline, orientation, width, basin corners and local origin.",
+      "url": "https://data.cityofnewyork.us/d/59xk-wagz",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 19282000070.0",
+      "use": "Edge and elevation of the former cofferdam at the pier end, now a stone slope. The waterfront structure polygons confirm no separate deck on this filled pier.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3429635 and a search of the pier outline",
+      "use": "Confirms no building footprint stands on the pier. The operations building beyond its root is left to the map.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blog.gridstatus.io/nyiso-empire-wind-update/",
+      "use": "GridStatus, New York's Empire Wind update (Vantor image of October 12, 2026). Overhead check of the current pier, image by Vantor via SkyFi dated October 12, 2026: armor stone slope at the bay end, no heavy lift platform there, two sets of three blades, a few nacelles, blue, red and yellow transport frames along the southwest edge, scrub on the north bank and the finished north wharf with four dolphins."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/Latest/MapServer",
+      "use": "NYS ITS orthoimagery, latest natural color service. Overhead check before reconstruction: cellular cofferdam at the bay end, bare paving, light poles, scrub on the north bank and riprap edges. Capture date not stated for this tile."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPPlus/ImageServer",
+      "use": "USGS NAIP Plus imagery. Overhead check of the earlier pier, basins and planted north bank. Index lists a July 2, 2024 image for this quadrangle."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dos.ny.gov/system/files/documents/2023/07/f-2021-1180pn1.pdf",
+      "use": "NYS Department of State, public notice F-2021-1180, permit drawings of October 18, 2022. Written dimensions and counts for the north service vessel wharf, its walkways, dolphins, pile grid and deck level."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.boem.gov/renewable-energy/state-activities/sbmteaf",
+      "use": "BOEM, Environmental Analysis of the South Brooklyn Marine Terminal Port Infrastructure Improvement Project, October 2022. Pier identity, filled construction, former cofferdam, replacement stone slope and wharf description."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.sunsetpost.org/en/stories/empire-wind-begins-assembling-massive-offshore-turbines/",
+      "use": "Sunset Post, Empire Wind begins assembling massive offshore turbines, May 19, 2026. Blade length of about 379 feet, blue blade frames, pale concrete and tall light poles. The ring crane pictured stands on the 39th Street pier, so it is left out."
+    }
+  ]
+}

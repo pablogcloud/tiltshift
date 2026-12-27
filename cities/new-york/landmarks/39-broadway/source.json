@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/39-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of 39 Broadway, the 1928 Harriman Building by Cross & Cross, also listed as 11-15 Trinity Place. The outline is the NYC Open Data footprint. Terraces at 56.1, 62.3, 77, 104.8, 107.9, 115, 118.3, 131.7 and 139.4 m, the south light court and the 142.2 m rooftop house follow rounded CityGML roof faces. The separate footprint roof height is 139.7 m. PLUTO lists 38 floors, while building references list 37. Offsets under 0.4 m between adjoining survey faces are merged. Estimates: 3.7 m office floor spacing, 17.9 m stone base, bay and window widths, pier relief, parapet tips up to 0.9 m above survey roofs, Trinity Place openings, colors, low plant, a thin mast to 143 m and room lighting. The windows on the court and south side are inferred from the street fronts. Lot-line walls are left plain. Sculptural shields, lettering and tenant signs are omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 275485, BIN 1000803",
+      "use": "Site outline, street orientation, 1928 construction and 458.5 ft roof height cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000200004",
+      "use": "39 Broadway address, 38 floors, one building and 1928 construction",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 275485, new-york/3/-4_-8/69",
+      "use": "Survey tiers, light court, pavilion setbacks, crown outline and rooftop heights",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI overhead photo, 2024. Visual check of the narrow chamfered crown against the north neighbor, pale irregular roof plant, lower Broadway wing roof and the dark south light court. No tracing or pixel measurement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer",
+      "use": "New York State Orthoimagery Program photo, April 14 to May 2, 2018, served by NYC. Same roof arrangement and court as 2024, with no later rooftop addition."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://wikimapia.org/21826700/Harriman-Building",
+      "use": "Facts only. Four-storey limestone base, brown brick, five bays, three arched central bays, northern Broadway entrance, plain Trinity Place base and the order of the setbacks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.wikimapia.org/p/00/03/13/05/53_big.jpg",
+      "use": "Trinity Place view. Paired windows, pavilions, pier rhythm, crown and mast viewed by eye."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.wikimapia.org/p/00/03/13/05/62_big.jpg",
+      "use": "Crown view. Tall glazed bays, short attic windows, brick color and crenellated parapet viewed by eye."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.newyorkbefore.com/place.php?building=harriman_building",
+      "use": "Name, 39 Broadway and 15 Trinity Place addresses, Cross & Cross, 1928, 37 floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/623122/39-Broadway-New-York-NY-10006/",
+      "use": "Search summary only. Harriman Building name and alternate address 11-15 Trinity Place."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sinra.ai/projects/permits/general-construction-39-broadway-manhattan-143595388",
+      "use": "Search summary only. Interior office renovation permit reported for April 2026, consistent with the building still standing and in use."
+    }
+  ]
+}

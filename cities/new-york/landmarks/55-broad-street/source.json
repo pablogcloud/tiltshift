@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/55-broad-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of 55 Broad Street, the 1967 Emery Roth & Sons office tower converted to 571 apartments in 2025. NYC OTI footprint sets the street outline, light court and alignment. CityGML roof faces, moved about 0.9 m north to meet that footprint, set the 24.8 m and 42.5 m setbacks and 119.5 m tower roof. The survey predates the conversion. The rooftop lounge, bulkhead, two tanks, pool, planting and their positions are estimates informed by a published rendering, and the 134.1 m top is estimated against the 440 ft proposed height in the city's permit filing. Story spacing, 1.52 m window bays, top-floor belt, arcade columns, shopfronts, rear brick openings, colors and lit rooms are estimated. The 2024 overhead photos show the roof during construction, so the finished roof layout is not confirmed from above. Address numerals, shop signs, flags and the temporary sidewalk shed are omitted.",
+  "sources": [
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/55_Broad_Street",
+      "use": "Name, Broad and Beaver Street corner, former 45 Beaver Street annex site, architect, 1967 completion and 2023 to 2025 conversion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:55_Broad_Street,_New_York,_2024_construction_skyline_1_(cropped).jpg",
+      "use": "2024 south view. Checked pale continuous fins, dark spandrels, about 27 bays on the south tower face, shoulders and east return."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:55_Broad_Street,_New_York,_2024,_looking_south_along_Broad_Street.jpg",
+      "use": "2024 north view. Checked stepped blank lot-line brick, north curtain wall and brown rear brick with openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:55_Broad_Street,_New_York,_2024,_lower_floors.jpg",
+      "use": "2024 facade view. Checked paired dark trim, pale fins, divided panes and metal spandrels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.6sqft.com/former-financial-district-office-tower-55-broad-launches-leasing-for-luxury-rentals/",
+      "use": "2023 street photo and 2024 roof rendering. Checked arcade, plain fascia, top-floor window belt, lounge, bulkhead, two tanks and pool terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2024/10/55-broad-street-design/",
+      "use": "Exterior facade retained with new windows, 36-story marketing count and rooftop pool."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://data.cityofnewyork.us/d/w9ak-ipjd",
+      "use": "DOB NOW job M08025179 for BIN 1000821. Checked existing 30 stories and 409 ft, proposed 36 stories and 440 ft."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC 2024 orthophoto, exact flight date not listed. Checked tower offset, wide west, south and east shoulders, northeast light court, and roof framing and blue deck under construction."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "use": "New York State 2024 orthophoto, exact flight date not listed. Cross-checked the same roof outline, neighbors and construction state. No finished pool or tanks visible."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1000821, DOITT 338791",
+      "use": "Street outline, light court, site, 401.49 ft roof comparison and replacement mask",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 338791, tile 3/-4_-8 building 62",
+      "use": "Six pre-conversion roof faces for the setbacks, tower outline and roof height",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000250001",
+      "use": "Address, 30 floors, one building and 1968 lot date",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}

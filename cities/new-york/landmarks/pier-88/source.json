@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/pier-88",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 88, the southern berth of the Manhattan Cruise Terminal at West 48 Street: apron, two-storey terminal building, rooftop parking deck, river-end block and four travelling gangways. It supplies the pier deck and building only. The shared upper roadway and ramps east of the building, Pier 86, Pier 90 and all ships are left out. Measured: apron outline and building outline come from city survey polygons (about 317 by 66 m and 309 by 35 m). Heights come from USGS lidar relative to the apron at 2.1 m NAVD88: parking deck 13.8 m, parapet about 14.3 m, river-end block 6.7 m, cooling screen 20.3 m, rooftop houses 17.4 to 18.9 m and lamp masts 22 m at 24.5 m spacing. The apron is drawn 1.5 m above the map ground because the map's shore is flatter than the real one. The survey outline shows a deck across the river end that the 2024 aerial no longer shows, so that part is open water here. Estimated by eye from photos and the aerial: 49 facade bays, gallery depth, floor band heights, door positions, colors, gangway trusses and positions along the apron, fenders, bollards, air intakes, stall markings and night lighting. Gangways move along the pier, and parked cars are illustrative. The pier was standing and in use in the city's January 2026 presentation, which describes a future replacement. That design is not modeled. In reality the parking deck meets the upper roadway at grade. The map draws that roadway lower, so the landward wall shows above it and its windows are invented. All lettering, numbers and logos on the river wall and roadside bridge are omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12280000107.0",
+      "use": "Apron outline, rounded river corners, landing at the north-east corner and east limit.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1027180, DOITT 1190395, BBL 1011070012",
+      "use": "Terminal building outline and identity.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1011070012, version 26v3",
+      "use": "Two-floor count and West 48 Street address.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT, points within 25 m of the pier, depth 11 or less",
+      "use": "Heights of the apron, parking roof, river-end block, rooftop structures, lamp masts and gangways, and lamp spacing.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, City of New York 2024 orthophoto: parking rows, four stair heads on the north side, long south stair head, square cooling enclosure with three fans, blue houses at the east end, pale blue river-end roof, two gangways on each side, yellow edge striping and five south fenders."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:At_the_Intrepid_Museum_2023_146.jpg",
+      "terms": "reference-only",
+      "use": "South facade in 2023: white columns, solid ground floor with roll-up doors, recessed glazed gallery, deep white parapet, trussed gangways, black fenders."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:At_the_Intrepid_Museum_2023_042.jpg",
+      "terms": "reference-only",
+      "use": "East part of the south facade in 2023 and the brick stair tower."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:HMCS_summerside_at_Pier_88_2017_jeh.jpg",
+      "terms": "reference-only",
+      "use": "Gallery glazing, rails, parapet lip, lamp masts and curved roof intakes in 2017."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Manhattan_-_Pier_88_-_01_(9443189820).jpg",
+      "terms": "reference-only",
+      "use": "River end: low solid block, set-back upper wall with louvers and open corner columns."
+    },
+    {
+      "kind": "reference",
+      "url": "https://edc.nyc/sites/default/files/2026-02/Cruise-NYC-MCT-Transportation-Committee-CB4-Presentation-1-21-26.pdf",
+      "terms": "reference-only",
+      "use": "Pier 88 in operation in January 2026, with drop-off on the viaduct and public parking on the roof."
+    },
+    {
+      "kind": "reference",
+      "url": "https://edc.nyc/sites/default/files/2026-01/NYCEDC-MCT-Community-Board-4-Final-Plan-Presentation_12-11-25.pdf",
+      "terms": "reference-only",
+      "use": "Existing pier arrangement and the proposed, unbuilt replacement."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/110-wall-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original Emery Roth & Sons office tower, now offices and an apartment hotel, with two setbacks. The DOITT outline is exact to a few centimetres. CityGML gives terraces at 23.9 and 41.6 m, a roof well at 104.1 m and the upper roof at 107.9 m (footprint record 106.8 m). Upper party-line vertices were pulled in by up to 0.75 m to stay inside the ground outline. Estimates: 3.55 m storeys, 1.8 m bays, 6.1 m ground floor, arcade depth and pier spacing, crown bands, parapets, colors, rear windows, the pattern of lit rooms, terrace furniture and all rooftop equipment sizes. Fan rims reach 108.7 m near and 108.5 m far. Fascia is left blank without lettering or logos.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1000872, DOITT 463752, base BBL 1000370008",
+      "use": "Exact ground outline, placement, replacement position, 1965 construction and 350.51 ft roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000370008",
+      "use": "Confirm 110 Wall Street address, one building, 27 floors and 1965 construction.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 463752, 4 planes in new-york/3/-3_-8/22",
+      "use": "Setback outlines, 23.9 and 41.6 m terraces, 104.1 m roof well and 107.9 m upper roof.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "use": "Overhead photo, New York State ITS orthoimagery, 2024 service. Checked two round tanks at the west of a sunken yard, a long pale unit beside them, brown plant deck with two fans at the northeast, and terraces only on the Front and Wall sides. Not traced or measured."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2018/MapServer",
+      "use": "Overhead photo, New York State ITS orthoimagery, 2018 service. Same roof layout in better light, with planters and seating on the lower Wall Street terrace. Not traced or measured."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.rudin.com/properties/office-spaces/110-wall-street",
+      "use": "Owner page. Confirms name, 27 floors, architect and present use. October 2025 photo shows pale projecting ribs, grey spandrels, five rows in the base, a dark louver band and a blank rooftop screen."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://apops.mas.org/pops/m010012/",
+      "use": "Arcade on the Wall and Front Street sides, black polished stone piers, recessed lobby glass, required area and 1964 completion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.hsecontractors.com/projects/weworkwelive-110-wall-street/",
+      "use": "27 floors with mechanical levels 28 and 29."
+    }
+  ]
+}

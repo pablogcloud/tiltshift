@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/90-west-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of 90 West Street, the former West Street Building by Cass Gilbert (also Brady Building, Railroad and Iron Exchange, Coal and Iron Exchange, with frontage at 140 Cedar Street and on Albany Street). Measured: footprint and light court, mansard deck outline and 93.3 m height, and 98.1 m penthouse, with survey roof faces moved 1 m north to register with the footprint. The footprint roof height is 93.0 m. Estimated: floor levels, bay spacing, the 78 m main cornice, mansard slope, 93.4 m cresting, dormer, gable and turret sizes, court infill height, brace, colors, lighting, and all rooftop equipment and the flagpole, about 104 m. Ornament and creature figures are reduced to plain blocks. Address lettering is omitted and entrance canopies are blank.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 96672, BIN 1001064",
+      "use": "Plan outline with corner cuts and light court, orientation, 1908 record year and 305.1 ft roof height cross-check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000560004",
+      "use": "90 West Street address, 24 recorded floors, one building on the lot and year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 96672",
+      "use": "Mansard deck outline at 93.3 m, penthouse outline at 98.1 m and replacement anchor from matched roof faces in new-york/3/-4_-7/71.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1984.pdf",
+      "use": "LPC designation report LP-1984. Facts only: 23 stories, C plan, nine, seven and six bays, entrance positions, floor groupings, east wings, court braces, materials and mansard dormers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/90_West_Street",
+      "use": "Facts only: former names, residential use since 2005, restored copper roof and second-floor space below the light court."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:90_West_Street,_2025.jpg",
+      "use": "Recent Cedar Street view. Window grouping, relative floor proportions, colors, green arcade panels and flag. Viewed only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Crown_of_90_West_Street.jpg",
+      "use": "Crown view. Loft windows, gables, corner turrets, hooded dormers, openwork cresting and roof pipes. Viewed only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "use": "Overhead photo, NYS ITS Geospatial Services, spring 2024, compared with the 2022 service. Checked east-facing court, sloped mansard on both wings, paired hooded dormers, ribbed penthouse roof, two fan units, round tank to the south, corner turrets and the adjoining hotel. Viewed only."
+    }
+  ]
+}

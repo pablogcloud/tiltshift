@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/alexander-hamilton-custom-house",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "1 Bowling Green, the Alexander Hamilton U.S. Custom House of 1907. The city footprint sets the trapezoid, corner pavilions and bearing. Relative to 4.6 m NAVD88 at street level, 2017 lidar gives a cornice at 27.3 m, balustrade at 34.6 m, flat roof at 39.1 m, plant to 44 m, a 20 m rear block and an oval skylight rising from 22.7 to 24 m. It also fixes the 11 side dormers 5.2 m apart, the entrance steps and four plinths. The lidar places the rear block front about 2 m south of the footprint record, and the model follows the lidar. Floor heights, column size, window sizes, cooling unit details and the 49.2 m flagpole tip are estimates. The Bridge Street bays, east side door and court windows are estimates because no clear photo was found. Lettering, banners and carving are omitted. Plain uprights, blank plinths and an uncarved cartouche mark the sculpture. Temporary 2024 to 2026 hoarding is omitted.",
+  "sources": [
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC Orthos 2024, City of New York, level 20 columns 308705–308709 rows 394275–394280. Dark oval skylight in a hipped oval roof, lower Bridge Street block, two square north penthouses, three screened cooling units, L-shaped plant blocks and a ring of copper dormers. Temporary scaffold at the northwest steps left out. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/Alexander_Hamilton_U.S._Custom_House",
+      "terms": "reference-only",
+      "use": "Name, streets, 44 engaged columns (12 north, east and west, 8 south), three-storey center on Bridge Street, slate mansard, copper cresting and rotunda under an oval skylight."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Beaux-Arts_-_New_York,_NY_-_New_York_Custom_House_(2).jpg",
+      "terms": "reference-only",
+      "use": "North front: paired and single columns, arched entry, attic rhythm, flagpole and dormers."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Beaux-Arts_-_New_York,_NY_-_New_York_Custom_House_(8).jpg",
+      "terms": "reference-only",
+      "use": "State Street front: 11 window bays between 12 columns, solid corner pavilions, urns, balustrade and rusticated base."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Alexander_Hamilton_U.S._Custom_House,_after_February_2026_blizzard.jpg",
+      "terms": "reference-only",
+      "use": "Dated 23 February 2026. Current exterior and temporary site hoarding, which is left out."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Battery_Park_US_Custom_House_IMG_2015.jpg",
+      "terms": "reference-only",
+      "use": "Entrance flight and its two flanking plinths before the present works."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 472283, BIN 1000042",
+      "use": "Trapezoidal outline, corner pavilions, bearing, light courts, ground elevation 13 ft and recorded roof height 130.43 ft.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000120001",
+      "use": "Confirm the address 1 Bowling Green, one building, seven floors and 1907.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-lidar",
+      "record": "NOAA Digital Coast 9306, 20170504_980195.copc.laz, EPSG:6347 within 75 m of 583316.11, 4506372.88",
+      "use": "Cornice, attic, mansard, deck, dormer spacing, rotunda, rear block, penthouse, stair and plinth levels. 2017 survey, unsuitable for critical use.",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/index.html",
+      "terms": "NOAA-9306",
+      "termsUrl": "https://www.fisheries.noaa.gov/inport/item/64728"
+    }
+  ]
+}

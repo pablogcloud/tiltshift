@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "id": "new-york/east-91st-street-marine-transfer-station",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of the city's East 91st Street Marine Transfer Station (BIN 1090338, built 2016, opened March 2019), checked against 2024 aerial and 2026 ground photographs. Measured from open data: the 63 by 62 m footprint and its angle, platform outline, ramp edges, and 2017 lidar for the roof section, eight alternating monitors, eaves, service block and ramp levels. Lidar puts the monitor crests 29.8 m above the platform. The building record lists 107 ft (32.6 m) above ground, which is close to the exhaust stack tops as modeled at 30.75 m above the platform. All elevations are lowered 2.67 m so the platform meets the map's flat shore. Estimated by eye from photographs: both gantry cranes (absent from the 2017 lidar), their parked positions, stack height and diameter, gable panel, portal hoods, ribbon windows, siding pattern, ramp screens and piers, and colours. The waste containers are an illustrative arrangement. The west and upriver walls had no clear photograph, so their siding and the doors facing the cranes are estimates. The canopy on the upriver wall follows lidar. The map keeps its own ramp from York Avenue across the parkway. This model replaces only the loop over the water and adds the screen on the span. Agency emblems, crane lettering, vehicles and barges are left out. The round gable sign and crane panels are blank.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1090338",
+      "use": "Site, outline, angle and year",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "Status New, sub_code 280040, 84,934 sq ft, centred near -73.9427, 40.7795",
+      "use": "Platform outline and shoreline walk. The two moored barges included in the polygon are left out.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-roadbed",
+      "record": "source_id 13350000904",
+      "use": "Edges of the looping truck ramp over the water and its join with the mapped span.",
+      "url": "https://data.cityofnewyork.us/d/i36f-5ih7",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-lidar",
+      "record": "NOAA Digital Coast 9306, 20170504_222.copc.laz and 20170504_997222.copc.laz, returns within 190 m of -73.9427, 40.7795",
+      "use": "2017 roof section, monitor steps, eaves, platform, ramp and service block elevations. Historical samples only, unsuitable for critical use.",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/index.html",
+      "terms": "NOAA-9306",
+      "termsUrl": "https://www.fisheries.noaa.gov/inport/item/64728"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC OTI 2024 orthophoto (exact capture date not published in the service): scalloped monitors, nine paired exhaust stacks, roof hatches, two cranes at the ends of the river platform, containers and the two-branch ramp."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC 2018 orthophoto: empty platform edge without barges, crane rails and the same roof layout."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:DSNY_(Department_of_Sanitation_New_York)_91st_Street_Marine_Transfer_station.jpg",
+      "terms": "reference-only",
+      "use": "Current condition on 7 June 2026: downriver gable, green ramp screens, concrete ramp piers and blue crane."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.sanitationfoundation.org/east-91-mts",
+      "terms": "reference-only",
+      "use": "Identity, March 2019 opening, and a river photograph showing siding, gable panel, hooded portals, monitor openings, exhaust stacks and crane form."
+    }
+  ]
+}

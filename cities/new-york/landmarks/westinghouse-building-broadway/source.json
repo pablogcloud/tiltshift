@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "new-york/westinghouse-building-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Westinghouse Building, 150 Broadway at Liberty Street, by Starrett & Van Vleck, 1924. Measured: city footprint, 303 ft (92.35 m) penthouse height, and USGS lidar levels for the setbacks at 57.4 m and 71.9 m, main roof at 82.3 m, stair blocks and rear roofs at 8.9 m and 11.4 m. Lidar levels are elevations less 10.3 m, a grade estimated between the city value and the sloping streets. Counted from photos: five Broadway bays, seven Liberty Street bays, paired sash, four-story limestone base, entrance bay and belt courses up to the tenth floor. Estimated: floor spacing, window sizes, the belt above the thirteenth floor, bay spacing and trim above the first setback, notched parapet spacing, court and east wall openings, penthouse openings, colors and occupied rooms. The narrow set-back building to the east, BIN 1001086, is not part of this object. All lettering, tenant signs and flags are omitted, with blank sign panels kept.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001087, DOITT 587796",
+      "use": "Exact outer walls, rear light court, placement, replacement mask, 1924 date and 303 ft roof height. Neighbor BIN 1001086 checked and kept separate.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000640012",
+      "use": "Confirm 150 Broadway, one building, 23 floors, 1924, altered 1986, and the 96 by 138 ft building dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 587796, new-york/3/-3_-7/10",
+      "use": "Provenance of the generated roof removed with the building. No planes copied.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT to octree depth 10, within 45 m of 40.70919, -74.01006",
+      "use": "Levels and plan of both setbacks, main roof, penthouse, stair blocks and low rear roofs. Plan shifted about 1.3 m to agree with the city footprint.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2016/MapServer",
+      "terms": "reference-only",
+      "use": "New York State ITS orthophoto, 2016 service, north up. Two terraces wrap only Broadway and Liberty Street, long pale penthouse roof beside the rear court, smaller block to its north, dark light court at the northeast, separate narrow roof at the east end. No pixels measured or traced."
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2020/MapServer",
+      "terms": "reference-only",
+      "use": "New York State ITS orthophoto, 2020 service. Notched parapet along the second setback and unchanged rooftop layout. No pixels measured or traced."
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "terms": "reference-only",
+      "use": "New York State ITS orthophoto, 2024 service. Current massing and rooftop blocks agree with earlier years, mostly in shadow. No pixels measured or traced."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.jembrealty.com/project/150-broadway-new-york-ny/",
+      "terms": "reference-only",
+      "use": "Owner page. Westinghouse Building name, 1924, 23 stories. Its exterior photos show five Broadway and seven Liberty Street bays, paired sash, tan brick, limestone four-story base, a belt course after every third brick floor and bare flagpoles."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Westinghouse_bldg_130_Broadway_jeh.jpg",
+      "terms": "reference-only",
+      "use": "Lower Broadway front: entrance in the second bay from the north, triple windows, carved spandrels, keystone brackets and two angled flagpoles. The file title gives a wrong street number."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.metro-manhattan.com/buildings/150-broadway-westinghouse-building-office-space-for-lease/",
+      "terms": "reference-only",
+      "use": "Starrett & Van Vleck, 1924, 23 floors and the Broadway and Liberty Street corner. Text only."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/greenpoint-india-street-ferry",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "India Street Pier and the Greenpoint NYC Ferry landing at 10 India Street, Brooklyn. It replaces only the map's flat pier deck and no building. Measured: the pier outline, position and bearing come from the city's hydrography structures survey. 2017 lidar gives a level deck about 2.95 m above the survey datum and roughly 3.1 to 3.3 m above the river that day, ten lamps about 12.15 m apart and 4.35 m tall, and the positions of raised planters about half a meter high. The lamp spacing is continued to two more lamps at the river end, where that lidar has no returns and photos show them. The deck is drawn 2.6 m above the river because the map's shore is lower and flatter than the real one, with a short sloping apron down to it. Estimated: the ferry landing and gangway are missing from the city survey and from the lidar checked. The landing uses the surveyed size of the similar North 5th Street landing, about 11 by 22.7 m, and its place, the 26 m gangway, ramps, frames, piles and fenders are judged by eye from photos. Pile spacing, cap beams, railings, benches, paving bands, plants, colors, banner poles, ticket machines and night lighting are also estimates. Left out: lettering and logos, so banners and machines are blank, docked boats, the 2018 shelter, a small fenced enclosure seen in 2024 and the temporary construction bridge. No overhead photo newer than 2024 was found, so the rebuilt shore connection is simplified.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 19280000208.0",
+      "use": "Pier outline, position and bearing.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-lidar",
+      "record": "20170504_992205.copc.laz, returns within the pier outline",
+      "use": "Deck level, lamp positions and height, and the outlines and heights of raised planters.",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/index.html",
+      "terms": "NOAA-9306",
+      "termsUrl": "https://www.fisheries.noaa.gov/inport/item/64728"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 19280000210.0",
+      "use": "Surveyed plan size of the neighboring North 5th Street landing, used as a guide for the size of the unsurveyed barge at India Street.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, City of New York 2024 orthophoto. Pale walking band, planters and wedge ends, slatted benches, widened north strip, open concrete platform, straight gangway, landing with a raised middle, a ramp to each end, four guide piles and fender clusters. The bent access bridge and containers at the shore belong to the neighboring building site."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, City of New York 2022 orthophoto. Shore end of the pier before construction, planter and bench by the entrance, first lamp at the river end. The glass shelter seen in 2018 is gone."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, City of New York 2018 orthophoto. Earlier shelter at the river end, left out of the model."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Greenpoint_2023_jeh.jpg",
+      "terms": "reference-only",
+      "use": "September 2023. Flared concrete cap beams, square piles, mesh railing, white lamps, planting and two banner poles at the gangway."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Ferry_at_India_Street_Pier_jeh.jpg",
+      "terms": "reference-only",
+      "use": "March 2019. White truss gangway, tall brown guide piles and pipe fender clusters."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:India_Street_pier_NYWw_jeh.jpg",
+      "terms": "reference-only",
+      "use": "June 2011. Deck, regular pile bents, louvred lamps, railings and the river end."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:India_St_bow_load_bikes_NYWw_jeh.jpg",
+      "terms": "reference-only",
+      "use": "June 2011. Boarding ramp, black lifting frame, pipe fenders and railings on the landing."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.ferry.nyc/routes-and-schedules/east-river/",
+      "terms": "reference-only",
+      "use": "Greenpoint landing at 10 India Street listed as an active stop, with no closure notice for it, checked December 27, 2026."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.lendlease.com/media-centre/media-releases/lendlease-welcomes-first-residents-to-the-riverie/",
+      "terms": "reference-only",
+      "use": "The new waterfront esplanade connects directly to India Street Pier."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/pier-10-red-hook",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of the Pier 10 container wharf, its yard lanes and two ship cranes, drawn for December 2026. Measured from city planimetric records: the 405 m ship edge, the 47 to 50 m deep southwest arm, the basin wall and the orientation. Measured from classified USGS 2014 lidar: deck about 3.1 m above the water return, crane centers 61 and 344 m from the southwest end, legs about 19 m apart along the wharf and 28 m across it, girder at 36 to 41 m, machinery house top at 44.5 m, stay head at 62 m and raised boom tips at 85.5 m above the deck, plus ten of the eleven yard light masts and their 18.5 m height. The last mast continues the measured spacing. Lidar returns are sparse, so crane dimensions carry about 1 m of uncertainty. Member sizes, bracing, cab, stairs, fenders, bollards, deck patches and lane lines are estimates. Container rows follow surveyed lanes, while box counts, colors and stack heights are illustrative because they change daily. The city planned to remove two storm-damaged cranes from this pier in 2025. No completion notice was found, but Sentinel-2 views from August and October 2026 show their sites cleared and red crane pixels still at the two modeled positions, so only those two are included. The replacement electric crane is due in 2027 and is absent. The map terrain is smoother and lower than the survey, so the level deck stands about 1.8 m above the map's water and ramps to the draped yard. No signs, logos, ships or neighboring buildings are modeled. The existing yard buildings keep their survey models.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "Hydrography structure source_id 19282000114.0, feature code 2820",
+      "use": "Wharf edge, the southwest arm, inner basin edge and orientation",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-shore",
+      "record": "Shoreline source_id 21390000003.0, segment around Pier 10",
+      "use": "Check of the bulkhead line and wharf ends",
+      "url": "https://data.cityofnewyork.us/d/59xk-wagz",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT nodes to depth 9, 74.0135 to 74.0052 W, 40.6829 to 40.6874 N",
+      "use": "Deck and water height, crane positions, crane leg spacing, girder, machinery house, apex and raised boom heights",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/Latest/MapServer",
+      "terms": "reference-only",
+      "use": "New York State ITS Geospatial Services overhead orthophoto, latest service, capture date not stated by the export. Viewed straight down: four cranes with raised booms, red-orange portals with navy booms and white machinery houses on the two modeled cranes, crane rails, patched concrete apron, container rows parallel to the wharf and the planted northeast shore. No tracing or pixel measurement."
+    },
+    {
+      "kind": "reference",
+      "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPPlus/ImageServer",
+      "terms": "reference-only",
+      "use": "USGS NAIP overhead photo, capture date not returned. Second check of crane order, yard lanes and the open basin behind the southwest arm."
+    },
+    {
+      "kind": "reference",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260829T153809_R011_T18TWL_20260829T193538",
+      "terms": "reference-only",
+      "use": "Copernicus Sentinel-2 view of 29 August 2026 at 10 m resolution. The southwest and northeast crane sites planned for clearance appear empty and red pixels remain at the two working cranes."
+    },
+    {
+      "kind": "reference",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20261018T154239_R011_T18TWL_20261018T193541",
+      "terms": "reference-only",
+      "use": "Copernicus Sentinel-2 view of 18 October 2026. Same crane condition as August."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.marinelink.com/news/nycedc-makes-additional-million-523926",
+      "terms": "reference-only",
+      "use": "Plan to remove two damaged cranes from Pier 10 in 2025, fender repairs and a new electric crane expected in 2027."
+    },
+    {
+      "kind": "reference",
+      "url": "https://edc.nyc/sites/default/files/2026-04/BMT-Port-Memo.pdf",
+      "terms": "reference-only",
+      "use": "Pier identity, single 1,300 ft container berth and two of four Pier 10 cranes out of service in January 2025."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/20-broad-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of 20 Broad Street (Twenty Broad), the 1956 Stock Exchange annex converted to apartments in 2018. The city footprint table labels BIN 1000816 New York Stock Exchange, but the 1903 Exchange is a separate building with its own model. Measured: footprint, nine stepped terrace levels from 45.3 to 106.9 m, the 112.8 m plant block and the 115.6 m penthouse roof. The survey and lidar predate the conversion. The 2024 city orthophoto shows the same terraces with a newer roof deck, lawn and paired cooling cells. Estimated: storey spacing, bay and mullion widths, storefronts, canopy, colors, room lighting, the 116.7 m deck parapet, the 118.4 m stair bulkhead and all rooftop equipment sizes. Small terrace jogs are simplified. No sign lettering or artwork.",
+  "sources": [
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 overhead imagery, visual check only. L-shaped terraces step separately toward New Street, Exchange Place and Broad Street. Light deck on the penthouse, narrow lawn at the northeast, two round fans on the northwest wing and plant between them."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.fieldcondition.com/blog/2018/12/19/tour-20-broad",
+      "terms": "reference-only",
+      "use": "December 2018 street photographs. Silver spandrels, slim mullions, dark brick piers, largely blank dark north walls and the completed conversion."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/financial-district/20-broad-street/73155",
+      "terms": "reference-only",
+      "use": "Conversion rendering. Glazed street floor, pale band above it, pier rhythm on both street fronts and dark penthouse."
+    },
+    {
+      "kind": "reference",
+      "url": "https://urbanarchive.org/city/ny/post/515f9bac-4c54-453f-bdfe-797ffafe9cf2",
+      "terms": "reference-only",
+      "use": "Identity as the 1956 Stock Exchange annex, architect Kahn & Jacobs and prominent setbacks."
+    },
+    {
+      "kind": "reference",
+      "url": "https://data.cityofnewyork.us/d/ic3t-wcy2",
+      "terms": "reference-only",
+      "use": "DOB job 121190656 confirms residential conversion with 30 stories and 383 ft height unchanged. Plausibility check of the summit only."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 416984, BIN 1000816",
+      "use": "Perimeter, street orientation, position and 347 ft (105.8 m) roof height cross-check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000230050",
+      "use": "20 Broad Street address, 1956 construction year and 30 floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 416984",
+      "use": "Nine terrace outlines and roof levels from the matched survey in new-york/3/-4_-7/0.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT, returns within 45 m of the footprint centroid",
+      "use": "Terrace levels and penthouse and plant extents before the residential conversion.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    }
+  ]
+}

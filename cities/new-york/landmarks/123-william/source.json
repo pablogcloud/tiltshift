@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/123-william",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of 123 William Street, the 1957 Emery Roth & Sons office building running through to Dutch Street. No other building name was found. Measured from NYC records: footprint outline and notches, five setbacks on each street, terrace heights, 92.1 m main roof, 101.9 m penthouse and 102.0 m cooling enclosure. The CityGML plan was shifted about 0.6 m to meet the footprint. Estimated: 24 William Street and 22 Dutch Street window bays, 10.2 m base, floor spacing within each tier, pier spacing, entrance position and depth, side-wall brick and windows, parapets, colors, fans, vents, loading doors and night occupancy. The base and entrance follow 2015 photos after the lobby renovation; no later street photo of William Street was found. Sign lettering, address numerals, tenant signs and banners are omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1079063, DOITT 171017",
+      "use": "Exact outline, William and Dutch Street frontages, notches, placement and 335.41 ft (102.2 m) roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000780004",
+      "use": "Address 123 WILLIAM STREET, one building and 26 floors. Its 1912 year conflicts with published 1957 completion.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 171017, New York tile 3/-3_-7 building 77",
+      "use": "CityGML roof faces: front and rear setback lines and heights from 37.4 to 72.1 m, main roof 92.1 m, penthouse 101.9 m and cooling enclosure 102.0 m.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead photograph, NYC OTI, 2024, exact flight date not stated. Stepped terraces on both streets, pale parapets, tan upper William Street terrace, dark main roof, open enclosure with three fans in a row and one separate unit, northeast penthouse and hatch, and the green-roofed neighbor to the south. Compared by eye, not traced or measured."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead photograph, NYC OTI, 2018. Same roof layout under different shadows, with small vents along the main roof edges."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.primemanhattan.com/search/new-york-office-search/property-details/85199/123-william-st-26th-floor-office",
+      "terms": "reference-only",
+      "use": "Photos dated August 2015: ribbed dark spandrels, alternating fixed and operable windows, granite base, white-glass entrance column, tall bronze-framed lobby screen and two revolving doors."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.metro-manhattan.com/buildings/123-william-street/",
+      "terms": "reference-only",
+      "use": "1957 completion, Emery Roth & Sons, 2014 renovation, cross streets, two Dutch Street loading bays and an earlier view of the William Street facade and piers."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Dutch_Street,_Manhattan,_New_York,_US.jpg",
+      "terms": "reference-only",
+      "use": "Dutch Street facade: regular curtain wall above a dark service base."
+    }
+  ]
+}

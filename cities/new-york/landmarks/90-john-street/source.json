@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/90-john-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original interpretation of the 1931 office tower at John, Gold and Platt Streets, now apartments known as The Renaissance and also addressed 100 John Street, 20-24 Gold Street and 15-23 Platt Street. Measured from city records: outline, position and roof elevations. The survey roof faces are merged into fifteen terraces, with levels within about a metre of the source, and squared to the lot outline along the shared southeast wall. Tower faces reach 109.3 m and the penthouse 112.4 m. The estimated tank cone brings the model to 113.3 m at both detail levels. Close view about 8,350 triangles and distant view about 2,440. The footprint roof field gives 108.2 m. Estimated: 3.42 m storeys, a 12.8 m stone base, bay spacing, parapets, windows on the shared wall, entrance position, water tank height, deck furniture, planting, colors and room lighting. The low blue-glass residential entrance added in 1998 lay outside this outline on land since cleared for the 7 Platt Street tower, so it is omitted. Bronze relief artwork and all lettering are omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001127, DOITT 996406",
+      "use": "Exact outline, position, replacement mask, 1931 construction year and 354.85 ft roof cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000697502",
+      "use": "90 John Street address, single building, 1931 and 29 floors",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 996406, pack 3/-3_-7/90",
+      "use": "Roof faces and elevations for the fifteen terraces, shoulder decks and penthouse",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 overhead orthophoto, exact capture day not stated. Observed narrow terraces on all three streets, a sheer southeast wall, a square penthouse with a round tan conical tank, a paved southeast roof deck with pale equipment, and construction on the cleared lot next door. Visual check only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2022 overhead orthophoto, exact capture day not stated. Confirmed the same roof steps, tank and deck. Visual check only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://forgotten-ny.com/2006/07/gold-street-manhattan/",
+      "terms": "reference-only",
+      "use": "Captioned street view of 90 John Street: twelve single-window bays, buff piers, reddish spandrels, gray stone base with a cornice, and the order of the setbacks."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/financial-district/the-renaissance-100-john-street/review/236",
+      "terms": "reference-only",
+      "use": "Renaissance name, address aliases, 1998 conversion, retained two-story recessed entrance and separate low entrance wing."
+    },
+    {
+      "kind": "reference",
+      "url": "https://newyorkyimby.com/2025/09/7-platt-street-nears-completion-in-financial-district-manhattan.html",
+      "terms": "reference-only",
+      "use": "Status of the neighboring 7 Platt Street and 110 John Street tower, read through a search summary."
+    }
+  ]
+}

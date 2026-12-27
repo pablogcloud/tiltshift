@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/wall-street-plaza",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of Wall Street Plaza, the 1973 office tower at 88 Pine Street. The 59.9 by 25.9 m plan, bearing, 127.9 m top, 127.4 m main roof, 119.3 m well floor and cooling tower outlines come from city surveys. The 7 by 3 bays and 30 office rows over a double-height base were counted in photos and agree with 32 floors in PLUTO. The 9.5 m base, 3.66 m storeys, frame depth, member sizes, entrance and service bays, cooling tower heights, low roof slab, hatches, access rig, track and thin masts are estimates. Lit rooms are illustrative. Sign lettering and the plaza sculpture are omitted, as are the surrounding paving and trees.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 145131, BIN 1000876",
+      "use": "Site, 59.9 by 25.9 m rectangle, bearing, 419.7 ft height, 1973 date and replacement mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 145131, 2 roof faces in new-york/3/-3_-8/76",
+      "use": "Main roof at 127.4 m, cooling tower well floor at 119.3 m and the dividing edge.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-cooling",
+      "record": "BIN 1000876, source IDs 1212001739 to 1212001745 and 1212002006",
+      "use": "Plan position and size of two large and six small cooling towers.",
+      "url": "https://data.cityofnewyork.us/d/x748-37q7",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000380017",
+      "use": "Confirm 88 Pine Street, 32 floors and 1973.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/Wall_Street_Plaza",
+      "use": "Identity and the alias 88 Pine Street, glass with white-painted beams and columns, and the plaza sculpture that is left out."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://old.skyscraper.org/EXHIBITIONS/FAVORITES/fav_88pine.htm",
+      "use": "Identity, 1973 date, architect and a 417 ft height. It lists 33 floors, one more than PLUTO."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Wall_Street_Plaza_(55313844311).jpg",
+      "use": "May 2026 view of the Front Street and Maiden Lane sides. Bay and storey counts, blank top band, stiffeners, louvers and garage bay."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Wall_Street_Plaza_evening_March_2025.jpg",
+      "use": "Water Street and plaza sides, three-pane bays, entrance bays and scattered lit offices."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Wall_Street_Plaza_side_view_March_2025.jpg",
+      "use": "Double-height base glazing on the plaza side, transom and paired column flanges."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Water_St_Maiden_Ln_td_(2018-08-09)_04_-_Wall_Street_Plaza_(88_Pine_Street).jpg",
+      "use": "Revolving door, dark portal and white beam over the entrance. Lettering is omitted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI overhead photo, captured 14 to 24 March 2024. Shows the open southwest well with two twin-fan towers and smaller units, a perimeter track, the centred low slab, small hatches and an access rig by the dividing edge. Visual check only, no measurements taken."
+    }
+  ]
+}

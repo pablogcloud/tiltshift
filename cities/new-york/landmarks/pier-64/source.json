@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/pier-64",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 64 in Hudson River Park, in line with West 24th Street: a sloping pier with two lawns split by a diagonal path, rows of oaks, a crab apple walk at the shore and a paved overlook at the river end. One survey building record is masked: BIN 1012254, a hand-drawn triangle with zero roof height on the shore lawn, where neither the 2017 lidar nor the 2024 aerial shows a building. The map's flat pier deck and its inferred trees are masked. Measured from city survey data: the pier outline and position. Measured from 2017 public lidar: the deck's even slope from about 1.9 m to 4.8 m elevation, the lawn relief up to 5.7 m, the lawn edges and cross path (from return intensity), most tree crown positions and heights, and the positions and heights of 14 slim light poles. The whole model is lowered by one constant so that it meets the map's flatter shore, which keeps every relative height. Estimated from photos and the overhead view: colors, curbs, railings, benches, bracket lamps and their spacing, five slim poles hidden under tree crowns, four oak and one crab apple position between measured crowns, pile spacing, timber fender and night lighting. The lawn tips at the shore run past the surveyed pier edge, as they do on site. Trees are at their 2017 heights. The playground, promenade, neighboring piers and all signs are left out.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12280000139 and 12282000108",
+      "use": "Pier deck outline, orientation and position.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-lidar",
+      "record": "20170504_980210.copc.laz and 20170504_980212.copc.laz, returns around the pier",
+      "use": "Deck slope, lawn relief, lawn edges from return intensity, tree crown positions and heights, and light pole positions and heights.",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/index.html",
+      "terms": "NOAA-9306",
+      "termsUrl": "https://www.fisheries.noaa.gov/inport/item/64728"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC 2024 orthophoto (City of New York): two lawns split by one diagonal path, a third narrow lawn at the shore, tree rows, wide south walk, narrow north walk, paved river end, timber fender on the south side, no building or canopy on the pier."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Hudson_River_Park_td_(2018-11-27)_038_-_Pier_63,_Pier_64.jpg",
+      "terms": "reference-only",
+      "use": "Pier seen from Pier 63 in November 2018: gentle rise to the river, open piles, timber fender, tree rows, slim poles and the park's green bracket lamps."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.yaseinuk.com/ysrael-a-seinuk-portfolio/civic-and-cultural/117-projects/civic-cultural/748-hudson-river-park-pier-64",
+      "terms": "reference-only",
+      "use": "Structural engineer's project page: pier identity, rebuilt pier, pale unit paving, slatted benches, metal railings and bracket lamps in this section of the park."
+    },
+    {
+      "kind": "reference",
+      "url": "https://culturenow.org/site/79c87d5d-9e85-4826-b716-6cafea2f7508",
+      "terms": "reference-only",
+      "use": "Pier 64 forms the north side of Chelsea Cove and rises gently to an elevated prospect."
+    },
+    {
+      "kind": "reference",
+      "url": "https://hudsonriverpark.org/explore-the-park/locations/pier-64",
+      "terms": "reference-only",
+      "use": "Official name and April 2009 opening, higher river end, tree grove, lawn and crab apple walk, read from search excerpts because the page refuses automated visits."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012254, DOITT ID 1286246",
+      "use": "Outline of the placeholder record masked on the shore lawn.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}

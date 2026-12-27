@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/bowling-green-offices",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of the Bowling Green Offices Building, 11 Broadway, also 5-11 Broadway and 5-11 Greenwich Street. Measured: NYC footprint, 48.4 m on Greenwich Street, with 1.6 m Broadway pavilion projections and the south light court; CityGML roof levels of 76.0 m (Greenwich wing), 76.2 m (Broadway wing), 72.6 m (front ledge), 98.0 m (tower), 80.7 m (roof plant) and 103.5 m (octagonal tank house). The footprint table lists a 96.9 m roof. Minor jogs are simplified. Counted from the landmark report: 13 Broadway bays, 14 Greenwich bays, 17 main storeys and a four-storey setback tower. PLUTO lists 22 floors. Estimated: storey and cornice heights, pier widths, facade recess, basement height on the sloping street, window sizes, court and tower window spacing, portal, dormer and rooftop equipment details, colors and occupied rooms. The base extends 1.6 m below the origin to meet the lower Greenwich Street grade. Carved ornament is reduced to plain bands. All lettering, plaques, tenant signs, banners and logos are omitted.",
+  "sources": [
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1927.pdf",
+      "use": "Name, 5-11 Broadway and 5-11 Greenwich Street aliases, W. & G. Audsley 1895-98, Ludlow & Peabody additions 1917-20. Thirteen Broadway and fourteen Greenwich bays, storey divisions, materials, portals, oriel, copper mansards, tower and light court. Photographs viewed for understanding only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC 2024 orthophoto, tiles 20/394272-394274/308704-308706. Overhead check of the U plan, T-shaped tower with green copper edges, octagonal tank house, white Greenwich roof with fan units, mottled gray Broadway roof and Cunard and 1 Broadway connections. Not traced."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "use": "New York State 2024 orthophoto. Second overhead check of roof layout and neighbors. Not traced."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Bowling_Green_NYC_Feb_2020_29.jpg",
+      "use": "2020 condition of the Broadway front, recessed windows, white piers, projecting pavilions and stepped-back top floor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Bowling_Green_NYC_Feb_2021_54.jpg",
+      "use": "2021 condition of the granite base, half-columns, portals, bronze doors and bare flagpoles."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/Bowling_Green_Offices_Building",
+      "use": "Cross-check of storey count, facade composition and court orientation."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 775767, BIN 1000044",
+      "use": "Site, exact outline with Broadway pavilions and south court, roof height and ground elevation",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 775767, tile 3/-4_-8 command 7",
+      "use": "Eleven roof faces for wing, ledge, tower, tank house and rooftop plant outlines and heights",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000130005",
+      "use": "Confirmed 11 Broadway, one building, construction year 1898 and 22 listed floors",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}

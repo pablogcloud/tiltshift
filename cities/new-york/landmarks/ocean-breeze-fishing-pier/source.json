@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/ocean-breeze-fishing-pier",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of the Ocean Breeze Fishing Pier on South Beach, Staten Island. MEASURED: the deck and hammerhead outline and the pavilion roof outline come from NYC hydrography structure records. USGS lidar gives a deck falling from about 4.9 m NAVD88 at the boardwalk to 4.2 m at the head, a pavilion eave near 7.95 m and an apex near 10.76 m. ESTIMATED: railing pattern, pile spacing and size, deck thickness, lamp height and even spacing, the path width and curve, bench, bin and cleaning-table positions, and pavilion posts. These follow counts and arrangement seen in photos, with no pixel measurements. Lidar shows drops of about 0.3 m where photos show the two yellow crosswise strips, so they are modeled as yellow-edged steps beside short ramps, which is an inference. Two lidar returns above the deck suggest lamps about 4.2 m tall. The map flattens the raised boardwalk, so a short flight of steps at the entrance joins the pier to it. That flight is an adaptation and does not exist on site. A water strip fills the gap left by the removed survey deck. The two entry shelters and the restrooms stand beside the pier and stay as survey buildings. Sign lettering and logos are left out.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "SOURCE_ID 17280000161.0",
+      "use": "Deck outline, hammerhead shape and position. Heights come from lidar instead of the single 14.353 ft elevation in this record.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "SOURCE_ID 17280000117.0",
+      "use": "Outline and position of the pavilion roof at the pier head",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT nodes within -74.0762,40.5779,-74.0730,40.5800",
+      "use": "Deck height along the pier, pavilion eave and apex heights, beach and water levels",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC 2024 orthophoto. Wavy northeast edge and straight southwest edge, hammerhead with a rounded seaward bay, eight-sided blue pavilion roof, tan winding path, curved bench groups, single row of lamps, two yellow crosswise strips and paired blue entry shelters."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer",
+      "terms": "reference-only",
+      "use": "Second overhead check, NYC 2022 orthophoto. Same roofs, path, benches, lamp row and railings."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nycgovparks.org/news/daily-plant?id=18187",
+      "terms": "reference-only",
+      "use": "Ornamental railing, light poles along the length, fish-cleaning stations at the end. Read as a search summary because the page refused automated access."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.hmdb.org/m.asp?m=239624",
+      "terms": "reference-only",
+      "use": "Opened September 2003 and curved plan. Read as a search summary because the page refused automated access."
+    },
+    {
+      "kind": "reference",
+      "url": "https://statenislander.org/2023/09/30/after-renovation-ocean-breeze-fishing-pier-finally-reopens-in-time-for-20th-anniversary/",
+      "terms": "reference-only",
+      "use": "Railing repairs and full reopening in September 2023. Read as a search summary because the page refused automated access."
+    }
+  ]
+}

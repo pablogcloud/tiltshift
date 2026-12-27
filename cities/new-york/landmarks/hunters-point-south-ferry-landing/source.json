@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "new-york/hunters-point-south-ferry-landing",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "The existing Hunters Point South NYC Ferry landing in Long Island City, Queens: a small steel barge held by six guide piles, one aluminum truss gangway and a short concrete approach. It is modeled as it stood in the 2026 permit photos. The city plans to demolish it after a replacement opens about 200 ft north, with completion listed for summer or fall 2027, so the model needs review then. Measured from the city pier record: position, bearing, barge plan of about 6.4 x 7.4 m and gangway strip of about 14.4 m. These agree with the permit's stated 20 x 24 ft barge and 48 x 8 ft gangway, and the gangway is drawn at the stated 14.6 x 2.44 m. Stated in the permit text and used for checking: six piles, 16 in in the text and 18 in on the drawing, drawn 0.44 m across, and a pile cut-off of +20 ft NAVD88, which is 5.5 m above mean high water. Adapted: the map's shore is almost level with the river, while the real approach stands about 2.5 m above datum. The barge deck is therefore drawn 0.95 m above water, and the approach eases down to the park walk. Pile tops keep their height above high water. Estimated by eye from photos: pile spacing, collars, fender racks, boarding ramp, painted route, rails, truss bays, lights, mast, cabinet, life ring, wind streamer, gates, banner pole, approach length and colors. The flat survey deck and the path drawn over it are cut only under this model. No building or tree is replaced. The ferry, the park canopy and the planned new landing are not modeled. All sign faces are blank.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 10280000021",
+      "use": "Position, bearing and plan outline of the floating barge and gangway.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://dos.ny.gov/f-2026-0372",
+      "terms": "reference-only",
+      "use": "NYCEDC permit application, May 2026. Stated facts on the existing landing: active single-berth terminal, 20 x 24 ft floating dock, six steel piles cut off at +20 ft NAVD88, 48 x 8 ft aluminum gangway and tide levels. Dated site photos (January 2026 section) checked for two piles on the north side and four on the south, collars, fenders, rails and lights. No drawing was traced or measured."
+    },
+    {
+      "kind": "reference",
+      "url": "https://edc.nyc/sites/default/files/2026-05/NYCEDC-Hunters-Point-South-Ferry-Landing-Replacement-May-2026.pdf",
+      "terms": "reference-only",
+      "use": "Current status: existing landing still in place, replacement construction due to finish in summer or fall 2027."
+    },
+    {
+      "kind": "reference",
+      "url": "https://edc.nyc/sites/default/files/2023-11/HPS-Landing-CB-Presentation-12-01-2022.pdf",
+      "terms": "reference-only",
+      "use": "Identity, single slip and the view down the approach: double mesh gates, yellow edge, tubular handrails and sign pole."
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYS ITS Geospatial Services orthophoto, spring 2024, compared with the 2022 edition. Shows the barge with two piles north and four south, the gangway meeting the northern half of the barge, a diagonal boarding route, yellow hinge plates, a pale cabinet on the southeast deck and the short approach to the park walk. Viewed only, not traced or measured."
+    }
+  ]
+}

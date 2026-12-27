@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/pier-61-chelsea-piers",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 61 at Chelsea Piers, the Sky Rink pier shed. The model covers the shed and its river end up to the west face of the shared headhouse. The headhouse, Pier 60, floating docks and vessels stay with the map. Measured: the shed outline and axis come from the city footprint; 2017 lidar gives the deck near 1.8 m NAVD88 and, above that deck, eaves near 14.5 m, a clerestory step near 18 to 20 m, a 21.8 m ridge, eave frames at 20.8 m, a blank screen at 24.2 m, river tiers at 6 to 7.6 m and 11.9 m, a 6.1 m frame spacing, eight stairs and the rooftop plant. The footprint record stops about 5 m short of the glazed river tier, so lidar sets that end. The roughly 0.8 m rise of the roof from west to east is averaged. The map draws surveyed rooftop fan units from the street layer; the model carries them on dunnage and repeats their bulk for the overview. Headhouse roofs beside the cut are flat survey tiers, so a plain bulkhead closes the difference. Estimated: window, door and panel heights, glazing divisions, brace sizes, stair landings, colors, rolling door positions, rail and pile spacing. Colors follow 2013 to 2015 photos because no clear recent close view of this shed was found. The striped river gable is confirmed only to 2013. Lettering, logos and screen content are left out.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 40483, BIN 1085935",
+      "use": "Pier shed outline, orientation, headhouse junction and the part of the survey building that is cut.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-lidar",
+      "record": "NOAA Digital Coast 9306, 20170504_980210.copc.laz, EPSG:6347, lon -74.0117 to -74.0077, lat 40.7466 to 40.7484",
+      "use": "Deck and roof levels, roof slopes, river tiers, frame spacing, stairs, screen and rooftop plant. 2017 survey, unsuitable for critical use.",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/index.html",
+      "terms": "NOAA-9306",
+      "termsUrl": "https://www.fisheries.noaa.gov/inport/item/64728"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12280000029",
+      "use": "Deck edge for rails, piles and fender timbers. The map's own deck stays in place.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006620019",
+      "use": "Site identity, two floors, 1908 with 1995 alteration.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC Orthos 2024, City of New York. Offset clerestory roof with a lower north slope, frames on both eaves, plant groups, two river tiers, four red stairs per side, green south deck and roof continuing into the headhouse. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Manhattan_-_Pier_61_-_01A_(9443206492).jpg",
+      "terms": "reference-only",
+      "use": "2013 river view. Striped gable bay, two white glazed tiers, short upper windows and red block at the north corner."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Manhattan_-_Pier_60_%26_61_-_01_(9440432635).jpg",
+      "terms": "reference-only",
+      "use": "2013 view of the south side. Ground glazing near the river, upper window rhythm, eave frames and covered stairs."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:New_York_City_Chelsea_Piers-20120519-RM-170114.jpg",
+      "terms": "reference-only",
+      "use": "2012 pier side close view. Blue riveted columns, rolling doors, white sill panels, red gutters, timber fender and white rail."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:American_Glory_at_Chelsea_Piers.png",
+      "terms": "reference-only",
+      "use": "Uploaded 2015. Clerestory glazing, braces and the proportion of the blue upper band."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Chelsea_Piers.jpg",
+      "terms": "reference-only",
+      "use": "2006 oblique view. General massing and junction with the headhouse only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Chelsea_Piers_Panorama_(50236512786).jpg",
+      "terms": "reference-only",
+      "use": "2020 north side view. Screen position above the eave frames and stair direction. Screen content omitted."
+    },
+    {
+      "kind": "reference",
+      "url": "https://pearlstreetsystems.com/2026/08/21/chelsea-piers-sky-rink-lighting-upgrades/",
+      "terms": "reference-only",
+      "use": "Sky Rink in operation in 2026."
+    }
+  ]
+}

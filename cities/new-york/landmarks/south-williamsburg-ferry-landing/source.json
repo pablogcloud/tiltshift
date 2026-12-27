@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "new-york/south-williamsburg-ferry-landing",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "South Williamsburg ferry landing beside Schaefer Landing, at the foot of South 10th Street: the double berth barge that opened in July 2021, its canopy, one gangway and the angled platform at the bulkhead. Measured from the city survey: placement, bearing, the 10.6 by 27.5 m barge, the gangway line and width, and the platform outline. The survey gives one deck elevation of 1.92 m. The barge deck and platform are drawn 0.85 m above local ground, with a short ramp to the esplanade, because the map's shore is flatter than the real one. Estimated by eye from photos and the overhead view: canopy height of about 5 m above the deck, its extent and seven bays, pile positions and height, hull depth, gates, boarding ramps, fenders, truss pattern, railings, columns, furniture, colors and night lighting. The survey pier deck is cut only under the barge, gangway and platform. The esplanade, the neighboring buildings and the vessels are left out. Signs, screens and the ticket machine are blank.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 19280000172.0 (feature 2800, status Updated)",
+      "use": "Placement, orientation and plan outline of the barge, gangway and shore platform, and the surveyed deck elevation of 1.92 m.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC 2024 orthophoto (city aerial imagery, exact flight date not stated): white seven-bay canopy over most of the barge with the south end of the deck exposed, white frames on the river side, pile collars, gangway and angled shore platform."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:South_Williamsburg_ferry_terminal,_Schaefer_Landing,_Williamsburg,_Brooklyn,_New_York_-_20221123.jpg",
+      "terms": "reference-only",
+      "use": "November 2022 view down the gangway: ribbed fabric canopy with sagging bays, warm lights below it, two tall dark piles, white truss gangway."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Passengers_at_South_Williamsburg_ferry_terminal,_Schaefer_Landing,_Williamsburg,_Brooklyn,_New_York_-_20221123.jpg",
+      "terms": "reference-only",
+      "use": "November 2022 deck view: tubular columns with branching struts, glass windbreak, picket rail, benches, ticket machine and screen."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:East_River_Park_td_(2025-10-25)_114e_-_Williamsburg_Skyline.jpg",
+      "terms": "reference-only",
+      "use": "October 2025 view across the river: the canopy, piles, fender groups and pale hull were in place."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.brooklynpaper.com/wp-content/uploads/2021/03/2021-03-04-NYC-Ferry-BK-CB1-South-Williamsburg-Presentation.pdf",
+      "terms": "reference-only",
+      "use": "EDC community board presentation, March 2021: identity, site at South 10th Street and Kent Avenue, change from a single to a double berth, mesh entrance gate. The plan drawing was not traced."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.amny.com/news/nyc-ferry-south-williamsburg-reopens",
+      "terms": "reference-only",
+      "use": "Reopening on July 29, 2021 with a barge for two ferries and the ticket machine on the barge."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.ferry.nyc/blog/nyc-ferry-summer-2026-schedule/",
+      "terms": "reference-only",
+      "use": "Current service: a stop on the weekend East River B route in the schedule from May 18, 2026."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "new-york/steeplechase-pier",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original metric model of the public fishing pier at the foot of West 17th Street, in its 2013 rebuilt form. Measured from the city survey: the deck outline, orientation and position, about 341 m from the boardwalk edge to the sea end, and the 3.88 m deck elevation (12.73 ft). Estimated by eye from reference photos: the canopies (posts, slats, 3.5 to 4.9 m clearance), 1.1 m railings, 5.5 m lamps, benches, wave lounger, 0.9 m end platform, pile sizes and the spacing of each. The last 30 m toward land slope down to about 2 m to meet the map's flatter promenade. The real pier meets a raised boardwalk that the map does not draw. The letters formed by tabs in the canopies are left out and the slats are plain. The deck oculus and drop-down seat are omitted. Compared straight down with the state orthophoto: the cross plan, west platform and lounger, canopies on the seaward side of both arms, staggered benches and end ramp agree. Nearby map buildings and groins are unchanged.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 18280000027.0, sub_code 280000",
+      "use": "Pier outline, orientation, position and deck elevation (12.73 ft)",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/Latest/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead photo. New York State ITS Geospatial Services natural color orthoimagery, a mosaic of 2022 to 2025 flights, exact flight date for this frame not shown. Checked that the pier is standing and in use, the west platform with its wave lounger, two canopies along the cross arms, staggered benches, lamps on alternate sides and the ramped platform at the sea end."
+    },
+    {
+      "kind": "reference",
+      "url": "https://ltlarchitects.com/steeplechase-pier",
+      "terms": "reference-only",
+      "use": "Architect's page and photos. Checked the canopy slats on a single row of seven posts per arm, their outward rise, double-sided benches, wave lounger, leaning railing pickets, raised end platform and materials."
+    },
+    {
+      "kind": "reference",
+      "url": "https://mgmclaren.com/projects/steeplechase-pier-reconstruction",
+      "terms": "reference-only",
+      "use": "Engineer's page. Checked the concrete beams and pile caps, recycled plastic lumber deck, aluminum railing and metal shade structures."
+    },
+    {
+      "kind": "reference",
+      "url": "https://amusingthezillion.com/2013/10/02/photo-album-coneys-rebuilt-steeplechase-pier-opened-today/",
+      "terms": "reference-only",
+      "use": "Reopening on October 2, 2013 and reclaimed ipe benches and handrail."
+    }
+  ]
+}

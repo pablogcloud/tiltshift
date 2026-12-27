@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/3-hanover-square",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "3 Hanover Square, also 60 Beaver Street, the former New York Cotton Exchange by Donn Barber, completed in 1923 (city records say 1926) and now a co-op. Measured: municipal outline, bearing and mask, 85.1 m street-wall roof, set-back 90.5 m attic, 79.5 m court and penthouses to 96.7 m from survey roof planes. Estimated: base, loggia and arcade heights, bay sizes, cornice depths, copper roof slope and small roof equipment. The 5-bay Hanover Square front follows photographs. The 6-bay William and Beaver Street fronts repeat its rhythm at the same spacing, since no clear photograph of them was found. Shop fronts and carved panels are blank and simplified. All sign lettering and ornament artwork is omitted. The 2024 overhead photograph was used only for a visual check.",
+  "sources": [
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI overhead photo, 2024 (exact day not stated). Observed a pale perimeter terrace, set-back attic, green copper slopes around a dark rectangular court, stepped penthouses along the east side, skylight boxes and round vents. Not traced."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Hanover_Square,_NYC_(WTM_by_official-ly_cool_008).jpg",
+      "terms": "reference-only",
+      "use": "Hanover Square base: five bays, three shops, a bronze entrance, two tall floors between paired pilasters, a strong belt course and paired windows with square panels."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.corcoran.com/building/financial-district/3834",
+      "terms": "reference-only",
+      "use": "Listing photo of the shaft: pale stone, five bays of paired windows, a shadowed loggia, ten tall arches and a pink tiled cornice. Address and 1926 date check."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.waymarking.com/waymarks/WMXBCM_The_Cotton_Exchange_New_York_NY",
+      "terms": "reference-only",
+      "use": "Text of the building plaque: Donn Barber, 1923, trading floor at the top with a skylight and three-storey windows, converted to a co-op in 1984. Entrance photo."
+    },
+    {
+      "kind": "reference",
+      "url": "https://pattison.pages.dev/buildings/cotton-exchange/",
+      "terms": "reference-only",
+      "use": "Alias 60 Beaver Street, Donn Barber and the 1921-1923 construction dates."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 534631, BIN 1000831",
+      "use": "Position, site outline, bearing, replacement mask and 316.42 ft (96.4 m) survey roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 534631, BIN 1000831, DA12 member of the CityGML archive",
+      "use": "Roof planes: 85.1 m terrace, 90.5 m attic, 79.5 m court and three penthouse roofs from 93.8 to 96.7 m.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000280001",
+      "use": "Address (3 Hanover Square), one building, 23 floors, 1926 year built and 202 homes. The floor count sets the average storey height.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/43-exchange-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of 43-49 Exchange Place, built 1902-1903 as the Wall Street Exchange Building by Clinton & Russell and now apartments. It shares tax lot 26/14 with the separate 1907 tower at 37 Wall Street (BIN 1078992), which is not modeled or masked here. Measured: plan, slightly simplified from the city footprint, main roof 100.1 m, bulkhead 103.3 m, plant yard 102.9 m, and cooling tower plan. The yard outline is inset up to 0.9 m from the party walls. The footprint table gives a lower roof, 325.73 ft (99.3 m); the matched roof faces are used. Job filings and reference listings give 25 storeys, PLUTO 26. No clear full photo of the narrow street front was found. A 2022 upward view placed near the site suggests banded stone piers, deep base openings, a heavy ledge, a pale flat upper wall and an ornamental band; its position is approximate, so the match is probable, not certain. Estimated: five street bays of paired windows, storey heights, belts, cornice, colors, buff brick rear walls, court window counts, blank party walls, parapet, house tank size and its 104.6 m top, small roof units, planters and room lighting. Ornament is reduced to plain blocks and all lettering is omitted. 2024 and 2018 state orthophotos were viewed for roof layout by eye and were not traced or measured.",
+  "sources": [
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "terms": "reference-only",
+      "use": "New York State GIS overhead photo, 2024, exact day not checked. Shows an open terrace on the west and south, stepped pale bulkhead, round tan house tank, walled plant yard with a twin-fan cooling tower, and the light court toward 37 Wall Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2018/MapServer",
+      "terms": "reference-only",
+      "use": "2018 overhead photo. Confirms the same roof layout, terrace planters and separation from 37 Wall Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/Category:Wall_Street_Exchange_Building",
+      "terms": "reference-only",
+      "use": "Building name, BIN 1078991, 43-49 Exchange Place, Clinton & Russell, 1902-1903."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/Clinton_and_Russell",
+      "terms": "reference-only",
+      "use": "Architect's work list: Wall Street Exchange Building, 43-49 Exchange Place, 1903."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Manhattan_April_2022_032.jpg",
+      "terms": "reference-only",
+      "use": "Upward street view, probable match only. Banded base piers, deep openings, ledge, pale upper wall and ornamental band."
+    },
+    {
+      "kind": "reference",
+      "url": "https://data.cityofnewyork.us/d/ic3t-wcy2",
+      "terms": "reference-only",
+      "use": "DOB job filings for BIN 1078991. Address 43 Exchange Place, 25 storeys, house tank capacity, facade and roof work, residential conversion."
+    },
+    {
+      "kind": "reference",
+      "url": "https://data.cityofnewyork.us/d/xubg-57si",
+      "terms": "reference-only",
+      "use": "Facade safety filings for BIN 1078991. Brick masonry exterior walls."
+    },
+    {
+      "kind": "reference",
+      "url": "https://data.cityofnewyork.us/d/uf93-f8nk",
+      "terms": "reference-only",
+      "use": "City address points. 43 Exchange Place belongs to BIN 1078991 and 37 Wall Street to BIN 1078992."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 271533, BIN 1078991",
+      "use": "Site, plan outline, orientation, replacement anchor and roof height cross-check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 271533",
+      "use": "Matched roof faces for the main roof, bulkhead and plant yard outlines and levels, read from tile new-york/3/-3_-8/57.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000260014",
+      "use": "Lot address, two buildings on the lot, 26 floors and 1904 year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-cooling",
+      "record": "BIN 1078991, one 2120 polygon",
+      "use": "Cooling tower position, plan and bearing.",
+      "url": "https://data.cityofnewyork.us/d/x748-37q7",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}

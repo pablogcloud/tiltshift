@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/104-broad-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Former New York Telephone Bowling Green exchange, now Verizon, at 104 Broad Street. City tax records label the same lot 102 Broad Street. Measured from NYC data: outer walls, light court, bearing, 78.6 m setback ledge, plans of the attic and two cooling enclosures, and the 91.8 m enclosure tops. The separate footprint record gives a 90.9 m roof. Survey roof planes were moved 0.2 m along local +X and 0.95 m along local +Y to meet the footprint. Estimated by eye: storey heights, bay spacing, window sizes, stone courses, attic eave and hip slopes, fan sizes, small roof equipment, colours and lit rooms. The Pearl Street, west and court window layouts, court floor height, and street-level doors and louvres are not confirmed by a clear photo. No signs or lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1000016, DOITT 103784, base BBL 1000080044",
+      "use": "Lot-line outline, light court, bearing, replacement mask and 298.3 ft roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 103784, full-detail 3/-4_-8 building 22, 11 roof tiers",
+      "use": "Setback ledge, attic, roof and cooling enclosure outlines and levels.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "Manhattan BBL 1000080044, 102 BROAD STREET",
+      "use": "Lot address, telephone utility class and single building count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:104_Broad_Street,_Manhattan,_New_York,_US.jpg",
+      "terms": "reference-only",
+      "use": "May 2025 Water Street view: sixteen street-wall storeys, five triple bays and one end bay, limestone base and corner piers, gray cladding, set-back attic and metal cooling screen."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Manhattan_December_2025_103.jpg",
+      "terms": "reference-only",
+      "use": "December 2025 Broad Street view: single end window, paired bays, louvres and pale brick."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Manhattan_December_2025_106.jpg",
+      "terms": "reference-only",
+      "use": "December 2025 view of the Broad Street crown, string courses, dentilled attic and small roof antenna."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI overhead imagery, 2018, exact day not recorded: green metal hips around an open court, lower roof beside Broad Street, two framed fan enclosures, court bulkhead and hotel against the west wall. Visual check only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI overhead imagery, 2024, exact day not recorded: same roof, court and two fans remain, although the site is in shadow. Visual check only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://newyorkbefore.com/place.php?building=new_york_telephone_company_building",
+      "terms": "reference-only",
+      "use": "New York Telephone Company Building at 104 Broad Street, McKenzie, Voorhees & Gmelin, 1920, 17 floors."
+    },
+    {
+      "kind": "reference",
+      "url": "https://data.cityofnewyork.us/resource/w9ak-ipjd.json?bin=1000016",
+      "terms": "reference-only",
+      "use": "NYC DOB filings for BIN 1000016: house number 104, 17 existing stories, and a Verizon alteration permit issued in November 2026."
+    },
+    {
+      "kind": "reference",
+      "url": "https://forgotten-ny.com/2021/08/broad-street-financial-district/",
+      "terms": "reference-only",
+      "use": "Reader comment on the telephone exchange use and an air shaft above the lower floors. Unverified recollection."
+    }
+  ]
+}

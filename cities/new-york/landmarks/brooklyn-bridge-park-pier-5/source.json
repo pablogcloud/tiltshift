@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "id": "new-york/brooklyn-bridge-park-pier-5",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of the Pier 5 sports deck as it stands in the 2024 city orthophoto. Measured: deck outline, orientation, courtyard edge and 1.98 m deck elevation from the NYC hydrography structures survey. Published facts: 30 ft promenade, three fields, 30 light poles, and 60 floodlights with 30 downlights from the 2020 renovation request. Estimated: field markings use common soccer sizes, 90 by 54 yd for the three fields and 114 by 74 yd for the shared one. Shed bays, wall height 1.65 m, steel header 6.6 m, light poles 9.4 m, benches, bleachers, goals, view finders and fish tables are judged by eye. The 26 fabric sails installed in 2012-2013 appear in the 2014 orthophoto but not in 2018, 2022 or 2024, so they are left out. The east promenade ramps up to 0.9 m to meet the map's shore deck, which follows coarse terrain. The picnic peninsula, playgrounds, gatehouse (BIN 3425828) and marina are outside this model and stay on the map. The base map's lawn and pier surface are cleared only under the modeled deck. 10,695 triangles near and under 4,000 far. No signs, lettering or logos.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "Hydrography Structures source_id 19280000197.0 (elevation 6.5 ft)",
+      "use": "Pier 5 deck outline, deck orientation, courtyard opening edge and placement",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "use": "Overhead photo, New York State ITS Geospatial Services, spring 2024. Three north-south fields with a larger orange field across the western two, pale blue headers on the north and south walls, 14 light poles on each long side and two on the east, bleachers, open courtyard and no shade sails. Viewed only, not traced.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2014/MapServer",
+      "use": "Overhead photo, spring 2014. Thirteen sails on each long side, compared with the 2018, 2022 and 2024 services from the same publisher where they are absent.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20200701101",
+      "use": "2020 turf renovation request. Fixture counts, 30 ft apron, blue steel shed structure, reinstalled sports netting and removal of 52 uplights.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.brooklynbridgepark.org/places-to-see/pier-5",
+      "use": "Identity, current public use, 30 ft perimeter promenade, three view finders, bleachers and benches.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.brownstoner.com/brooklyn-life/inside-pier-five-at-brooklyn-bridge-park",
+      "use": "Concrete walls and piers, blue posts, paired floodlights on leaning arms, mesh railing and fish cleaning tables in the 2012 photos. Viewed only.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.pr.com/press-release/524347",
+      "use": "Count and position of the 26 former shade sails.",
+      "terms": "reference-only"
+    }
+  ]
+}

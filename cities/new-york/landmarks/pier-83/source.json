@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "id": "new-york/pier-83",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 83, the Circle Line passenger pier at the foot of West 42nd and 43rd Streets: the two-storey terminal, the open lower deck and the parking deck above it. Measured from city data: the pier outline (about 218 m long and 24 m wide, with a wider lower apron), its -29 degree axis, the terminal outline (about 17 by 24 m) and its 9.56 m roof height. The two pier records differ by 5.5 m in elevation, which is used as the height of the upper deck above the lower one. Both are drawn from the map's flat shore level. Estimated from photos and the overhead view: storey heights, canopy and roof overhangs, window and column spacing, the oval roof screen (about 11 by 17 m, 4 m tall), flagstaffs to about 22 m, flue, ramps, parapets, lamps, piles, parked cars, colors and night lighting. The sign panels, disc and roof screen are blank. The statue artwork, skyline cutouts, lettering and logos are left out, and the small flags are plain colors. Boats, floating docks and the public street are not included. The model replaces only the terminal's generated building, BIN 1027181.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1027181, DOITT ID 1156850, BBL 1011070014",
+      "use": "Terminal outline, 9.56 m roof height, 1967 construction year and replacement mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12280000048.0 and 12280000079.0",
+      "use": "Pier outline, axis and the 5.5 m difference between the two recorded deck elevations.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/20/394050/308740",
+      "use": "City of New York 2024 orthophotography, zoom 20, columns 308734 to 308743 and rows 394045 to 394053. Capture day not stated. North-up visual check only: parking deck along the whole pier, two ramp openings near the terminal, dark flat terminal roof with an oval open screen, flue behind the roof, stalls along both edges, boats on both sides."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://studioparametric.com/projects/architecture/circle-line-pier-83/",
+      "use": "2023 project page and photo. Two storeys, dark green fascias, band of upper windows, white oval roof screen, flags and disc sign, and the central entry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Circle_Line_(5049892774).jpg",
+      "use": "Front view. Order of canopies, window band, roof screen, tall flagstaffs and pale brick."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Circle_Line_Cruise_Sightseer_XII_01_(9443712422).jpg",
+      "use": "Rear of the terminal, brown flue, ribbed concrete parapet and pale rooms on the lower deck."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:At_New_York_City_2023_071.jpg",
+      "use": "2023 view along the south side. Open lower deck, columns, apron railing, timber piles, parapet and lamp posts."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/44-wall-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "44 Wall Street, historically the Bank of America Building, by Trowbridge & Livingston. The office tower fills the William Street end of its block between Wall and Pine Streets. Measured from city data: outline, stepped plans, roof levels and two bulkheads up to 105.9 m. The roof survey was moved about 0.9 m to register with the footprint. Counted from photos: Pine Street bays grouped 2-3-2-1, eleven brick floors between the stone base and first upper course, two more below the terrace, and three pilastered floors above. Estimated by eye: storey heights, base openings, cornice depths, window sizes, arch widths, finials and cooling tower size. The William Street column count (22), the Wall Street grouping, the east arcade and the southern crown are inferred from the Pine Street end, because no clear frontal photo was found. Night rooms are invented. Signs are omitted. Interior renovation announced in 2026 does not change the modeled exterior.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 703179, BIN 1001017, base BBL 1000430001",
+      "use": "Position, exact outline, bearing and replacement centroid. Survey roof height 327.8 ft (99.9 m).",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000430001",
+      "use": "Lot address 44 WALL STREET, one building, 24 floors, built 1927.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 703179, tile 3/-3_-7, building 21, 14 roof faces",
+      "use": "Setback plans and roof levels near 65, 80.5, 81.8, 84.5, 88.1, 96.7, 99.5, 105.1 and 105.9 m.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:40_Wall_Street_(141913593).jpeg",
+      "terms": "reference-only",
+      "use": "2009 view of the Pine Street end. Checked brick color, 2-3-2-1 window groups, stone courses, pilasters, canted corners, arched crown and corner balls."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:William_Street,_Financial_District,_New_York_City_5_crop.JPG",
+      "terms": "reference-only",
+      "use": "2015 view from the north. Checked floor count, stone base, corbelled course and domed terrace finial."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:William_Street,_Financial_District,_New_York_City_3.JPG",
+      "terms": "reference-only",
+      "use": "2015 view from the north. Checked limestone base courses and paired sash windows."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Manhattan_June_2026_09.jpg",
+      "terms": "reference-only",
+      "use": "June 2026 view along William Street. Checked that the brick walls and limestone base still stand. Maintenance ropes hang on the William Street side and are not modeled."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/Category:44_Wall_Street",
+      "terms": "reference-only",
+      "use": "Building identity, Bank of America Building alias and architect."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.gcomfort.com/wp-content/uploads/2022/03/44-Wall__Spec-Sheet.pdf",
+      "terms": "reference-only",
+      "use": "Manager specification sheet. Checked corner location, 24 stories, 1927 date, floor size steps and two-cell rooftop cooling tower."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Provider NYC OTI, 2024 orthophoto, exact flight date not stated. Observed narrow pale terraces on three street sides, a brown L-shaped deck at the Pine and William corner, two cooling fans south of it, a second brown deck, pale bulkheads, and a dark court beside 40 Wall Street. The 2022 edition shows the same layout. Viewed by eye only, no tracing or pixel measurement."
+    }
+  ]
+}

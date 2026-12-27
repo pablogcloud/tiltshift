@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/pier-4-beach",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 4 Beach and Bird Island. The tidal outline and river bulkhead follow city planimetric records. Ground relief, the cove and ten tree crowns come from 2017 lidar. The map's shore is flat, so beach heights are compressed to one fifth, while the island above 0.7 m keeps 92% of its relief. Estimated: individual rocks, shrubs, grasses, tree species, timbers, granite block sizes, the fence line, wall height above grade and the positions of three tide pools. Sand width varies with the tide. The ruined steel transfer bridge and its fender racks west of the island are left out because the park announced their demolition for October 13 to December 1. The notice was seen only in a search index, without a year, and completion is unconfirmed. The osprey platform is also left out because the pole seen in 2017 lidar stood on those racks and no current position was found. Sign panels are omitted. No lights are modeled because none were identified on the beach. The park path, Pier 3, Pier 5 and the marina remain on the map. The close version is over the 17,000 byte guide because irregular armor stones and planting share little geometry. Both triangle counts stay well inside their limits.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-shore",
+      "record": "Source ID 21390000003.0, segment within 75 m of 40.69665 N, 73.99954 W",
+      "use": "Tidal outline of Bird Island, the sand spit and the adjoining rock shore.",
+      "url": "https://data.cityofnewyork.us/d/59xk-wagz",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "Source ID 19282000227.0",
+      "use": "Position, length and elevation of the remnant bulkhead on the river side of Bird Island. Neighbouring records 19280000197.0 and 19280000052.0 checked for overlap.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-water",
+      "record": "Source ID 21260000005.0, East River, same extent",
+      "use": "Confirm which side of the shoreline is tidal water.",
+      "url": "https://data.cityofnewyork.us/d/pjs3-c3z5",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-lidar",
+      "record": "20170504_982192.copc.laz, returns within 75 m of the site. Class 2 ground, class 1 crowns",
+      "use": "Ground heights on a 4 m grid, the cove edge, and position and height of ten tree crowns.",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/index.html",
+      "terms": "NOAA-9306",
+      "termsUrl": "https://www.fisheries.noaa.gov/inport/item/64728"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York 2024 orthophoto, inspected straight down. Teardrop island ringed with rock, brushy crown, sand spit to the path, cove on the south side, granite edging, broken bulkhead on the river side and ruined transfer bridge beyond it. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York 2018 orthophoto. Compared the same features in leaf and the wider sand at a different tide."
+    },
+    {
+      "kind": "reference",
+      "url": "https://brooklynbridgepark.org/park/pier-4-beach",
+      "terms": "reference-only",
+      "use": "Identity, open status, sand beach, salvaged setting, tide pools and Bird Island offshore. Photos checked for rocks, timbers, granite blocks and slatted fence."
+    },
+    {
+      "kind": "reference",
+      "url": "https://brooklynbridgepark.org/places-to-see/bird-island/",
+      "terms": "reference-only",
+      "use": "Bird Island is an inaccessible preserve made from the remains of a railroad float transfer bridge, planted with salt-tolerant shrubs, grasses and trees."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.brooklynbridgepark.org/park-alerts-closures/",
+      "terms": "reference-only",
+      "use": "A search index of this page reported that the transfer bridge behind Bird Island would be demolished between October 13 and December 1. The notice and its year were no longer on the live page on 2026-12-27."
+    }
+  ]
+}

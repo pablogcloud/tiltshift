@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/pier-9b",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 9B at the Brooklyn Marine Terminal in Red Hook: the finger pier and its single long shed. It is the pier between Pier 9A, which has no shed, and Pier 10. The model supplies the pier deck and replaces one generated building, BIN 3397715. Condition: Piers 9A and 9B were condemned in September 2023. The shed stands in the city's 2024 aerial and the city record still lists it as constructed. No report of its removal was found by the check date, but no 2026 view of the pier was found either. Most of the west-end apron is present in the older lidar and missing in the 2024 aerial, so it is drawn as an open gap with two remnants of the outer edge. Measured: shed plan 208.2 by 79.6 m, bearing, deck outline, three equal gables, eaves 7.35 m, ridges 11.95 m and ventilator tops about 13 m above the deck, apron ramps, and the positions of most roof ventilators and pipes. The deck sits at its surveyed level of 2.66 m, and both aprons slope down to the yard. The map draws the river sloping up toward the shore, so less of the piles shows there than on site. Estimated: the size, number and spacing of cargo doors, skylight spacing, roof patches, remnants of the west apron, piles, curbs, mooring posts, roof stairs, work lights and colors. Photos show light blue siding, darker blue doors and a gray base on parts of the south-east corner and north side only. The doors on the end walls are assumed. Left out: containers, trailers, cranes, ships, yard buildings, signs and lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3397715, DOITT 1206054",
+      "use": "Shed outline, position and 42.7 ft maximum roof height; tight replacement mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 19280000040",
+      "use": "Pier deck outline, bearing and landward edge; pier cut.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT, octree nodes to depth 9 over Pier 9B",
+      "use": "Eaves, ridges, valleys, deck and apron levels, roof ventilators and pipes, apron ramps.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, City of New York 2024 orthophoto: three parallel gables, a row of translucent panels on each slope, ventilators along the middle ridge, a cross joint, two roof stairs, patched north slopes, and open water where most of the west apron stood."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Redhook_pier_Kane_St_crane_from_Buttermilk_ferry_jeh.jpg",
+      "terms": "reference-only",
+      "use": "June 2015 view past Pier 9A: light blue north wall, darker blue doors, pale roof."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Red_Hook_Container_Terminal_New_York_September_2016_001.jpg",
+      "terms": "reference-only",
+      "use": "September 2016 view of the shed's south-east corner: light blue siding, gray base, a tall narrow blue door and a pile-supported deck edge."
+    },
+    {
+      "kind": "reference",
+      "url": "https://redhookwaterstories.org/exhibits/show/rhct/rhct",
+      "terms": "reference-only",
+      "use": "Identity: a long shed on Pier 9B, none on Pier 9A, and both piers condemned in September 2023."
+    },
+    {
+      "kind": "reference",
+      "url": "https://edc.nyc/sites/default/files/2025-10/NYCEDC-Brooklyn-Marine-Terminal-Vision-Plan-09-30-2025.pdf",
+      "terms": "reference-only",
+      "use": "Status: Piers 9A and 9B condemned, with a replacement pier proposed."
+    }
+  ]
+}

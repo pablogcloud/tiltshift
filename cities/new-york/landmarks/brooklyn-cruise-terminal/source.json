@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "id": "new-york/brooklyn-cruise-terminal",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Brooklyn Cruise Terminal at Pier 12, Red Hook: the long three-gabled shed, the boarding house and two rolling gangways at its landward end, the front canopy and the pier deck. Measured from city survey data: the shed outline (213.6 by 79.6 m), the boarding house outline, their bearing, roof heights of 12.38 m and 13.17 m, and the pier outline, which is drawn about 0.6 m wider to cover the map's shore strip. The deck stands 0.35 m above the map's street, lower above the water than the real one, so that it meets the forecourt. Estimated from photos and the overhead view: eave height, the change from brown to bare metal roofing, ventilator and skylight positions, glazing, canopy, doors, columns, the lift and stair blocks, gangway size and parked position, fenders, piles, the corner mast, colors and night lighting. The open water inside the north corner is simplified from the overhead view. The harbor side and the basin end are less well documented, so their door rhythm is estimated. Left out: ships, barges, the ferry landing, movable shore power equipment, the separate bus shelters in the forecourt, and every sign, emblem and letter. The round panel in the front gable stays blank.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3398756 (DOITT 554744) and BIN 3398755 (DOITT 1022440)",
+      "use": "Plan outlines, placement, bearing and roof heights of the terminal shed and boarding house, and their replacement masks.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 19280000035.0",
+      "use": "Pier 12 deck outline and bulkhead edge.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, City of New York 2024 orthophoto: three long gables with ridges along the pier, brown roofing on about two thirds and bare metal with broken skylight rows toward the basin, ridge ventilators, boarding house and two gangways at the landward end, front canopy, and the narrow walkway around open water at the north corner. The ship and barges are left out."
+    },
+    {
+      "kind": "reference",
+      "url": "https://cruise.nyc/brooklyn-terminal",
+      "terms": "reference-only",
+      "use": "Operator page and recent aerial photos of the terminal in use: glazed middle gable, white walls, blue trim, canopy, boarding house and doors."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.adelte.com/project/new-york-brooklyn-cruise-terminal/",
+      "terms": "reference-only",
+      "use": "Maker page with photos: two rolling gangways with white trusses and teal glass, open upper gallery, round columns, ridge ventilators, fender piles and floating fenders."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:QM2_Brooklyn_Cruise_jeh.JPG",
+      "terms": "reference-only",
+      "use": "Landward front seen from the water: white gables, blue bargeboards, glazing and corner mast."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/Brooklyn_Cruise_Terminal",
+      "terms": "reference-only",
+      "use": "Name, Pier 12 location, conversion of a 1954 freight terminal and opening on April 15, 2006."
+    }
+  ]
+}

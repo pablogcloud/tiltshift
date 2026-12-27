@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "id": "new-york/dumbo-ferry-landing",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "The floating DUMBO/Fulton Ferry landing for NYC Ferry: barge, two bow-loading ramps, gangway, small fixed landing with its gate, six anchor piles and seven fender piles. The berth moved here from Pier 1 in Brooklyn Bridge Park and opened on June 19, 2021. The historic Fulton Ferry pier is excluded and stays in the city survey. Measured: the city survey outline gives a barge of 33.52 by 9.76 m, a gangway strip 3.4 m wide and 17 to 18 m long, their position, and an orientation of 36.38 degrees south of east. Estimated by eye from photographs: pile positions, diameters and heights (about 7.4 m for anchor piles and 8.2 m for fender piles above the river), ramp positions and slopes, truss depth, lifting frames, railings, gate, lamps, deck equipment, colors and night lighting. The survey deck elevation is 5.687 ft (1.73 m). The barge deck is drawn at 0.85 m and the fixed landing at 0.8 m because the map draws the neighboring pier almost level with the river. The 2021 design drawing states a 110 by 32 ft barge, which agrees with the survey, and a 70 ft gangway. The gangway is drawn shorter, about 17 m, to fit between the surveyed barge and pier edges. Left out: ferries, the former Bargemusic barge, which was removed in January 2025, and all signs, lettering and logos. Sign panels are blank. A mask removes only the survey slab of this barge and gangway, up to the shared pier edge. The site was checked against the 2022 and 2024 state orthophotos and a January 2026 street photo. No later close view of the barge was found.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 0.0, feat_code 2800, status New, elevation 5.687 ft, area 4167.66 sq ft, centered near -73.9957, 40.7036; and source_id 21280000008",
+      "use": "Barge and gangway outline, position and orientation from the first record. Fulton Ferry pier outline from the second, only to find the shared edge and keep the pier unmasked.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYS ITS Geospatial Services orthoimagery, spring 2024: open barge deck without a canopy, two pale ramps over the upriver edge with lifting frames, two anchor piles at the river end, two on the downriver side and one near each upriver corner, fender piles in rows of two, three and two, and a gangway meeting the pier edge."
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2022/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYS ITS Geospatial Services orthoimagery, 2022: same barge, ramps, gangway and piles with no ferry docked, including the raised waiting deck."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.brooklynpaper.com/wp-content/uploads/2021/04/2021-04-05-BBP-DUMBO-Construction-1.pdf",
+      "terms": "reference-only",
+      "use": "NYCEDC presentation of April 5, 2021: stated barge size, gangway length, two slips, six anchor piles and seven fender monopiles. Facts only, nothing traced."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.amny.com/nyc-transit/nyc-ferry-dumbo-reopens-brooklyn/",
+      "terms": "reference-only",
+      "use": "Move from Pier 1 to Fulton Ferry Landing, opening date, bowed aluminum gangway, tilted ramps, black fender piles and blue-gray gate in June 2021."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_Park_td_(2026-01-18)_005_-_Fulton_Ferry_Landing,_High_Tide.jpg",
+      "terms": "reference-only",
+      "use": "Tall dark piles and the gate frame still in place on January 18, 2026."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/Bargemusic",
+      "terms": "reference-only",
+      "use": "The neighboring concert barge was towed away in January 2025, so it is not shown."
+    }
+  ]
+}

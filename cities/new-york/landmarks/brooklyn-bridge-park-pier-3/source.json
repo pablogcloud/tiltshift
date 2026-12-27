@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "id": "new-york/brooklyn-bridge-park-pier-3",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Brooklyn Bridge Park Pier 3 as opened in July 2018: the deck and its two shore bridges, perimeter promenade, raised garden with central lawn, paths, hedge labyrinth, open plaza, picnic grove and the retained steel frame of the former warehouse. It replaces only the plain survey pier deck. Pier 2, the shore, the Greenway Terrace, the berm and the marina stay with the base map. Measured: the outline, bridge positions and orientation come from the city pier record (about 19,100 square metres, survey elevation 8.28 ft, about 2.5 m). The deck is drawn 1.5 m above the map's local ground, and the bridges slope to 2.28 m at the north and 0.55 m at the south, because the map's shore differs from the real one. Estimated by eye from the overhead view and photos: garden, lawn, path, bed and labyrinth shapes, the 0.55 m garden rise, mound heights, the 6.6 m steel frame and its 6 m post spacing, railings, lamps, benches, tables, logs, bollards, piles, colors and night lighting. Trees are representative: the city tree data has no points on the pier, so positions, heights and species mix are invented to match the visible groves, with fewer trees than the 550 reported. The labyrinth uses generic hedges, bollards and a plain curved seat. Its designed play pieces, such as the sound dishes and kaleidoscope, are left out, as are signs and lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 19280000052",
+      "use": "Outline of the Pier 3 deck and its two shore bridges, orientation, survey deck elevation and placement.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC OTI 2024 orthophoto (exact capture day not stated): plaza at the northwest, picnic grove at the southwest, central lawn with planted lobes, dark looping paths, labyrinth along the north side, long pale steel frames on the north and south sides and part of the west, and two shore bridges."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.architecturalrecord.com/articles/14745-pier-3-at-brooklyn-bridge-park-by-michael-van-valkenburgh-associates",
+      "terms": "reference-only",
+      "use": "Retained warehouse steel frame and exposed concrete perimeter deck used as a promenade."
+    },
+    {
+      "kind": "reference",
+      "url": "https://brooklynbridgepark.org/press-releases/brooklyn-bridge-park-opens-pier-3/",
+      "terms": "reference-only",
+      "use": "Opening date, five acre size, bowl-like lawn, locust logs, movable furniture, plaza and labyrinth contents."
+    },
+    {
+      "kind": "reference",
+      "url": "https://brooklynbridgepark.org/places-to-see/pier-3/",
+      "terms": "reference-only",
+      "use": "Identity, list of areas and current public opening."
+    },
+    {
+      "kind": "reference",
+      "url": "https://brooklynbridgepark.org/places-to-see/pier-3-greenway-terrace/",
+      "terms": "reference-only",
+      "use": "Number of trees, lawn size and plaza size, and the separate upland terrace that is excluded."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.6sqft.com/brooklyn-bridge-parks-five-acre-pier-3-opens-with-an-interactive-labyrinth-and-moveable-furniture/",
+      "terms": "reference-only",
+      "use": "Three 2018 photos: pale blue steel frame, tall galvanized lamps, dark paths, gravel, hedges, bollards and evergreen groves around the lawn."
+    }
+  ]
+}

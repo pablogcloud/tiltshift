@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/99-john-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original rendering of the 1933 Insurance Company of North America Building, now 99 John Deco Lofts, with its Gold Street annex. Measured from NYC data: ground outline, chamfered corners and survey roof tiers at 17.8, 23.0, 46.5, 74.8, 79.0, 92.9, 100.6 and 103.5 m. Corners are tidied onto shared lines and the 79 m shoulders are fitted to whole bays. The survey top of 103.5 m is kept over the footprint field of 337 ft (102.7 m). PLUTO's 2003 year reflects the condominium lot, not construction. Estimated: the narrow 42.9 m first setback seen in photos, 7.4 m base, 18.6 m annex parapet, floor and bay spacing, terrace parapets, rear and courtyard windows, roof enclosure, vents, planting, flag, doors, colors and room lighting. Sign panels are blank. Overhead photos were compared by eye and never measured. Near 9,420 triangles and 11,161 bytes, far 1,358 triangles and 4,851 bytes.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 515967, BIN 1087867, base BBL 1000760011",
+      "use": "Site, exact ground outline, street alignment, chamfered corners and 337 ft roof cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000767502",
+      "use": "Lot address 99 JOHN STREET, 25 floors, one building",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 515967, new-york/3/-3_-7/106",
+      "use": "Roof polygons and heights for the annex, setbacks, shaft and penthouse, plus the survey anchor for replacement",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2018/MapServer/export?bbox=-74.0068,40.7078,-74.0052,40.7088&bboxSR=4326&imageSR=2263&size=1300,1080&format=png&f=image",
+      "use": "NYS ITS 2018 overhead photo. Checked the L-shaped shaft, stepped street terraces, two-level penthouse, courtyard toward Gold Street, planted terraces and the adjoining 15 Cliff Street roof. Visual check only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer/export?bbox=-74.0068,40.7078,-74.0052,40.7088&bboxSR=4326&imageSR=2263&size=1300,1080&format=png&f=image",
+      "use": "NYS ITS 2024 overhead photo. Confirmed the same setbacks and penthouse and noted a low enclosure on the east side of the main roof and small rooftop units. Visual check only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/99_John_Street",
+      "use": "Original name, 1932-33 construction, architects Shreve, Lamb & Harmon, five setbacks, two-story penthouse, four-story Gold Street annex, granite and limestone base, chrome-nickel strips."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://npgallery.nps.gov/AssetDetail/NRIS/99001425",
+      "use": "National Register identity and address of the Insurance Company of North America Building at 99 John Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/99-john-street/11951",
+      "use": "Reported 338 ft height and 28 floors, compared with city records."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Jul_2026_25.jpg",
+      "use": "2026 condition of the John and Gold corner. Checked two-bay chamfer, nine window rows below the first setback, dark fluted spandrels and bright strips."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Jul_2026_34.jpg",
+      "use": "2026 condition of the John and Cliff corner. Checked chamfered entrance, fluted base, continuous piers and sharp upper corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Jul_2026_16.jpg",
+      "use": "2026 view of the Gold Street annex. Checked three window rows over the shopfronts, plain parapet and rooftop vents."
+    }
+  ]
+}

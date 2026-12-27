@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/evening-post-building",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Horace Trumbauer's 1926 headquarters for the New York Evening Post, now the Post Towers apartments. The usual address is 75 West Street. The tax lot label is 71 West Street, and 110 Washington Street is another entrance. Measured: footprint, bearing, light court, setback outlines and roof altitudes (street wings 28.8 to 33.4 m, shafts near 54.7 m, shoulders 63.9 m, south tower 70.7 m, west tower 73.4 m, rooftop enclosure 77.0 m). Small jogs in the survey are squared up and edges are fitted to the footprint. Estimated by eye: storey spacing, bay widths, base openings, entrance positions, parapet and corner-pier heights, tank size and height, small rooftop units and all colours. Ceramic friezes are reduced to plain blue and gold diamonds. Canopies are blank and all lettering is omitted. Lit rooms are illustrative. In the 2022 overhead view parts of the east side are bright and the court is in deep shade, so equipment there is approximate.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001060, DOITT 133622, NYC Open Data API objectid 221522",
+      "use": "Site, exact outline, bearing, year 1926, ground elevation 7 ft and roof height 240.07 ft.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000550014",
+      "use": "Lot address 71 West Street, 18 floors, year built 1926.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 133622, 21 matched roof faces, New York tile 3/-4_-7 building 46",
+      "use": "Setback outlines and roof altitudes from 10.8 to 77.0 m, light court, upper towers and rooftop enclosure.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2022 orthoimagery, inspected at zoom 20. Round tank east of centre on the west tower, court open to Carlisle Street, equipment on the central roof and stepped terraces. The 2018 and 2024 editions were also viewed, with heavy shade in 2024."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/New_York_Evening_Post_Building",
+      "terms": "reference-only",
+      "use": "Name, architect, 1926 date, 75 West Street address, setbacks from the seventh floor and U-shaped light well."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.newyorkitecture.com/tag/post-towers/",
+      "terms": "reference-only",
+      "use": "Post Towers name, 1998 residential conversion and restored terra cotta crown."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.skyscrapercenter.com/building/post-towers/24940",
+      "terms": "reference-only",
+      "use": "Former names, including 110 Washington Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/financial-district/post-towers-75-west-street/review/5163",
+      "terms": "reference-only",
+      "use": "Brown brick over a limestone base and coloured terra cotta at the upper setbacks."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.newyorkitecture.com/wp-content/gallery/Post%20Towers/O5A3188_resize.jpg",
+      "terms": "reference-only",
+      "use": "West Street bay and floor counts, low wings and entrance."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.newyorkitecture.com/wp-content/gallery/Post%20Towers/O5A3200_resize.jpg",
+      "terms": "reference-only",
+      "use": "Crown corners, arched bays and ceramic friezes."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.newyorkitecture.com/wp-content/gallery/Post%20Towers/2014-03-16-10-44-37-0094_resize.jpg",
+      "terms": "reference-only",
+      "use": "Washington Street massing and base openings."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.newyorkitecture.com/wp-content/gallery/Post%20Towers/2014-03-16-10-47-24-0101_resize.jpg",
+      "terms": "reference-only",
+      "use": "South tower, blue-green rooftop enclosure and east arcade."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.newyorkitecture.com/wp-content/gallery/Post%20Towers/2014-03-18-12-21-05-0003_resize.jpg",
+      "terms": "reference-only",
+      "use": "Granite plinth, tall base windows and Washington Street portal."
+    }
+  ]
+}

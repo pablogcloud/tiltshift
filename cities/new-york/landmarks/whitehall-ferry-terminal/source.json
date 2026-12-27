@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/whitehall-ferry-terminal",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original simplified model of the 2005 Whitehall Terminal and its three slips, with street level set 2.5 m above the survey datum. Measured: the building, plaza canopy and awning outlines from the city footprint; the fender rack outlines from the city hydrography structures; and heights from 2014 USGS lidar, including the sloping hall roof plane, canopy deck, headhouse roof, end towers, folded solar canopy, awnings, plant enclosure, roof vents, west tower mast and fender tops. Estimated: wall panel and mullion spacing, facade band heights below the awnings, slip openings and depth, transfer bridges and aprons, ground floor wall setback, canopy supports, columns, pile positions, navigation lights, materials and night lighting. The map's flat pier decks remain inside the fender racks, with illustrative piles standing on them and small water surfaces covering the mapped shore at the slip mouths and rack edges. The outside stair to the plaza terrace is omitted. The raised sign over the entrance is reduced to a blank carrier. No lettering, logos, public art, ferries or the neighboring Battery Maritime Building are modeled.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1085792, DOITT ID 996023",
+      "use": "Building outline, plaza canopy outline, slip awnings and site position",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12281000006, 12281000007, 12281000008, 12281000105",
+      "use": "Outlines of the four timber fender racks",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT, 2014 returns within 70 m west, 110 m east, 170 m south and 115 m north of the site",
+      "use": "Roof plane, eaves, headhouse, towers, canopy, awnings, plant, vents, mast and fender rack heights",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC orthoimagery 2024, City of New York. Overhead photo from the 2024 citywide orthoimagery. The service gives no exact day. Checked the pale sloping hall roof with scattered vents, end towers, central plant enclosure with a two-fan cooling unit, divided solar strip that bends with the harbor front, three awnings over three slips, four timber racks and the hooked plaza canopy with its long northwest tail. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Staten_Island_Ferry_Whitehall_Terminal_(48126534661).jpg",
+      "use": "Staten Island Ferry Whitehall Terminal (48126534661), Wikimedia Commons. North face: green glass hall with pale mullions, curved steel canopy edge, and recessed doors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Staten_Island_Ferry_Whitehall_Terminal_photo_Don_Ramey_Logan.jpg",
+      "use": "Aerial view by Don Ramey Logan, Wikimedia Commons. Harbor front: three slips, corrugated steel, glazing and blue panel bands, awnings, open terrace and solar canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:South_Ferry_slip_1.JPG",
+      "use": "South Ferry slip 1, Wikimedia Commons. Slip bay layout, orange awning edges, dark door band, raised aprons, timber rack and evening lighting."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:SI_Ferry_Docking_Manhattan.JPG",
+      "use": "SI Ferry Docking Manhattan, Wikimedia Commons. Round terrace columns, corrugated walls and vertical timber planks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/Staten_Island_Ferry_Whitehall_Terminal",
+      "use": "Staten Island Ferry Whitehall Terminal, Wikipedia. Identity, 2005 reopening, three slips, glass and corrugated steel facade and rooftop solar panels."
+    }
+  ]
+}

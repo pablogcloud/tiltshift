@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "id": "new-york/dock-72",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of Dock 72 (1 Dock 72 Way, 63 Flushing Avenue), completed in 2019 on a pier at the Brooklyn Navy Yard. Measured from the city footprint record: position, orientation, 162.62 by 26.66 m plan and 80.16 m maximum height. Estimated: 11 m to the underside of the framed floors, 13 framed floors of 4.42 m, 17 bays per long side, setback depths, penthouse and rooftop plant sizes, and all facade profiles. Floor counts, bay counts and the frame pattern were read by eye from photographs of the south-west side. The north-east side repeats that pattern as an assumption. No sign lettering, pier deck, ferry landing, ships or separate structures are included.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3426946 (DOITT 1290951)",
+      "use": "Site position, plan outline, orientation, year and 263 ft maximum height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 0.0, feature 2800, status New, 3,857 sq ft",
+      "use": "Site check only. This landing off the pier tip stays in the city survey layer. The model adds no landing or pier deck.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYS ITS Geospatial Services natural color orthophoto, spring 2024. Overhead check: completed building, two-bay lowest bay terrace, three further steps, planters, inset penthouse, narrow bulkhead, three-fan cooling plant, separate enclosure at the Navy Yard end and one step there. Not traced or measured."
+    },
+    {
+      "kind": "reference",
+      "url": "https://s9architecture.com/dock-72/",
+      "terms": "reference-only",
+      "use": "Architect project page and photographs. V-shaped columns, terraced setbacks, gridded frame, 16 stories, bay and floor counts, frame pattern on the south-west side, red spandrels and materials."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.brownstoner.com/development/wework-brooklyn-navy-yard-development-dock-72-rudin-s9-architecture-63-flushing-avenue",
+      "terms": "reference-only",
+      "use": "2018 construction visit. Navy Yard end blocks, red undersides, lobby set behind the columns and raised ground floor."
+    },
+    {
+      "kind": "reference",
+      "url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?bin__=3426946",
+      "terms": "reference-only",
+      "use": "DOB filings for BIN 3426946 at 1 Dock 72 Way. Building identity, 17 filed stories and 257 or 266 ft proposed height, compared with the 263 ft surveyed roof."
+    }
+  ]
+}

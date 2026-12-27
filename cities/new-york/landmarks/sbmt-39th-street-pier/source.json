@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "new-york/sbmt-39th-street-pier",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of the solid-fill 39th Street Pier at South Brooklyn Marine Terminal in its late 2026 working state. Measured: site position and the six quay corners, from the NYC shoreline survey (about 322 m along the south bulkhead and 214 m across the offshore face). The two sheds seen in 2024 aerial photos are gone from the current city footprints and are left out. Published figures: planned crane pads of 303 by 150 ft and 427 by 79 ft, the new south bulkhead face about 6 ft outside the old sheeting, cone fender panels of 14 by 5.2 ft, and 379 ft rotor blades. Estimated: deck height above the map ground, pad positions along each quay, fender and bollard spacing, haul roads, seven 30 m light masts and the mooring point with its walkway off the north corner. The ring crane is a simplified SGC-140 with a 43.6 m outside diameter. Its 118 m boom is one of several published lengths, and the length used in Brooklyn was not confirmed. Its place on the west pad, boom angle, heading, mast, ballast and hook are estimates. The fabric warehouse is an estimate of one bright roof seen in satellite images, based on the membrane sheds in the 2022 plan. Two stacks of three blades represent storage that changes with each delivery. A dark area in the middle of the yard could not be identified and is not modeled. Ships, off-pier buildings and lettering are left out. Overhead review: the clearest permitted photo is the spring 2024 state orthophoto, before demolition. The 2025 state services returned blank images here, so the current layout was checked against 10 m Sentinel-2 images from July to December 2026, which cannot confirm small details.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-shore",
+      "record": "Shoreline source_id 19390000017.0, bulkhead vertices around the solid fill at the foot of 39th Street",
+      "use": "Pier outline, corners and site position",
+      "url": "https://data.cityofnewyork.us/d/59xk-wagz",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "Selection within 40.6530-40.6625, -74.0230 to -74.0040, read 2026-12-27. No current record on the pier",
+      "use": "Confirm that the former sheds are gone and no building mask is needed",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "kind": "reference",
+      "terms": "reference-only",
+      "use": "NYS ITS orthoimagery, 2024. Overhead photo opened and inspected. Provider NYS ITS Geospatial Services, 2024 flight, exact date not recorded. Shows the stepped north side, open offshore apron, high-mast lights and sheds that predate the rebuild. No pixels measured or traced."
+    },
+    {
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20261120T155549_R054_T18TWL_20261120T175858",
+      "kind": "reference",
+      "terms": "reference-only",
+      "use": "Copernicus Sentinel-2 L2A via Microsoft Planetary Computer. Overhead condition check, images of 2026-07-25, 08-29, 10-26, 11-20, 12-02 and 12-17. Sheds absent, pale open yard, yellow crane at the west quay, bright roof near 39th Street, mooring point off the north corner. No dimensions taken."
+    },
+    {
+      "url": "https://www.boem.gov/sites/default/files/documents/renewable-energy/state-activities/_SBMT_EAF_20221024.pdf",
+      "kind": "reference",
+      "terms": "reference-only",
+      "use": "BOEM, Environmental Analysis of the South Brooklyn Marine Terminal, October 2022. Facts only: solid fill, pad and fender dimensions, bulkhead work, blade storage north and south, membrane sheds and high-mast lighting. Plans not copied."
+    },
+    {
+      "url": "https://www.sunsetpost.org/en/stories/empire-wind-begins-assembling-massive-offshore-turbines/",
+      "kind": "reference",
+      "terms": "reference-only",
+      "use": "Sunset Post, Empire Wind begins assembling massive offshore turbines. Facts only: tall yellow SGC-140 ring crane at the terminal and 379 ft blades delivered in May 2026."
+    },
+    {
+      "url": "https://www.sarens.com/media/20201111/83328_SARENS%20SGC-120%20&%20SGC-140%20digital.pdf",
+      "kind": "reference",
+      "terms": "reference-only",
+      "use": "Sarens, SGC-120 and SGC-140. Facts only, read from a search summary: 43.6 m outside diameter. The document itself was not opened."
+    },
+    {
+      "url": "https://www.sarens.com/about/news/sarens-sgc-140-launched.htm",
+      "kind": "reference",
+      "terms": "reference-only",
+      "use": "Sarens SGC-140 launch. Facts only, read from a search summary: 118 m main boom at launch among several lengths. The page itself was not opened."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/195-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of 195 Broadway, the former American Telephone & Telegraph Company Building. Measured from NYC data: the 84.7 by 47.0 m footprint, orientation, tower position, 107.4 m rim, 118.8 m attic, equipment well and screen levels, and 131.1 m survey maximum. The footprint table gives 129.8 m. Bay counts and order arrangement follow the LPC report. Estimated: bay widths, the 13.3 m base and 11.35 m order heights, facade recesses, small order setbacks, sunken parapet walk, temple and pyramid proportions, rooftop machinery, rear cladding, colors and lit rooms. Sign lettering, medallions, relief sculpture and lobby art are omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001227, DOITT 553851, base BBL 1000800001",
+      "use": "Exact building outline, orientation, replacement mask, 129.8 m roof height and 1916 construction year",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000800001, Manhattan block 80 lot 1, 195 BROADWAY",
+      "use": "Address, 29 floors and single building on the lot",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 553851, New York tile 3/-3_-7 building 141",
+      "use": "Roof tiers from 104.6 to 131.1 m, attic setbacks, equipment wells and tower position",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2194.pdf",
+      "use": "LPC designation LP-2194: identity as the former American Telephone & Telegraph Company Building, 1912-22 phases, facade bay grouping, double-height Doric base, eight three-story Ionic orders, tower composition, materials and later attic."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC 2024 orthophoto, opened at zoom 20, exact capture day not stated. Visual check of the pyramid and ball, broad attic with a stepped equipment well, two small fans in the east well, three large fans to the west, condenser rows, parapet walk and hotel abutment. Not traced or measured."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:195_Broadway_Aug_2020_02.jpg",
+      "use": "Tower from the northwest: paired windows, four columns per temple face, bronze spandrels, stepped pyramid and gold ball."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:195_Broadway_007.jpg",
+      "use": "Broadway bay rhythm, small lower windows in each order, stone mullions, bronze spandrels and projecting cornices."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:195_Broadway_(55312936447).jpg",
+      "use": "Broadway and Fulton corner massing, Doric base and flag staffs."
+    }
+  ]
+}

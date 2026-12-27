@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/pier-92",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 92 at West 52nd Street, the closed north pier of the Manhattan Cruise Terminal and a former trade show hall. City footprints still list both joined buildings as constructed, a July 2026 NYCEDC plan counts Pier 92 as part of the terminal with only Pier 88 operating, and no demolition report was found. The shed is therefore modeled standing and mostly dark. Measured from city records: the joined 300 by 35.5 m outline, its -29.1 degree axis, position, 15.2 m shed and 14.3 m headhouse roof heights, and the survey deck reaching about 15 m past the west wall. One level parapet at 15.3 m joins the two roofs. Estimated by eye: 48 bays of 6 m, floor levels, recessed gallery depth, doors, the lower 11 m west terrace, stair tower, rooftop lobby, plant positions and heights, parking stalls, joints and 9 m lamp poles. The facade follows photos of the matching neighboring terminal piers because no clear current photo of the Pier 92 elevations was found. Pier number, lettering, loose fender islands in the water, ships and vehicles are left out. The survey pier deck and the city viaduct stay in the map.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1088917 (DOITT 1249760) pier shed and BIN 1087587 (DOITT 1060553) headhouse, both status Constructed",
+      "use": "Joined 300 x 35.5 m outline, axis, origin, 50 ft and 47 ft roof heights, replacement mask",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "OTI source_id 12280000040.0, piers 92 and 94 deck polygon",
+      "use": "Deck extent, 15 m west apron, narrow side aprons",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer/export?bbox=-73.9998,40.7678,-73.9958,40.7702&bboxSR=4326&imageSR=3857&size=1600,1270&format=jpg&f=image",
+      "use": "Overhead photo. NYS ITS Geospatial Services orthoimagery, spring 2024, exact day not stated. Whole shed standing. Pale coated parking roof with dark cross joints, bare asphalt at the city end, two pairs of grey units, small orange units, framed chiller, northeast lobby and blue roof, lower west terrace with corner stair, bare west apron, viaduct touching the east end. Viewed for layout only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://edc.nyc/sites/default/files/2026-07/CruiseNYC-MCT-Community-Traffic-Mitigation-Plan-2026.pdf",
+      "use": "July 2026. Terminal consists of Piers 88, 90 and 92, rebuilt in 1974, with only Pier 88 operational."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cbmanhattan.cityofnewyork.us/cb4/wp-content/uploads/sites/10/2026/01/13-WPE-Letter-to-EDC-re-Manhattan-Cruise-Terminal-Master-Plan.pdf",
+      "use": "January 2026. Pier 92 redevelopment still a plan subject to environmental review."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/Manhattan_Cruise_Terminal",
+      "use": "Identity, 1970s rebuilding, trade show lease and 2019 finding that Pier 92 was structurally unsound."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:NY_Passenger_Ship_Terminal_2007_jeh.jpg",
+      "use": "Terminal pier from the river. White solid lower level with doors, open upper gallery with regular posts, deep white fascia, lamp poles. Shared design of the piers, pier number not confirmed."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Viking_Polaris_docked_in_NYC_on_April_8,_2024.jpg",
+      "use": "Neighboring pier wall. White panels, tall divided dark windows over a strip of small windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Jeanne_DArc_R97_NYPST_jeh.JPG",
+      "use": "Neighboring pier. Gallery posts and rails, projecting white fascia, tall white roof lamps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:West-side-ship.jpg",
+      "use": "View near West 52nd Street. Blue plant enclosure and low brick rooftop block above the viaduct."
+    }
+  ]
+}

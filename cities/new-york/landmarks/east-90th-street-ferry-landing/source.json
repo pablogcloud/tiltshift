@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "id": "new-york/east-90th-street-ferry-landing",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "The NYC Ferry landing at East 90th Street in Yorkville: the L-shaped city pier, the aluminum gangway and the covered floating barge. It replaces only the flat survey deck of the same three parts. The esplanade and seawall stay with the map. Measured: the outline, position and angle of the pier, gangway and barge come from the city pier survey. The barge measures 26.5 by 10.8 m there, which agrees with the published 35 by 90 ft standard barge. Estimated: the surveyed pier deck is 3.4 m above datum and the published barge freeboard about 2.1 m. They are drawn at 1.45 m and 1.1 m because the map's shore is lower and flatter than the real one, with a short slope to meet the esplanade. Canopy height, rib and post spacing, pile heights and positions, berth ramps, fenders, railings, benches, lamps, cabinets, colors and night lighting are estimated by eye from the 2024 aerial photo and from photos of sister landings built to the same standard, because no usable ground photo of this landing was found. The two panels at the gangway are assumed from those sister landings and left blank. No boat, lettering or logo is included.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 13280000121 (feature 2800, status Updated)",
+      "use": "Plan outline, orientation and position of the pier, gangway and barge. Surveyed deck elevation 11.11 ft.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 13282000059 (feature 2820)",
+      "use": "Esplanade edge where the pier meets the shore. Outline kept clear of the model.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, New York State ITS Geospatial Services natural color orthoimagery, spring 2024: L-shaped pier with a brown plank deck, gangway to the middle of the barge, white fabric canopy covering all but the open east end, bracketed piles on three sides of the barge, two bow berths on the river side, three free-standing piles off the berths and one beside the pier, benches along the river rail and lamps on the pier. Looked at only, never traced or measured."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/article/2021/06/floating-ferry-landings-help-solve-nyc-transit-travails",
+      "terms": "reference-only",
+      "use": "Facts on the standard NYC Ferry landing: steel barge 35 by 90 ft with about 7 ft of freeboard, 30 to 36 in piles, six to eight per landing, aluminum gangway and tension fabric canopy."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.mgmclaren.com/news/expert-insights/ferry-system-resilient-nyc-infrastructure/",
+      "terms": "reference-only",
+      "use": "East 90th Street is one of the eleven landings built to the standard barge, canopy, pile, fender and gangway system."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/List_of_NYC_Ferry_stops",
+      "terms": "reference-only",
+      "use": "Stop name, Yorkville location and August 2018 opening."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:NYC_Ferry_Roosevelt_Island.jpg",
+      "terms": "reference-only",
+      "use": "Sister landing with the same system: arched fabric roof on branching steel posts, black fender groups and gray hull."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:NYC_Ferry_stop_on_Roosevelt_Island.jpg",
+      "terms": "reference-only",
+      "use": "Sister landing from above: canopy vault, open end, pile brackets and gangway truss."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Stuyvesant_Cove_Ferry_Landing.jpg",
+      "terms": "reference-only",
+      "use": "Sister landing in profile: scalloped canopy and piles rising a little above it."
+    }
+  ]
+}

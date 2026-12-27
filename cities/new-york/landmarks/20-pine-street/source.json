@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/20-pine-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "20 Pine Street, known as The Collection and earlier as the Chase National Bank Building and Two Chase Manhattan Plaza. The city lot label is 18 Pine Street. Measured: the exact city footprint and the setback plans and levels from 11 matched roof planes, moved about 0.9 m to sit on the footprint. The survey top is 151.7 m, while the footprint record gives 149.4 m. The model puts the masonry roof at 149.4 m and the plant screen and white steel frame at 151.7 m, which is an interpretation of the two figures. Estimated from photos: 3.57 m storeys, window sizes and columns, base openings and the 14.9 m base height, carved course sizes, slab recesses, parapets, colours, cooling fans, terrace pool, planters and condensers. Sphinx figures on the setbacks, signs and banners are left out. Occupied rooms at night are invented. The plaza, subway entrance and neighbors are not part of the model.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001022, DOITT 579632",
+      "use": "Exact four-corner outline, placement, bearing, replacement mask and 149.4 m roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 579632, 11 matched roof planes",
+      "use": "Setback outlines and levels at 65.0, 86.4, 104.4, 118.6, 129.2, 133.3, 135.4, 137.1, 138.0 and 151.7 m, read from tile new-york/3/-3_-7 building 50.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000447501",
+      "use": "Lot address 18 PINE STREET, 38 floors, built 1928, one building.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI orthophoto, 2024, exact flight date not stated. Observed nested setbacks toward Nassau and Cedar Streets, a rectangular slab reaching the plaza front, two round fans and an open white steel frame on the slab, a flat roof on the inner block, and a paved terrace with a long pool at the south corner. Viewed only, no tracing or pixel measurement."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Manhattan_December_2025_122.jpg",
+      "terms": "reference-only",
+      "use": "December 2025 condition. Plaza front, window column grouping, crown courses on each setback, blind recesses and dark screen at the top."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Manhattan_January_2025_035.jpg",
+      "terms": "reference-only",
+      "use": "January 2025. Nearly blank Pine Street side of the slab with shallow vertical grooves, and stepped blocks behind it."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Manhattan_March_2025_043.jpg",
+      "terms": "reference-only",
+      "use": "March 2025. Plaza front and Cedar Street side of the upper slab."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Cedar_St_IRT_entry_jeh.jpg",
+      "terms": "reference-only",
+      "use": "Cedar and Nassau Street corner. Smooth stone base, granite plinth, tall dark openings and three-part windows above."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Sep_2020_66.jpg",
+      "terms": "reference-only",
+      "use": "Plaza side of the base. Tall openings, three-part windows and start of the paired sash."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/financial-district/the-collection-20-pine-street/30366",
+      "terms": "reference-only",
+      "use": "Identity and aliases, 1928 bank headquarters, Graham, Anderson, Probst & White, residential conversion, roof deck with reflecting pool."
+    }
+  ]
+}

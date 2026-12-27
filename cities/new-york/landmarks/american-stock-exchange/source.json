@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/american-stock-exchange",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of the former American Stock Exchange (New York Curb Exchange), 86 Trinity Place, also 78-86 Trinity Place and 113-123 Greenwich Street. Measured from city data: footprint, orientation, 29.2 m hall roof, 51.3 m ledge, 59.3 m main roof, 63.8 m step and rooftop blocks at 67.8 and 68.4 m. The separate footprint record gives a 66.1 m roof. Estimated by eye: floor spacing, bay, pier and window sizes, parapets, setback depths, colors, rear windows, room lighting and both bare flagpoles, including the 75.2 m top of the roof mast. The cooling plant in 2018 imagery is left out because the 2024 city photo shows a clear hall roof. Temporary sidewalk shed and scaffolding, which have active 2026 permits, are left out. Company names, the pictorial reliefs and carved ornament are omitted and shown as blank panels.",
+  "sources": [
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2515.pdf",
+      "use": "LPC designation LP-2515, 2012. Identity, aliases, 1920-21 and 1930-31 phases, 14 stories, nine Greenwich and seven Trinity bays, entrances, eight ground windows, flagpoles, materials and facade photographs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:TrinityChurchManhattan2019AmericanStockExchangeFromGraveyard.jpg",
+      "use": "2019 Trinity Place view. Floor and bay counts, fluted piers, triplet windows, notched parapet, set-back top floors, rooftop blocks and stone color."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:New_York_Curb_Market_jeh.jpg",
+      "use": "Greenwich Street view. Five arches, flanking windows and round vents, paired attic windows, cornice, blank tablet position and north stair bay."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Area_of_Trinity_Church_-_panoramio_(7).jpg",
+      "use": "Looking up at the Trinity Place front. Relief depth, ribbed window heads and raking flagpole."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "Overhead photo, NYC OTI 2024, exact day not stated, opened at the site. Clear gray hall roof with thin parapet, brown main roof, square blocks at the north and south rear corners, single roof mast and narrow ledge on Trinity Place."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer",
+      "use": "Overhead photo, NYC OTI 2018. Earlier cooling plant and long roof enclosure, since removed."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://data.cityofnewyork.us/resource/rbx6-tga4.json?bin=1001033",
+      "use": "DOB permits checked 2026-12-27. Sidewalk shed, scaffold and interior work. No demolition permit seen in the records opened."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ebroadsheet.com/quomodo-sedet-sola-civitas/",
+      "use": "January 2026 report that the building stands vacant and in disrepair, with a sidewalk shed."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 704136, BIN 1001033",
+      "use": "Exact footprint corners, orientation, both street frontages and 216.72 ft roof height cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 704136, new-york/3/-4_-7/6",
+      "use": "Hall roof, ledge, main roof and rooftop block outlines and heights",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000510013",
+      "use": "86 Trinity Place address, 14 floors, 1921 construction",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}

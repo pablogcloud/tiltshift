@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "new-york/pier-46",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original recipe for Pier 46 in Hudson River Park, at Charles Street. The plan outline (about 98 m by 30 m), position and bearing come from the city's hydrography structure record. That record gives a deck elevation of 7.43 ft (2.26 m). The model draws the walks at 1.25 m and the lawn at 0.85 m above the map's river, and eases the landward end down to 0.53 m, because the map's esplanade is lower than the real one. Estimated by eye from the references: lawn recess and extent, tree grove, planters, steps, beds, benches, picnic tables, shrubs, lamp positions and height (6.9 m), railing, pile spacing, colors and lighting. Tree positions, heights and species are also estimated, since the city tree points have no record on the pier. Left out: the old timber pile field west of the deck, which lies outside the surveyed outline and was mostly submerged in the 2024 overhead photo, movable umbrellas, the new drinking fountain, whose position was not confirmed, and all signs and lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12280000023",
+      "use": "Pier outline and position, with a surveyed deck elevation of 7.43 ft.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC OTI 2024 orthophoto (leaf-off, exact capture date not stated in the service): recessed lawn wrapping south of a six-tree paved grove, three planters and three long benches on the south walk, curved beds at the river end, lamps on both sides and the dark band at the pier root. Viewed only, with no tracing or pixel measurement."
+    },
+    {
+      "kind": "reference",
+      "url": "https://mjengineers.com/project/pier-46-synthetic-turf-field-reconstruction/",
+      "terms": "reference-only",
+      "use": "Condition after the turf replacement: new turf, faceted timber seats around the trees, stone lawn edge, steps between planters, side-arm lamps and pipe railing."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.abbnyc.com/hudson-river-park-segment-4",
+      "terms": "reference-only",
+      "use": "Design description of the recessed synthetic lawn, tree grove by the esplanade and picnic grove at the river end. Photos show lamps, picnic tables, beds, railing and timber piles."
+    },
+    {
+      "kind": "reference",
+      "url": "https://hudsonriverpark.org/app/uploads/2025/09/2025.9.9-HRPT-AC-Report-Final.pdf",
+      "terms": "reference-only",
+      "use": "Search summary of the park report: the Pier 46 field replacement was completed in 2025."
+    }
+  ]
+}

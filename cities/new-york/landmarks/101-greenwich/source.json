@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "id": "new-york/101-greenwich",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of 101 Greenwich Street, formerly 2 Rector Street and first the United States Express Company Building (Clinton & Russell, 1907). Measured from NYC records: the four lot corners, all street bearings and the 111.56 m roof height, applied to the top of the penthouse. The survey outline fills in the court, so the court's plan and floor level, the wing widths, roof slopes and penthouse plan are estimates judged by eye. Also estimated: every storey height, the 106 m parapet, window and pier sizes, cornice depths, colours, rooftop plant and tank. The model draws the 23 storeys counted on the Rector Street front plus one penthouse level, while PLUTO lists 26. Greenwich Street is assumed to match the photographed Trinity Place bays. Court walls use a plain assumed window grid. The north ends are left blank where the neighboring survey footprint (BIN 1090830) touches the lot line. Carved ornament is reduced to flat panels and there are no signs. A permit listing read in December 2026 shows a residential conversion under way with a sidewalk shed, facade and window work and removal of a courtyard mechanical platform. The model shows the exterior before that work, including the platform seen in the 2024 overhead photo. Photos were viewed for facts, never traced or measured.",
+  "sources": [
+    {
+      "kind": "reference",
+      "url": "https://daytoninmanhattan.blogspot.com/2024/11/the-united-states-express-bldg-2-rector.html",
+      "terms": "reference-only",
+      "use": "Names, architects, dates, 1925 enlargement, stone and terra-cotta materials. Its modern photo shows six paired bays on Rector Street, single end windows on Trinity Place, 13 plain shaft floors, bracketed shelf and pier-lined crown."
+    },
+    {
+      "kind": "reference",
+      "url": "https://archinect.com/firms/project/150058034/101-greenwich-street/150076919",
+      "terms": "reference-only",
+      "use": "Former address, 26 storeys, 2018 renovation and glazed ground-floor arcade."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead photo, NYC 2024 orthoimagery (exact day not stated). Shows a U-shaped green hipped roof open to the north, raised hipped penthouse over the Rector Street wing, pale plant at the head of the court, two antenna groups and a round tank on the northeast corner."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.brickunderground.com/brick-report/101-greenwich-street-manhattan-new-york-ny-10006",
+      "terms": "reference-only",
+      "use": "BIN and address match, and 2026 permits for residential conversion, facade and window work, sidewalk shed and courtyard platform removal."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001031, DOITT 479677",
+      "use": "Site corners, street bearings, position, replacement point and 366.01 ft (111.56 m) roof height",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000510001, 101 GREENWICH STREET",
+      "use": "Address, one building on the lot, 1907 date and 26 floor count",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}

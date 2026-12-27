@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "new-york/pier-26",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of Pier 26 as opened in 2020. The outline and position come from the NYC hydrography structures survey: about 257 m long and 37.6 m wide, with the angled western end and small northern overlook. Everything inside that outline is estimated by eye from the references: tide deck arms and opening, garden, court, lawn and path positions, planting, nets up to 6.4 m, sheds 3.3 m, lamps 8.2 m, tree sizes and positions, piles, rocks and colours. Deck height is a visual estimate of about 2 m above the map's water, and the deck slopes down over its eastern 66 m to meet the map's flat pier head. Marsh and rocks are shown at low tide. The survey deck is cut only inside the pier outline. The pier head, restaurant and boathouse building, floating docks and upland science playground are not part of this model. Signs, lettering and public art are omitted. The 2025 state orthophoto services returned blank images here, so the Spring 2024 photo is the latest overhead evidence used.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12280000138.0 (feature 2800)",
+      "use": "Pier outline, western tide deck perimeter, pier head edge and position. Rotated into the pier's own axis.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead photo, NYS ITS Geospatial Services, Spring 2024 natural colour. Checked by eye: V-shaped tide deck around a triangular opening with a V-shaped metal walk, cross deck, scrub garden with two sheds and a diagonal path, sun deck loungers, blue netted court, diagonal and winding paths, narrow wood, tapered lawn, pale south esplanade, floating docks and the mapped restaurant and boathouse. Not traced or measured."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.theolinstudio.com/pier-26/",
+      "terms": "reference-only",
+      "use": "Designer's page and photographs. Checked the 2.5 acre area, upland to river sequence, two sheds, sloping timber deck faces, metal walk, marsh, rocks and blue nets."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.untappedcities.com/pier-26-ecological-tide-deck/",
+      "terms": "reference-only",
+      "use": "Checked the 15,000 square foot tide deck, five habitat zones, swing sheds, loungers, trees and lamps in the 2020 opening photographs."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tribecacitizen.com/tag/pier-26/",
+      "terms": "reference-only",
+      "use": "Checked current condition: 2024 to November 2026 posts report the pier in use and place the science playground upland, outside this model."
+    }
+  ]
+}

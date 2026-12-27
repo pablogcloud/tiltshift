@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/cunard-building",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Cunard Building, 25 Broadway (also 13-27 Broadway, 13-39 Greenwich Street and 1-9 Morris Street), 1921. Measured from NYC Open Data: ground outline, 59.5 m Broadway line, court floors at 11.4 and 23.7 m, 26.5 m base, 79.4 m setbacks, 92 m upper roof, 97.6 m penthouses and 104.3 m mansard top. BUILDING gives 102.6 m for the roof. Court corners and penthouse returns are slightly simplified. Estimated: 3.79 m storey spacing, window sizes and exact bay positions, arch and column sizes, mansard slope, cooling plant size and position, colors and lit rooms. Bay counts follow photographs. Carved groups, keystones, roundels, shields, flags, signs and lettering are left out or shown as plain blocks.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 763502, BIN 1000045",
+      "use": "Exact ground outline, placement, replacement mask and the 336.6 ft roof height check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 763502, tile 3/-4_-8 command 11",
+      "use": "Twelve roof faces for court floors, base, setbacks, penthouses and mansard elevations and outlines",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000130027",
+      "use": "Confirmed 25 Broadway, year 1921 and one building on the lot",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1928.pdf",
+      "terms": "reference-only",
+      "use": "Landmark name, all addresses, materials, H plan, five arches, paired-column loggias, obelisks, mansard, plain Greenwich and Morris elevations and stepped gables. Window rhythm and storey counts seen in the photographs."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/Cunard_Building_(New_York_City)",
+      "terms": "reference-only",
+      "use": "Aliases, 22 storeys, pavilion arrangement and current use."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Bowling_Green-Battery_Pk_01_-_Cunard.jpg",
+      "terms": "reference-only",
+      "use": "Broadway bay count, recessed centre, high loggia, stone color and flagpoles."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Cunard_Building_rear_Feb_2020_2.jpg",
+      "terms": "reference-only",
+      "use": "Greenwich Street in 2020: brick tone, granite basement, triple-height arch, balconies and low south corner."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Cunard_Building_side_Feb_2020_02.jpg",
+      "terms": "reference-only",
+      "use": "Morris Street court, limestone base and brick court walls in 2020."
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "terms": "reference-only",
+      "use": "New York State 2024 orthoimagery. H roof, both courts, mansard, three-fan and single-fan towers, west wing condensers, open frame and rounded penthouse end. Looked at only, no pixel measurements."
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2018/MapServer",
+      "terms": "reference-only",
+      "use": "New York State 2018 orthoimagery. Confirmed the same roof plant and setbacks as 2024."
+    }
+  ]
+}

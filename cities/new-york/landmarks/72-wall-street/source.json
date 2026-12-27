@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/72-wall-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of the 1926 former Seamen's Bank for Savings, designed by Benjamin Wistar Morris at 72-76 Wall Street and also known as 74 Wall Street. It covers the whole tax building through to Pine Street. Measured from city data: outline, bearing, roof steps near 30.1, 31.9, 35.7, 46.6, 47.9, 53.4 and 57.5 m, raised bays near 50 to 51.4 m, and roof housings at 61.2 and 67.2 m. The footprint table gives 65.3 m from a different ground elevation. Estimated by eye: floor spacing, window bays, base and portal sizes, pier depths, the 57.5 to 64.2 m open arched crest, cooling tower positions, colors and lit rooms. The Pine Street wing, its ground floor and the west wall are the least certain because no clear current photo was found. Carved seafaring ornament is reduced to blank blocks and all lettering is omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 446198, BIN 1001003, map PLUTO BBL 1000407501",
+      "use": "Outline, position, bearing, replacement mask, year 1925 and roof height cross-check of 214.21 ft.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 446198, DA12 CityGML, 15 roof faces",
+      "use": "Setback outlines and roof levels, raised Pearl Street bays and the two rooftop housings.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000407501",
+      "use": "Lot address 72 WALL STREET, 19 floors, one building, year 1925.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York 2018 orthophoto, exact day not listed. Roof steps, long raised housing, two twin-fan cooling towers, pale equipment box, small west fan and setbacks at the Pine and Pearl corner. Visual check only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York 2024 orthophoto, exact day not listed. Building standing with the same setbacks and roof equipment, partly in shadow. Visual check only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Manhattan_April_2022_025.jpg",
+      "terms": "reference-only",
+      "use": "April 2022 view of the Wall and Pearl corner. Rubble corner piers, buff ribs, grouped window bays, stepped skyline and open arched crest."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Manhattan_March_2023_019.jpg",
+      "terms": "reference-only",
+      "use": "March 2023 view of the Wall Street portal. Pale arch surround, five windows above, bracketed balconies and stone color."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Pearl_Street_and_Wall_Street,_Manhattan,_New_York.jpg",
+      "terms": "reference-only",
+      "use": "May 2012 Pearl Street view. Dark granite base, tall dark windows between rubble piers and the plainer buff wing beyond."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Seamen%27s_Bank_for_Savings%2C_74_Wall_St.%2C_New_York_City._LOC_gsc.5a09405.jpg",
+      "terms": "reference-only",
+      "use": "Historic Library of Congress photo of the entrance. Order of the small side door, paired window and main arch."
+    },
+    {
+      "kind": "reference",
+      "url": "https://daytoninmanhattan.blogspot.com/2024/11/the-lost-seamens-bank-for-savings-74.html",
+      "terms": "reference-only",
+      "use": "Architect, replacement of the earlier bank, survival of the building and a 1927 view of the window groups and crest."
+    }
+  ]
+}

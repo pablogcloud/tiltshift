@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/gantry-plaza-pier-1",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 1, the northernmost of the four piers at Gantry Plaza State Park, and the north pair of 1925 rail float gantries beside it. The model replaces the generated building at BIN 4542916 and the survey decks of Pier 1 and the two landings between the gantry towers. Pier 2, the south gantry pair, the plaza and the peninsula lawn stay with the map. Measured from city outlines: the pier plan with its rounded end and two steps, both landings and the gantry position. Measured from 2017 lidar: hood length, width, eaves and ridge, stack positions and tops, tower-top ledgers, cabin roof slope and extent, the bridge between the hoods, pier deck and handrail heights, all eight lamp positions and heights, and the plan and wave of the long bench. Heights are drawn 2 m below NAVD88 so the plaza level meets the map's flat shore, which puts the ridge at 16.2 m and the stacks at 17.3 m. The real deck is level with the plaza; here it rises .6 m over a 12 m ramp so its piles show above the map's water. Estimated by eye from photos: tower width and lattice pattern, girder and gusset depth, windows, cabin floor height and struts, stair, hoisting gear, footings, pile spacing, board and rail rhythm, short benches, colors and night lighting. The stacks of the north hood repeat the spacing measured on the south hood, with one confirmed by lidar. The painted name on the river face is left out and the panel is blank. Park signs are left out too.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 10280000029, 10280000058, 10280000059 and 10282000030",
+      "use": "Plan outlines and deck elevations of Pier 1, the two gantry aprons and the adjoining bulkhead.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 4542916 (DOITT ID 533368)",
+      "use": "Plan position and 52.2 ft survey height of the north gantry pair; the generated building this model replaces.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-lidar",
+      "record": "20170504_995210.copc.laz, returns within lon -73.9602 to -73.9584, lat 40.7446 to 40.7456",
+      "use": "Heights and positions of the hoods, stacks, ledges, cabin roof, link bridge, pier deck, handrails and lamp dishes.",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/index.html",
+      "terms": "NOAA-9306",
+      "termsUrl": "https://www.fisheries.noaa.gov/inport/item/64728"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC 2024 orthophoto published by the city: rounded pier end, step in the north edge, eight lamps on the north side, wave bench over the outer half, twin gantry roofs joined by a bridge, cabin on the river side and landings between the towers. Same layout as the 2017 lidar."
+    },
+    {
+      "kind": "reference",
+      "url": "https://swabalsley.com/wp-content/uploads/2019/01/Gantry-Plaza-State-Park-Jonnu-Singleton-4520.jpg",
+      "terms": "reference-only",
+      "use": "The post at the next pier south of this gantry pair is marked Pier 2, which identifies Pier 1. Tower lattice, gussets, sheaves and night lighting."
+    },
+    {
+      "kind": "reference",
+      "url": "https://swabalsley.com/wp-content/uploads/2019/01/Gantry-Plaza-State-Park-Jonnu-Singleton-3606-2.jpg",
+      "terms": "reference-only",
+      "use": "Plaza side of the south portal: three hood windows, four stacks, stiffened girder, stair, bridge with A-frame, and landing rails."
+    },
+    {
+      "kind": "reference",
+      "url": "https://swabalsley.com/wp-content/uploads/2019/01/Gantry-Plaza-State-Park-Jonnu-Singleton-3572.jpg",
+      "terms": "reference-only",
+      "use": "River side: cabin with sloping roof on struts, gable window and blue-black paint."
+    },
+    {
+      "kind": "reference",
+      "url": "https://swabalsley.com/wp-content/uploads/2019/01/Gantry-Plaza-State-Park-Jonnu-Singleton-3561.jpg",
+      "terms": "reference-only",
+      "use": "Pier 1: wave bench, dish-topped lamps, timber-capped mesh rail and timber piles."
+    },
+    {
+      "kind": "reference",
+      "url": "https://parks.ny.gov/visit/state-parks/gantry-plaza-state-park",
+      "terms": "reference-only",
+      "use": "Official name, four piers, restored gantries, and no pier closure listed in December 2026."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/Gantry_Plaza_State_Park",
+      "terms": "reference-only",
+      "use": "Gantries built in 1925 as contained apron transfer bridges."
+    }
+  ]
+}

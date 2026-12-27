@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "id": "new-york/red-hook-pier-11-shed",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "The existing Pier 11 shed on the east side of Atlantic Basin (74 Bowne Street, BIN 3343910). Measured from city data: a 341.8 by 52.5 m plan and its orientation, a 10.0 m (32.83 ft) roof height, and the bulkhead line. Derived from facts in the 2021 state filing: a 150 ft wide shed read as three equal 50 ft gables, and the remaining 22 ft of the city footprint as the open truck dock. The 28 bays of about 40 ft come from the 1,120 ft length and the repeated roof sheets counted in the overhead photo. Estimated by eye: 7.7 m eaves, dock floor and lower roof edge, door sizes and spacing, siding and roof colors, vents, stacks, ducts, brackets, bollards and the three floodlight masts, which reach about 13 m and stand above the roof. No permitted roof survey with ridge and eave heights was matched to this building, so the city roof height is taken as the ridge. Left out: signs and lettering, vessels, parked trailers, the separate ferry homeport under construction in the basin with its piles and finger piers, and the future redevelopment. Pier 10, Pier 12 and the Imlay Street buildings stay in the survey map.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3343910, DOITT 20482",
+      "use": "Plan position, orientation and outer size, 32.83 ft roof height and construction year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-water",
+      "record": "source_id 19266000016, Buttermilk Channel",
+      "use": "Bulkhead line in Atlantic Basin, used to place the stringpiece and bollards.",
+      "url": "https://data.cityofnewyork.us/d/pjs3-c3z5",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/Latest/MapServer",
+      "terms": "reference-only",
+      "use": "NYS ITS Geospatial Services orthophoto mosaic, opened for bounds -74.0145,40.6795 to -74.0075,40.6845. The service lists 2022 to 2025 imagery and the state index lists Kings County in 2022 and 2024. The exact capture date of this view was not confirmed. Shows three parallel ridges, a longer landward slope, regular pale roof sheets, vents on the ridges, two pale cross bands, ducts near the south end and a narrow wharf. No tracing or pixel measurement."
+    },
+    {
+      "kind": "reference",
+      "url": "https://dos.ny.gov/system/files/documents/2021/05/f-2021-0309_homeport_ii.pdf",
+      "terms": "reference-only",
+      "use": "Shed described as about 1,120 by 150 ft beside a 1,400 ft bulkhead. Site photos show gray metal walls, tall blue wharf doors, eave floodlights, bollards and the gabled north end."
+    },
+    {
+      "kind": "reference",
+      "url": "https://portsidenewyork.org/s/2024-02-14-PortSide-NewYork-response-to-EDC-RFP-Atlantic-Basin-complete.pdf",
+      "terms": "reference-only",
+      "use": "Existing-condition photo and sheet A-102 checked for facts: three gables, corrugated cladding, a south roll-up door, an open raised dock on posts and swan-neck ducts. Drawing not copied or scaled."
+    },
+    {
+      "kind": "reference",
+      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20230420122",
+      "terms": "reference-only",
+      "use": "Identity, Port Authority ownership, position west of Imlay Street and south of the container terminal, and shed use in 2023."
+    },
+    {
+      "kind": "reference",
+      "url": "https://edc.nyc/sites/default/files/2025-10/NYCEDC-Brooklyn-Marine-Terminal-Vision-Plan-09-30-2025.pdf",
+      "terms": "reference-only",
+      "use": "Lists the Pier 11 shed among existing uses in September 2025. New buildings at Pier 11 are proposals."
+    }
+  ]
+}
