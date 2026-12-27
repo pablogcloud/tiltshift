@@ -38,6 +38,10 @@ def finalize(city):
             == receipt(landmarks.recipe(src), doc, city.out, item),
             "Stale mesh: " + item["id"],
         )
+    # Existing packs may already have these keys in a different order.
+    # Keep the wire bytes identical on fresh and incremental builds.
+    for field in ("terrain", "overview", "ceilings"):
+        scene.pop(field, None)
     scene.update(
         terrain="terrain.bkh",
         overview="overview.bka",
