@@ -51,12 +51,20 @@ LOOP = [[(-19,-27),(19,-27),(19,28.2),(-19,28.2)],
         [(19,-27.6),(200,-27.6),(200,25.6),(19,25.6)],
         [(200,-27.6),(285.4,-39.3),(286.1,25.6),(200,25.6)]]
 
+# The NJ centerlines are named I- 78, and the NYC roadbeds overlap
+# them mid-river. Follow both tubes to the platform in local metres.
+# Only cut roads here. The shore, pier decks and water must stay intact.
+TUNNEL = [
+    [(-1380, 48), (-990, 52), (-990, 112), (-1380, 116)],
+    [(-990, 52), (0, -24), (0, 24), (-990, 112)],
+]
+
 PLACE = dict(name="Pier 34", at=[-74.01495243,40.7265447], angle=-7.2, group="attraction",
              view=[30,-2,13,18.55,62,38], anchor=[0,0,TOP+1], detail=450,
              area=PLAT[:5]+SOUTH_S[1:]+SOUTH_N[::-1][:-1]+[(16.2,-15.77),(16.67,15.26)]
                   +NORTH_S[1:]+NORTH_N[::-1]+PLAT[8:],
              replace=[[(-9,-17),(9,-17),(9,19),(-9,19)]],
-             pierCut=LOOP, roadCut=LOOP, outlineCut=LOOP, clear=LOOP)
+             pierCut=LOOP, roadCut=LOOP + TUNNEL, outlineCut=LOOP, clear=LOOP)
 
 
 def lerp(a, b, t):
