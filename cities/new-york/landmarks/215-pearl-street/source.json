@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "id": "new-york/215-pearl-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of the hotel at 215 Pearl Street, shared by Courtyard and Residence Inn. The six-corner site outline and 128.6 m (422 ft) maximum height are from NYC footprint BIN 1088815. A published 396 ft height informs the lower northeast parapet at 120.7 m. The split of the outline into tower and podium, 22.9 m podium, 74.2 m brick-to-panel change, 2.95 m room floors, canted projection, Platt Street overhang, window sizes, rear windows and roof machinery sizes are visual estimates. Signs are blank and the temporary sidewalk shed is omitted. The 2024 overhead image was used for a visual check of roof layout only, never measured or traced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1088815, DOITT 1290752",
+      "use": "Placement, six-corner outline, replacement mask and 422 ft recorded roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000690001",
+      "use": "Confirm lot address 215 Pearl Street, 39 floors and one building.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "2024 NYC orthoimagery, opened at zoom 20, tile row 394265 and column 308728. Shows two round tanks in the southwest well, two fan cells and a third unit in the central well, a pale northeast terrace and a partitioned terrace over the Pearl Street podium."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://rinaldinyc.com/portfolio-items/215-pearl-street/",
+      "use": "Builder page. Confirms hotel identity, address, 40 storeys including plant, and 396 ft published height."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gkapc.com/215-pearl-marriott",
+      "use": "Architect page. Confirms the two hotel flags and 38 storeys. General facade composition."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://rinaldinyc.com/wp-content/uploads/2020/08/2022-08-31_03-min-1.jpg",
+      "use": "Completed corner view. Pale upper volume canted over brick, solid brick field, small corner windows and folded glass podium."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://rinaldinyc.com/wp-content/uploads/2020/08/2021-10-07_02-min-1.jpg",
+      "use": "Counted 17 brick room rows and checked the Platt Street overhang."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://rinaldinyc.com/wp-content/uploads/2020/08/2022-08-31_05-min-1.jpg",
+      "use": "Entrance steps, broad piers, panel joints and louvers. Lettering omitted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://rinaldinyc.com/wp-content/uploads/2022/08/215-Pearl-Street-1200c-sm.jpg",
+      "use": "Podium glazing, louver bands and daytime brick color."
+    }
+  ]
+}
