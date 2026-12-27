@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/pier-9a-brooklyn-marine-terminal",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 9A of the Brooklyn Marine Terminal in Red Hook, the finger pier between Piers 8 and 9B. It is shown as it has stood since September 2025: an open concrete deck, condemned and out of use since 2023, with no shed and no cranes. It replaces one building record, BIN 3426935, a hand-drawn placeholder with a roof height of 0 that the map showed as a three-story block. City overhead photos from 2016 to 2024 show open deck there. Measured: the pier outline, about 214 m by 97 m plus its landward root, comes from the city pier survey. Deck levels (2.6 m at the edges, 3.05 m at the crown), the landward crane-rail line, and the positions and height of the four light masts (about 19.5 m above the deck) come from the USGS lidar survey of 2013 to 2014. Estimated: the outline is squared to straight edges, so it can differ from the survey by about half a metre. The landward ramps run down to 1.0 m because the map's yard is lower and flatter than the real one, and they reach up to 7 m past the surveyed edge. Asphalt repairs, slab joints, bollard spacing, the edge lip, fender piles, waterside rail, mast bases, lamp heads and all colors were judged by eye from photos. The masts are lit at night by assumption, since the pier is out of use. Left out: the two green diesel cranes removed in 2025, parked containers, chassis and barges, and all signs. The 2024 overhead photo predates the crane removal, and no later permitted overhead photo was found, so any demolition scars or items left on the deck are not shown.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 19280000041",
+      "use": "Pier outline, orientation, area and surveyed deck elevation.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT, all nodes to depth 9 within 170 m of -74.0055, 40.6889",
+      "use": "Deck levels and crown, crane-rail line, and positions and heights of the four light masts.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3426935",
+      "use": "Identify the placeholder footprint that this model replaces. Manual outline with roof height 0.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC 2024 orthophoto: open deck with clipped river corners, four light masts in a line, dark asphalt repairs at the northwest and at the root, landward crane rail, yellow bollards around the edge. Two cranes were still standing. The 2016, 2018 and 2022 editions also show no building."
+    },
+    {
+      "kind": "reference",
+      "url": "https://edc.nyc/sites/default/files/2024-10/NYCEDC-BMT-Public-Workshop-1-Info-Boards-Final.pdf",
+      "terms": "reference-only",
+      "use": "Labeled map confirming which pier is 9A, timber piles from the 1950s, poor condition, out of service since fall 2023, and a photo of the bare concrete deck and rail."
+    },
+    {
+      "kind": "reference",
+      "url": "https://maritime-executive.com/article/new-york-launches-next-phase-of-revitalization-for-brooklyn-marine-terminal",
+      "terms": "reference-only",
+      "use": "Report that removal of the four out-of-service cranes was completed in September 2025."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.brownstoner.com/interiors-renovation/brooklyn-marine-terminal-crane-demo-nycedc",
+      "terms": "reference-only",
+      "use": "Two of the four cranes to be removed stood on Pier 9A."
+    },
+    {
+      "kind": "reference",
+      "url": "https://redhookwaterstories.org/exhibits/show/rhct",
+      "terms": "reference-only",
+      "use": "Pier 9A has no shed. The piers were condemned in September 2023."
+    }
+  ]
+}
