@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/pier-90",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 90 only, at West 50 Street. NYC footprint and planimetric pier records give a 308 m by 35 m shed on an apron about 316 m long. 2017 lidar gives heights in NAVD 88: apron 2.0 m, open terrace 9.0 m, parking roof 15.4 to 15.9 m (modeled level at 15.5 m), parapet about 16.7 m, headhouse 19.4 to 21.1 m with plant to 23 m, light poles about 27 m and a corner mast to 34.9 m. The 2024 overhead view shows the southwest roof corner removed since that survey. Its two-bay by one-bay extent is estimated by eye on the column grid. The 6.1 m bay follows the lidar light pole spacing of four bays. Gallery setback, shutters, louvers, glazing, guards, parking marks, asphalt outline, plant details, fenders, bollards, the east wall and night rooms are estimates. Ships, movable gangways, parked cars, all lettering and the shared approach viaduct are left out. The map draws that viaduct lower than the surveyed 15.9 m, so its real level link to the roof is not shown.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1208448, BIN 1070114",
+      "use": "Shed plan, position, orientation and replacement of generated building 3/-2_6/0.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "SOURCE_ID 12280000041 and 12280000052",
+      "use": "Pier apron outline beyond the shed, superstructure outline and west corner cuts.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1011090021",
+      "use": "Address at West 50 Street, city ownership and transport class.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-lidar",
+      "record": "NOAA Digital Coast 9306, 20170504_982217.copc.laz and 20170504_985217.copc.laz, EPSG:6347 bounds 584290,4513320 to 584640,4513590",
+      "use": "River, apron, gallery, terrace, roof, headhouse, rooftop plant and light pole heights and positions. 2017 survey, unsuitable for critical use.",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/index.html",
+      "terms": "NOAA-9306",
+      "termsUrl": "https://www.fisheries.noaa.gov/inport/item/64728"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC Orthos 2024, City of New York, level 20 columns 308745-308756 rows 394028-394037. Roof parking, sunken northwest plant, river stair, missing southwest roof corner, two angled plant groups, screened chiller, four vent housings and dark-roofed northeast headhouse. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://cruise.nyc/sites/default/files/2026-02/CruiseNYC-Aerial-Manhattan-Cruise-Terminal-Photo-C-Taylor-Crothers-SQ.jpg",
+      "terms": "reference-only",
+      "use": "NYCEDC aerial from the river. White river wall, central opening, projecting stair tower, terrace and outboard light poles. Pier number and sponsor signs omitted."
+    },
+    {
+      "kind": "reference",
+      "url": "https://cruise.nyc/sites/default/files/2026-02/CruiseNYC-Aerial-Cruise-Photo-C-Taylor-Crothers-NYCEDC-3272-SQ.jpg",
+      "terms": "reference-only",
+      "use": "NYCEDC aerial from Manhattan, 2017. White frame, open upper gallery and roof level meeting the approach viaduct."
+    },
+    {
+      "kind": "reference",
+      "url": "https://untappedcities.com/2020/03/30/photos-usns-comfort-arrives-to-nyc/",
+      "terms": "reference-only",
+      "use": "North face in March 2020. Shutter bays with louvers, recessed dark glazing, gallery guard, concrete floor edge and parapet, dark pier edge."
+    },
+    {
+      "kind": "reference",
+      "url": "https://edc.nyc/sites/default/files/2026-02/Cruise-NYC-MCT-Master-Plan-CB4-Engagement-Deck-1-7-26-Final.pdf",
+      "terms": "reference-only",
+      "use": "January 2026 existing condition page. Pier 90 lies between Piers 88 and 92, stands and is in use. Replacement is only proposed."
+    }
+  ]
+}
