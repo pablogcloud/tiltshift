@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "id": "monterrey/linea-tres-santa-lucia",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Through tracks from the south seat at Santa Lucía to the north seat at Colonia Obrera, including both platform areas. Longitudinal surface returns and rail centerline constrain the 881 m structure. The station buildings and road viaduct remain independent objects. Piers, catenary, rail section and supports are estimated. The next track sections toward Zaragoza and Félix U. Gómez lie beyond these seats.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19sil 7998 and 7966, 19sia 10720.",
+      "use": "Fit the elevated segment to the bridge median beside the independently recorded rail centerline.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3S transverse samples along Félix U. Gómez.",
+      "use": "Identify the high ribbon and check deck width, elevation and clearance above lower transport level.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m at the road beneath the elevated rail.",
+      "use": "Estimate lower pier base elevations consistent with the road model.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://metrorrey.blogspot.com/2017/10/tipos-de-estructuras-transversales-l23.html",
+      "use": "José Ramírez, tramo H construction photographs. Interpret round central piers, wide capitals and pale twin girders."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://obrasparanuevoleon.wordpress.com/2014/06/17/libera-vialidad-de-felix-u-gomez-por-obras-del-metro-alinean-carriles/",
+      "use": "Public works description of the widened median under the elevated line."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://metrorrey.blogspot.com/2015/06/metrorrey-linea-3construccion-viaducto.html",
+      "use": "José Ramírez, 2015, section H. Station-to-station structural sequence above Washington and the channel."
+    }
+  ]
+}
