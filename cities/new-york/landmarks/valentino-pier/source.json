@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "id": "new-york/valentino-pier",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Louis J. Valentino, Jr. Pier (NYC Parks name: Valentino Pier) off Coffey and Ferris Streets, Red Hook. The model supplies the public pier only. The park, its flagpole, the beach, the bulkhead and nearby warehouses stay with the city map. Measured: the plan outline, including four north and two south lookouts and the turned square head, and the 6.36 ft (1.94 m) deck elevation come from the city pier survey. The outline drops duplicate and near-collinear survey points. The pier is about 107 m long including the head and about 4 m wide along the walk. Adjusted to the map: the last 13 m ramp down 1 m, with a 2 m apron, because the map's shore is lower than the surveyed bulkhead, and river-colored shade covers the park parcel drawn under the pier. Estimated from photos: 1.15 m railings, 4.9 m lamps, mooring pile heights, deck thickness, pile spacing, bench, lamp and bin positions, colors and night lighting. The curving paving bands are an original simplification. No signs, lettering or artwork are included. Current condition: photos dated July and November 2025 show the pier standing with its rails, lamps and mooring piles in place, and the 2024 overhead shows the same layout. No closure notice was found on 2026-12-27, but the NYC Parks page refused automated access, so its present opening status is unconfirmed.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 19280000034",
+      "use": "Pier plan outline, alcove and head geometry, and deck elevation (6.36 ft)",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-park",
+      "record": "gispropnum B418",
+      "use": "Site identity, park name and address",
+      "url": "https://data.cityofnewyork.us/d/enfh-gkve",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, City of New York 2024 orthophoto (exact day not given): turned square head with dark round, four north and two south lookouts, mooring piles at the points, benches, curving light and dark paving bands, and straight join to the bulkhead. No measurements or tracing."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Louis_Valentino,_Jr_Park_and_Pier.jpg",
+      "terms": "reference-only",
+      "use": "November 2025 condition; concrete edge, dark piles, steel rails with dipping strips, lamp and timber mooring piles."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Valentino_Pier,_Brooklyn,_New_York,_US.jpg",
+      "terms": "reference-only",
+      "use": "July 2025 condition of the pier seen from the park."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Valentino_Pier_1.jpg",
+      "terms": "reference-only",
+      "use": "2016 view: dark leaning ledge, mesh railing, dark slatted bench and paired timber piles."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Valentino_Pier_3.jpg",
+      "terms": "reference-only",
+      "use": "2016 view: pipe handrail, globe lamp, bin and paving colors."
+    }
+  ]
+}
