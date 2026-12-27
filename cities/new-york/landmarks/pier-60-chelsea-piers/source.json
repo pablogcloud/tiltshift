@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/pier-60-chelsea-piers",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 60 at Chelsea Piers: the pier shed west of the headhouse, with its river terrace, covered stairs, roof frames and deck fittings. City record BIN 1012255 joins the shed to half of the shared headhouse, so a cut removes only the shed part and the headhouse, Pier 61 and the surveyed pier deck stay in place. Measured: outline and bearing from the city footprint; deck edge from the city pier record; wall lines, roof levels, terrace level, frame extent and larger roof units from USGS lidar. The lidar puts the deck near 1.8 m and the monitor ridge between 22.4 and 23.6 m NAVD88, rising toward land. The model uses one level ridge 21.3 m above the deck, a mean that stays within about 0.6 m. The survey roof reaches about 1.3 m farther south than the footprint, so the south wall follows the lidar. A plain bulkhead at the landward end closes the cut through the surveyed headhouse, which the city map draws up to about 22.4 m above the deck. That bulkhead is the highest point of the model. Estimated from photos: the 6.08 m bay rhythm and 29 bays, window and door divisions, stair slopes, canopies, trellis, furniture, railings, pile spacing, colors and night lighting. Rooftop units: the city map keeps its own surveyed fan tops, because they belong to the joined building record. The model supplies the unit bodies below them. Condition: the 2024 city orthophoto shows a plain blue river gable edge and orange-red stair canopies, and an April 2026 photo shows bright blue walls with white panels. The red and white striped gable of 2013 is not modeled because no recent evidence shows it. No recent view of the full river front was found, so its window pattern follows the 2013 photo. Overhead check: NYC 2024 orthophoto, opened and compared for facts only. Left out: all signs, lettering and pier numbers, boats, barges and floating docks.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012255, DOITT 1114833",
+      "use": "Shed outline, bearing and the line where the shed meets the headhouse.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12280000030.0",
+      "use": "Outline of the existing Pier 60 deck, used to place railings and fender piles.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity returns within lon -74.0118 to -74.0082, lat 40.7461 to 40.7473, octree depth 11",
+      "use": "Wall lines, roof profile, terrace levels, roof frame extent and height, stair and rooftop unit positions.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC OTI 2024 orthophoto (exact capture day not stated): raised monitor, frames with inward stays on both long sides, four stair canopies per side, large pale roof units, terrace with lawn, tables, trellis and gable canopies, blue gable edge."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Chelsea_Manhattan_Apr_2026_123.jpg",
+      "terms": "reference-only",
+      "use": "South wall in April 2026: bright blue framing, white spandrels, two window rows, terrace level."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Pier_57_View_003.jpg",
+      "terms": "reference-only",
+      "use": "South wall in August 2024: orange stairs descending toward land, blank blue panels at the landward end."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Manhattan_-_Pier_60_-_01_(9440413555).jpg",
+      "terms": "reference-only",
+      "use": "River front in July 2013: glazed lower room, terrace, window row, high four-pane window. The striped paint is outdated."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Manhattan_-_Pier_60_%26_61_-_01_(9440432635).jpg",
+      "terms": "reference-only",
+      "use": "South-west corner in July 2013: stair form, clerestory and roof frames."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:NY_Chelsea_Pier_60_IMG_2189_nouvel_chelsea_100_11th_Av_luxury_condominium.JPG",
+      "terms": "reference-only",
+      "use": "South side in July 2012: bay rhythm, frames and stairs."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Chelsea_Piers.jpg",
+      "terms": "reference-only",
+      "use": "Oblique aerial of 2006: shed, headhouse and neighboring piers."
+    },
+    {
+      "kind": "reference",
+      "url": "https://hudsonriverpark.org/app/uploads/2012/03/Chelsea-Piers-Appraisal-Report-FINAL-3.11.2022.pdf",
+      "terms": "reference-only",
+      "use": "Pier 60 is Block 662 Lot 16; pier uses and layout in 2022."
+    },
+    {
+      "kind": "reference",
+      "url": "https://piersixty.com/venues/pier-sixty/",
+      "terms": "reference-only",
+      "use": "Event rooms on the ground floor with full-height river windows and a glazed terrace."
+    }
+  ]
+}
