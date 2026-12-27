@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "id": "new-york/pier-15",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Two-level public pier just south of Pier 16 at the South Street Seaport, opened in 2011 and still in place. Measured from city survey records: the 156 m by 25 m deck outline, axis and position, and the 114 m by up to 20.5 m upper level with its garden notch and south stair recess. The 19 ft surveyed roof height is taken as the top of the upper handrail above the lower deck, so the boardwalk sits 4.7 m up. That reading is an estimate. The shape_area field of BIN 1087583 does not match its own polygon, so the polygon was used. The map shore is nearly flat with the river, so the lower deck is set 0.8 m up and eases down to the esplanade over 10.6 m instead of using the surveyed 8.6 ft elevation. Estimated by eye from references: pavilion sizes, columns, ceiling curve, ramp and stair slopes, the 1.4 m drop of the sloping boardwalk, timber tiers, drum seats, lawns, planting, benches, fenders, railings and lighting. Boats, seasonal cafe furniture, sign lettering and the adjoining esplanade are left out.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "Source ID 21280000031.0",
+      "use": "Pier 15 deck outline, axis, length, width, placement and the 8.62 ft deck elevation. The record also holds the adjoining esplanade, which is not modeled.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1087583 (DOITT ID 1264532)",
+      "use": "Upper level outline with the garden notch, 19 ft roof height above grade, and the replacement mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYS ITS Geospatial Services orthoimagery, spring 2024. Overhead check of three lawns, shrubs at the city end of the first lawn, the south garden opening, the drum seat row, the north ramp and stair, open outer end and corner mooring clusters. Viewed only, not traced or measured."
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2022/MapServer",
+      "terms": "reference-only",
+      "use": "NYS ITS Geospatial Services orthoimagery, 2022. Confirms the same permanent layout as 2024 and shows that the cafe furniture and moored boats change."
+    },
+    {
+      "kind": "reference",
+      "url": "https://archidose.blogspot.com/2012/01/pier-15.html",
+      "terms": "reference-only",
+      "use": "Two glass pavilions, garden between them, red slatted ceiling, timber boardwalk, tiers facing the ships, stair positions and mesh railings."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.architectmagazine.com/photos/commendable-achievement-exterior-lighting-east-river-waterfront-15-and-esplanade-new-york",
+      "terms": "reference-only",
+      "use": "Lit ceiling, stair and handrail lighting."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.ebroadsheet.com/pier-pressure/",
+      "terms": "reference-only",
+      "use": "April 2026 report that the pier and its Maritime Pavilion are in place, with a change of operator planned."
+    }
+  ]
+}
