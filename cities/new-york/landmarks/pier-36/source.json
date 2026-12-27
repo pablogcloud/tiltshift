@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "new-york/pier-36",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 36 at 299 South Street, the long East River cargo shed shared by a sanitation depot (west) and Basketball City (east). It replaces one survey building, BIN 1078939. The map keeps its own ground, river walk deck, bulkhead and the two low buildings in the yard. Measured: the footprint of 330.5 by 48.9 m with the northeast recess, its position and bearing, the 37 ft (11.28 m) roof height and the bulkhead edge 9.9 m from the river wall come from city data. Estimated: a low gable from an eave of 10.06 m, the 33 ft shed height quoted in city documents, up to the 11.28 m survey height. The gantry height of about 19.7 m, their 5 frames each and their bay positions, 27 equal bays of 12.24 m, wall bands, truck doors, roof equipment, conduit runs, colors, lit bays, railing, planters and benches are judged by eye from photos and the overhead view. The street wall of the depot and the east wall were not seen clearly and follow the documented bays. Left out: all lettering and logos, tents, boats, vehicles, parking and construction fencing. The fascia and entrance glass stay blank.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1078939, DOITT ID 410284",
+      "use": "Shed outline, position, bearing, roof height and replacement mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-shore",
+      "record": "source_id 21390000002, segment beside Pier 36",
+      "use": "Bulkhead edge used to place the river walk railing.",
+      "url": "https://data.cityofnewyork.us/d/59xk-wagz",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/Latest/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYS ITS Geospatial Services orthophoto (Latest mosaic, 2022-2025, exact flight date not shown): one long roof, dark to the west and tan to the east, faint ridge, northeast recess, four five-frame gantries on the river edge, two ventilator rows, utility runs, rooftop units and the open river walk. No pixels were measured or traced."
+    },
+    {
+      "kind": "reference",
+      "url": "https://cetraruddy.com/project/basketball-city-pier-36",
+      "terms": "reference-only",
+      "use": "River wall of brown block, white translucent sheets and navy fascia, gantry A-frames with tube and catwalk, pale metal entrance, benches and planters, and the 64,000 sq ft size."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nyc.gov/assets/manhattancb3/downloads/calendar/2025/CB3-April-Update-final.pdf",
+      "terms": "reference-only",
+      "use": "April 2025 condition: tenants, entrance corner with corrugated drum, river walk railing, and continuing substructure and resiliency work."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.citylandnyc.org/tag/pier-36/",
+      "terms": "reference-only",
+      "use": "One-story shed and the 64,000 sq ft Basketball City portion."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:East_River_Pier_36_in_May_2021_jeh.jpg",
+      "terms": "reference-only",
+      "use": "Grey west wall with navy trim, low roofline and gantry above the eave in May 2021. The Pier 35 screen in front is a separate structure and is left out."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Manhattan_Bridge_from_the_B_Train;_Piers_35_thru_42.jpg",
+      "terms": "reference-only",
+      "use": "Continuous pale band along the river wall, ventilator rows and the open river walk."
+    }
+  ]
+}
