@@ -17,6 +17,8 @@ sys.path.insert(0, str(ROOT / "compiler"))
 
 import monterrey
 from monterrey_sources import (
+    BASE_SOURCE_KEYS,
+    LOT_SOURCE_KEYS,
     CC_BY_4,
     CC_BY_4_URL,
     ELEVATION_1_5M_SHEETS,
@@ -32,7 +34,14 @@ from records import describe
 
 class MonterreySourcesTests(unittest.TestCase):
     def test_all_pinned_sources_have_valid_urls_grants_credits_and_digests(self):
-        self.assertEqual(len(SOURCES), 48)
+        self.assertEqual(len(BASE_SOURCE_KEYS), 48)
+        self.assertEqual(len(LOT_SOURCE_KEYS), 21)
+        self.assertEqual(set(SOURCES), set(BASE_SOURCE_KEYS) | set(LOT_SOURCE_KEYS))
+        self.assertEqual(set(sources_by_category("landmark-survey")), set(LOT_SOURCE_KEYS))
+        ledger = json.loads((ROOT / "compiler" / "lot_surveys.json").read_text())
+        for key in LOT_SOURCE_KEYS:
+            self.assertEqual(ledger[key][0], "monterrey")
+            SOURCES[key].check(ledger[key][1])
         self.assertEqual(len(sources_by_category("terrain")), 2)
         self.assertEqual(len(sources_by_category("elevation-1_5m")), len(ELEVATION_1_5M_SHEETS) * 2)
         self.assertEqual(len(sources_by_category("lidar-5m")), len(LIDAR_5M_SHEETS) * 2)

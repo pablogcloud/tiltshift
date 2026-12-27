@@ -53,6 +53,22 @@ TERRAIN_LANDMARKS = (
 )
 
 
+# Never generate a separate flat pad under the draped walks or viaducts.
+CORRIDOR_LANDMARKS = frozenset({
+    "estacion-santa-lucia", "estacion-colonia-obrera",
+    "boulevard-acero", "cascada-santa-lucia", "embarcadero-museos",
+    "explanadas-santa-lucia", "linea-tres-santa-lucia", "pasarelas-domingo-gayoso",
+    "paseo-santa-lucia", "puente-3-museos", "puente-felix-u-gomez",
+    "puente-laguna-fundidora",
+})
+
+
+def grading_mode(key: str) -> str:
+    if key in CORRIDOR_LANDMARKS:
+        return "br01-corridor"
+    return "br01-study" if key in TERRAIN_LANDMARKS else "flat-pad"
+
+
 def city_scale(lat_deg: float = ORIGIN[1]) -> tuple[float, float]:
     """WGS84 local metric scale (metres per degree lon, lat), matching common.City."""
     phi = math.radians(lat_deg)
@@ -625,7 +641,6 @@ def landmark_integration_plan(city: City) -> list[dict]:
     import runpy
 
     datasets = register(city.path)
-    terrain_set = set(TERRAIN_LANDMARKS)
     plan = []
     for path in recipes(city):
         folder = path.parent
@@ -644,7 +659,7 @@ def landmark_integration_plan(city: City) -> list[dict]:
                 at=[lon, lat],
                 xy=[round(x, 3), round(y, 3)],
                 district=list(district_index(x, y)),
-                grading="br01-study" if folder.name in terrain_set else "flat-pad",
+                grading=grading_mode(folder.name),
                 recipe=recipe(folder).name,
             )
         )
