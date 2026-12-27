@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "id": "monterrey/auditorio-banamex",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Auditorio Banamex, Parque Fundidora. The former open-air amphitheater was enclosed in 2010. The fan spans about 178 m at its widest with the stage to the south and public portal to the north. The chord runs 9° north of east. Use the 2017 roof heights with the 2023 outer arc. Both flank roofs descend from inclined blades to the ground. Raised glass head, sloping fins and side canopies overhang the wall footprint. Estimates include the arch profile, high roof seams, aluminum screen divisions, stage truss depth, rear cladding and lighting. The lower service cluster adjoining the rear stage wall remains separate. One blue lighting state with warm entries. Exclude sponsor graphics, signage and the landscaped forecourt. No current vertical found in INEGI imagery, OpenAerialMap, Commons venue and park collections, or the architect’s portfolio. The lighting supplier confirms the roof in an elevated night photo.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m FID 84226, CVEGEO 1903900012716001. Confirm the park superblock only. The common visitor gate is unsuitable as a structural anchor.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 2993717, Auditorio in Fundidora. Discard the park gate for building placement.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.28078328, 25.6776508 WGS84. Within 108 m, select the broad curved complex north of the old industrial halls. Fit the upper arc at 9 and 11.5 m. The rectangular stage rises above 19 m and the outer wings extend to both sides at 3–6 m. Stereo input 2 February 2017.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Fit the inner roof radius near 78 m, 14–16 m roof level, 21.5 m stage and taller sides. The terrain in the main area varies by about 1.6 m.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.28078328, 25.6776508 WGS84. Within 108 m, select the broad curved complex north of the old industrial halls. Fit the upper arc at 9 and 11.5 m. The rectangular stage rises above 19 m and the outer wings extend to both sides at 3–6 m. Stereo input 2 February 2017.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Fit the inner roof radius near 78 m, 14–16 m roof level, 21.5 m stage and taller sides. The terrain in the main area varies by about 1.6 m.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.28078328, 25.6776508. Within 108 m identify the historic stage behind the smaller 2007 covered sector. Its approximately 23 m return supports the order of magnitude of the present stage height. Disregard the older surrounding lawn in the extent estimate.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.28078328, 25.6776508. Within 108 m identify the historic stage behind the smaller 2007 covered sector. Its approximately 23 m return supports the order of magnitude of the present stage height. Disregard the older surrounding lawn in the extent estimate.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.28078328, 25.6776508. Within 108 m inspect the fan at 0.45 presence and 7–17 m. Fit the 7 m outer arc at offsets of 23 to 61 m on either side of the axis. Confirm the southern stage above 25 m.",
+      "use": "The outer radius is about 94.7 m and the rear roof roughly 42 × 27 m. The projected height above 30 m is inconsistent with the two INEGI height surveys. Use this source only for the plan and extent.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.gob.mx/ficha.php?disciplina=&table=auditorio&table_id=456",
+      "use": "Secretaría de Cultura · Sistema de Información Cultural. 2010 conversion and former name. Text only. No SIC geographic inputs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ticketmaster.com.mx/auditorio-citibanamex-boletos-monterrey/venue/163889",
+      "use": "Ticketmaster México. Current operating name and entrance address only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Auditorio_Banamex.png",
+      "use": "Tavoman666, 2011-03-17. Curved roof edge and sharply angled opaque fin beside glazed secondary entry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Fundidora12.jpg",
+      "use": "Mty98, 2013-07-24. Tall, outward-flared silver portal with a deep stepped reveal."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI · Ortofoto Digital G14C26a3 Escala 1:10 000 con Resolución de 1 Metro (Color) · Oct-2007. Open semicircular slope and a high rectangular stage on the south, before the 2010 enclosure. Qualitative observation only. No tracing or image measurements."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Fundidora13.jpg",
+      "use": "Mty98, 2013-07-24. Slender vertical supports on the screen. High projecting fin with a side door beneath its lower end."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://iaarq.mx/portfolio-item/auditorio-citibanamex/",
+      "use": "IAARQ, 31 January 2021, photographs uncredited. 20,000 m² refurbishment and enclosure. Project photos 01, 02, 04 and 06. Fan-shaped seating under steel trusses, side entrance under the downturned wing vault, flared blades with louvered edges, stepped canopy over three horizontal glass bands and warm entrance lighting."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.elationlighting.com/blogs/news/mexico-s-auditorio-citibanamex-radiant-in-elation-lighting",
+      "use": "Elation Professional, lighting by Adimsa, photographer uncredited. High oblique shows concentric front bands, a darker main roof, rectangular stage block and the recess behind the main entrance fin. Programmable floodlights include a cool blue state with the warm lobby. Side view shows louvered sloping edge, curved white canopy and warm glazed secondary doors."
+    }
+  ]
+}
