@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "new-york/west-harlem-piers",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "West Harlem Piers Park, NYC Parks property M376, on the Hudson between St. Clair Place and West 135th Street. The model covers the long fishing pier, its concrete link, the bent excursion pier, the floating landing and the park between them, up to the lawn north of the fishing pier. The narrow greenway farther north stays with the map. No existing model covers the site and no building is replaced. Measured: outlines of both piers, their approach walks, gangway and float, the bulkhead line, and deck elevations of 7.36 and 7.21 ft (2.24 and 2.20 m, drawn as one level at 2.24 m) come from the city hydrography structures survey. Park identity and extent come from Parks Properties. City trees are the map's own. Estimated by eye from photos: railing, truss guard, lamp and bench sizes, counts and spacing, pile spacing, deck thickness, float height, mooring piles, promenade and lawn paths, planting beds, stone seats, the two grove steps, colors and night lighting. The inland ends of the decks slope down up to 0.75 m because the map's shore is lower than the real one. Left out: the stainless steel sculptures by Nari Ward, the workboat moored in 2024, the small kiosk, signs and lettering. The launch was listed by Parks as closed for restoration, on an undated page, so the landing is a plain float.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 13280000088, 13280000089 and 13282000065",
+      "use": "Plan outlines and deck elevations of both piers, approach walks and float, and the bulkhead line.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-park",
+      "record": "gispropnum M376",
+      "use": "Park name, identity and extent.",
+      "url": "https://data.cityofnewyork.us/d/enfh-gkve",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC 2024 orthophoto: slanting fishing pier with a link at its river end, bent excursion pier with gangway and float, bench pairs, lamp line, drain chevron, tan promenade, triangular lawns, gravel grove and north lawn."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.tclf.org/landscapes/west-harlem-piers",
+      "terms": "reference-only",
+      "use": "Photos and text: leaning rail posts, truss guard, tiered lamps, gray deck pavers, tan promenade, steps, weathering steel beds with grasses, stone benches, and the sculptures that are left out."
+    },
+    {
+      "kind": "reference",
+      "url": "https://php1-84.nycgovparks.org/parks/west-harlem-piers/inspections",
+      "terms": "reference-only",
+      "use": "NYC Parks: park limits, acceptable overall condition and closed launch site, from search summaries of undated pages."
+    }
+  ]
+}
