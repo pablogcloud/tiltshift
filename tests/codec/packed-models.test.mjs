@@ -5,7 +5,7 @@ import {existsSync,readFileSync,readdirSync} from 'node:fs';
 import test from 'node:test';
 import vm from 'node:vm';
 import {gunzipSync,gzipSync} from 'node:zlib';
-import {MODELS,packer} from '../../scripts/pack.mjs';
+import * as publication from '../../scripts/pack.mjs';
 import {source} from '../modules.mjs';
 import {Kernel,binary,decodeModel,difference,narrow} from './compare.mjs';
 import {runPool} from './pool.mjs';
@@ -14,6 +14,7 @@ import {rng} from './random.mjs';
 const codecWorker=new URL('./worker.mjs',import.meta.url);
 
 const {Unpacker}=await source('src/models.ts');
+const {MODELS,packer}=publication;
 const pack=await packer(),exact=b=>b.buffer.slice(b.byteOffset,b.byteOffset+b.length);
 const module=()=>Unpacker.load(async()=>readFileSync('wasm/models.wasm'));
 const files=readdirSync('tiles').flatMap(c=>{
@@ -127,8 +128,16 @@ test('published models stay readable across the change of MODELS',()=>{
   assert.equal(hash('sha256',Buffer.concat(large)),'fbe86716bf8a8bcd09eaa3e43536fcf2252dd195702188534c9e17aae51f7e40');
   const sequence=Array.from({length:24},(_,i)=>encode(random(i,true),3));
   assert.equal(hash('sha256',Buffer.concat(sequence)),'2110e78071c54d5073206b9c06db92131c4b19c1999e3066c2a66b970e126ff1');
-  const published=zipped.map(data=>pack(data,true)??Buffer.alloc(0));
-  assert.equal(hash('sha256',Buffer.concat(published)),expected[MODELS]);
+  // Check the publisher's selection against each immutable encoder. A
+  // release may also retain the original frame below an explicit cutoff.
+  const minimum=publication.HISTORY_MIN_BYTES??0;
+  if(minimum)assert.equal(MODELS,3);
+  for(const [i,raw] of [...small,...Array.from({length:4},(_,k)=>random(k,true))].entries()){
+    const data=i<small.length?zipped[i]:gzipSync(raw,{level:0});
+    const frame=encode(raw,raw.length<minimum?1:MODELS);
+    const selected=frame.length<data.length?frame:undefined;
+    assert.deepEqual(pack(data,true),selected,'published model '+i);
+  }
 });
 
 test('the reader checks all model formats, their lengths and their canonical checksums',{timeout:300000},async()=>{
