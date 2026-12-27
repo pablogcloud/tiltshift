@@ -184,7 +184,7 @@ def gangway(m):
     m.quad((a[0]-half,b[1],b[2]-.09),(a[0]+half,b[1],b[2]-.09),
            (a[0]+half,a[1],a[2]-.09),(a[0]-half,a[1],a[2]-.09),MESH)
     for s in (-1,1):
-        def pt(t, h): 
+        def pt(t, h):
             p = mix(a,b,t)
             return p[0]+s*half,p[1],p[2]+h
         for h in (0,1.07):
