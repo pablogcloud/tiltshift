@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/trinity-building",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original limestone Gothic office model. Plan, orientation and masks from the NYC footprint, with collinear points dropped. 2017 lidar, reduced by 9.85 m, sets the 87.4 m main roof, 88.7 m churchyard coping, 90.3 and 92.6 m end parapets, penthouses, tank, cooling tower, footbridge and 114.65 m finial. The cupola was wrapped by a flat 123.8 m lidar surface in 2017, read here as temporary staging, so its 112.3 m dome crown uses the footprint roof height instead. Ground follows the map terrain, about 1 m above the origin at Broadway and 1 m below at Trinity Place. The footbridge keeps its survey plan at the surveyed roof level. Story heights, window sizes, relief depths, cupola stage heights, colors, roof vents, tank and fan details, and occupied rooms are estimates. The plain Thames Street bay count is an estimate. Carved figures, shields and all lettering are omitted.",
+  "sources": [
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1557.pdf",
+      "use": "NYC Landmarks Preservation Commission report LP-1557. Name, address, Francis H. Kimball, 1905 building with 1907 north addition, 21 stories, 4-story base, 13-story shaft, materials, bay features, copper cupola and 1912 roof footbridge."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "Overhead photograph, NYC Office of Technology and Innovation, collected 2024, level 20 columns 308712-308714, rows 394259-394261. Tan roof, seamed penthouses, round tank, twin-fan cooling tower, octagonal green cupola at the northeast corner and footbridge to 115 Broadway. Viewed only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_2025_593.jpg",
+      "use": "2025 view from the churchyard. Eleven arched crown bays between two end bays, alternating gables, green cornice, parapets, tank and cupola."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_2025_567.jpg",
+      "use": "2025 churchyard facade. Paired sash, sills, balconies and hoods."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Sep_2020_09.jpg",
+      "use": "2020 view from Broadway and the churchyard. Bay rhythm and base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_2025_420.jpg",
+      "use": "2025 view of the Trinity Place end. Paired bays, tall crown window and curved parapet."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Trinity_-_U.S._Realty_Bldgs.,_New_York_City_LCCN2007677039_(altered).jpg",
+      "use": "1912 Broadway view. Asymmetrical front, angled tower, cupola stages and arched footbridge."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Broadway_Just_North_of_Trinity_Church,_Manhattan,_New_York_(7237015534).jpg",
+      "use": "Broadway entrance arches and buttresses."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001029, DOITT 253992",
+      "use": "Exact plan, orientation, placement, mask, 32 ft ground elevation and 368.75 ft roof height used for the crown of the cupola.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1795007, DOITT 1273169",
+      "use": "Plan of the footbridge over Thames Street. Its mask removes the 35 ft street-level block generated from this record. Its height is not used.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000490002, 111 Broadway",
+      "use": "Lot identity, address, 1905 construction year and 22 recorded floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-lidar",
+      "record": "NOAA Digital Coast 9306, 20170504_980195.copc.laz and 20170504_980197.copc.laz, 60 m each side of E 583487.96 N 4506892.66 (EPSG:6347)",
+      "use": "Street, roof, parapet, penthouse, tank, cooling tower, cupola and footbridge heights in 2017. Historical samples only, unsuitable for critical use.",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/index.html",
+      "terms": "NOAA-9306",
+      "termsUrl": "https://www.fisheries.noaa.gov/inport/item/64728"
+    }
+  ]
+}
