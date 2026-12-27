@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "new-york/american-surety-building",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of the American Surety Building, also called the Bank of Tokyo Building, 96-100 Broadway and 1-5 Pine Street. Bruce Price, 1894-96, enlarged by Herman Lee Meader in 1920-22. Measured: NYC footprint corners, placement, light court and roof tiers at 91.9, 100.4, 103.7 and 107.6 m, and the three cooling cell positions. The great cornice reaches the footprint line and the street walls sit an estimated 1 m behind it. From the landmark report and photos: eleven bays on each street front, three-story base, eight Ionic columns, banded granite, arched fifteenth floor, two-story pilaster order, cornice, two setback floors and a crested penthouse. Estimated: individual floor heights, window sizes, moulding depths, recess depth behind the columns, party wall windows, cooling cell height, tank shape, dishes, hatches, colors and lit rooms. The 1 m palmette crest above the surveyed penthouse roof is also estimated. Carved figures, eagles, masks and all lettering are omitted, with plain piers and blank panels in their place. Shopfronts are generic because no clear photo of the current ground floor was found.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 294988, BIN 1001024",
+      "use": "Four-sided plan, orientation, placement and roof height cross-check (326.63 ft, 99.6 m).",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000460003",
+      "use": "Confirm 100 Broadway, 1896, 23 floors, one building, individual landmark and lot size.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 294988, new-york/3/-4_-7/3",
+      "use": "Matched roof tiers: light court, 91.9 m terrace, 100.4 m penthouse, 103.7 m lift block and 107.6 m tank, with their outlines.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-cooling",
+      "record": "BIN 1001024, source IDs 1212001776, 1212001777 and 1212001778",
+      "use": "Positions, size and direction of the three rooftop cooling cells.",
+      "url": "https://data.cityofnewyork.us/d/x748-37q7",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1934.pdf",
+      "use": "LPC designation report LP-1934, 1997. Names, addresses, dates, facade description and photographs: bay counts, story groups, columns, entrance, cornice, setbacks, penthouse crest and window transoms. Facts only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "use": "Overhead photo, NYS ITS Geospatial Services, spring 2024, exact day not listed. Building standing. Tan penthouse roof with bright crest on both streets, dark south light court, three fan cells in a row north of it, round tank to the southeast, long east lift block, open frame, hatches and dishes. No tracing or measuring."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2016/MapServer",
+      "use": "Overhead photo, NYS ITS Geospatial Services, 2016, exact day not listed. Clearer light on the cornice terrace, east block, tank and penthouse crest. The 2018 and 2022 layers show the same layout."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:100_Broadway_IMG_9055.JPG",
+      "use": "2010 Broadway view. Pale gray granite, dark joints, brown transoms, third-floor piers and upper order. Visual check only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:American_Surety_Building,_100_Broadway,_Manhattan,_New_York_(7237012426).jpg",
+      "use": "2012 entrance view. Stone surround, bracketed hood, gold transom and adjoining shop window. Visual check only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/American_Surety_Building",
+      "use": "Aliases, 338 ft published height, story groups and alteration dates. Facts only."
+    }
+  ]
+}
