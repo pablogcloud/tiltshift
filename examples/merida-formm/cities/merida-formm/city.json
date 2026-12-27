@@ -1,0 +1,28 @@
+{
+  "id": "merida-formm",
+  "name": "Mérida",
+  "origin": [
+    -89.61904719,
+    21.01705915
+  ],
+  "center": [
+    -89.61904719,
+    21.01705915
+  ],
+  "bounds": [
+    -512,
+    -512,
+    512,
+    512
+  ],
+  "sources": [
+    {
+      "name": "Google Research, Open Buildings v3, tile 8f5 (CC BY 4.0). Footprint data adapted for approximate placement and dimensions.",
+      "href": "https://sites.research.google/gr/open-buildings/"
+    },
+    {
+      "name": "Creative Commons Attribution 4.0",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ]
+}

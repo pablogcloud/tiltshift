@@ -1,0 +1,120 @@
+{
+  "id": "merida-formm",
+  "name": "Mérida",
+  "origin": [
+    -89.61904719,
+    21.01705915
+  ],
+  "scale": [
+    103958.58313236419,
+    110717.24918192967
+  ],
+  "attribution": [
+    {
+      "name": "Google Research, Open Buildings v3, tile 8f5 (CC BY 4.0). Footprint data adapted for approximate placement and dimensions.",
+      "href": "https://sites.research.google/gr/open-buildings/"
+    },
+    {
+      "name": "Creative Commons Attribution 4.0",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "formm-studio",
+    "name": "FORMM Studio",
+    "center": [
+      -89.61909659,
+      21.01703758
+    ],
+    "zoom": 19.7,
+    "pitch": 56,
+    "bearing": 32,
+    "altitude": 5.8
+  },
+  "ground": [
+    [
+      -22.493,
+      -16.695
+    ],
+    [
+      -0.904,
+      -23.378
+    ],
+    [
+      11.22,
+      15.788
+    ],
+    [
+      -2.249,
+      19.958
+    ],
+    [
+      -8.134,
+      0.948
+    ],
+    [
+      -16.253,
+      3.461
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -3.364,
+        15.173
+      ],
+      [
+        9.428,
+        11.214
+      ],
+      [
+        0.021,
+        -19.174
+      ],
+      [
+        -6.694,
+        -17.095
+      ],
+      [
+        -2.276,
+        -2.687
+      ],
+      [
+        -8.256,
+        -0.836
+      ]
+    ],
+    [
+      [
+        -16.087,
+        2.781
+      ],
+      [
+        -4.361,
+        -0.325
+      ],
+      [
+        -7.348,
+        -11.732
+      ],
+      [
+        -19.074,
+        -8.626
+      ]
+    ]
+  ],
+  "driveway": {
+    "path": [
+      [
+        -15.551,
+        -18.111
+      ],
+      [
+        -15.729,
+        -18.685
+      ]
+    ],
+    "width": 13.4,
+    "color": "#ccb9a0"
+  }
+}

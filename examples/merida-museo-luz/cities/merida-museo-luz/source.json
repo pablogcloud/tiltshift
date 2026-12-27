@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "city": "merida-museo-luz",
+  "checked": "2026-12-26",
+  "scope": "Museo de la Luz beside La Plancha at Calles 50 and 43 in Mérida, Yucatán, Mexico. The adjoining park and surrounding streets have no geometry in this lot.",
+  "datasets": {
+    "site-position": {
+      "name": "Wikidata contributors, Museo de la Luz (Q15260374)",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q15260374.json?revision=2542496548",
+      "terms": "CC0-1.0",
+      "termsUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "use": "One Earth P625 point, normal rank, with precision of 0.01 arcsecond. A direct edit on 8 September 2026 removed the old Mexico City coordinate and placed this museum in Mérida. The current statement cites the UNAM museum site. UNAM confirms the new address and 2023 opening. Some older descriptions still name Mexico City.",
+      "sha256": {
+        "Q15260374.json": "fc5f41796155f694f8370d6cd10da7e75be3354e37a886dbf78d0aaaad1c73cb"
+      }
+    }
+  }
+}

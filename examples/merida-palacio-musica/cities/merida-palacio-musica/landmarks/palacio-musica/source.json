@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "id": "merida-palacio-musica/palacio-musica",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Palacio de la Música. The large concert hall rises north of a shaded court that opens toward the adjoining church. A lower band of galleries, a shallow reflecting pool and recessed glass sit below the stone and metal walls. I checked the westward taper, stepped service edges, broad northern roof and narrow south bar against the INEGI overhead and Arquine aerial. The approximately 42 by 45 m envelope, 16 m parapets, roof plant, screen spacing and lighting are estimates. The public passage runs through the building. The perforations use an invented pattern, with no copied score, sound or lettering. The original Wikidata site anchor is retained. The southern gallery follows the southern limit of the Open Buildings roof estimate. The narrower modeled plan preserves the passage and avoids extending the roof rectangle onto adjoining property.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "site-position",
+      "record": "Q109312490 revision 2550715656, P625 statement 45964AED-437B-721E-F5FE-F5D5E15E16A3",
+      "use": "WGS84 site anchor for the cultural complex. The architecture is offset from this site point in the local frame.",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q109312490.json?revision=2550715656",
+      "terms": "CC0-1.0",
+      "termsUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing"
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-8f5",
+      "record": "S2 tile 8f5, full plus code 76GGX99H+G7FH, centroid 20.96881163, -89.62181357, confidence 0.9152.",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings v3, tile 8f5 (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/8f5_buildings.csv.gz",
+      "use": "Check the estimated southern frontage against the southern roof edge. This approximate roof polygon is not a parcel boundary."
+    },
+    {
+      "kind": "reference",
+      "url": "https://arquine.com/obra/palacio-de-la-musica/",
+      "terms": "reference-only",
+      "use": "Arquine. The 2018 building has 8,840 square metres of total floor area. The photographs show the narrowing court, the open passage below the raised volume and the recessed technical edges."
+    },
+    {
+      "kind": "reference",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=2014",
+      "terms": "reference-only",
+      "use": "Sistema de Información Cultural. Palacio de la Música and its museum in the historic center."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.lajornadamaya.mx/yucatan/102909/palacio-de-la-musica-a-pocas-semanas-de-su-apertura",
+      "terms": "reference-only",
+      "use": "La Jornada Maya reports an approximately 2,500 square metre site, distinct from total floor area. I use this only as a scale check."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.fundacionrogeliosalmona.org/obrasinscritascuartociclo/el-palacio-de-la-m%C3%BAsica",
+      "terms": "reference-only",
+      "use": "Fundación Rogelio Salmona. The cultural complex comprises two volumes with a shaded public passage. The north elevation differs from the street walls."
+    },
+    {
+      "kind": "reference",
+      "url": "https://arquitecturapanamericana.com/palacio-de-la-musica-mexicana/",
+      "terms": "reference-only",
+      "use": "Archivo BAQ describes a courtyard narrowing toward the church dome and a metal screen. The building is set back from the older cloister."
+    },
+    {
+      "kind": "reference",
+      "url": "https://meridaenlahistoria.com.mx/2019/10/25/el-callejon-del-cabo-pina-o-del-congreso/",
+      "terms": "reference-only",
+      "use": "The Callejón del Congreso is Calle 57 A, between Calles 58 and 60. This identifies the screened elevation."
+    },
+    {
+      "kind": "reference",
+      "url": "https://arquine.com/wp-content/uploads/2020/11/arquine_palacio_de_la_musica_munoz_arquitectos_1.jpg",
+      "terms": "reference-only",
+      "use": "Arquine · Onnis Luque / Pim Schalkwijk. A rounded, narrowing court cuts through the pale flat roof. Recessed technical strips and a stepped rear edge face the adjacent church."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.arquine.com/wp-content/uploads/2020/11/arquine_palacio_de_la_musica_munoz_arquitectos_8-1024x683.jpg",
+      "terms": "reference-only",
+      "use": "Arquine · Onnis Luque / Pim Schalkwijk. Raised stone walls fold around a deep open corner. Narrow glazed slots shift in height across the upper volume."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.arquine.com/wp-content/uploads/2020/11/arquine_palacio_de_la_musica_munoz_arquitectos_10-1024x683.jpg",
+      "terms": "reference-only",
+      "use": "Arquine · Onnis Luque / Pim Schalkwijk. Dark vertical fins bend around the recessed courtyard edge near a reflecting pool."
+    },
+    {
+      "kind": "reference",
+      "url": "https://static.wixstatic.com/media/96cd47_dd1e75993ee54114b86e84d13920ad1b~mv2.jpg/v1/fill/w_3600,h_1424,al_c,q_90/Copia%20de%2010_Palacio%20de%20la%20Musica_By%20Onnis%20Luque_2018.jpg",
+      "terms": "reference-only",
+      "use": "Fundación Rogelio Salmona. The court opens beneath a dark louvered gallery. Its reflecting pool is set at the edge of the passage beneath the overhang."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Vista_del_Palacio_de_la_M%C3%BAsica,_M%C3%A9rida,_Yucat%C3%A1n_05.jpg",
+      "terms": "reference-only",
+      "use": "Luisalvaz · Wikimedia Commons. The corner of Calle 58 and the former Callejón del Congreso shows vertical fins over a recessed glazed base. The two upper floors have separate ceiling lines."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Vista_del_Palacio_de_la_M%C3%BAsica,_M%C3%A9rida,_Yucat%C3%A1n_10.jpg",
+      "terms": "reference-only",
+      "use": "Luisalvaz · Wikimedia Commons. A pair of dark screens follows the open western end of the court. Blue accent light stays below the rim above a reflecting pool."
+    },
+    {
+      "kind": "reference",
+      "url": "https://yucatan.travel/wp-content/uploads/2025/12/merida-palacio-de-la-musica.jpg",
+      "terms": "reference-only",
+      "use": "yucatan.travel. Low golden entrance light falls below the raised wall and a tall dark screened side."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/ortoimagenes/794551099704_t.zip",
+      "terms": "reference-only",
+      "use": "INEGI. F16C52a1d, 2020-02-25. The opening in the roof rounds out toward Calle 58 and narrows west toward the dome. A longer flat volume lies to the north and the low parapets step in around the equipment. The adjoining church remains separate. Visual check only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/ortoimagenes/794551099681_t.zip",
+      "terms": "reference-only",
+      "use": "INEGI. F16C52a1b, 2020-02-25. The opening in the roof rounds out toward Calle 58 and narrows west toward the dome. A longer flat volume lies to the north and the low parapets step in around the equipment. The adjoining church remains separate. Visual check only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551163061/31_yucatan.zip",
+      "terms": "reference-only",
+      "use": "Fuente: INEGI, Marco Geoestadístico 2025, Yucatán. Independent containment check against block 3105000010455018. The replacement polygon falls within the block. This check cannot establish an exact curb or legal parcel boundary. No coordinates or geometry copied from the diagnostic layer."
+    }
+  ]
+}

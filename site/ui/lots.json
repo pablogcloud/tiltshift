@@ -145784,5 +145784,473 @@
     ]
    ]
   }
+ },
+ {
+  "project": "merida-el-sabino",
+  "source": "e67926aeb1d67ec47b6cbf5b58eafd02e999b07b",
+  "tiles": "https://tiles.tiltshiftmaps.com/examples/7a22912a/",
+  "lot": {
+   "id": "merida-el-sabino",
+   "name": "Mérida",
+   "origin": [
+    -89.62020445,
+    21.05224565
+   ],
+   "scale": [
+    103934.17792995539,
+    110717.70704914718
+   ],
+   "attribution": [
+    {
+     "name": "Google Research, Open Buildings v3, tile 8f5 (CC BY 4.0). Footprint data adapted for approximate placement and dimensions.",
+     "href": "https://sites.research.google/gr/open-buildings/"
+    },
+    {
+     "name": "Creative Commons Attribution 4.0",
+     "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "place": {
+    "id": "el-sabino",
+    "name": "El Sabino",
+    "center": [
+     -89.62020315,
+     21.05223488
+    ],
+    "zoom": 19.55,
+    "pitch": 54,
+    "bearing": 32,
+    "altitude": 6.3
+   },
+   "ground": [
+    [
+     -7.614,
+     -26.121
+    ],
+    [
+     13.253,
+     -23.762
+    ],
+    [
+     7.58,
+     26.419
+    ],
+    [
+     -13.287,
+     24.06
+    ]
+   ],
+   "replace": [
+    [
+     [
+      7.848,
+      18.267
+     ],
+     [
+      -11.697,
+      16.048
+     ],
+     [
+      -10.887,
+      8.793
+     ],
+     [
+      -4.786,
+      9.482
+     ],
+     [
+      -3.474,
+      -2.204
+     ],
+     [
+      -9.574,
+      -2.904
+     ],
+     [
+      -8.581,
+      -11.779
+     ],
+     [
+      -5.999,
+      -11.477
+     ],
+     [
+      -5.859,
+      -12.709
+     ],
+     [
+      -2.332,
+      -12.31
+     ],
+     [
+      -1.738,
+      -17.566
+     ],
+     [
+      11.696,
+      -16.038
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "project": "merida-formm",
+  "source": "a4dc744134b4659290ce7b4f4b29a3dc34c521aa",
+  "tiles": "https://tiles.tiltshiftmaps.com/examples/64d47796/",
+  "lot": {
+   "id": "merida-formm",
+   "name": "Mérida",
+   "origin": [
+    -89.61904719,
+    21.01705915
+   ],
+   "scale": [
+    103958.58313236419,
+    110717.24918192967
+   ],
+   "attribution": [
+    {
+     "name": "Google Research, Open Buildings v3, tile 8f5 (CC BY 4.0). Footprint data adapted for approximate placement and dimensions.",
+     "href": "https://sites.research.google/gr/open-buildings/"
+    },
+    {
+     "name": "Creative Commons Attribution 4.0",
+     "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "place": {
+    "id": "formm-studio",
+    "name": "FORMM Studio",
+    "center": [
+     -89.61909659,
+     21.01703758
+    ],
+    "zoom": 19.7,
+    "pitch": 56,
+    "bearing": 32,
+    "altitude": 5.8
+   },
+   "ground": [
+    [
+     -22.493,
+     -16.695
+    ],
+    [
+     -0.904,
+     -23.378
+    ],
+    [
+     11.22,
+     15.788
+    ],
+    [
+     -2.249,
+     19.958
+    ],
+    [
+     -8.134,
+     0.948
+    ],
+    [
+     -16.253,
+     3.461
+    ]
+   ],
+   "replace": [
+    [
+     [
+      -3.364,
+      15.173
+     ],
+     [
+      9.428,
+      11.214
+     ],
+     [
+      0.021,
+      -19.174
+     ],
+     [
+      -6.694,
+      -17.095
+     ],
+     [
+      -2.276,
+      -2.687
+     ],
+     [
+      -8.256,
+      -0.836
+     ]
+    ],
+    [
+     [
+      -16.087,
+      2.781
+     ],
+     [
+      -4.361,
+      -0.325
+     ],
+     [
+      -7.348,
+      -11.732
+     ],
+     [
+      -19.074,
+      -8.626
+     ]
+    ]
+   ],
+   "driveway": {
+    "path": [
+     [
+      -15.551,
+      -18.111
+     ],
+     [
+      -15.729,
+      -18.685
+     ]
+    ],
+    "width": 13.4,
+    "color": "#ccb9a0"
+   }
+  }
+ },
+ {
+  "project": "merida-museo-luz",
+  "source": "c6dcbd12d910bff1d364bc4da7498ba14cf4033c",
+  "tiles": "https://tiles.tiltshiftmaps.com/examples/7ab5ea05/",
+  "lot": {
+   "id": "merida-museo-luz",
+   "name": "Mérida",
+   "origin": [
+    -89.61366111,
+    20.97693889
+   ],
+   "scale": [
+    103986.36268587958,
+    110716.72787828767
+   ],
+   "attribution": [
+    {
+     "name": "Wikidata contributors (CC0) · Museo de la Luz position",
+     "href": "https://www.wikidata.org/wiki/Special:EntityData/Q15260374.json?revision=2542496548"
+    }
+   ],
+   "place": {
+    "id": "museo-luz",
+    "name": "Museo de la Luz",
+    "center": [
+     -89.61366111,
+     20.97693889
+    ],
+    "zoom": 19.65,
+    "pitch": 58,
+    "bearing": 48,
+    "altitude": 6.39
+   },
+   "ground": [
+    [
+     -20.16,
+     -7.19
+    ],
+    [
+     -19.98,
+     -14.2
+    ],
+    [
+     -16.83,
+     -15.45
+    ],
+    [
+     -6.65,
+     -15.45
+    ],
+    [
+     -6.28,
+     -16.75
+    ],
+    [
+     15.9,
+     -16.75
+    ],
+    [
+     15.9,
+     -7.96
+    ],
+    [
+     22.46,
+     -7.96
+    ],
+    [
+     22.46,
+     16.41
+    ],
+    [
+     15.07,
+     16.41
+    ],
+    [
+     15.07,
+     21.42
+    ],
+    [
+     -10.59,
+     26.16
+    ],
+    [
+     -13.86,
+     18.57
+    ]
+   ],
+   "replace": [
+    [
+     [
+      -19.4,
+      -6.5
+     ],
+     [
+      -5.8,
+      -9.94
+     ],
+     [
+      -5.8,
+      -16
+     ],
+     [
+      15.1,
+      -16
+     ],
+     [
+      15.1,
+      -7.09
+     ],
+     [
+      21.63,
+      -7.09
+     ],
+     [
+      21.63,
+      15.51
+     ],
+     [
+      14.04,
+      15.51
+     ],
+     [
+      14.04,
+      20.44
+     ],
+     [
+      12.1,
+      20.44
+     ],
+     [
+      -9.81,
+      25.05
+     ],
+     [
+      -13.1,
+      17.8
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "project": "merida-palacio-musica",
+  "source": "8cbd2bbcd4b5294e532b1c6aed9dabf7b9f617f3",
+  "tiles": "https://tiles.tiltshiftmaps.com/examples/5de0501f/",
+  "lot": {
+   "id": "merida-palacio-musica",
+   "name": "Mérida",
+   "origin": [
+    -89.62179608,
+    20.9686839
+   ],
+   "scale": [
+    103992.0721961558,
+    110716.62071799715
+   ],
+   "attribution": [
+    {
+     "name": "Wikidata contributors (CC0) · Palacio de la Música position",
+     "href": "https://www.wikidata.org/wiki/Special:EntityData/Q109312490.json?revision=2550715656"
+    },
+    {
+     "name": "Google Research · Open Buildings v3, tile 8f5 (CC BY 4.0)",
+     "href": "https://sites.research.google/gr/open-buildings/"
+    }
+   ],
+   "place": {
+    "id": "palacio-musica",
+    "name": "Palacio de la Música",
+    "center": [
+     -89.62179327,
+     20.96875085
+    ],
+    "zoom": 19.48,
+    "pitch": 47,
+    "bearing": -136,
+    "altitude": 7.45
+   },
+   "ground": [
+    [
+     -25.072,
+     -7.663
+    ],
+    [
+     17.256,
+     -15.126
+    ],
+    [
+     25.313,
+     30.569
+    ],
+    [
+     -17.014,
+     38.032
+    ]
+   ],
+   "replace": [
+    [
+     [
+      -23.97,
+      -6.943
+     ],
+     [
+      17.107,
+      -14.186
+     ],
+     [
+      24.948,
+      30.288
+     ],
+     [
+      -16.128,
+      37.531
+     ],
+     [
+      -20.391,
+      13.354
+     ],
+     [
+      -14.04,
+      11.422
+     ],
+     [
+      -16.924,
+      -4.936
+     ],
+     [
+      -23.761,
+      -5.761
+     ]
+    ]
+   ]
+  }
  }
 ]

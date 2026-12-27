@@ -1,0 +1,104 @@
+{
+  "id": "merida-el-sabino",
+  "name": "Mérida",
+  "origin": [
+    -89.62020445,
+    21.05224565
+  ],
+  "scale": [
+    103934.17792995539,
+    110717.70704914718
+  ],
+  "attribution": [
+    {
+      "name": "Google Research, Open Buildings v3, tile 8f5 (CC BY 4.0). Footprint data adapted for approximate placement and dimensions.",
+      "href": "https://sites.research.google/gr/open-buildings/"
+    },
+    {
+      "name": "Creative Commons Attribution 4.0",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "el-sabino",
+    "name": "El Sabino",
+    "center": [
+      -89.62020315,
+      21.05223488
+    ],
+    "zoom": 19.55,
+    "pitch": 54,
+    "bearing": 32,
+    "altitude": 6.3
+  },
+  "ground": [
+    [
+      -7.614,
+      -26.121
+    ],
+    [
+      13.253,
+      -23.762
+    ],
+    [
+      7.58,
+      26.419
+    ],
+    [
+      -13.287,
+      24.06
+    ]
+  ],
+  "replace": [
+    [
+      [
+        7.848,
+        18.267
+      ],
+      [
+        -11.697,
+        16.048
+      ],
+      [
+        -10.887,
+        8.793
+      ],
+      [
+        -4.786,
+        9.482
+      ],
+      [
+        -3.474,
+        -2.204
+      ],
+      [
+        -9.574,
+        -2.904
+      ],
+      [
+        -8.581,
+        -11.779
+      ],
+      [
+        -5.999,
+        -11.477
+      ],
+      [
+        -5.859,
+        -12.709
+      ],
+      [
+        -2.332,
+        -12.31
+      ],
+      [
+        -1.738,
+        -17.566
+      ],
+      [
+        11.696,
+        -16.038
+      ]
+    ]
+  ]
+}

@@ -4002,5 +4002,21 @@
   "monterrey-west-valle-poniente/west-valle-poniente": {
     "tiles": "https://tiles.tiltshiftmaps.com/examples/7d5ded39/",
     "images": "6182d6e417b26999"
+  },
+  "merida-el-sabino/el-sabino": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/7a22912a/",
+    "images": "85421020b2fb0e8b"
+  },
+  "merida-formm/formm-studio": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/64d47796/",
+    "images": "2365c3497d9eaef3"
+  },
+  "merida-museo-luz/museo-luz": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/7ab5ea05/",
+    "images": "3c1a43623ca86a86"
+  },
+  "merida-palacio-musica/palacio-musica": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/5de0501f/",
+    "images": "ab873a9be2164bb9"
   }
 }
