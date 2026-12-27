@@ -9,7 +9,7 @@ import {gzipSync} from 'node:zlib';
 import {hash} from 'node:crypto';
 import {packer,MODELS,FORMAT} from '../../scripts/pack.mjs';
 import {blocks} from './model-blocks.mjs';
-const dir='tiles/new-york/',city=JSON.parse(read(dir+'city.json'));
+const dir='tiles/'+(process.env.CITY||'new-york')+'/',city=JSON.parse(read(dir+'city.json'));
 const {groups,files}=blocks(city,dir);
 const pack=await packer();
 mkdirSync('.cache/packed',{recursive:true});
@@ -28,8 +28,9 @@ if(process.env.SITE){
   for(const m of city.landmarks)if(m.overview)entries[city.id+'/'+m.overview]=[hash('sha256',read(dir+m.overview))];
   mkdirSync('.cache/start',{recursive:true});
   candidate=JSON.parse(await blockManifest(JSON.stringify(city),{files:entries},'.cache'));
-  for(const [digest] of candidate.packedBlocks)files.set('blocks/'+digest+'.bin',read('.cache/start/'+digest+'.bin'));
+  for(const [digest] of [...candidate.modelBlocks,...candidate.packedBlocks])files.set('blocks/'+digest+'.bin',read('.cache/start/'+digest+'.bin'));
 }
+candidate.managedBlocks=true;
 const manifests=[city,candidate].map(x=>gzipSync(JSON.stringify(x)));
 const scripts={},instant={base:{},lab:{}};
 for(const name of ['base','lab']){
@@ -87,6 +88,10 @@ for(const profile of (process.env.NET||'80:10').split(',')){
 for(const variant of (process.env.ORDER||'base,lab').split(',')){
 lab=variant==='lab';log=[];queue=[];
 const p=await browser.newPage({ignoreHTTPSErrors:true,viewport:process.env.SMALL?{width:390,height:844}:{width:1400,height:960}});
+await p.route('https://tiles.tiltshiftmaps.com/model-blocks.json',async route=>{
+  await new Promise(ok=>setTimeout(ok,delay));
+  await route.fulfill({json:process.env.OFF?[]:[city.id],headers:{'access-control-allow-origin':'*'}});
+});
 p.on('pageerror',e=>console.error(e.message.slice(0,200)));
 p.on('console',m=>{if(m.type()==='error')console.error(m.text().slice(0,140))});
 if(renderer==='webgl2')await p.addInitScript(()=>Object.defineProperty(navigator,'gpu',{value:undefined}));
@@ -111,7 +116,8 @@ for(const step of process.env.COLD?['open']:process.env.TRIP?['open','fidi']:['o
   const models=log.filter(x=>/^(landmarks|blocks)\//.test(x.file));
   console.log(profile,variant,step,JSON.stringify({...result,models:models.length,blocks:models.filter(x=>x.file.startsWith('blocks')).length,packed:models.filter(x=>x.path.startsWith('small/')).length,kB:Math.round(models.reduce((n,x)=>n+x.size,0)/1000)}));
   if(result.errors||(result.failed&&!process.env.BAD)||result.backend!==renderer||result.pending)throw Error('Incorrect host state');
-  if(lab&&!process.env.INSTANT&&step==='open'&&!process.env.VIEW&&!models.some(x=>x.file.startsWith('blocks/')))throw Error('No blocks requested');
+  if(process.env.OFF&&models.some(x=>x.file.startsWith('blocks/')))throw Error('Disabled city requested blocks');
+  if(lab&&!process.env.OFF&&!process.env.INSTANT&&step==='open'&&!process.env.VIEW&&!models.some(x=>x.file.startsWith('blocks/')))throw Error('No blocks requested');
   if(step==='fidi'&&lab&&!models.some(x=>x.file.startsWith('blocks/')))throw Error('FiDi trip skipped blocks');
   if(process.env.PIXELS){
     const pixels=await p.evaluate(async()=>{

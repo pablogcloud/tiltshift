@@ -7,6 +7,7 @@ export type BlockCity=CityManifest&{
   modelBlocks?:ModelBlock[];
   packedBlocks?:ModelBlock[];
   prefetchBlocks?:boolean;
+  managedBlocks?:boolean;
   siteBlocks?:boolean;
 };
 export function indexBlocks(city:BlockCity,packed=false){
@@ -34,4 +35,22 @@ export async function verifyBlock(block:Block,data:ArrayBuffer){
   const digest=new Uint8Array(await crypto.subtle.digest('SHA-256',data));
   if(Array.from(digest,b=>b.toString(16).padStart(2,'0')).join('')!==block.hash)
     throw Error('Wrong block digest');
+}
+
+
+// Only published manifests opt in. A failed lookup leaves the normal queue
+// running. Share the lookup across preview and full streams on this page.
+let policy:Promise<Set<string>>|undefined;
+export async function permitted(id:string){
+  policy??=(async()=>{
+    try{
+      const response=await fetch('https://tiles.tiltshiftmaps.com/model-blocks.json',{
+        cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(3000)
+      });
+      const list=response.ok&&await response.json();
+      if(Array.isArray(list)&&list.every(value=>typeof value==='string'))return new Set<string>(list);
+    }catch{}
+    return new Set<string>();
+  })();
+  return (await policy).has(id);
 }

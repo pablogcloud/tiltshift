@@ -54,3 +54,9 @@ These are individual paired trials. A prior high-latency baseline trip took 35.5
 Only the website's NYC manifest gets the index, about 11 KB more gzip in this fixture. Model prefetch is off. The preview uses gzip bundles and the host waits for decoder support before using packed bundles. The SDK remains compatible with the previous site. Release the loader before the website builder. Set TILTSHIFT_MODEL_BLOCKS=0 when rebuilding the website to omit both indexes and all block files. No tile republish is required.
 
 Across four 80 ms / 10 Mbps trips, baseline times were 2164, 2083, 2346 and 2247 ms. Candidate times were 2248, 2009, 1847 and 1795 ms. The median improved from 2206 to 1928 ms, with one slower candidate. Browser order was reversed between pairs.
+
+Published bundles opt into a city allowlist on the tile host. The lookup is
+shared by preview and full streams on a page and never delays individual
+requests. Changes apply on reload. The host test intercepts this one request
+at the simulated latency. Set OFF=1 for an empty list, BAD=corrupt to damage
+the payload, or CITY and VIEW together to check a different dense downtown.

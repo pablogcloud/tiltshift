@@ -1,4 +1,4 @@
-import {indexBlocks,verifyBlock,type Block,type BlockCity} from './tiles/blocks';
+import {permitted,indexBlocks,verifyBlock,type Block,type BlockCity} from './tiles/blocks';
 import {usesSurveyInfill} from './survey-context';
 import {trailingCars} from './tiles/consist';
 import type {Camera} from './camera';
@@ -61,7 +61,8 @@ export interface Head extends Map<string,{data:Promise<ArrayBuffer|undefined>;co
 }
 
 export class Stream {
-  private blocks:Map<string,Block>;
+  private blocks=new Map<string,Block>();
+  private blocksAllowed=false;
   private dense=false;
   private unavailable=new Set<Block>();
   private predictor=new Predictor();
@@ -148,7 +149,18 @@ export class Stream {
   get backed(){return this.resident.has('overview');}
   constructor(readonly renderer:Engine, readonly city:CityManifest, private root:string,
     private invalidate:()=>void,private error:(e:Error)=>void,workerURL?:string|URL,overview?:ArrayBuffer,private preview?:Head) {
-    this.blocks=!preview&&(city as BlockCity).siteBlocks?new Map():indexBlocks(city);
+    if((city as BlockCity).managedBlocks){
+      void permitted(city.id).then(ok=>{
+        if(ok&&!this.dead){
+          this.blocksAllowed=true;
+          this.refreshBlocks();
+          this.invalidate();
+        }
+      });
+    }else{
+      this.blocksAllowed=true;
+      this.refreshBlocks();
+    }
     // A preview is gone before a second decoder would pay for itself.
     if(preview)this.module=this.reader=undefined;
 
@@ -306,10 +318,16 @@ export class Stream {
     // Leave the in-flight requests alone. Landmarks have their own switch.
     for(const job of this.queue)if(job.cell&&!job.landmark)job.url=this.tile(job.key);
   }
+  private refreshBlocks(){
+    if(!this.blocksAllowed)return;
+    const packed=this.modelPacks&&!this.preview;
+    this.blocks=!packed&&!this.preview&&(this.city as BlockCity).siteBlocks?new Map():indexBlocks(this.city,packed);
+  }
   private usePackedModels(enabled:boolean){
-    if(this.modelPacks!==enabled&&!this.preview)
-      this.blocks=!enabled&&(this.city as BlockCity).siteBlocks?new Map():indexBlocks(this.city,enabled);
-    this.modelPacks=enabled;
+    if(this.modelPacks!==enabled){
+      this.modelPacks=enabled;
+      if(!this.preview)this.refreshBlocks();
+    }
     for(const job of this.queue)if(job.landmark)job.url=this.landmark(job.key.slice(2));
   }
   /** After a few unusable packed files, put the queue back on plain ones. A
@@ -691,7 +709,7 @@ export class Stream {
     this.models=visible.map(m=>this.model(m,c,small));
     // A dense overview pays for the decoder. Start it alongside the first
     // streets, without holding any individual request for WebAssembly.
-    if(this.dense&&this.reader&&!moving&&!this.transit&&!this.paused&&(this.city as BlockCity).packedBlocks?.length&&
+    if(this.blocksAllowed&&this.dense&&this.reader&&!moving&&!this.transit&&!this.paused&&(this.city as BlockCity).packedBlocks?.length&&
        this.city.store?.models?.format===3&&this.queue.length>=manyModels){
       let waiting=0;
       for(const [key,alt] of this.models)if(alt&&this.wanted.has(key)&&!this.cache.has(key)&&
