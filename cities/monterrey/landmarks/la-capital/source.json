@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "id": "monterrey/la-capital",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "La Capital, the 2013 complex on Paseo Santa Lucía. Both perpendicular wings, their narrow connector and the attached commercial plinth are modeled together. The separate pavilion to the south, Plaza Histórica Batalla de Monterrey and canal are outside this building. Published height 100 m, survey peak about 98 m. The lower wing reaches roughly 48 m. Shop recesses, terraces, service equipment, heights relative to the pedestrian approach and lighting are estimates.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m 1903900011703021. The west edge follows Héroes del 47, segments 209056 and 201643 of 19e. The long lower wing faces Washington 234806. Keep the public esplanade and the canal south of the site clear.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "6420788 Helados Sultana La Capital and 12289496 restaurant at Washington 1400. The name and public frontage locate the project within its block. The points are storefronts on Washington, not tower centers.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.30011677, 25.67292664 WGS84. Within 95 m, use the centroid of the 75 m cut at the NW corner of the block and compare the roof above 92 m. At 30 m a second lower wing runs east to the projecting core. Its long side parallels Washington at about −5° from east. Compare 3–6 m roofs for the attached commercial base and keep the detached low southern pavilion out.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. A tall west slab about 45 × 20 m meets a lower wing about 55 × 19 m, each with a projecting service blade. Resolve the narrow link, tiered frontage and open court with graduated cuts. The south end rises from the stepped promenade. Use level grade at the main entrance, without extending a mask over the steps or public walkway.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.30011677, 25.67292664 WGS84. Within 95 m, use the centroid of the 75 m cut at the NW corner of the block and compare the roof above 92 m. At 30 m a second lower wing runs east to the projecting core. Its long side parallels Washington at about −5° from east. Compare 3–6 m roofs for the attached commercial base and keep the detached low southern pavilion out.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. A tall west slab about 45 × 20 m meets a lower wing about 55 × 19 m, each with a projecting service blade. Resolve the narrow link, tiered frontage and open court with graduated cuts. The south end rises from the stepped promenade. Use level grade at the main entrance, without extending a mask over the steps or public walkway.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.30011677, 25.67292664. Within 75 m of the west slab the 2007 terrain and surface lack either high wing. Use the earlier low returns south of Washington to distinguish the canal side of the block. Do not treat a low return as a current property line.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.30011677, 25.67292664. Within 75 m of the west slab the 2007 terrain and surface lack either high wing. Use the earlier low returns south of Washington to distinguish the canal side of the block. Do not treat a low return as a current property line.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/la-capital/36180",
+      "use": "Council on Vertical Urbanism. La Capital Santa Lucia at Washington 1400. Completed 2013, architectural height 100 m and 28 levels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.rdlparquitectos.com/es/proyectos/la-capital/",
+      "use": "RDLP Arquitectos. Rodrigo G. de la Peña designed two wings and retail at the promenade, with rooftop amenities. Completed project photos credited to Idea Cúbica."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.rdlparquitectos.com/media/2817/_tab7978_d.jpg",
+      "use": "Idea Cúbica for RDLP Arquitectos. Canal side, completed complex. The long lower block, framed horizontal slots at the top of the west slab, pale outer grid and two tall grey service blades."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.rdlparquitectos.com/media/2824/_tab8115.jpg",
+      "use": "Idea Cúbica for RDLP Arquitectos. An illuminated narrow link separates the two gridded volumes. One exposed core rises alongside it."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.rdlparquitectos.com/media/2814/_tab7862.jpg",
+      "use": "Idea Cúbica for RDLP Arquitectos. Storefronts on the pedestrian side. Brown stone walls, red projecting awnings and a low terrace edge. Public stair and freestanding kiosk excluded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.rdlparquitectos.com/media/2811/_tab7768_d.jpg",
+      "use": "Idea Cúbica for RDLP Arquitectos. East-end view. Tall flat service walls terminate each wing with recessed vertical glass between the exposed concrete frames."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.rdlparquitectos.com/media/2825/_tab8158_d.jpg",
+      "use": "Idea Cúbica for RDLP Arquitectos. Night view of both wings overlooking Santa Lucía. Warm artificial light follows the raised crown. The projecting opaque end walls stay dark."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.rdlparquitectos.com/media/2823/_tab8107_d.jpg",
+      "use": "Idea Cúbica for RDLP Arquitectos. The north elevation ends in a rooftop mechanical screen and two dark recessed levels. The highest projecting wall extends up past the apartments."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/83732_500x650.jpg",
+      "use": "Miguel Betancourt R. for the Council on Vertical Urbanism. The west slab has dark rectangular window groups, recessed corners, an exposed upper frame and a column-supported low terrace toward the promenade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/83731_500x650.jpg",
+      "use": "Miguel Betancourt R. for the Council on Vertical Urbanism. Tenant frontage beside the lower eastern blade. Tall windows at street level, a deeply framed upper level and exposed canopy beyond the dark fascia. Tenant lettering omitted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/83733_500x650.jpg",
+      "use": "Miguel Betancourt R. for the Council on Vertical Urbanism. West river approach. Upper recessed dark window group, single blade of vertical glazing, and open bays just below the roofline."
+    }
+  ]
+}
