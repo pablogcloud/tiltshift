@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/10-hanover-square",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "10 Hanover Square, also known as 110 Pearl Street and 76 or 86 Water Street: an Emery Roth & Sons office building of about 1971, converted to rental homes in 2005. Measured: the four main footprint corners, position, 85.8 m facade top, and the outlines and heights of the rooftop masses up to 95.2 m, all from city records. The survey gives no separate terrace level. Estimated: 8.2 m base, 3.66 m storeys, terrace at 81.4 m behind the open top storey, bay counts of 15, 18, 13 and 18 judged from photographs, fin width and depth, column spacing, lobby recess, raised entrance terrace, stair and planters, and which top-storey bays are open. The twin-fan cooling tower, long packaged unit, condenser, steel gallery, cedar screens and planting are missing from the survey and placed approximately by eye. The ground is treated as level. Lit rooms are illustrative, about 16 percent. Lettering, logos and tenant signs are omitted; canopy edges and shop sign bands are blank. The 2024 overhead photo was used only for a visual check.",
+  "sources": [
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI overhead photo, 2024 (exact day not stated). Observed a pale parapet around an open steel gallery, a long ribbed roof along Water Street, a stepped central core, a separate ribbed block toward Pearl Street, a twin-fan cooling tower to the west, white packaged units and a screened plant housing in the northern terrace. Not traced or measured."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/financial-district/10-hanover-square/review/34261",
+      "terms": "reference-only",
+      "use": "Aliases 110 Pearl Street and 76 Water Street, architect, 2005 conversion, white piers, bronze windows, entrance stair, and photographs for bay counts and the open top storey."
+    },
+    {
+      "kind": "reference",
+      "url": "https://apops.mas.org/pops/m010017/",
+      "terms": "reference-only",
+      "use": "86 Water Street alias, architect, 1971 completion, former Pearl Street arcade now enclosed, curved plaza steps and photographs of the base columns and planters."
+    },
+    {
+      "kind": "reference",
+      "url": "https://witkoff.com/properties/10-hanover-square",
+      "terms": "reference-only",
+      "use": "Building identity, and an entrance photograph for three bays per column, splayed sills, window divisions and recessed lobby."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.udr.com/new-york-city-apartments/lower-manhattan/10-hanover-square/",
+      "terms": "reference-only",
+      "use": "Current owner's page and 2020 photographs: current name and use, dark canopy edges, roof terrace steelwork, cedar screens and planting."
+    },
+    {
+      "kind": "reference",
+      "url": "https://propertyclub.nyc/building/10-hanover-square",
+      "terms": "reference-only",
+      "use": "Oblique photograph for thirteen northeast bays, pale head beam and top-storey openings."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 685023, BIN 1000859",
+      "use": "Four main outline corners, position, bearings, replacement mask, construction year and 301.74 ft (91.97 m) roof height cross-check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000310001, 10 Hanover Square",
+      "use": "Address, single building on the lot, 21 floors and 1972 construction date.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 685023, ten roof faces in new-york/3/-3_-8/17",
+      "use": "85.8 m facade top; outlines and tops of the 89.9 m slab and roof unit, 90.4 m lounge block, 92.8 m core, and 92.2 and 95.2 m plant housings.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
