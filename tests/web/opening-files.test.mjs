@@ -16,7 +16,7 @@ const other={...region,id:'river',places:[]}
 const catalog={version:1,cities:[region,other]}
 const compact={version:1,cities:[{...region,places:[1,0]},other]}
 const bundle='/start/pair.json'
-globalThis.__NEAR__={pairs:{bay:bundle}}
+globalThis.__NEAR__={pairs:{bay:bundle},later:{river:'/start/river.json'}}
 const {startFiles,initialCatalog,fillPlaces}=await import('../../site/ui/startup.js')
 delete globalThis.__NEAR__
 const options={preview:true,windows:{bay:[],river:[]}}
@@ -46,8 +46,21 @@ test('one opening transfer preserves menu order, model metadata and release path
   assert.deepEqual(requests,[bundle])
 })
 
+test('the current page resolves shared place lists and still accepts inline paths',async t=>{
+  let later=true
+  const requests=serve(t,()=>Response.json({catalog:{...compact,cities:[compact.cities[0],{...other,later}]},city,fields}))
+  for(const path of ['/start/river.json','/start/old.json']){
+    startFiles('bay',options)
+    const menu=await initialCatalog(loadCatalog)
+    assert.equal(menu.cities[1].later,path)
+    later='/start/old.json'
+  }
+  assert.deepEqual(requests,[bundle,bundle])
+})
+
 test('missing, truncated or mismatched opening files retry ordinary URLs',async t=>{
-  const replies=[()=>{throw Error('offline')},()=>new Response('{'),()=>new Response(null,{status:404}),
+  const replies=[()=>Response.json({catalog:{...compact,cities:[compact.cities[0],{...other,id:'missing',later:true}]},city,fields}),
+    ()=>{throw Error('offline')},()=>new Response('{'),()=>new Response(null,{status:404}),
     ()=>Response.json({catalog:compact,fields,city:{...city,id:'river'}})]
   const requests=serve(t,()=>replies.shift()())
   while(replies.length){
