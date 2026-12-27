@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/100-wall-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of the single 29-floor office tower at 100 Wall Street (also listed as 85-89 Pine Street), completed in 1969. No other building name was found. The 32.56 by 41.8 m rectangle, center and 47.13 degree rotation fit the NYC footprint. The 111.8 m main deck and the rooftop house, stair, platform and cooling unit positions come from CityGML. USGS lidar, less about 2 m ground elevation, gives the 120.6 m open screen, 117.3 m gallery, tank and maintenance rig. The highest modeled point is about 123.8 m. The 119.7 m footprint height is the rooftop house, not the office roof. Estimates: 28 equal upper storeys, 7.1 m arcade height, pier widths and depths, window and spandrel sizes, four panes per bay, attic opening sill, interior shop walls and entrances, gallery bracing, fan and rig shapes, colors and night lighting. Pine Street ground-floor details are inferred. Sign lettering, address plaques, the lobby sculpture, plaza planting, benches and the two plaza flagpoles outside the footprint are omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1000875, DOITT 567916, base BBL 1000380001, map BBL 1000387501",
+      "use": "Rectangle size, center, rotation, replacement position, 1969 year and 392.78 ft roof datum.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000387501",
+      "use": "Confirm 100 Wall Street address, 1969 construction and 29 floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 567916, 11 roof planes in new-york/3/-3_-8/28",
+      "use": "Main deck height and positions, sizes and heights of rooftop houses, platform and cooling units.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT, returns within 42 m of -74.0068009,40.7052286",
+      "use": "Ground level, open screen top and width, gallery level, tank, small cooler and maintenance rig.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI overhead photo, 2024, exact day not stated. Viewed for roof layout: open braced steel gallery inside a pale screen, two three-fan units to the north, large pale house by Front Street, round tan tank and one small fan to the west, tan metal stair roof, gravel deck. Not traced or measured."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://apops.mas.org/pops/m010013/",
+      "use": "Emery Roth & Sons, 1969, full-block Wall Street arcade and plaza, two flagpoles."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://wikimapia.org/10559847/100-Wall-Street",
+      "use": "Facts only: travertine piers, bronze glass, six bays on Water and Front Streets, five on the shorter sides, granite plinths and openings at the top."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkoffices.com/building/100-wall-street/",
+      "use": "Building photos viewed for four-pane bays, dark spandrels, base grilles, two-tone granite plinths, open corner arcade and a vertical row of vents on Front Street. Alternate address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://structurae.net/en/structures/100-wall-street",
+      "use": "Cross-check 1969 completion, 29 floors and roof height of about 111 m."
+    }
+  ]
+}
