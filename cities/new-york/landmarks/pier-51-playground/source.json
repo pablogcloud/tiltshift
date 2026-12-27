@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "id": "new-york/pier-51-playground",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 51 playground in Hudson River Park at Jane Street: the pier deck, the raised timber prow, the painted river run and splash basin, the round white fort, two double shade sails, rocks, planting and play structures. It replaces only the survey pier deck and the generated trees on it. The esplanade, the shore building and the Whitney Museum keep their own geometry. Current condition: the park closed the playground for reconstruction on September 14, 2026, and no reopening was found as of December 27, 2026. The Trust's February 2026 report says the layout, including the water play and river run, stays unchanged while the play equipment is replaced. This model shows that continuing layout, not a construction site. No drawing or photo of the new equipment was found, so the climbing platforms, slides and ladder frames are generic, and their shape, color and exact position are estimates. The tan safety surface follows the 2024 view and may change color. Measured: the deck outline with its curved bow, orientation and position come from the city pier survey. The surveyed deck elevation is about 6.9 in the dataset's units, read as feet, or 2.1 m. The deck is drawn at 0.8 m and slopes to 0.55 m over its last 4 m, then a 1.5 m lip meets the esplanade, because the map's shore is flatter than the real one. Estimated by eye from photos and the overhead view, in proportion to the surveyed outline: all positions on the deck, prow height of 1.05 m above the deck and hull height, mast and lamps near 7.4 m, sails 3.1 to 4.3 m above the deck, fort rings, seat walls, railings, reed fence, piles, rocks, planting and eight trees. City tree points list no trees on the pier. Spray jets are off, as in winter. Signs, plaques and the bronze artwork inlaid in the river run are left out.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12280000027",
+      "use": "Pier outline including the curved prow edge, and surveyed deck elevation.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC Orthos 2024, City of New York, level 20 columns 308713-308717 rows 394144-394148. Overhead check: timber prow at the northwest corner with mast and steps, S-shaped blue and tan river run, round basin to the east, white ring fort, two play groups, two double white sails on the south side, west rocks, two north planting beds with bare trees and a dark paving band at the esplanade. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://hudsonriverpark.org/app/uploads/2026/02/2026.2.9-AC-Meeting-Report.pdf",
+      "terms": "reference-only",
+      "use": "Hudson River Park Trust report, February 2026: play equipment replacement awarded, existing layout including water play and river run remains unchanged."
+    },
+    {
+      "kind": "reference",
+      "url": "https://hudsonriverpark.org/app/uploads/2026/04/2026.4.16-AC-Report-Final.pdf",
+      "terms": "reference-only",
+      "use": "Hudson River Park Trust report, April 2026: work postponed by late delivery of the core play equipment."
+    },
+    {
+      "kind": "reference",
+      "url": "https://theshapotteam.com/blog/with-pier-51-closed-the-west-village-playground-map-moves-inland",
+      "terms": "reference-only",
+      "use": "Closure since September 14, 2026, rehabilitation scope, retained shade structure and stream, ship and White Fort themes. Secondary account of Trust records."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.alisonduncandesign.com/hrp-pier51",
+      "terms": "reference-only",
+      "use": "Designer's photos: green reed fence with brown tips, yellow three-arm spray mast, pale seat wall with metal fence, ribbed light poles, white canopy frames and blue hull."
+    }
+  ]
+}
