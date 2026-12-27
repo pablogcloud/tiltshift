@@ -103,7 +103,8 @@ def audit(survey, path, output, assets=None):
             expected[key] = None
     if len(expected) != counts["input"]:
         raise ValueError("Survey count differs")
-    for field, count in (("landmarkFragments", "landmark_fragments"), ("landmarkCourts", "landmark_courts")):
+    for field, count in (("landmarkFragments", "landmark_fragments"), ("landmarkCourts", "landmark_courts"),
+                         ("displacedRoofs", "displaced")):
         reviewed = config.get(field, {})
         excluded = [key for key in expected if str(key) in reviewed]
         if len(excluded) != len(reviewed) or counts.get(count, 0) != len(reviewed):
@@ -195,6 +196,8 @@ def audit(survey, path, output, assets=None):
         raise ValueError("Vegetation counts differ")
     if total != counts["tiles"] or storage != counts["tile_bytes"]:
         raise ValueError("Grid count or size differs")
+    if counts["indexed"] != counts["buildings"] + counts.get("replaced", 0) + counts.get("duplicates", 0):
+        raise ValueError("Indexed buildings do not reconcile with replacements and duplicate removals")
     if seen != sizes or seen.total() != counts["buildings"]:
         raise ValueError("Tile and record counts differ")
     if any(counts.get("height_" + key, 0) != value for key, value in methods.items()):

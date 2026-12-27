@@ -82,6 +82,30 @@ class SurveyTests(unittest.TestCase):
         self.assertEqual(struct.unpack_from("<4sBhh", data), (b"BK01", 3, i, j))
         return cmds[n]
 
+    def test_duplicate_across_both_district_axes_keeps_one_indexed_command(self):
+        from shapely.affinity import translate
+        self.stage(feature("west", translate(self.block, -.000005, -.000005), 18),
+                   feature("east", translate(self.block, .000005, .000005), 18.2))
+        counts = self.bake()["counts"]
+        self.assertEqual((counts["duplicates"], counts["buildings"]), (1, 1))
+        self.assertEqual([r[3] for r in self.records()], ["east"])
+        self.assertEqual(self.records()[0][:2], [0, 0])
+        self.command(self.records()[0])
+
+    def test_displaced_roofs_require_a_matching_review(self):
+        self.stage(feature("good", self.block, 74), feature("shift", sh.box(.0003, 0, .0005, .0002), 72.9))
+        self.config.update(displacedRoofs={"shift": {"height": 72.9, "reason": "independent ground check"}})
+        with self.assertRaisesRegex(ValueError, "survey version"):
+            self.bake()
+        self.config["displacedSurveySha256"] = self.config["sha256"]
+        review = self.config["displacedRoofs"]["shift"]
+        review["height"] = 1
+        with self.assertRaisesRegex(ValueError, "evidence changed"):
+            self.bake()
+        review["height"] = 72.9
+        self.assertEqual(self.bake()["counts"]["displaced"], 1)
+        self.assertEqual([r[3] for r in self.records()], ["good"])
+
     def test_district_seam_holes_units_levels_and_unknown_height(self):
         # Cross the equator and prime meridian, spanning four districts.
         hollow = self.block.difference(sh.box(-0.00004, -0.00004, 0.00004, 0.00004))
