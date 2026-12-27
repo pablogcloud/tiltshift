@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/55-wall-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of the former National City Bank Building at 55 Wall Street, earlier the Merchants' Exchange and now Cipriani Wall Street with condominiums above. The four-sided plan, 40.0 m parapet, 42.5 m main roof, five penthouses to 49.8 m and light court floor at 26.0 m come from NYC records. The matched roof survey is used over the 160 ft (48.8 m) footprint height. Lower column height (30 ft 8 in) and 14 ft spacing are published facts. All other floor levels, the upper column height, cornice depths, porch depth, side bay counts and openings, flags, court dome profile, rooftop plant positions, finishes and lighting are estimates. Published side bay counts conflict with the street lengths, so the 13 and 8 bay counts are assigned to Exchange Place and Hanover Street by plausible spacing. Banners are blank, awnings are plain and no sign lettering or carved ornament is modeled. Overhead comparison used New York State orthoimagery, for visual reference only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1000827, DOITT 662269",
+      "use": "Four-sided plan, orientation, placement, 160 ft roof height cross-check and construction year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000277501",
+      "use": "55 Wall Street address, nine recorded floors and 1842 year built.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 662269",
+      "use": "Matched roof survey in new-york/3/-3_-8/67: 40.0 m parapet, 42.5 m roof, penthouses to 49.8 m, light court extent and 26.0 m court floor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/Latest/MapServer",
+      "use": "NYS ITS Geospatial Services orthoimagery, Latest service (a 2022 to 2025 composite, exact local flight date not stated), viewed at 40.70595, -74.00935. Checked the four-sided parapet, rectangular light court with round dome, separate penthouses, twin-fan cooling tower toward Exchange Place and Hanover Street, plant on the Wall Street side and walled roof terraces. Facts only, no tracing or pixel measurement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://npgallery.nps.gov/GetAsset/6f2865f7-abcf-4d08-9ccd-0479a5e0349a",
+      "use": "National Register nomination. 16 Ionic columns in total, 30 ft 8 in height, 13 front bays, paired attic sash, side pilasters and central arched windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/0040.pdf",
+      "use": "Landmarks Preservation Commission LP-0040. Building identity, address, dates, granite construction and superimposed orders."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/55_Wall_Street",
+      "use": "Architectural facts only: names, streets, column diameters and 14 ft spacing, bay counts, light court, eighth-floor patio and present use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:55_Wall_Street_(55313844541).jpg",
+      "use": "May 2026 street photograph. Present condition, William Street openings, cornices, colonnade proportion by eye and three staffs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:55_Wall_Street_(7236972572).jpg",
+      "use": "2012 photograph. Deeper central porch, inner columns, base openings and awnings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:55_Wall_Street_004.jpg",
+      "use": "January 2026 photograph. Bronze-framed upper bays, dentils and capital character."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Manhattan_December_2025_130.jpg",
+      "use": "December 2025 photograph. Side elevations, paired sash, Corinthian pilasters and attic storey."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Manhattan_January_2025_064.jpg",
+      "use": "January 2025 photograph. Central tripartite arch and framed windows of the lower side walls."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Manhattan_November_2025_188.jpg",
+      "use": "November 2025 photograph. Porch windows, iron guards and granite corner pier."
+    }
+  ]
+}
