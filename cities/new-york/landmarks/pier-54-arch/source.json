@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/pier-54-arch",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Restored steel entrance portal of the former Pier 54 shed, standing on the Hudson River Park esplanade at the south gangway to Little Island. Only the portal is modeled. The gangway, plaza, park and Little Island are left out, and no survey building is replaced. Measured from the 2014 USGS lidar returns: center, bearing of about 7 degrees, frame length of about 29 m, spacing of about 4.7 m between the two frames, post lines, girder top at 7.7 m and underside near 6.2 m, transom at 4.55 m, panel head at 8.85 m, arch bar at 11.4 m, and a circular arch of about 7.5 m radius that peaks 14.7 m above local ground. The lidar predates the restoration. The 2014 and 2024 city aerials show the portal in the same place, but any small change in level during the foundation work is not measured. Estimated by eye from photos: plinth sizes, steel section sizes, stiffener, rib and mullion spacing, brackets, raking braces, wing beams, colors and lighting. The old company lettering is left out and the girder is blank.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT, points within 20 m of -74.00939, 40.74133, flown 27 March to 6 April 2014",
+      "use": "Position, bearing, frame length and depth, post lines, girder, transom, bar and arch heights, and local ground level.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC 2024 orthophoto (capture day not stated): open rectangular frame without a roof, long river girder, cross members, arch along the street side, paved esplanade below and the gangway to the west. Not used for dimensions."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2014/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC 2014 orthophoto: same position before the restoration."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:New_York%27s_Little_Island_Park_46_historic_gateway.jpg",
+      "terms": "reference-only",
+      "use": "March 2025 condition: three river posts, five street posts, plinths, nine arch mullions, one bar, open screen and transom, brackets and raking braces."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Hudson_River_Park_Pier_54_Arch.jpg",
+      "terms": "reference-only",
+      "use": "August 2024 street side: solid panels at the foot of the arch, recessed arch web with ribs, blank lintel and lighter wing beams."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Hudson_River_Park_td_(2022-04-23)_004_-_Pier_54_Arch.jpg",
+      "terms": "reference-only",
+      "use": "Cross members between the two frames and web stiffeners on the river girder."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Hudson_River_Park_td_(2022-04-08)_008_-_Pier_54_Arch.jpg",
+      "terms": "reference-only",
+      "use": "Small white downlights below the girders and lit paving at night."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Little_Island_Manhattan,_New_York_City.jpg",
+      "terms": "reference-only",
+      "use": "November 2026 condition: portal standing, amber light on the panels at the foot of the arch."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/Pier_54",
+      "terms": "reference-only",
+      "use": "Identity, 1991 demolition of the shed and survival of the entrance portal."
+    },
+    {
+      "kind": "reference",
+      "url": "https://westviewnews.org/2021/07/02/thennow-pier-54-55-and-little-island/gcapsis/",
+      "terms": "reference-only",
+      "use": "Identity and position at the entry to Little Island near West 13th Street."
+    }
+  ]
+}
