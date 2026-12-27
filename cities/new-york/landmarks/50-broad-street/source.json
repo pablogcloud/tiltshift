@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/50-broad-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of 50 Broad Street, a 20-story office building by Willauer, Shape & Bready, built 1912-13 on Broad and New streets. No other building name was found. The NYC footprint shape is kept and moved 0.9 m south and 0.1 m east to the CityGML grid used by the mapped party-wall neighbors. Survey heights are the 23.8 m court floor, 75.5 m main roof, 75.2 m New Street wing and 79.3 m bulkhead. The footprint record gives 78.3 m. Tower parapets, base floor levels, even 3.45 m upper floors, bays, piers, arcade, court bay windows, colors, room lighting and rooftop equipment are estimates. The conical tank rises to an estimated 80.7 m. Hidden party walls are plain and the New Street seam is closed with a blank strip. Carved shields and panels are reduced to plain shapes. Shop signs, banners and lettering are omitted. No clear photograph of the New Street front was found, so it follows the written survey.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 721649, BIN 1000820",
+      "use": "Exact footprint shape, site and roof height cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000240036",
+      "use": "50 Broad Street address, 20 floors, one building and 1913 construction",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 721649, new-york/3/-4_-8/64",
+      "use": "Survey roof faces, open court, base, main roof and bulkhead heights, and neighbor alignment",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_NR_Wall_Street.pdf#page=23",
+      "use": "Wall Street Historic District, section 7. Identity, architect, date, five-story base, twin two-bay towers, transitional floor 16, three-story arcade, attic, angled court windows and the two-bay New Street front."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:50_Broad_Street.jpg",
+      "use": "January 2026 photo. Current condition, terra-cotta color, window proportions, cornices and court."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:50_Broad_Street_(1).JPG",
+      "use": "2013 photo. Broad Street composition, base bays, north tower side windows and blank lower party wall."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:50_Broad_Street_(2).JPG",
+      "use": "2013 photo. Entrance in the southern bay, rope molding and shop openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2013/04/50-broad-street-celebrates-centennial/",
+      "use": "Address, 20 stories, 1913 opening and renovation."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "2024 NYC OTI overhead photo, also compared with the 2018 and 2022 editions. Open court with angled west end, pale flat roofs, raised tower-front parapets, conical tank cover and two square cooling units."
+    }
+  ]
+}
