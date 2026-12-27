@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/111-wall-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of the 24-story tower as documented after its 2022-2023 recladding. No separate building name was found, so the street address is used. The 66.6 by 51.4 m slab, 41.9 degree rotation and 104.9 m roof come from city records. The CityGML roof is 105.4 m, matched here by the pier tips. The plant well floor (95 m) and service deck (103.9 m) follow survey faces. Regular 3.55 m floors, ground floor height, the double plant floor, colonnade depth, facade profiles, colors, lit rooms, lobby and canopy are estimates. Louver positions on the sides facing away from the river, the cooling tower, pipes, steel and small roof boxes are also estimates placed by eye. A residential conversion with a planned five-story overbuild was reported underway in August 2026. Its present extent and built shape could not be confirmed, so that addition is omitted. Signs are left out.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1000868, DOITT 392443",
+      "use": "Site center, rotation, outline, 344.17 ft roof height, 1968 construction and replacement position.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 392443, 4 roof faces in new-york/3/-3_-8/14",
+      "use": "Slab dimensions, roof levels, sunken plant well with cut corners and the service deck inside it.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000350010",
+      "use": "Confirm 111 Wall Street address, 24 floors, one building and 1968 construction.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI overhead orthophoto, 2024. Broad flat roof with a pale perimeter, sunken plant well along the Wall Street side with cut outer corners, two-fan cooling tower in its river half, service deck and open steel in its inland half, low hatches on the main roof. No overbuild at that date. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer",
+      "use": "NYC OTI overhead orthophoto, 2022. Same roof layout with facade rigs at the edges during recladding."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://arquitecturaviva.com/marcas/productos/el-despacho-studios-architecture-proyecta-con-fachadas-wicona-la-rehabilitacion-del-edificio-111-wall-street-de-nueva-york",
+      "use": "STUDIOS Architecture renovation with a new WICONA glass facade, larger lobby and 25 levels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://arquitecturaviva.com/assets/uploads/productos/1087/av_273126.webp",
+      "use": "River view of the finished facade. Nine bays on South Street and seven on Wall Street, blind plant floor with two louvered bays, eleven office floors above it and an open roof colonnade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://arquitecturaviva.com/assets/uploads/productos/1087/av_273124.webp",
+      "use": "Four panes per bay, pale spandrels, paired tan piers and bronze mullions."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://arquitecturaviva.com/assets/uploads/productos/1087/av_273127.webp",
+      "use": "Order of floors, colonnade on both street sides, and glazed ground floor with a canopy on the shorter side."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hushstreet.com/whats-being-built-in-the-financial-district/",
+      "use": "Conversion under construction with a planned five-story overbuild to 30 floors, and a March 2026 structural permit."
+    }
+  ]
+}
