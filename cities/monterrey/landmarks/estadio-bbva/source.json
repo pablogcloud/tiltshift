@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "id": "monterrey/estadio-bbva",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Estadio BBVA at Pablo Livas 2011 in Guadalupe. The club gives 227 × 269 m, a 49 m high north exterior, 59 m above the pitch and a 55 m overhang. The fitted 217 × 263 m surface contour centers a rounded shell, with its aperture about 84 × 132 m and shifted slightly south. The long edges of the opening run 7.6 degrees east of north. The outer ground is nearly level. The field depression is compressed into the lower bowl so the pitch remains visible on a rigid lot. Service buildings, paths and roadways beyond the concourse are excluded. No usable vertical roof photo was found in INEGI’s 2004 and 2007 ortho catalog, OpenAerialMap, the Populous portfolio or the Commons stadium collection. January 2026 elevated photographs show the full shell. Fin rhythm, interior rakes, portal spacing and the exact transitions of the folded roof are estimates. No logos or lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19sip FID 8487, Estadio BBVA Bancomer, and 19m CVEGEO 1902600011118006",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 6365588, club premises on Av. Pablo Livas 2011, Guadalupe",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a4",
+      "record": "G14C26A4 MDS · -100.244445, 25.66916 WGS84. Within 162 m of this center, fit a rounded rim at 5, 10 and 15 m and the open roof edge at 15–30 m above terrain. Use the former for the site center and the latter for the pitch direction. Stereo input dated 2 February 2017.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Estimate the outer contour, roof opening, changing profile and continuous low edge. The Marco service point is within 3 m of the fitted center.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174272_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A4, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a4",
+      "record": "G14C26A4 MDT · -100.244445, 25.66916 WGS84. Within 162 m of this center, fit a rounded rim at 5, 10 and 15 m and the open roof edge at 15–30 m above terrain. Use the former for the site center and the latter for the pitch direction. Stereo input dated 2 February 2017.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Estimate the outer contour, roof opening, changing profile and continuous low edge. The Marco service point is within 3 m of the fitted center.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182970_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A4, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.rayados.com/es/monterrey/estructura",
+      "use": "Club de Futbol Monterrey. Club dimensions, northern cantilever datum, aluminum cladding and two 19 × 8.4 m boards at the southern corners."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cfm2.rayados.com/es/monterrey/ubicacion_estadio",
+      "use": "Club de Futbol Monterrey. Address and pedestrian approaches from north and south. No map content used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://populous.com/article/how-estadio-bbva-captures-the-spirit-of-monterrey",
+      "use": "Christopher Lee, Populous. Designer confirms low southern roof, staggered radial gills, 34° rake, tripod steel structure and 2026 venue name."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://termacero.com/portfolio-item/estadio-de-futbol-monterrey-bbva-bancomer/",
+      "use": "Termacero. 2015 work, perforated aluminum and translucent polycarbonate at inner roof edge."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Mexico_Guadalupe_Monterrey_Estadio_BBVA_Bancomer_fifa_world_cup_2026_6.JPG",
+      "use": "Arne Müseler, 2026-01-28. Completed silver shell with radial seams, continuous ring seam and rounded rectangular opening. Oblique, not vertical."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Mexico_Guadalupe_Monterrey_Estadio_BBVA_Bancomer_fifa_world_cup_2026_1.JPG",
+      "use": "Arne Müseler, 2026-01-28. Curving rib seams roll from roof into cladding. Dark recessed open band at grade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Mexico_Guadalupe_Monterrey_Estadio_BBVA_Bancomer_fifa_world_cup_2026_4.JPG",
+      "use": "Arne Müseler, 2026-01-28. High end and alignment of the low end toward the mountain."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Estadio_BBVA_Bancomer_-_Diciembre_2017.jpg",
+      "use": "Morogris, 2017-12-10. Upper tier falls away at low end. Horizontal suite bands and two-tone blue seats."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.rayados.com/es/noticias/18489/instalan-en-estadio-bbva-un-sistema-de-iluminacion-led-para-hospedar-la-copa-mundial-de-la-fifa-2026",
+      "use": "Club de Futbol Monterrey. LED field-light upgrade for the 2026 tournament."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://publications.fifa.com/de/football-stadiums-guidelines/technical-guideline/stadium-guidelines/pitch-dimensions-and-surrounding-areas/",
+      "use": "FIFA Stadium Guidelines §5.3. 105 × 68 m playing area used as a standard schematic assumption. No on-site pitch measurement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://populous.com/cache/image/2018/01/MNTRYMXSOC_0391_JorgeToboada_Populous-jpg-a8d699a5-320x180-c-center.webp",
+      "use": "Jorge Taboada via Populous. Silver gills with a dark lower return, recessed concourse and white entrance columns. Date unspecified."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://populous.com/cache/image/2018/01/MNTRYMXSOC_0349_JorgeToboada_Populous-jpg-dc335024-320x180-c-center.webp",
+      "use": "Jorge Taboada via Populous. Dark tapered ventilation slits deepen as the ribs bend over the roof edge. Date unspecified."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Apertura_2017_Gran_Final_-_Monterrey_v_Tigres_1.jpg",
+      "use": "MX, 2017-12-10. Bright cool floodlights at the roof corners and along the sides. Two luminous screens bracket the lower south end."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Mexico_Guadalupe_Monterrey_Estadio_BBVA_Bancomer_fifa_world_cup_2026_2.JPG",
+      "use": "Arne Müseler, 2026-01-28. Metal cladding terminates above dark open concourse and narrows toward the lower southern roof."
+    }
+  ]
+}
