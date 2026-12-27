@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/100-william",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "100 William Street, a 1973 slate-clad office tower with a covered diagonal passage. No separate building name was found. NYC survey data gives the outline, 91.1 m roof, 98.3 m screen and 97.9 m bulkhead. The footprint roof field reads 89.6 m. Estimated: storey and bay spacing, Platt Street bays, passage line and height, columns, equipment sizes, the 92.2 m low roof enclosure, colors and room lighting. The party wall was not visible and is left blank. The building is shown in its established form. A residential conversion was permitted in 2026, and no source showed a changed exterior. Sign lettering is omitted from the entrance pylon and shops.",
+  "sources": [
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "2024 NYC OTI orthophoto, inspected at level 20 around tile 394261/308726. Shows four fans, two round tanks with tan conical tops, L-shaped bulkhead, dark gridded enclosure with a narrow bulkhead, tan roof and perimeter track. Visual check only, exact day not stated."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:100_William_Street.jpg",
+      "use": "Beyond My Ken, April 2013. Slate color, two William Street bays, John Street bay rhythm, nine window rows between the base and louvers, deep base openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2025/12/fidi-office-building-sells-less-than-half-2013-value/",
+      "use": "December 2025 article photo by Kidfly182. Two dark louver bands, eight window rows above them, darker replacement slabs and roof davits. Reports the 2025 sale."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://archidose.blogspot.com/2012/02/half-dose-101-100-william-street.html",
+      "use": "Corner entrance, frosted column covers, pylon, paired flags, black ceiling and passage views after the renovation."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://apops.mas.org/pops/m010007/",
+      "use": "Covered pedestrian space from William and Platt Streets to John Street, year and designers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://preservationstudios.com/projects/project:100-william-street/",
+      "use": "22 storeys, cleft slate panels, ribbon windows and conversion status."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hushstreet.com/whats-being-built-in-the-financial-district/",
+      "use": "Reports a June 23, 2026 conversion permit, without confirming a construction start or exterior changes."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001116, DOITT 368472",
+      "use": "Site position, simplified five-sided outline, 1973 construction year and 293.91 ft (89.58 m) roof cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000680036",
+      "use": "100 William Street address, single building, 22 floors and 1973 year",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 368472, pack 3/-3_-7/79",
+      "use": "Roof faces at 91.1 m, equipment screen 98.3 m, bulkhead 97.9 m and their plan outlines, with command center for the mask",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
