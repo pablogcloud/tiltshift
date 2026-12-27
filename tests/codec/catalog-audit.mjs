@@ -30,7 +30,7 @@ send('/run.js',browserCode.outputFiles[0].contents,'text/javascript');
 
 const variants=[];
 for(const [i,dir] of [before,after].entries()){
-  const {packer,MODELS}=await import(pathToFileURL(resolve(dir,'scripts/pack.mjs')));
+  const {packer,MODELS,HISTORY_MIN_BYTES=0}=await import(pathToFileURL(resolve(dir,'scripts/pack.mjs')));
   const digests={'pack.wasm':sha(read(join(dir,'wasm/pack.wasm')))};
   for(const file of ['worker.js','models.bin','mesh.bin']){
     const data=read(join(dir,'dist',file));
@@ -43,12 +43,13 @@ for(const [i,dir] of [before,after].entries()){
   }
   const module=new WebAssembly.Module(read(join(dir,'wasm/models.wasm')));
   const reader=new WebAssembly.Instance(module).exports;
-  variants.push({dir:resolve(dir),version:MODELS,digests,pack:await packer(),reader});
+  variants.push({dir:resolve(dir),version:MODELS,minimum:HISTORY_MIN_BYTES,digests,pack:await packer(),reader});
 }
 
 // Restore the selected representation independently of the release packer.
-function verify({reader,version},packed,raw,name){
-  assert.equal(packed.toString('ascii',0,4),'BL0'+version,name);
+function verify({reader,version,minimum},packed,raw,name){
+  const frame=version===3&&raw.length<minimum?1:version;
+  assert.equal(packed.toString('ascii',0,4),'BL0'+frame,name);
   const p=reader.reserve(packed.length);
   new Uint8Array(reader.memory.buffer,p,packed.length).set(packed);
   const ptr=reader.restore(p,packed.length);
