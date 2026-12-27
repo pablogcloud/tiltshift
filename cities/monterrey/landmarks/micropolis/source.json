@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "id": "monterrey/micropolis",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Micrópolis by Javier Sánchez (JSa) and Orange Investments on Avenida Eugenio Garza Sada 3820, Monterrey, completed in December 2014. Combines a 120 m dark charcoal residential slab (51.2 × 20.0 m at −60° from east, bisected by a solid dark central core spine with staggered Mondrian concrete frames and cantilevered balconies), an adjoining nine-floor frosted-glass office volume (33.4 m, topped by a rooftop lap pool terrace), an open central cobblestone courtyard with a linear reflecting pool, a two-level frosted-glass skybridge spanning the plaza entrance, and a 23.8 m dark-clad southeastern commercial wing. Residential shaft dimensions, orientation and lower wing footprints come from the February 2017 INEGI 1.5 m MDS minus MDT comparison and June 2023 Open Buildings Temporal cross-check; overall height retains the 120 m CVU published figure (2017 MDS median 117.3 m). The separate hillside parking deck behind the residential slab and the adjacent northwestern low-rise retail strip remain outside this lot. Interior bay rhythm, rooftop equipment, balcony projections and night lighting are estimates. Drone aerial views corroborate the full shaft, pool roof and courtyard layout; no licensed vertical orthophoto was available.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m block 1903900012186002; 19e axes 211772/227016/208983 Eugenio Garza Sada (~110 m northeast) and 220843 Vía Málaga (~88 m southwest).",
+      "use": "Check block 1903900012186002, Avenida Eugenio Garza Sada bearing and setback margins from surrounding streets. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "2995045 Administración Micrópolis Comercial and 9415396 Plaza Micrópolis, Avenida Eugenio Garza Sada 3820.",
+      "use": "Check site identity and address (Avenida Eugenio Garza Sada 3820) against the block. Establishment points are not surveyed centers.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.2826375, 25.63395331 WGS84 (February 2017 observation). Surface minus terrain extracts the 51.8 × 19.9 m shaft at −60° (median 117.3 m), the 32.7–34.0 m northeastern office wing, the 16.0–16.3 m skybridge spanning the 0.0 m open courtyard, and the 23.7–24.0 m southeastern commercial wing.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison (February 2017 observation, post-2014 completion). Measures the residential slab, office volume, elevated skybridge, open central courtyard and southeastern commercial wing.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.2826375, 25.63395331 WGS84 (February 2017 observation). Bare-earth median 538.4 m beneath the main tower and plaza (0.8 m span).",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison and local grade span verification beneath the residential and commercial footprint.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Above 45 m and presence ≥0.50: 51.4 × 21.7 m shaft at −59.6°, centroid within 1.2 m of 2017 MDS origin; confirms 33–38 m office wing and 20–24 m commercial wing.",
+      "use": "Cross-check the residential shaft center (within 1.2 m of the 2017 MDS centroid), −59.6° orientation and surrounding commercial volumes in June 2023. Numeric survey estimates only.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/micropolis/41746",
+      "use": "Council on Vertical Urbanism. Completed 2014, 120 m architectural height, 31 above-ground floors, Eugenio Garza Sada 3820. Building facts only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://obras.expansion.mx/obra-del-ano/2015/08/10/conjunto-micropolis",
+      "use": "Obras Expansión, 10 August 2015. Confirms 120 m residential component, 154 units, separate office volume with serigraphed double glazing and central commercial courtyard."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.orange-inv.com/portfolio/micropolis/",
+      "use": "Orange Investments project portfolio. Confirms JSa (Javier Sánchez) architect, 83,000 m² mixed-use program, open central plaza with cobblestone reflecting pool and illuminated bollards (p-micropolis-01.webp), and dark-clad commercial wing with two-level skybridge (p-micropolis-02.webp)."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.youtube.com/watch?v=30zz3pv6GTY",
+      "use": "Squadrone.mx aerial drone preview (maxresdefault.jpg). Confirms the dark residential slab bisected by a solid charcoal vertical core spine, staggered concrete Mondrian frames, frosted-glass office tower topped by a turquoise lap pool terrace, and lower dark commercial wing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.youtube.com/watch?v=HalU8JmwUBE",
+      "use": "Monterrey aerial drone preview (maxresdefault.jpg). Confirms the narrow northwestern end facade with asymmetrical cantilevered balconies jutting on both broad faces and the pool terrace overlooking Avenida Eugenio Garza Sada."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://aeinl.easybroker.com/property/micropolis-887b9aff-dc07-4b9d-8b93-15336ed0f602",
+      "use": "Exterior photograph from Avenida Eugenio Garza Sada (EB-RD9643.jpg). Confirms the two-level frosted channel-glass skybridge spanning the central plaza entry, two-level retail galleries below, frosted-glass office floors and upper residential tower."
+    }
+  ]
+}
