@@ -791,5 +791,18 @@
         "tile_63LjVIo0wQI.tif": "68a9cd7af44b7782a14c176eeb36feebdf73575ce7ab0b5a4e439e193810bd0e"
       }
     }
+  ],
+  "open-buildings-8f5": [
+    "merida",
+    {
+      "name": "Google Research, Open Buildings v3, 8f5",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/8f5_buildings.csv.gz",
+      "credit": "Google Research, Open Buildings v3, tile 8f5 (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/",
+      "sha256": {
+        "8f5_buildings.csv.gz": "833f6e5502a6e0824cfe1e8c6e4af171ee8881c3305201e37de7d875d09b712f"
+      }
+    }
   ]
 }
