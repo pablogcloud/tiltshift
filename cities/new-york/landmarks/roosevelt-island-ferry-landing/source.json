@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/roosevelt-island-ferry-landing",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Roosevelt Island landing on the NYC Ferry Astoria route: a floating barge with a white fabric canopy, six mooring piles and one truss gangway, on the island's east side about 90 m north of the Queensboro Bridge. It replaces only the flat survey deck of the landing, no building. Measured from the city hydrography structures survey: position, orientation, barge outline (10.5 by 27.2 m) and gangway outline (about 3.1 m wide and 18.4 m long). The barge size agrees with the 35 by 90 ft standard landing. Estimated from photos and overhead views: deck height, canopy height and arch, eight canopy bays, pile positions, diameter and height, gangway slope and truss panels, end-loading ramps and guides, fenders, screens, benches, cabinets, colors and night lighting. Deck and gangway heights are lowered to about 1.15 and 1.35 m above the map's river to meet its low shoreline, and stay at one level, while the real barge moves with the tide. Sign panels are blank, and logos, maps, schedules and lettering are left out. No ferry is shown. The shore approach slope is a designed link to the map's promenade. The promenade, benches, trees and seawall belong to the city map.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 0.0, status New, shape_area 3775.18989446 sq ft, near -73.95269, 40.75694",
+      "use": "Plan outline, size and orientation of the barge and gangway, and the extent of the survey deck they replace.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12282000115.0",
+      "use": "Seawall line at the shore end of the gangway.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "terms": "reference-only",
+      "use": "Required overhead check. New York State ITS Geospatial Services orthophoto, spring 2024: ribbed white canopy covering nearly all of the barge, open loading positions and pile frames at both ends, brown fender panels on the channel side, single tan-decked gangway to the seawall. Viewed only, not traced."
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2022/MapServer",
+      "terms": "reference-only",
+      "use": "Second overhead check, New York State 2022 orthophoto: same layout as 2024, with pile shadows reaching past the canopy shadow."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:NYC_Ferry_stop_on_Roosevelt_Island.jpg",
+      "terms": "reference-only",
+      "use": "Elevated view: single arched canopy, six dark piles in two shoreward pairs and two channel-side singles, steel pile frames, white truss gangway, slatted guides at the end-loading gate."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Roosevelt_Island_td_(2019-11-03)_079_-_Ferry_Terminal.jpg",
+      "terms": "reference-only",
+      "use": "View from the promenade in November 2019: piles standing above the canopy, sign panels at the shore and the bridge to the south."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Roosevelt_Island_td_(2019-11-03)_089_-_Ferry_Terminal.jpg",
+      "terms": "reference-only",
+      "use": "Pale steel hull, screens and equipment cabinets on the barge, white picket gangway sides and timber-colored walkway."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/article/2021/06/floating-ferry-landings-help-solve-nyc-transit-travails",
+      "terms": "reference-only",
+      "use": "Standard landing facts: 35 by 90 ft barge, 30 to 36 in piles, aluminum gangway on a freestanding bent, fabric canopy."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.rioc.ny.gov/community/transportation/ferry",
+      "terms": "reference-only",
+      "use": "Identity, east side location and daily service."
+    },
+    {
+      "kind": "reference",
+      "url": "https://ferry.nyc/routes-and-schedules/astoria",
+      "terms": "reference-only",
+      "use": "Current condition, read December 27, 2026: Roosevelt Island is listed in the weekday and weekend timetables, with no closure notice in the page text."
+    }
+  ]
+}
