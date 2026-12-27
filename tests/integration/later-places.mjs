@@ -9,8 +9,8 @@ import {session,watch} from '../engine.mjs'
 const site=process.env.SITE||'.cache/site'
 const near=JSON.parse((await readFile(site+'/map.html','utf8')).match(/__NEAR__=(.*?)<\/script>/)[1])
 const {catalog}=JSON.parse(await readFile(site+near.pairs['new-york'],'utf8'))
-const later=Object.fromEntries(catalog.cities.filter(c=>c.later).map(c=>[c.later,c.id]))
-const austin=JSON.parse(await readFile(site+catalog.cities.find(c=>c.id==='austin').later,'utf8'))
+const later=Object.fromEntries(catalog.cities.filter(c=>c.later).map(c=>[near.later[c.id],c.id]))
+const austin=JSON.parse(await readFile(site+near.later.austin,'utf8'))
 
 await session(async browser=>{
   const app=server({site}),[reply]=app.listeners('request')

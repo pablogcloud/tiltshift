@@ -9,7 +9,7 @@
 import {spawnSync} from 'node:child_process'
 import {hash} from 'node:crypto'
 import {mkdirSync,writeFileSync} from 'node:fs'
-import {cp,glob,readFile,rm,writeFile} from 'node:fs/promises'
+import {cp,glob,readFile,rename,rm,writeFile} from 'node:fs/promises'
 import {extname} from 'node:path'
 import {fileURLToPath} from 'node:url'
 import {build} from 'esbuild'
@@ -20,7 +20,7 @@ import {lotRevisions} from './share-previews.mjs'
 import {homes} from './homes.mjs'
 import {compactCoverage} from '../site/ui/coverage.js'
 import {pack} from './delivery.mjs'
-import {modelInput,placed,readPinned,release,served} from './tiles.mjs'
+import {modelInput,placed,pullFiles,readPinned,release,served} from './tiles.mjs'
 
 /** Point every page at the release. A whole file goes straight to the folder
  * that has it. A code sample, marked up as <s>'/tiles/'</s>, stays as it is. */
@@ -34,7 +34,8 @@ const many=c=>c.places.filter(p=>p.group!=='detail').length>=10
 // places are a projection of the landmarks in menu order. Keep that order
 // explicitly and let Brotli see just one copy of the names and coordinates.
 // Only make the fast path when it reproduces the actual catalog exactly.
-// Other cities with many places name a file of their own in `later`.
+// The page names each deferred list once, so editing one large city
+// does not invalidate the compressed opening files of every other city.
 export function openingPair(catalog,city,later={}){
   const region=catalog.cities.find(r=>r.id===city.id)
   if(!region?.places.length)return
@@ -45,7 +46,7 @@ export function openingPair(catalog,city,later={}){
   const check=indices.map(i=>Object.fromEntries(fields.map(key=>[key,city.landmarks[i][key]])))
   if(JSON.stringify(check)!==JSON.stringify(region.places))return
   const cities=catalog.cities.map(r=>r===region?{...r,places:indices}:
-    Object.hasOwn(later,r.id)?{...r,places:[],later:later[r.id]}:r)
+    Object.hasOwn(later,r.id)?{...r,places:[],later:true}:r)
   return {catalog:{...catalog,cities},city,fields}
 }
 
@@ -53,7 +54,7 @@ export function openingPair(catalog,city,later={}){
  * opens with next to the page, and say which address each copy stands for.
  * Of the opening tiles that is the landmark and its block. The map can ask for
  * the others again, and only finds them in the cache at their own address. */
-export async function nearby(out,found){
+export async function nearby(out,found,first){
   const {pin,base}=found,near={},pairs={}
   const catalog=JSON.parse(await readFile('tiles/catalog.json','utf8'))
   const {cities}=catalog
@@ -67,12 +68,19 @@ export async function nearby(out,found){
   // address, and so its place in the browser cache, from release to release.
   const later={}
   for(const c of cities)if(many(c))later[c.id]=await copy(JSON.stringify(c.places),'.json')
-  const first=JSON.parse(await readFile('dist/start/first.json','utf8'))
+  first??=await openingFiles()
   const names=['catalog.json',...cities.map(c=>c.id+'/city.json'),
     ...Object.values(first).flatMap(home=>home.files.slice(0,2).map(f=>f.replace(/^\/tiles\//,'')))]
+  // Only survey blocks are absent from a sparse checkout. Fetch them in
+  // parallel but assemble the embedded index in the original catalog order.
+  const blocks=new Map()
+  if(process.env.TILTSHIFT_MODEL_PUBLISH==='1'){
+    await pullFiles(names.filter(name=>!modelInput(name)),12,async name=>{
+      blocks.set(name,await readPinned(found,name))
+    })
+  }
   for(const name of names){
-    const bytes=process.env.TILTSHIFT_MODEL_PUBLISH==='1'&&!modelInput(name)?
-      await readPinned(found,name):await readFile('tiles/'+name)
+    const bytes=blocks.get(name)??await readFile('tiles/'+name)
     const data=served(found,name,bytes)
     const url=base+(/\.json$/.test(name)?pin.id+'/'+name:placed(found,name))
     near[url]=await copy(data,extname(name))
@@ -81,7 +89,7 @@ export async function nearby(out,found){
       if(pair)pairs[pair.city.id]=await copy(JSON.stringify(pair),'.json')
     }
   }
-  return {host:base+pin.id+'/catalog.json',files:near,pairs}
+  return {host:base+pin.id+'/catalog.json',files:near,pairs,later}
 }
 
 // Share the immutable manifest with /map. Knowing the two other names
@@ -154,11 +162,18 @@ export async function shareIndex(out,files){
   }))
 }
 
-export async function stage(out){
+const openingFiles=async()=>JSON.parse(await readFile('dist/start/first.json','utf8'))
+
+export async function stage(out,consumeBuild=false){
+  // Capture the relative paths before address() rewrites the staged JSON.
+  const first=await openingFiles()
   const found=await release(),{pin,files,folders,base}=found,list={files,folders}
   await writeFile('.cache/authorship.json','{}')
   await rm(out,{recursive:true,force:true})
-  await cp('dist',out,{recursive:true,filter:f=>!/^dist[\\/]types([\\/]|$)/.test(f)})
+  // Model staging owns a clean, disposable build with no SDK declarations.
+  // Move the gallery and portraits once instead of copying them twice.
+  if(consumeBuild)await rename('dist',out)
+  else await cp('dist',out,{recursive:true,filter:f=>!/^dist[\\/]types([\\/]|$)/.test(f)})
   for(const file of ['NOTICE.md','hosting/_headers','hosting/_redirects','hosting/robots.txt'])await cp(file,out+'/'+file.split('/').pop())
   let changed=0
   for await(const file of glob('**/*.{html,js,mjs,css,json}',{cwd:out})){
@@ -185,7 +200,7 @@ export async function stage(out){
     }
   }
   if(redirects.length)await writeFile(out+'/_redirects','\n'+redirects.join('\n')+'\n',{flag:'a'})
-  const near=await nearby(out,found),page=out+'/map.html',html=await readFile(page,'utf8')
+  const near=await nearby(out,found,first),page=out+'/map.html',html=await readFile(page,'utf8')
   if(!html.includes('<title>'))throw Error('Missing map page title')
   await writeFile(page,html.replace('<title>',()=>
     `<script>__NEAR__=${JSON.stringify(near)}</script>\n<title>`))
@@ -238,10 +253,13 @@ if(process.argv[1]===fileURLToPath(import.meta.url)){
     const out='.cache/site'
     if(!prepared){
       // The opening views read tiles from disk, so they must be this release.
-      run(process.execPath,['scripts/tiles.mjs','check',...process.env.TILTSHIFT_MODEL_PUBLISH==='1'?['--models']:[]])
+      const model=process.env.TILTSHIFT_MODEL_PUBLISH==='1'
+      run(process.execPath,['scripts/tiles.mjs','check',...model?['--models']:[]])
       await rm('dist',{recursive:true,force:true})
-      run('npm',['run','--silent','build'])
-      await stage(out)
+      // The Worker serves pack()'s final variants. Only library builds need
+      // declarations and precompression of the intermediate files.
+      run('npm',['run','--silent',model?'build:fast':'build'])
+      await stage(out,model)
     }
     if(action==='serve'){
       const {server}=await import('./serve.mjs')

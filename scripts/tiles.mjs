@@ -152,8 +152,12 @@ export async function readPinned(found,name){
   if(sha(data)!==found.files[name][0])throw Error('Wrong contents for '+name)
   return data
 }
+// Sparse model jobs scan only a few thousand files on a fresh runner.
+// Node finishes that inventory sooner than compiling a scanner. Keep the
+// full hash comparison, explicit scanner overrides and native full scans.
+const inventory=sparse=>local(process.env.TILTSHIFT_TILE_SCAN??(sparse?'node':undefined))
 async function differences(mode){
-  const [found,have]=await Promise.all([release(),local()])
+  const [found,have]=await Promise.all([release(),inventory(mode==='--models')])
   const {files}=found
   const required=mode==='--models'?Object.fromEntries(Object.entries(files).filter(([n])=>modelInput(n)||Object.hasOwn(have,n))):files
   return {...found,...compare(required,have)}
@@ -217,7 +221,7 @@ async function publish(...flags){
     const {status}=spawnSync(process.execPath,['scripts/model.mjs','sources','--release'],{stdio:'inherit',env})
     if(status)throw Error('The source check failed. Nothing was uploaded')
   }
-  const have=await local()
+  const have=await inventory(sparse)
   if(sparse){
     for(const [name,record] of Object.entries(old.files)){
       if(!tiled(name))continue
