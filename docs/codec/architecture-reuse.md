@@ -34,3 +34,27 @@ A separate C++ experiment learned 255 parameterized templates from full models i
 Two controls helped explain the result. Using the same interleaved layout with every template disabled took 9,756,929 bytes. The templates helped within that layout. Keeping parameter columns separate reduced the template version to 7,630,553 bytes. Even that exceeded the unmodified Zstandard baseline by 4.8%, before library cost. All three experimental readers reproduced every input byte.
 
 The most promising reuse here comes from a nearby part of the same building. A different building often supplies only the order of the corners, which the existing predictor already encodes cheaply.
+
+## Reproduce the local copy experiment
+
+The [optional catalog audit](catalog-audit.md#compare-architectural-repetition-on-one-checkout) includes the experimental encoder and decoder. On the pinned input, 1,941 files shrank and 1,963 kept the release choice. The trial saved 187,508 payload bytes across the catalog. Five paired worker rounds per browser and six in-memory codec passes gave the following results on a development machine.
+
+| Measurement | Mixed release | Experimental | Change |
+| --- | ---: | ---: | ---: |
+| Encode using previously chosen modes | 5.421 s | 5.497 s | +1.4% |
+| Restore canonical bytes | 4.033 s | 3.646 s | −9.6% |
+| Chrome worker | 16.649 s | 15.445 s | −7.2% |
+| WebKit worker | 17.300 s | 16.226 s | −6.2% |
+
+The codec figures use median pass totals and omit mode discovery. Worker figures sum per-file medians under concurrent load. Compare values within each row. On the same inputs, day and night render hashes agreed for all 23,424 comparisons across Chrome WebGL, WebKit WebGL and Chrome WebGPU. The command in this PR reproduces the WebGL checks. WebGPU was checked in a separate local harness.
+
+Three rotated Chrome runs per build measured median time to idle on a New York map, including downloads. The desktop profile used 6 Mbps, the emulated phone 4 Mbps, and both used 80 ms latency.
+
+| Profile | Original | Mixed release | Experimental |
+| --- | ---: | ---: | ---: |
+| Desktop | 5,404 ms | 5,739 ms | 5,455 ms |
+| Emulated phone | 4,485 ms | 4,511 ms | 4,440 ms |
+
+Holding the mixed release request list fixed, the experiment saved a median 379 bytes on desktop and added 1,037 bytes on the phone after the reader and script cost. Actual request lists vary with reader startup. All visits within each profile agreed on visible batches. The original checkout also predated an unrelated world change. These timings cannot establish performance parity. Repeat against the same base on an idle host before deployment.
+
+A future experiment could preserve the author's repeated floor or window instructions before triangulation. This trial works on finished triangles, so it cannot measure the savings from retaining those instructions.

@@ -8,12 +8,12 @@ import {globSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync} from 'nod
 import {createServer} from 'node:http';
 import {join, resolve} from 'node:path';
 import {pathToFileURL} from 'node:url';
-import {gunzipSync} from 'node:zlib';
+import {gunzipSync,gzipSync} from 'node:zlib';
 import {build} from 'esbuild';
 import {chromium, webkit} from 'playwright';
 
 const [before,after,...rest]=process.argv.slice(2);
-if(!before||!after||rest.some(x=>!['--pixels','--no-growth'].includes(x)))throw Error('Pass BEFORE AFTER [--pixels] [--no-growth]');
+if(!before||!after||rest.some(x=>!['--pixels','--no-growth','--architecture'].includes(x)))throw Error('Pass BEFORE AFTER [--architecture] [--pixels] [--no-growth]');
 const pixels=rest.includes('--pixels');
 const family=process.env.BROWSER??'chromium',engine={chromium,webkit}[family];
 if(!engine)throw Error('Use BROWSER=chromium or BROWSER=webkit');
@@ -28,6 +28,7 @@ send('/',Buffer.from('<!doctype html><title>Catalog comparison</title><link rel=
 const browserCode=await build({entryPoints:['tests/codec/catalog-worker.mjs'],format:'esm',bundle:true,write:false});
 send('/run.js',browserCode.outputFiles[0].contents,'text/javascript');
 
+const experiment=rest.includes('--architecture')?await import('./architecture.mjs'):undefined;
 const variants=[];
 for(const [i,dir] of [before,after].entries()){
   const {packer,MODELS,HISTORY_MIN_BYTES=0}=await import(pathToFileURL(resolve(dir,'scripts/pack.mjs')));
@@ -43,13 +44,27 @@ for(const [i,dir] of [before,after].entries()){
   }
   const module=new WebAssembly.Module(read(join(dir,'wasm/models.wasm')));
   const reader=new WebAssembly.Instance(module).exports;
-  variants.push({dir:resolve(dir),version:MODELS,minimum:HISTORY_MIN_BYTES,digests,pack:await packer(),reader});
+  const variant={dir:resolve(dir),version:MODELS,minimum:HISTORY_MIN_BYTES,digests,pack:await packer(),reader};
+  if(i===1&&experiment){
+    const trial=experiment.buildTrial(dir);
+    variant.version='architecture';
+    variant.reader=new WebAssembly.Instance(new WebAssembly.Module(trial.decoder)).exports;
+    variant.search=experiment.trialPacker(trial,variant.pack,(frame,raw)=>verify(variant,frame,raw,'trial'));
+    digests['trial-pack.wasm']=sha(trial.encoder);
+    digests['models.bin']=sha(trial.decoder);
+    digests['worker.js']=sha(trial.worker);
+    send('/1/worker.js',trial.worker,'text/javascript');
+    send('/1/models.bin',gzipSync(trial.decoder));
+  }
+  variants.push(variant);
 }
 
 // Restore the selected representation independently of the release packer.
 function verify({reader,version,minimum},packed,raw,name){
   const frame=version===3&&raw.length<minimum?1:version;
-  assert.equal(packed.toString('ascii',0,4),'BL0'+frame,name);
+  const magic=packed.toString('ascii',0,4);
+  if(version==='architecture')assert.match(magic,/^B(?:L0[13]|[RS]03|A0[345])$/,name);
+  else assert.equal(magic,'BL0'+frame,name);
   const p=reader.reserve(packed.length);
   new Uint8Array(reader.memory.buffer,p,packed.length).set(packed);
   const ptr=reader.restore(p,packed.length);
@@ -86,12 +101,13 @@ function cityData(id,rows){
     for(const i of [first,1-first]){
       // pack() restores and compares each compressed result before returning it.
       const start=performance.now();
-      const packed=variants[i].pack(gzip,true);
+      const {pack,search}=variants[i];
+      const {packed,mode}=search?search(gzip):{packed:pack(gzip,true)};
       const ms=performance.now()-start;
       if(packed)verify(variants[i],packed,plain,name);
       const body=packed??gzip;
       assert.ok(body.length<=gzip.length,name);
-      row.variants[i]={bytes:body.length,sha256:sha(body),fallback:!packed,packMs:ms};
+      row.variants[i]={bytes:body.length,sha256:sha(body),fallback:!packed,packMs:ms,mode};
       copies[i]=packed?add(body):original;
     }
     rows.push(row);

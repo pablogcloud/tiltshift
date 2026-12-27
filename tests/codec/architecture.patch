@@ -1,0 +1,578 @@
+--- a/encoder/src/lib.rs
++++ b/encoder/src/lib.rs
+@@ -2,6 +2,8 @@
+ //! decoders, so the two can't drift apart. scripts/pack.mjs runs this as
+ //! pack.wasm. train.rs and train_models.rs learn the priors.
+ extern crate alloc;
++#[path="../../src/repeat.rs"]
++mod repeat;
+
+ #[path = "../../src/history.rs"]
+ mod history;
+@@ -107,7 +109,13 @@
+     pub extern "C" fn pack_model_v2() -> usize { landmark(packed_models::Format::Compact) }
+
+     #[unsafe(no_mangle)]
+-    pub extern "C" fn pack_model_v3() -> usize { landmark(packed_models::Format::History) }
++    pub extern "C" fn pack_shapes(min:usize,len:usize) -> usize {
++        thread_local! { static PRIOR: Prior = packed_models::prior().unwrap(); }
++        STATE.with_borrow_mut(|(_,data)|{
++            *data=PRIOR.with(|p|models::trial(&data[..len],p,false,packed_models::Format::History,min,&data[len..])).map(|r|r.0).unwrap_or_default();
++            data.len()
++        })
++    }
+
+     fn landmark(format: packed_models::Format) -> usize {
+         thread_local! { static PRIOR: Prior = packed_models::prior().unwrap(); }
+--- a/encoder/src/models.rs
++++ b/encoder/src/models.rs
+@@ -19,15 +19,18 @@
+ }
+
+ fn write(raw: &[u8], prior: &Prior, log: bool, format: Format) -> Result<(Vec<u8>, Vec<(u16, u8)>), &'static str> {
++    trial(raw,prior,log,format,0,&[])
++}
++pub fn trial(raw:&[u8],prior:&Prior,log:bool,format:Format,min:usize,tags:&[u8])->Result<(Vec<u8>, Vec<(u16,u8)>), &'static str>{
+     let mut m = prior.m.clone();
+     let mut e = Enc { ops: Vec::with_capacity(raw.len() / 2), m: &mut m, map: &prior.map, rate: &prior.rate, log: log.then(Vec::new) };
+     let compact = format != Format::First;
+     let mut stream = History::new(&mut e, format == Format::History);
+-    Solids::new(raw.len()).optimize(compact && raw.len() >= 16 * 1024).walk(&mut stream, raw, raw.len())?;
++    Solids::new(raw.len()).run::<_,false>(&mut stream,raw,raw.len(),min,tags,&mut Default::default())?;
+     let mut out = match format {
+         Format::First => b"BL01",
+         Format::Compact => b"BL02",
+-        Format::History => b"BL03",
++        Format::History => if min>=6000 {b"BA06"}else if min>=5000 {b"BA05"}else if min>=4000 {b"BA04"}else if min>=3000 {b"BA03"}else if min>=2000 {b"BQ03"}else if min>=1000 {b"BS03"}else if min>0 {b"BR03"}else{b"BL03"},
+     }.to_vec();
+     let mut n = raw.len();
+     while n > 127 { out.push(n as u8 | 128); n >>= 7; }
+--- a/models/src/lib.rs
++++ b/models/src/lib.rs
+@@ -5,6 +5,8 @@
+ #![deny(unsafe_op_in_unsafe_fn)]
+
+ extern crate alloc;
++#[path="../../src/repeat.rs"]
++mod repeat;
+
+ #[path = "../../src/history.rs"]
+ mod history;
+--- a/src/packed_models.rs
++++ b/src/packed_models.rs
+@@ -7,7 +7,17 @@
+ use crate::solid::{CONTEXTS, Solids};
+ use alloc::vec::Vec;
+
+-pub fn prior() -> Option<Prior> { Prior::read(include_bytes!("solid.bin"), CONTEXTS) }
++pub fn prior() -> Option<Prior> {
++    let mut p=Prior::read(include_bytes!("solid.bin"), CONTEXTS)?;
++    for i in 0..14{
++        p.map.push(p.m.len() as u16);
++        let mut w=[1;16];w[0]=if i<3{2000}else{50};if i>=3{w[1]=50}
++        if i>=7 {w[0]=200;w[1]=15;w[2]=15;w[3]=4;w[4]=4;w[5]=2;w[6]=2;} p.m.push(crate::packed::normal(&w));p.rate.push(5);
++    }
++    Some(p)
++}
++
++
+
+ #[derive(Clone, Copy, Eq, PartialEq)]
+ pub enum Format { First, Compact, History }
+@@ -22,7 +32,11 @@
+ }
+
+ pub fn decode(src: &[u8], prior: &Prior) -> Result<Vec<u8>, &'static str> {
++    let threshold=match src.get(..4) {
++        Some(b"BA06")=>6000,Some(b"BA05")=>5000,Some(b"BA04")=>4000,Some(b"BA03")=>3000,Some(b"BQ03")=>2000, Some(b"BS03")=>1000, Some(b"BR03")=>1,_=>0,
++    };
+     let format = match src.get(..4) {
++        _ if threshold>0=>Format::History,
+         Some(b"BL01") => Format::First,
+         Some(b"BL02") => Format::Compact,
+         Some(b"BL03") => Format::History,
+@@ -51,7 +65,7 @@
+     let mut models = prior.m.clone();
+     let mut d = Dec::new(body, &mut models, &prior.map, &prior.rate);
+     let mut stream = History::new(&mut d, format == Format::History);
+-    let raw = Solids::new(size).walk(&mut stream, &[], size)?;
++    let raw = Solids::new(size).run::<_,false>(&mut stream, &[], size,threshold,&[],&mut Default::default())?;
+     if raw.len() != size || !d.done() || format.checksum(prior, &raw) != sum { return Err("Damaged model"); }
+     Ok(raw)
+ }
+--- /dev/null
++++ b/src/repeat.rs
+@@ -0,0 +1,134 @@
++// The compiler has already snapped vertices and split intersecting surfaces.
++// Find exact translated copies AFTER these operations. Each token describes
++// a face relative to the vertex cursor, plus any new xyz steps it emits.
++#[cfg(feature = "enc")]
++pub fn plan(src: &[u8], n: usize, t: usize, min: usize, tags: &[u8]) -> Vec<(usize, usize, usize)> {
++    let kind=min/1000; let source=kind==2;
++    let flex = min >= 1000;
++    let min = min % 1000;
++    let mut cursor = 22 + 6 * n + 4 * t;
++    let mut delta = || {
++        let (mut x, mut s) = (0u32, 0);
++        loop {
++            let b = src[cursor];
++            cursor += 1;
++            x |= ((b & 127) as u32) << s;
++            if b < 128 {
++                break;
++            }
++            s += 7;
++        }
++        (x >> 1) as i32 ^ -((x & 1) as i32)
++    };
++    let mut a = 0;
++    let mut next = 0;
++    let mut tokens = Vec::with_capacity(t);
++    let mut starts = Vec::with_capacity(t + 1);
++    for i in 0..t {
++        starts.push(next);
++        let c = 22 + 6 * n + 4 * i;
++        let mut h = u32::from_le_bytes(src[c..c + 4].try_into().unwrap()) as u64;
++        if kind>=3 {h=0;} else if source {
++            h = if tags[i] > 0 {
++                tags[i] as u64
++            } else if i > 0 && tags[i - 1] > 0 {
++                4 + tags[i - 1] as u64
++            } else {
++                8 + i as u64
++            };
++        }
++        a += delta();
++        for v in [a, a + delta(), a + delta()] {
++            h = h.wrapping_mul(0x100000001b3) ^ (next as i32 - v) as u32 as u64;
++            while next <= v as usize {
++                if !flex {
++                    for k in 0..3 {
++                        let p = 22 + 2 * (next + k * n);
++                        h = h.wrapping_mul(0x100000001b3)
++                            ^ u16::from_le_bytes([src[p], src[p + 1]]) as u64;
++                    }
++                }
++                next += 1;
++            }
++        }
++        tokens.push(h);
++    }
++    starts.push(next);
++    let size=(t*2).next_power_of_two();
++    let mut table=vec![usize::MAX;size];
++    let mut link=vec![usize::MAX;t];
++    let mut plan=vec![];
++    let mut end=0;
++    let step=|v:usize,axis:usize| {
++        let at=22+2*(n*axis+v);
++        i16::from_le_bytes([src[at],src[at+1]])
++    };
++    let color=|i:usize| {
++        let pos=22+6*n+4*i;
++        u32::from_le_bytes(src[pos..pos+4].try_into().unwrap())
++    };
++    let mut stride=0;
++    for i in 0..t.saturating_sub(3){
++        let mut h=tokens[i..i+4].iter().fold(0u64,|x,y|x.rotate_left(13)^y);
++        // Ignore the jump to the first corner. The rest describes the component.
++        if kind>=3{
++            for v in starts[i]+1..starts[i+4].min(starts[i]+6){
++                for k in 0..3{
++                    let x=step(v,k) as i32;
++                    let d=if kind>=5 {x.signum()}else{(x+2)>>2};
++                    h=h.wrapping_mul(0x100000001b3)^d as u32 as u64;
++                }
++            }
++        }
++        let j=core::mem::replace(&mut table[(h.wrapping_mul(0x9e3779b97f4a7c15)>>(64-size.trailing_zeros()))as usize],i);
++        link[i]=j;
++        if i<end||j>=i||(source&&tags[i]==0){continue;}
++        let mut best=(0,0,0);
++        let mut pos=j;
++        for z in 0..if kind>=3{8}else if source{12}else{1}{
++            let q=if kind>=3&&z==0&&stride>0&&stride<=i{i-stride}else{
++                if pos>=i{break;}let p=pos;pos=link[pos];p
++            };
++            let (mut len,mut score,mut peak,mut at)=(0usize,0i32,0i32,0usize);
++            'series:while i+len<t&&tokens[i+len]==tokens[q+len]{
++                let mut penalty=0;
++                if kind>=3&&color(i+len)!=color(q+len){penalty+=if color(i+len)==color(i+len-1){1}else{6};}
++                if flex {
++                    for v in starts[i+len]..starts[i+len+1]{
++                        let w=starts[q+len]+v-starts[i+len];
++                        for k in 0..3{
++                            let diff=step(v,k).wrapping_sub(step(w,k)).unsigned_abs();
++                            if diff>2{
++                                if kind<3 || (kind==3&&v!=starts[i]){break 'series;}
++                                penalty+=if kind==5{4}else{10};
++                            }else if diff!=0{penalty+=1;}
++                        }
++                    }
++                }
++                len+=1;
++                score+=5-penalty;
++                if score>=peak&&(!source||len%2==0){peak=score;at=len;}
++                if score+48<peak{break;}
++            }
++            if at>=min&&starts[i+at]>starts[i]&&peak>best.2 {best=(at,i-q,peak);}
++            if peak>480||at>=256 {break;}
++        }
++        if best.0>=min{
++            stride=best.1;
++            plan.push((i,best.0,stride));end=i+best.0;
++        }
++    }
++    plan
++}
++pub fn number<I: crate::rans::Io>(io: &mut I, mut v: usize) -> usize {
++    let mut out = 0;
++    for shift in [0, 7, 14] {
++        let b = io.raw(8, ((v & 127) | if v > 127 { 128 } else { 0 }) as u32) as usize;
++        out |= (b & 127) << shift;
++        if b < 128 {
++            break;
++        }
++        v >>= 7;
++    }
++    out
++}
+--- a/src/solid.rs
++++ b/src/solid.rs
+@@ -1,4 +1,4 @@
+-//! The model behind BL01 through BL03: landmark files (BM02, BM03 and BM05) as triangles.
++//! The model behind BL01: landmark files (BM02, BM03 and BM05) as triangles.
+ //! The unzipped file keeps corners, colors and points in separate columns.
+ //! This walks them together, one triangle at a time, so that each part can be
+ //! predicted from the others. One walker serves both directions, as in
+@@ -56,7 +56,7 @@
+         }
+         entries
+     };
+-    WHICH[context] as usize
++    WHICH.get(context).copied().unwrap_or(255) as usize
+ }
+
+ /// Multiple instructions can produce exactly the same coordinate. BL01
+@@ -159,9 +159,13 @@
+ }
+
+ /// Everything decoded so far.
++#[derive(Default)]
++pub struct Direct {
++    pub xyz: Vec<[i16;3]>,
++    pub triangles: Vec<([i32;3],u32)>,
++}
+ pub struct Solids {
+-    #[cfg(feature = "enc")]
+-    optimize: bool,
++   #[cfg(feature="enc")] optimize: bool,
+     points: Vec<V>,
+     steps: Vec<V>,
+     faces: Vec<T>,
+@@ -213,9 +217,8 @@
+     let r = seen.iter().take(15).position(|p| *p == v).unwrap_or(15);
+     let r = io.sym(c, r);
+     if r < 15 && r < seen.len() {
+-        let v = seen[r];
+-        seen.copy_within(..r, 1);
+-        seen[0] = v;
++        let v = seen.remove(r);
++        seen.insert(0, v);
+         return v;
+     }
+     let mut out = 0;
+@@ -243,24 +246,19 @@
+     pub fn new(size: usize) -> Self {
+         let n = size / 14;
+         Solids {
+-            #[cfg(feature = "enc")]
+-            optimize: false,
+-            points: vec![], steps: vec![], faces: vec![],
+-            tris: [Seen::new(n), Seen::new(n)], spots: [Seen::new(n), Seen::new(n)], axes: Seen::new(3 * n), twins: Seen::new(n), kinds: vec![], starts: vec![], bases: vec![],
+-            places: [0; 3].map(|_| Recent(Vec::with_capacity(KEEP))), lengths: Recent(Vec::with_capacity(KEEP)), how: [2; 3], hows: vec![], ids: [0; 3], codes: 0, hits: 0, shape: [0; 3],
++            #[cfg(feature="enc")] optimize: size>=16384,
++            points: Vec::with_capacity(n), steps: Vec::with_capacity(n), faces: Vec::with_capacity(n),
++            tris: [Seen::new(n), Seen::new(n)], spots: [Seen::new(n), Seen::new(n)], axes: Seen::new(3 * n), twins: Seen::new(n), kinds: Vec::with_capacity(n), starts: Vec::with_capacity(n), bases: Vec::with_capacity(n),
++            places: [0; 3].map(|_| Recent(Vec::with_capacity(KEEP))), lengths: Recent(Vec::with_capacity(KEEP)), how: [2; 3], hows: Vec::with_capacity(n), ids: [0; 3], codes: 0, hits: 0, shape: [0; 3],
+             paint: vec![], trust: Default::default(), past: [0; 2], sizes: [[0; 4]; 3], turn: [0; 8],
+         }
+     }
+
+-    /// Small files rarely repeat enough to pay for the additional search.
+-    #[cfg(feature = "enc")]
+-    pub fn optimize(mut self, enabled: bool) -> Self {
+-        self.optimize = enabled;
+-        self
+-    }
+-
+     /// One whole file of at most `limit` bytes. The encoder passes it as `src`.
+-    pub fn walk<I: Pair>(mut self, io: &mut I, src: &[u8], limit: usize) -> Er<Vec<u8>> {
++    pub fn walk<I: Pair>(self,io:&mut I,src:&[u8],limit:usize)->Er<Vec<u8>>{
++        self.run::<I,false>(io,src,limit,0,&[],&mut Direct::default())
++    }
++    pub fn run<I: Pair,const DIRECT:bool>(mut self, io: &mut I, src: &[u8], limit: usize, threshold:usize, _tags:&[u8], geometry:&mut Direct) -> Er<Vec<u8>> {
+         let mut r = Input { b: src, p: 0 };
+         let mut out = Vec::with_capacity(limit);
+         let head: [u8; 4] = r.take();
+@@ -273,15 +271,6 @@
+         out.extend((unit as u16).to_le_bytes());
+         let [n, t] = [0, 1].map(|i| big(io, BIG + 34 * (1 + i), u32::from_le_bytes(r.take())) as usize);
+         if n == 0 || t == 0 || n > 300_000 || t > 100_000 || out.len() + n * 6 + t * 7 > limit { return Err("Invalid model size"); }
+-        // Use the exact validated counts. The decoder's arena only reclaims
+-        // the abandoned buffers of a growing vector at the end of the file.
+-        self.points.reserve_exact(n);
+-        self.steps.reserve_exact(n);
+-        self.kinds.reserve_exact(n);
+-        self.bases.reserve_exact(n);
+-        self.hows.reserve_exact(n);
+-        self.faces.reserve_exact(t);
+-        self.starts.reserve_exact(t);
+         out.extend((n as u32).to_le_bytes());
+         out.extend((t as u32).to_le_bytes());
+         let turn: [u8; 8] = r.take();
+@@ -291,7 +280,7 @@
+         out.extend(self.turn);
+
+         let (at, tint) = (out.len(), out.len() + 6 * n);
+-        out.resize(tint + 4 * t, 0);
++        if DIRECT { geometry.triangles.reserve(t); } else { out.resize(tint + 4 * t, 0); }
+         // The encoder reads its columns in step with the walk.
+         let (steps, colors) = (22, 22 + 6 * n);
+         let mut faces = 22 + 6 * n + 4 * t;
+@@ -315,6 +304,16 @@
+             [0, 1, 2].map(|k| { let p = steps + 2 * (n * k + i); i16::from_le_bytes([src[p], src[p + 1]]) })
+         };
+
++        #[cfg(feature="enc")]
++        let plan=if threshold>0 && !I::DEC {crate::repeat::plan(src,n,t,threshold,_tags)}else{vec![]};
++        #[cfg(not(feature="enc"))]
++        let plan:Vec<(usize,usize,usize)>=vec![];
++        let (mut command,mut until,mut distance)=(0,0,0);
++        let flex=threshold>=1000;
++        let remap=threshold>=5000;
++        let mut values=[[None::<(i16,i16)>;32];3];
++        let mut tints=[None::<(u32,u32)>;32];
++        let mut start=if threshold>0 {crate::repeat::number(io,plan.first().map_or(t,|c|c.0))}else{t};
+         for i in 0..t {
+             let mut want = ([0i32; 3], 0u32);
+             if !I::DEC {
+@@ -323,6 +322,103 @@
+                 let p = colors + 4 * i;
+                 want.1 = u32::from_le_bytes([src[p], src[p + 1], src[p + 2], src[p + 3]]);
+                 if want.0.iter().any(|v| *v < 0 || *v >= n as i32) { return Err("Invalid corner"); }
++            }
++            if i==start {
++                let (_,len,back)=plan.get(command).copied().unwrap_or_default();
++                until=i+crate::repeat::number(io,len);
++                distance=crate::repeat::number(io,back);
++                if until>t || until<=i || distance==0 || distance>i{return Err("invalid repeat")}
++                command+=1;
++                start=until+crate::repeat::number(io,plan.get(command).map_or(t,|c|c.0).saturating_sub(until));
++            }
++            if i<until {
++                let j=i-distance;
++                let (back,mut color)=self.faces[j];
++                if threshold>=3000 {
++                    let prev=self.faces[i-1].1;
++                    let key=((color.wrapping_mul(2654435761))>>27)as usize;
++                    let recent=tints[key].filter(|x|x.0==color).map_or(color,|x|x.1);
++                    let code=if want.1==color{0}else if want.1==prev{1}else if want.1==recent{2}else{3};
++                    let c=match io.sym(CONTEXTS+7,code){
++                        0=>color,1=>prev,2=>recent,_=>paint(io,&mut self.paint,TINT,0,want.1)
++                    };
++                    if c!=color{tints[key]=Some((color,c));}
++                    color=c;
++                }else if threshold>=2000 {
++                    // Each source quad emits two triangles of one material.
++                    if (until-i)%2==1 {color=self.faces[i-1].1;}
++                    else {
++                        let prev=self.faces[i-1].1;
++                        let code=if want.1==color{0}else if want.1==prev{1}else{2};
++                        color=match io.sym(CONTEXTS+6,code){
++                            0=>color,1=>prev,_=>paint(io,&mut self.paint,TINT,0,want.1)
++                        };
++                    }
++                }
++                self.starts.push(next as u32);
++                let mut from=self.starts[j] as usize;
++                let mut face=[0;3];
++                for k in 0..3{
++                    let v=next as i32-back[k];
++                    if v<0 || v as usize>=n{return Err("bad repeat index")}
++                    face[k]=v;
++                    while next<=v as usize{
++                        let mut d=*self.steps.get(from).ok_or("bad repeat point")?;
++                        if threshold>=3000 {
++                            let want=point(next);
++                            let mask=(0..3).fold(0,|m,k|m|(((want[k]!=d[k])as usize)<<k));
++                            let mask=io.sym(CONTEXTS+k,mask);
++                            for axis in 0..3{
++                                if (mask>>axis)&1!=0{
++                                    let x=d[axis];
++                                    let key=((x as u16).wrapping_mul(40503)>>11)as usize;
++                                    let prior=values[axis][key].filter(|v|v.0==x).map_or(x,|v|v.1);
++                                    let diff=want[axis].wrapping_sub(x);
++                                    let code=match diff{1=>0,-1=>1,2=>2,-2=>3,_ if remap&&want[axis]==prior=>4,_=>5};
++                                    let c=io.sym(CONTEXTS+8+axis,code);
++                                    let change=match c{
++                                        0=>1,1=>-1,2=>2,3=>-2,4=>prior.wrapping_sub(x),
++                                        _=>{
++                                            let zz=((diff<<1)^(diff>>15))as u16;
++                                            let bits=(16-zz.leading_zeros())as usize;
++                                            let len=1+io.sym(CONTEXTS+11+axis,bits.saturating_sub(1));
++                                            let low=(1u32<<(len-1))-1;
++                                            let val=if len>1{io.raw((len-1)as u32,zz as u32&low)}else{0};
++                                            let v=(low+1+val)as u16;
++                                            (v>>1)as i16 ^ -((v&1)as i16)
++                                        }
++                                    };
++                                    d[axis]=x.wrapping_add(change);
++                                    if remap&&change.unsigned_abs()>2{values[axis][key]=Some((x,d[axis]));}
++                                }
++                            }
++                        }else if flex {
++                            let want=point(next);
++                            let mask=(0..3).fold(0,|m,k|m|(((want[k]!=d[k])as usize)<<k));
++                            let mask=io.sym(CONTEXTS+k,mask);
++                            for axis in 0..3{
++                                if (mask>>axis)&1!=0{
++                                    let diff=want[axis].wrapping_sub(d[axis]);
++                                    let code=match diff{1=>0,-1=>1,2=>2,_=>3};
++                                    d[axis]=d[axis].wrapping_add([1,-1,2,-2][io.sym(CONTEXTS+3+axis,code)&3]);
++                                }
++                            }
++                        }
++                        let last=self.points.last().copied().unwrap_or_default();
++                        let xyz=core::array::from_fn(|k|last[k].wrapping_add(d[k]));
++                        self.points.push(xyz);self.steps.push(d);
++                        self.kinds.push(0);self.hows.push(0);self.bases.push(last);
++                        if !DIRECT {for k in 0..3{
++                            let p=at+2*(n*k+next);
++                            out[p..p+2].copy_from_slice(&d[k].to_le_bytes());
++                        }}
++                        from+=1;next+=1;
++                    }
++                }
++                if DIRECT{geometry.triangles.push((face,color));}
++                else{out[tint+4*i..tint+4*i+4].copy_from_slice(&color.to_le_bytes());}
++                self.faces.push((back,color));prev=[face,prev[0]];
++                continue;
+             }
+             // Guess the whole triangle from the two before it, or from one.
+             let m = self.faces.len();
+@@ -368,15 +464,11 @@
+                 paint(io, &mut self.paint, TINT + (order.min(1) * 2 + (gc == tint_last) as usize) * 16 + (hit & 7), 0, want.1)
+             };
+             if hit & 8 != 0 && self.paint.first() != Some(&color) {
+-                if let Some(p) = self.paint.iter().position(|p| *p == color) {
+-                    self.paint.copy_within(..p, 1);
+-                    self.paint[0] = color;
+-                } else {
+-                    self.paint.insert(0, color);
+-                    self.paint.truncate(64);
+-                }
+-            }
+-            out[tint + 4 * i..tint + 4 * i + 4].copy_from_slice(&color.to_le_bytes());
++                if let Some(p) = self.paint.iter().position(|p| *p == color) { self.paint.remove(p); }
++                self.paint.insert(0, color);
++                self.paint.truncate(64);
++            }
++            if !DIRECT {out[tint + 4 * i..tint + 4 * i + 4].copy_from_slice(&color.to_le_bytes());}
+
+             let mut face = [0i32; 3];
+             let mut back = [0i32; 3];
+@@ -445,32 +537,40 @@
+                     let twin = guess.map(|j| self.starts[j] as usize + next - *self.starts.last().unwrap() as usize)
+                         .filter(|t| *t < self.points.len() && role < 3 && hit & 7 & ((2 << k) - 1) == (2 << k) - 1);
+                     let d = self.spot(io, role, topo, twin, point(next), &near, across);
+-                    for (k, d) in d.iter().enumerate() {
++                    for (k, d) in d.iter().enumerate() { if DIRECT {break}
+                         let p = at + 2 * (n * k + next);
+                         out[p..p + 2].copy_from_slice(&d.to_le_bytes());
+                     }
+                     next += 1;
+                 }
+             }
+-            // The point and color columns have fixed offsets. Append each
+-            // face now, while its absolute indices are still available.
+-            for v in [face[0] - prev[0][0], face[1] - face[0], face[2] - face[0]] {
++            if DIRECT {geometry.triangles.push((face,color));}
++            self.faces.push((back, color));
++            prev = [face, prev[0]];
++        }
++        while next < n {
++            let near = prev[0].map(|v| Some(self.points[v as usize]));
++            let d = self.spot(io, 3, 3, None, point(next), &[None, None, near[0], near[1], near[2]], None);
++            for (k, d) in d.iter().enumerate() { if DIRECT {break}
++                let p = at + 2 * (n * k + next);
++                out[p..p + 2].copy_from_slice(&d.to_le_bytes());
++            }
++            next += 1;
++        }
++        if !DIRECT {
++        // Corners as the varints of the file.
++        let (mut q, mut last) = (0i32, 0i32);
++        for (back, _) in &self.faces {
++            let mut f = [0; 3];
++            for k in 0..3 { f[k] = q - back[k]; q = q.max(f[k] + 1); }
++            for v in [f[0] - last, f[1] - f[0], f[2] - f[0]] {
+                 let mut x = (v << 1 ^ v >> 31) as u32;
+                 while x > 127 { out.push(x as u8 | 128); x >>= 7; }
+                 out.push(x as u8);
+             }
+-            self.faces.push((back, color));
+-            prev = [face, prev[0]];
+-        }
+-        while next < n {
+-            let near = prev[0].map(|v| Some(self.points[v as usize]));
+-            let d = self.spot(io, 3, 3, None, point(next), &[None, None, near[0], near[1], near[2]], None);
+-            for (k, d) in d.iter().enumerate() {
+-                let p = at + 2 * (n * k + next);
+-                out[p..p + 2].copy_from_slice(&d.to_le_bytes());
+-            }
+-            next += 1;
+-        }
++            last = f[0];
++        }
++        }else{geometry.xyz=core::mem::take(&mut self.points);}
+         r.p = faces;
+         self.extras(io, version, &mut r, &mut out, limit)?;
+         if !I::DEC && (r.p != src.len() || out != src) { return Err("Not a canonical model"); }
+@@ -540,7 +640,7 @@
+                 let b = AXIS2 + ((k * 4 + role) * 16 + self.ids[k]) * 16 + hit * 2 + twin.is_some() as usize;
+                 #[cfg(feature = "enc")]
+                 let s = if I::DEC { 0 } else {
+-                    instruction::<false, _>(io, [a, b], self.optimize, |s| to != not && known(s) == Some(to)).unwrap_or(15)
++                    instruction::<false, I>(io, [a, b], self.optimize, |s| to != not && known(s) == Some(to)).unwrap_or(15)
+                 };
+                 #[cfg(not(feature = "enc"))]
+                 let s = 0;
+@@ -609,7 +709,7 @@
+     fn choose<I: Io>(
+         &self, io: &I, pair: [usize; 2], k: usize, v: i16, base: i16, close: &[Option<i16>; 11],
+     ) -> (usize, usize) {
+-        if let Some(how) = instruction::<true, _>(io, pair, self.optimize, |s| close[s - 5] == Some(v)) {
++        if let Some(how) = instruction::<true, I>(io, pair, self.optimize, |s| close[s - 5] == Some(v)) {
+             return (how, 0);
+         }
+         let e = v.wrapping_sub(base);
+@@ -743,18 +843,6 @@
+     v
+ }
+
+-#[cfg(all(test, feature = "enc"))]
+-#[test]
+-fn signed_distance_search_preserves_the_first_rank() {
+-    let values = Recent(vec![0, 5, -5, 8, 9, 10, 11, 12, 13, i16::MAX, i16::MIN, 4]);
+-    assert_eq!(values.find(13), Some(8));
+-    assert_eq!(values.search::<true>(4), Some(1));
+-    assert_eq!(values.search::<true>(9), Some(3));
+-    assert_eq!(values.search::<true>(i16::MIN), Some(9));
+-    assert_eq!(values.search::<true>(i16::MAX), Some(10));
+-    assert_eq!(values.search::<true>(16), None);
+-}
+-
+ /// Constant operands let the encoder resolve each match arm at build time.
+ /// Axis instructions are 0..15 and nearby alternatives are 5..16. Visit in
+ /// the original order and stop as soon as no other candidate can win.

@@ -24,3 +24,18 @@ Without `CHANNEL=chrome` the default is Playwright Chromium. Omit `--pixels` for
 `packMs` times the release packer once per file, including gunzip, candidate selection and the packer's own byte check. Module setup is outside the timer apart from lazy initialization. `workerMs` adds the median of each file's repeated worker round trips. `p95` is the nearest-rank 95th percentile across those medians. The worker measurement includes message transfer and mesh construction. It excludes network, initial module fetch, input slicing, comparisons and rendering. Both variants are warmed on each file and execution order alternates. The default is three measured rounds.
 
 Compare several runs on an idle machine. A change in browser scheduling can affect the last few percent. The script reports speed and fails on deterministic mismatches. Use separate page and renderer checks for changes outside the codec.
+
+## Compare architectural repetition on one checkout
+
+Run from the built project root with Git, the repository's Rust toolchain, and the installed `wasm32-unknown-unknown` target. Use trusted local catalog files only.
+
+```sh
+CHANNEL=chrome ROUNDS=1 node tests/codec/catalog-audit.mjs . . --architecture --pixels --no-growth
+BROWSER=webkit ROUNDS=1 node tests/codec/catalog-audit.mjs . . --architecture --pixels --no-growth
+```
+
+The first side uses normal publication. The second side copies the Rust sources to a fresh temporary folder, applies `tests/codec/architecture.patch`, and builds a separate encoder and reader with Cargo offline and locked. It checks the worker's format dispatch before changing the copy served over loopback. The original worker, modules, and release files on disk stay untouched. No new format is registered for publication.
+
+The second side tries ten modes for each file. Each must restore the original bytes and pass the CRC check. The release choice wins ties and all existing gzip fallbacks stay gzip. The report records the winning `mode` on the second variant. Zero keeps the ordinary selection. Modes 12 and 32 find exact runs. The thousands digit identifies small corrections (1), paint remapping (3), sparse edits (4), or parameter reuse (5). The remaining digits specify the shortest run in triangles.
+
+Experimental `packMs` includes the release selection, search, and verification of all ten candidates. Browser timing covers only the selected payload. See [measurements and limitations](architecture-reuse.md). The temporary reader accepts research frames only in this audit. Keep the ordinary audit in the release checklist.
