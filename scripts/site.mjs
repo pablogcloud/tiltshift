@@ -6,6 +6,7 @@
 //   npm run site -- deploy     build, then put it live
 //   npm run site -- rehearse-prepared   bundle a restored release without publishing
 //   npm run site -- search off  stop address search on the live site, or on
+import {blockManifest} from './model-blocks.mjs'
 import {spawnSync} from 'node:child_process'
 import {hash} from 'node:crypto'
 import {mkdirSync,writeFileSync} from 'node:fs'
@@ -81,7 +82,10 @@ export async function nearby(out,found,first){
   }
   for(const name of names){
     const bytes=blocks.get(name)??await readFile('tiles/'+name)
-    const data=served(found,name,bytes)
+    let data=served(found,name,bytes)
+    if(name==='new-york/city.json'&&process.env.TILTSHIFT_MODEL_BLOCKS!=='0'){
+      data=await blockManifest(data,found,out)
+    }
     const url=base+(/\.json$/.test(name)?pin.id+'/'+name:placed(found,name))
     near[url]=await copy(data,extname(name))
     if(name.endsWith('/city.json')){
