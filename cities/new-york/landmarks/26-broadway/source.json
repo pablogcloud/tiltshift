@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/26-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of the Standard Oil Building, 26 Broadway (LPC LP-1930, also 10-30 Broadway, 1-11 Beaver Street and 73-81 New Street). Measured: footprint plan with vertices simplified within about 0.6 m, setback and tower outlines from matched NYC roof planes, and tier elevations from USGS lidar less 4.9 m, the pack terrain level at the origin. The brazier top is 159.2 m NAVD88, 154.3 m in the model. The footprint height of 144.5 m stops at the pyramid and omits the finial. PLUTO's year of 1885 is the earlier building retained at the northeast. LPC dates the present building to 1921-1928. Estimated: floor lines and bay positions, arches, orders, cornice depths, pyramid steps, brazier profile, torches, court windows, minor penthouse outlines, vents, steel platform, materials and lighting. Broadway rises about 3 m above the smoothed pack terrain at its north end, so the street base follows the pack ground. Carved ornament, clocks, entrance lettering, shop signs, flags and the cartouche are omitted.",
+  "sources": [
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York 2024 orthophoto, level 20 columns 308707-308711, rows 394270-394274. Octagonal tower with stepped square cap and round finial, lower east and west shoulders, Beaver Street and north courts, four fans in line on the east roof and an open steel frame with a green unit. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer",
+      "use": "City of New York 2018 orthophoto, same tiles. Clearer light on the roofs and courts. Same massing and equipment as 2024. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1930.pdf",
+      "use": "LPC report LP-1930, text and figures 6-13. Name, aliases, dates, floor groups, bay rhythm, arched base, tenth-floor setback, upper colonnades, corner obelisks, stepped cap, brazier and the red brick northern New Street front."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/26_Broadway",
+      "use": "Facts only: 16-storey base, tower setbacks, limestone cladding, frontage lengths, 520 ft height and current landmark and office status."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 119253, BIN 1000811",
+      "use": "Street perimeter, site position and 473.97 ft photogrammetric roof height as a cross-check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000220013",
+      "use": "Lot address 26 Broadway, one building, 32 floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 119253",
+      "use": "Matched roof planes in new-york/3/-4_-8 building 10. Setbacks, courts, shoulders, tower octagons and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-cooling",
+      "record": "BIN 1000811, source_id 1212001682 and 1212002008",
+      "use": "Positions and outlines of the two rooftop cooling towers.",
+      "url": "https://data.cityofnewyork.us/d/x748-37q7",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "EPT nodes to depth 9 within 65 m of -74.01287, 40.70548",
+      "use": "Roof tier, court floor, equipment, obelisk and brazier elevations, and street ground levels.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    }
+  ]
+}
