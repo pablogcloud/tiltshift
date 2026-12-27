@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "id": "new-york/transmitter-park-pier",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "The public pier of WNYC Transmitter Park at the end of Kent Street in Greenpoint, opened in April 2013. It supplies the shore landing, four footbridges and three platforms, and replaces only the flat survey pier deck. A shaded water surface covers the park ground that the map extends along the pier outline. It replaces no building and leaves the park, shore and neighboring piers to the map. Measured: the plan outline comes from the city hydrography structures survey. The deck height follows USGS lidar returns from spring 2014, from about 1.8 m at the shore to 2.5 m at the first bend, 3.0 m on the middle platform and 3.5 m on the outer two. The shore edge alone is drawn 0.2 m lower, at 1.6 m, to meet the map's flatter park walk. Lamp heads at four positions and their height of about 4.6 m above the deck also come from those returns. The fifth lamp, at the landing, is placed by eye. Estimated from photos and the overhead view: slab and girder depth, concrete caps, pile number and size, railing profile, post and grid spacing, lamp arms, bench size and position, bollards, bicycle hoops, joints, colors and night lighting. Left out: signs and lettering, the tall picket fence on the neighboring shore, and the curved park bridge over the old ferry slip, which is a separate structure. No current closure notice was found, but the NYC Parks page could not be opened, so the pier's status after the 2024 aerial is not confirmed.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 19280000209",
+      "use": "Plan outline of every platform and footbridge.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "EPT returns inside the nyc-pier outline, all depths",
+      "use": "Deck height profile, lamp positions and lamp heights.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC OTI 2024 orthophoto (exact flight date not shown). All platforms and bridges are present. Five brown benches on the outer platform, two on the middle one, none visible on the small north platform, curved lamps along the north and west rails, bollards across the shore end."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.wxystudio.com/projects/transmitter_park_and_pier/",
+      "terms": "reference-only",
+      "use": "Architect's description and photos: platforms joined by bridges, a deck that rises along its length, bowed railing posts with grid infill, curved lamps, inset concrete caps on dark piles."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.dnainfo.com/new-york/20130410/greenpoint/new-pier-opens-greenpoints-transmitter-park",
+      "terms": "reference-only",
+      "use": "Concrete pier between Greenpoint Avenue and Kent Street, open in April 2013. Photo shows bollards, bicycle hoops and the shore end of the railing."
+    },
+    {
+      "kind": "reference",
+      "url": "https://nbkparks.org/transmitter-park/",
+      "terms": "reference-only",
+      "use": "Park identity and viewing piers. No closure notice was shown when checked on 2026-12-27."
+    }
+  ]
+}
