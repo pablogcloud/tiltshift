@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "id": "monterrey/los-arcangeles-iii",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Los Arcángeles Torre III includes the complete apartment slab, high concrete screen walls, roof canopy and steep San Alberto podium at number 1003. The smaller towers and the clubhouse across the street are separate buildings and retain their own geometry. Vidal Arquitectos supplies the principal street view, side and rear views, an aerial view of the crown and the relationships to the shorter neighbors. CVU supplies the height. No verified night view was found. Light a few occupied rooms only. The rear wall returns and private parking details are estimates.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1901900010350002 and 19e 1901900010205900002 and 1901900010205900003 on the San Alberto curve.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "IDs 9308302, 12354815, 8997672, 8997673. Only for the Arcángeles residential cluster around San Alberto 1001, 1002, 1005 and 1007. Compare number 1003 from the third tower’s own association and CVU.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.34173382, 25.66000415 WGS84. In a 110 m radius select the sole slab above 95 m. Check its major façade and projecting roof at 48, 75 and 118 m. The long side of a minimum envelope has an angle of about −45 degrees. The straight run of the front face and the high roof terrace run about nine degrees farther clockwise. Compare 6 and 8 m cuts for the lower enclosure.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Set the tower center and street orientation, the southwest garage projection, the two side planes and the open roof screen over the northwest part of the slab. Retain the measured change of level in the podium. A flat standalone lot cannot show the full ten metre change in the surrounding terrain.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.34173382, 25.66000415 WGS84. In a 110 m radius select the sole slab above 95 m. Check its major façade and projecting roof at 48, 75 and 118 m. The long side of a minimum envelope has an angle of about −45 degrees. The straight run of the front face and the high roof terrace run about nine degrees farther clockwise. Compare 6 and 8 m cuts for the lower enclosure.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Set the tower center and street orientation, the southwest garage projection, the two side planes and the open roof screen over the northwest part of the slab. Retain the measured change of level in the podium. A flat standalone lot cannot show the full ten metre change in the surrounding terrain.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/los-arcangeles-torre-iii/39673",
+      "use": "Council on Vertical Urbanism. San Alberto Oriente 1003. Height 127.7 m, 34 above-ground floors, completed in 2014."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vidalarquitectos.com/arcangeles-torre-iii/",
+      "use": "Vidal Arquitectos. The architecture practice identifies a 20,755 m² apartment building. The gallery includes both main elevations, the stepped base and the rooftop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cobalto.com.mx/los-arcangeles-tiii/",
+      "use": "Cobalto and the condominium association. The third condominium association gives its address as Calle San Alberto 1003, Los Arcángeles."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vidalarquitectos.com/wp-content/uploads/2024/01/Vidal-Arquitectos-Arcangeles-Torre-III-07-scaled.jpg",
+      "use": "Vidal Arquitectos, photographer unspecified, undated. A tall dark screen covers the street-level retaining structure. Above it, the lower apartments step back below the continuous pale vertical frame, with narrow blue balconies to either side."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vidalarquitectos.com/wp-content/uploads/2024/01/Vidal-Arquitectos-Arcangeles-Torre-III-08-scaled.jpg",
+      "use": "Vidal Arquitectos, photographer unspecified, undated. A very slender blade rises past the narrower overhanging upper volume. The downhill retaining structure has a side entry and a dark screen."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vidalarquitectos.com/wp-content/uploads/2024/01/Vidal-Arquitectos-Arcangeles-Torre-III-13-scaled.jpg",
+      "use": "Vidal Arquitectos, photographer unspecified, undated. The taller slab stands away from the pair of smaller towers. A broad roof screen projects toward the street over a lower step in the crown. A separate clubhouse and pool sit across the curving access road."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vidalarquitectos.com/wp-content/uploads/2024/01/Vidal-Arquitectos-Arcangeles-Torre-III-16-scaled.jpg",
+      "use": "Vidal Arquitectos, photographer unspecified, undated. Two buff vertical planes separate dark glass bays on the rear. The open roof projects past a recessed service volume."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vidalarquitectos.com/wp-content/uploads/2024/01/Vidal-Arquitectos-Arcangeles-Torre-III-18-scaled.jpg",
+      "use": "Vidal Arquitectos, photographer unspecified, undated. An elevated horizontal screen sits on exposed posts. The right concrete blade continues above a setback. The façade alternates dark screened panels and glass-front balconies."
+    }
+  ]
+}
