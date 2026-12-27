@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/100-pearl-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of 100 Pearl Street, formerly and still by lot address 7 Hanover Square. The lower offices use 50 Water Street. Measured from city data: the 63.7 by 39.8 m tower, angled southwest wing, main roof at 107.1 m, wing roof at 26.7 m, plant block at 112.2 m, original lift core at 115.0 m and cooling-tower plans. The city height data predates the 2021 two-floor enlargement, so the new top is an estimate: a 116.4 m penthouse roof from the published floor heights, and a 120.0 m lift overrun matching the owner's published 120 m height. A city building filing lists 411 ft (125.3 m) instead, so the maximum height carries about 5 m of uncertainty. Penthouse plan, pergola, brick roof frame, terrace planting, window size and bay counts (13 by 21) are visual estimates. The gray top floor and planted base follow the owner's renovation renderings and were not confirmed in a photograph of the finished building. Room lighting is illustrative. No lettering is included.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 534568, BIN 1000855",
+      "use": "Tower and wing outline, placement, bearing, 1983 construction year and the pre-enlargement height cross-check (115.56 m).",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000307501",
+      "use": "Lot identity, 7 Hanover Square lot address, 29 floors and year built.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 534568, 5 roof faces in new-york/3/-3_-8/13",
+      "use": "Main roof at 107.1 m, southwest wing at 26.7 m, retained plant block at 112.2 m and lift core at 115.0 m, with their plan positions.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-cooling",
+      "record": "BIN 1000855, source_id 1212000239 and 1212000240",
+      "use": "Plan positions and sizes of the two cooling-tower groups.",
+      "url": "https://data.cityofnewyork.us/d/x748-37q7",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "use": "Overhead check, New York State ITS Geospatial Services, spring 2024 orthoimagery. Pergola at the northeast end of the penthouse, square lift overrun, two round capped tanks on the plant block, a three-fan and a one-fan cooling group on the Water Street side, and the roof frame around the southwest half. No measurements were taken from it."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2018/MapServer",
+      "use": "Overhead check, New York State ITS Geospatial Services, 2018 orthoimagery. Roof before the enlargement, used to tell retained equipment from new construction."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gfpre.com/files/100-pearl-street-spec-sheet-v7-f64d9d55.pdf",
+      "use": "Architects Emery Roth & Sons and S9 Architecture, brick facade, 29 floors, 12 ft 4 in typical floors, 24 ft floor 14, 15 ft 6 in floor 28, no floor 13 and 30 ft column spacing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commerzreal.com/en/press/acquisition-100-pearl-new-york/",
+      "use": "Current name, 1983 construction, 2021 renovation, two-story roof addition and 120 m height."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gmsllp.com/portfolio/7-hanover-square/",
+      "use": "New two-story penthouse, extended retail frontage and a rendering of the penthouse framing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://100pearlst.com/gallery/",
+      "use": "Owner renderings of the brick grid, open north corner, planted balcony bands, glazed lobby, roof terrace and brick roof frame."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://apops.mas.org/pops/m010024/",
+      "use": "Street frontages, original arcades and gray stone and red brick piers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://data.cityofnewyork.us/d/w9ak-ipjd",
+      "use": "City building filings for BIN 1000855 under 7 Hanover Square, 100 Pearl Street and 50 Water Street. Confirms the aliases, signed-off roof work and the 411 ft height listed in filing M01214467."
+    }
+  ]
+}
