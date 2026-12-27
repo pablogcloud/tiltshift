@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "new-york/brooklyn-army-terminal-pier-4",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 4 at the Brooklyn Army Terminal, 140 58th Street, Sunset Park: the concrete finger pier, its fenced public walk and parking deck, and the NYC Ferry landing with its barge, gangway and roofed waiting area beside the pier root. Measured from city hydrography records: the pier outline (about 393 by 46 m), bulkhead line, barge (about 11 by 28 m), gangway (about 20 by 3.3 m) and the surveyed deck elevations of 1.99 m for the pier and 0.89 m for the barge. The decks are drawn at 1.8 m and 1.42 m because the map's shore is lower than the real one and its water surface rises toward the bank. Short slopes meet the mapped street and plaza. Estimated by eye from photos and the overhead view: the canopy plan, folds, columns and height, the crook lamps and their 45 m spacing, railings, barriers, walk width, stalls, wheel stops, guide piles, fender piles, corner markers, ramps, lockers, bike dock, planters, umbrellas, colors and night lighting. Cars are generic and their number and places are illustrative. Left out: docked boats, temporary red-roofed sheds and construction equipment that appear in only one of the photos, all signs, logos and lettering. The plaza, its trees and the power house are not part of this model and stay as mapped. No building is replaced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 19280000019 (pier), 19282000179 (bulkhead) and the New record without an id, shape_area 3964.10827949 (ferry landing)",
+      "use": "Plan outlines and deck elevations of the pier, bulkhead line, gangway and ferry barge.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/Latest/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, New York State ITS orthoimagery, mosaic of 2022 to 2025 (exact capture date not given): single deck with a walk along the northeast side, open end with umbrellas, central double row of stalls, two corner markers, barge with two boarding ramps, four guide piles and the white canopy that widens to the southwest."
+    },
+    {
+      "kind": "reference",
+      "url": "https://edc.nyc/sites/default/files/2025-05/Brooklyn-Army-Terminal-Events-Brochure-05-21-2025.pdf",
+      "terms": "reference-only",
+      "use": "Aerial view of the pier on page 8: lamp rows on both edges, blue rails, barriers, wheel stops, lockers, bike dock, planters, sleeved guide piles and red corner markers. States 194,000 square feet for Pier 4."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Army_Terminal_as_seen_from_ferry_terminal,_Sunset_Park,_Brooklyn_-_20200904.jpg",
+      "terms": "reference-only",
+      "use": "Landing in September 2020: canopy fold and slim white columns, barge fenders, gray rails, guide piles, crook lamp and blue pier rail."
+    },
+    {
+      "kind": "reference",
+      "url": "https://michaelminn.net/newyork/areas/sunset-park-waterfront/brooklyn-army-terminal/index.html",
+      "terms": "reference-only",
+      "use": "2008 views of Pier 4: crook lamps, blue fence, yellow barriers and dark pile bents under a pale deck edge."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.wxystudio.com/projects/brooklyn_army_terminal_ferry_landing_public_spaces/",
+      "terms": "reference-only",
+      "use": "Plaza edge beside the landing: gray canopy fascia, white columns and blue bulkhead rail."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.ferry.nyc/blog/bat-pier-4-parking-lot/",
+      "terms": "reference-only",
+      "use": "Current use in 2026: public parking on Pier 4 next to the Sunset Park/Brooklyn Army Terminal ferry landing."
+    },
+    {
+      "kind": "reference",
+      "url": "https://nyc.gov/assets/planning/download/pdf/data-maps/maps-geography/waterfront-access-map/bk_army_terminal.pdf",
+      "terms": "reference-only",
+      "use": "City Planning record of Pier 4 at 58th Street and First Avenue: public walkway, seating and entry gates."
+    }
+  ]
+}
