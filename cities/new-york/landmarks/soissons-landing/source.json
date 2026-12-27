@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "id": "new-york/soissons-landing",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Soissons Landing on Governors Island: the two historic ferry slips with their red lift gantries, hinged transfer bridges and timber pile racks. Measured from city survey data: pier and rack outlines, both gantry rectangles, the 53 ft (16.15 m) machine house roofs and the 1.73 m platform level. Estimated by eye from photos: the split between machine house and girder, tower taper and bracing, counterweights, sheds, windows, cables, railings, girders, plank rhythm, bridge slope, pile spacing, pile heights of about 4 to 5 m, colors and night lighting. The mast on the west gantry (9.5 m) and the leaning aerial on the east one (4.2 m) are estimated from a May 2019 photo. Their present state is unconfirmed. The shore end is drawn at 1.95 m to meet the map's ground. The roofs fall 0.4 m toward the island, also an estimate. The city lists 1900 as the year for both gantries, while a landmarks record summary gives 1947, so no date is claimed. The masks remove the two generated gantry blocks, the flat survey pier, and stray pavement and lamps over the water between the bridges. Building 140 and the other island buildings are untouched. Left out: ferries, temporary screens and cables, signs and lettering, and the lamp posts on shore. No permitted street-level photo later than 2019 was found. The 2024 overhead photo shows the same layout.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 19280000050.0",
+      "use": "Plan outline and deck elevation of the fender racks, gantry bases and transfer bridges.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1089250 and 1089251, with BIN 1086419 as neighbor",
+      "use": "Plan rectangles and 53 ft roof heights of the two lift gantries. Neighboring building kept clear.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC 2024 orthophoto: both red gantry roofs, two transfer bridges with pale footways and brown roadways, the west and east pile racks with outside braces, and the looped middle rack with a small platform. A docked ferry is left out."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer",
+      "terms": "reference-only",
+      "use": "Second overhead check, NYC 2022 orthophoto: same layout and roof colors as 2024."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:GI_ferries.jpg",
+      "terms": "reference-only",
+      "use": "Land side on 20 May 2019: red ribbed machine houses with four windows, braced towers with flared outer legs, control sheds, counterweights, green hangers, yellow girder noses, footways, rails and roof antennas."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.wje.com/projects/detail/four-historic-ferry-slips",
+      "terms": "reference-only",
+      "use": "Two of the four slips are at Soissons Dock. Cable, sheave and counterweight lifting system, and an undated view from the island."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.masstransitmag.com/alt-mobility/water-transportation/news/55426172/skanska-usa-skanska-to-redevelop-governors-island-ferry-infrastructure",
+      "terms": "reference-only",
+      "use": "December 2026 status: the pier rebuilding is at Yankee and Lima Piers, with Soissons Landing remaining a ferry berth."
+    }
+  ]
+}
