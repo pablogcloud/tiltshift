@@ -13,6 +13,10 @@
     {
       "name": "Wikidata contributors (CC0) · Palacio de la Música position",
       "href": "https://www.wikidata.org/wiki/Special:EntityData/Q109312490.json?revision=2550715656"
+    },
+    {
+      "name": "Google Research · Open Buildings v3, tile 8f5 (CC BY 4.0)",
+      "href": "https://sites.research.google/gr/open-buildings/"
     }
   ],
   "place": {
@@ -29,31 +33,31 @@
   },
   "ground": [
     [
-      -26.278,
-      -14.507
+      -25.072,
+      -7.663
     ],
     [
-      16.64,
-      -22.075
+      17.256,
+      -15.126
     ],
     [
-      26.015,
-      31.095
+      25.313,
+      30.569
     ],
     [
-      -16.903,
-      38.663
+      -17.014,
+      38.032
     ]
   ],
   "replace": [
     [
       [
-        -25.175,
-        -13.778
+        -23.97,
+        -6.943
       ],
       [
-        15.901,
-        -21.021
+        17.107,
+        -14.186
       ],
       [
         24.948,
@@ -72,12 +76,12 @@
         11.422
       ],
       [
-        -17.126,
-        -6.078
+        -16.924,
+        -4.936
       ],
       [
-        -23.975,
-        -6.973
+        -23.761,
+        -5.761
       ]
     ]
   ]

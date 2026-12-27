@@ -13,6 +13,17 @@
       "sha256": {
         "Q109312490.json": "ab6a51e910be4f4cd5ebef78d53a7478c4cbbecab2eb0c2cb7b9ac743a24006d"
       }
+    },
+    "open-buildings-8f5": {
+      "name": "Google Research, Open Buildings v3, 8f5",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/8f5_buildings.csv.gz",
+      "credit": "Google Research, Open Buildings v3, tile 8f5 (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/",
+      "sha256": {
+        "8f5_buildings.csv.gz": "833f6e5502a6e0824cfe1e8c6e4af171ee8881c3305201e37de7d875d09b712f"
+      },
+      "use": "Check the estimated southern frontage against the southern roof edge. This approximate roof polygon is not a parcel boundary."
     }
   }
 }

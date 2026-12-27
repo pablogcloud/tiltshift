@@ -4,16 +4,26 @@
   "license": "MIT",
   "origin": "survey",
   "checked": "2026-12-26",
-  "description": "Palacio de la Música. The large concert hall rises north of a shaded court that opens toward the adjoining church. A lower band of galleries, a shallow reflecting pool and recessed glass sit below the stone and metal walls. I checked the westward taper, stepped service edges, broad northern roof and narrow south bar against the INEGI overhead and Arquine aerial. The approximately 42 by 52 m envelope, 16 m parapets, roof plant, screen spacing and lighting are estimates. The public passage runs through the building. The perforations use an invented pattern, with no copied score, sound or lettering. Wikidata supplies the position for the Palacio, distinct from the nearby point for the museum inside it. The ground and outline are approximate. No neighboring church, public street or sidewalk is included. Placement review remains open. The current map flags a possible overlap with a secondary road. The unmodified site point is not a curb survey. Confirm the south edge independently before publishing.",
+  "description": "Palacio de la Música. The large concert hall rises north of a shaded court that opens toward the adjoining church. A lower band of galleries, a shallow reflecting pool and recessed glass sit below the stone and metal walls. I checked the westward taper, stepped service edges, broad northern roof and narrow south bar against the INEGI overhead and Arquine aerial. The approximately 42 by 45 m envelope, 16 m parapets, roof plant, screen spacing and lighting are estimates. The public passage runs through the building. The perforations use an invented pattern, with no copied score, sound or lettering. The original Wikidata site anchor is retained. The southern gallery follows the southern limit of the Open Buildings roof estimate. The narrower modeled plan preserves the passage and avoids extending the roof rectangle onto adjoining property.",
   "sources": [
     {
       "kind": "data",
       "dataset": "site-position",
       "record": "Q109312490 revision 2550715656, P625 statement 45964AED-437B-721E-F5FE-F5D5E15E16A3",
-      "use": "One WGS84 point for Palacio de la Música only. All building dimensions and boundaries are estimates.",
+      "use": "WGS84 site anchor for the cultural complex. The architecture is offset from this site point in the local frame.",
       "url": "https://www.wikidata.org/wiki/Special:EntityData/Q109312490.json?revision=2550715656",
       "terms": "CC0-1.0",
       "termsUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing"
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-8f5",
+      "record": "S2 tile 8f5, full plus code 76GGX99H+G7FH, centroid 20.96881163, -89.62181357, confidence 0.9152.",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings v3, tile 8f5 (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/8f5_buildings.csv.gz",
+      "use": "Check the estimated southern frontage against the southern roof edge. This approximate roof polygon is not a parcel boundary."
     },
     {
       "kind": "reference",
@@ -109,7 +119,7 @@
       "kind": "reference",
       "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551163061/31_yucatan.zip",
       "terms": "reference-only",
-      "use": "Fuente: INEGI, Marco Geoestadístico 2025, Yucatán. I compared the estimated ground and replacement outline to block 3105000010455018 after modeling. About 99.92% of the ground and 100.00% of the outline fall inside. This independent diagnostic cannot establish curb clearance. No coordinates or outlines taken from this layer."
+      "use": "Fuente: INEGI, Marco Geoestadístico 2025, Yucatán. Independent containment check against block 3105000010455018. The replacement polygon falls within the block. This check cannot establish an exact curb or legal parcel boundary. No coordinates or geometry copied from the diagnostic layer."
     }
   ]
 }

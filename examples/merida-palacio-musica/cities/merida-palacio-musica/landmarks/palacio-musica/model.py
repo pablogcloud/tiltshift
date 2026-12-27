@@ -5,18 +5,18 @@ from art import ashlar, circle, glass, lit, metal, rectangle, warm, water, windo
 PLACE = dict(at=[-89.62179608, 20.9686839],
              name='Palacio de la Música', group='attraction', view=[-1, 7.35, 7.45, 19.48, 47, -136],
              detail=100, angle=-10,
-             replace=[[[-22.4, -17.94],
-                       [19.31, -17.94],
+             replace=[[[-22.4, -11.0],
+                       [19.31, -11.0],
                        [19.31, 34.16],
                        [-22.4, 34.16],
                        [-22.4, 9.61],
                        [-15.81, 8.81],
-                       [-15.81, -8.96],
-                       [-22.4, -11.03]]],
-             lot=dict(surface="plaza", ground=[[-23.36, -18.85],
-                                               [20.22, -18.85],
-                                               [20.22, 35.14],
-                                               [-23.36, 35.14]]),
+                       [-15.81, -7.8],
+                       [-22.4, -9.8]]],
+             lot=dict(surface="plaza", ground=[[-23.36, -11.9],
+                                               [19.62, -11.9],
+                                               [19.62, 34.5],
+                                               [-23.36, 34.5]]),
 )
 
 
@@ -156,7 +156,7 @@ def cutouts(m, f, start, n, seed):
 
 ALUMINIUM = metal("dad7cf")
 WEST, EAST = -22.4, 19.31
-SOUTH, NORTH = -17.94, 34.16
+SOUTH, NORTH = -11.0, 34.16
 
 
 def opening(n):
@@ -164,8 +164,8 @@ def opening(n):
     # considerably narrower than the round light well behind it.
     path = [((WEST, 5.66), (-8.4, 5.68), (-8.3, 10.31), (1.9, 10.31)),
             ((1.9, 10.31), (8.8, 10.31), (11.72, 6.14), (11.72, .91)),
-            ((11.72, .91), (11.72, -4.33), (8.21, -7.33), (2.42, -7.33)),
-            ((2.42, -7.33), (-6.92, -7.33), (-11.31, -3.84), (WEST, -3.83))]
+            ((11.72, .91), (11.72, -4.33), (8.21, -6.8), (2.42, -6.8)),
+            ((2.42, -6.8), (-6.92, -6.8), (-11.31, -3.84), (WEST, -3.83))]
     curve = []
     for a,b,c,d in path:
         for j in range(n):
@@ -180,7 +180,7 @@ def rim():
     return [(WEST, SOUTH), (-11.23, SOUTH), (-11.23, SOUTH+1.41),
             (-4.54, SOUTH+1.41), (-4.54, SOUTH), (7.31, SOUTH),
             (7.31, SOUTH+.72), (9.62, SOUTH+.72), (9.62, SOUTH),
-            (EAST, SOUTH), (EAST, -12.8), (EAST-1.18, -12.8),
+            (EAST, SOUTH), (EAST, -7.1), (EAST-1.18, -7.1),
             (EAST-1.18, -2.84), (EAST, -2.84), (EAST, 17.32),
             (EAST-1.01, 17.32), (EAST-1.01, 19.57), (EAST, 19.57),
             (EAST, NORTH), (WEST, NORTH)]
@@ -268,8 +268,8 @@ def services(m):
         m.box(x,31.43,TOP,3.2,3.17,.68,ALUMINIUM,top="c0bdb6",bottom=False)
         if m.detail:
             m.column(x,31.43,TOP+.68,1.08,.14,"837f77",14,cap="575a5c")
-    for x,y,w,d in [(-18.11,-14.2,6.44,5.47),(-7.88,-14.34,5.83,3.39),
-                   (15.64,-13.32,4.11,6.4),(16.31,3.25,4.36,8.28)]:
+    for x,y,w,d in [(-18.11,-8.7,6.44,3.2),(-7.88,-8.07,5.83,2.2),
+                   (15.64,-8.55,4.11,3.2),(16.31,3.25,4.36,8.28)]:
         m.box(x,y,TOP,w,d,.21,"746e68",top=glass("5b6261"),bottom=False)
         if m.detail:
             for i in range(6):
@@ -287,8 +287,8 @@ def build(m):
     services(m)
     # Solid southern gallery. The recessed public passage continues under
     # the concert hall with a smaller core and a glazed stair to the north.
-    m.box(-2.19,-12.36,0,40.1,8.04,BASE,LIME,top=False,bottom=False)
-    m.box(15.45,-4.36,0,4.61,8.3,BASE,STONE,top=False,bottom=False)
+    m.box(-2.19,-8.95,0,40.1,3.3,BASE,LIME,top=False,bottom=False)
+    m.box(15.45,-3.6,0,4.61,6.95,BASE,STONE,top=False,bottom=False)
     m.box(-17.42,18.45,0,8.83,20.32,BASE,LIME,top=False,bottom=False)
     arcade(m,-2.12,19.03,.07,17.32,14.52,BASE-.08,"e1cfb4")
     m.box(10.28,17.04,0,7.38,10.35,BASE,LIME,top=False,bottom=False)
