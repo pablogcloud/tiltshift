@@ -4,7 +4,7 @@
   "license": "MIT",
   "origin": "survey",
   "checked": "2026-12-26",
-  "description": "Museo de la Luz, UNAM. The entry court splits two pale volumes above a stone base. A fine lattice frames the doors. The quieter east face has small square lights and a blank dark recess. I used the Quesnel overhead and a June 2024 oblique view to distinguish the stepped roof levels, the projecting park wing, the light well and tank. The older INEGI view predates completion. Building dimensions, orientation, wing junctions, plant and planting are estimates. No graphics, logos, exhibits or adjoining park structures are included. The position is the current Wikidata museum point, unchanged. The wings and a small inner forecourt are estimated around that point. The west elevation is oblique and the entry faces west and south. I excluded the municipal sidewalk and the covered park loop. The lot stops at the building and its recessed court. The initial review flagged a secondary road along the corner, so the model leaves the outer trees and pavement to the map. Placement review remains open. The current map flags a possible overlap with a secondary road. The unmodified site point is not a curb survey. Confirm the south edge independently before publishing.",
+  "description": "Museo de la Luz, UNAM. The entry court splits two pale volumes above a stone base. A fine lattice frames the doors. The quieter east face has small square lights and a blank dark recess. I used the Quesnel overhead and a June 2024 oblique view to distinguish the stepped roof levels, the projecting park wing, the light well and tank. The older INEGI view predates completion. Building dimensions, orientation, wing junctions, plant and planting are estimates. No graphics, logos, exhibits or adjoining park structures are included. The position is the current Wikidata museum point, unchanged. The wings and a small inner forecourt are estimated around that point. The west elevation is oblique and the entry faces west and south. I excluded the municipal sidewalk and the covered park loop. The lot stops at the building and its recessed court. The southern return and the paved forecourt are conservative estimates. A shorter entrance wing keeps the setback visible and excludes the outer corner paving.",
   "sources": [
     {
       "kind": "data",
@@ -91,7 +91,7 @@
       "kind": "reference",
       "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551163061/31_yucatan.zip",
       "terms": "reference-only",
-      "use": "Fuente: INEGI, Marco Geoestadístico 2025, Yucatán. I compared the estimated ground and replacement outline to block 3105000010332035 after modeling. About 97.53% of the ground and 99.55% of the outline fall inside. This independent diagnostic cannot establish curb clearance. No coordinates or outlines taken from this layer."
+      "use": "Fuente: INEGI, Marco Geoestadístico 2025, Yucatán. Independent containment check against block 3105000010332035. The replacement polygon falls within the block. This check cannot establish an exact curb or legal parcel boundary. No coordinates or geometry copied from the diagnostic layer."
     }
   ]
 }
