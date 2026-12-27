@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "id": "monterrey/terminal-aeropuerto-del-norte",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Current passenger hall of Aeropuerto Internacional del Norte (NTR), a distinct general aviation airport. The postal address is in Ciudad Apodaca. The terminal falls inside General Zuazua in the 2025 INEGI statistical boundaries. American Airlines opened the earlier terminal in 1943. The current hall has a projecting dark screen, a central blue frame, white stepped parapets, a silver addition and a small elevated glazed cab. Profile and the 12.2 m roof height are approximate. The fine mast rising to 15.2 m, apron-facing bays and night lighting are estimates. The 2016 ground varies by about 0.7 m. The parking loop runs under the porte cochère. The road warning is expected because the support screen stands on its outer edge. Both ends of the drop-off lane remain open. The front grille is an original simplified structure. Omit signs and the separately mounted aircraft. A 2007 overhead still shows earlier roofs. No recent overhead, night or clear reverse-side photo could be verified.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m FID 47461 CVEGEO 1902502990023001, 19mun FID 36 CVEGEO 19025. General Zuazua side of the statistical boundary, about 61 m from Apodaca. Verify location inside the airport property. Check the nearest 19e axis, FID 131353 Monterrey–Laredo, about 59 m away.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "DENUE ID 6370534, Aeropuerto Internacional del Norte, Monterrey–Laredo, General Zuazua. About 195 m south-southwest of the hall. Identify the facility only.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c16d2",
+      "record": "G14C16D2 MDS · -100.23834482, 25.8599102 WGS84. 18 November 2016 surface. About 195 m north-northeast of the directory point, isolate a 48.5 × 21.5 m building at the 7.2 m threshold, oriented +58.2° from east. Check the 10.8 m island at local (17.5,9.8), the broad entrance return near (−6,−11) and the step down beyond local x=22 m. Stop at the separate low shed beyond x=35.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Determine the selected roof center, local axis, footprint, profile, grade and height estimates from the 1.5 m pair. Distinguish the passenger entrance and lower wing from the mechanical and hangar buildings, the driveway and the separate aircraft display.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851288_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C16D2, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c16d2",
+      "record": "G14C16D2 MDT · -100.23834482, 25.8599102 WGS84. 18 November 2016 surface. About 195 m north-northeast of the directory point, isolate a 48.5 × 21.5 m building at the 7.2 m threshold, oriented +58.2° from east. Check the 10.8 m island at local (17.5,9.8), the broad entrance return near (−6,−11) and the step down beyond local x=22 m. Stop at the separate low shed beyond x=35.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Determine the selected roof center, local axis, footprint, profile, grade and height estimates from the 1.5 m pair. Distinguish the passenger entrance and lower wing from the mechanical and hangar buildings, the driveway and the separate aircraft display.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852766_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C16D2, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://grupomundomaya.com/es/airports/ntr",
+      "use": "Grupo Mundo Maya · operator · photography uncredited. Current street views show a white modern hall, central navy frame, dark pierced entrance, small raised glazed cab, silver banded addition and a freestanding aircraft display outside the structure. The operator uses the postal locality of Apodaca. Exclude linked maps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://grupoolmecamayamexica.com.mx/aeropuertos/aeropuerto_del_norte.html",
+      "use": "Grupo Aeroportuario Ferroviario de Servicios Auxiliares y Conexos Olmeca-Maya-Mexica. Current general aviation role and carretera a Laredo km 1006 postal address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://micrs.sct.gob.mx/images/publicaciones/pesct/ASA-50-anos.pdf#page=65",
+      "use": "Aeropuertos y Servicios Auxiliares · 2015 · photograph uncredited. American Airlines opened the original terminal in 1943. Its white gable, tiled roof and older cab are historical. The operator photographs supersede this view."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463303299",
+      "use": "INEGI. The principal hall faced a distinct apron on one side and a vehicle loop on the other. Surrounding hangars are separate. This view still shows the former pitched roofs. Qualitative observation only. No tracing or image measurements."
+    }
+  ]
+}
