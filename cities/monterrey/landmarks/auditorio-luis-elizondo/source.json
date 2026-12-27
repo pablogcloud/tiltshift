@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "monterrey/auditorio-luis-elizondo",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "The complete Tec theater, with west entrance shoulders, recessed glazed vestibule, flared auditorium, higher stage tower, lower exit bars and attached backstage wings. The blank architectural cladding intentionally omits the Sten+Lex mural. The service-level setbacks, door positions, plant, paving, frame subdivisions and night light are estimates. Only the entrance apron is included. The adjacent campus plaza, arena and courts are independent spaces.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m FID 76974, CVEGEO 1903900012025041. 19sip FID 11352 Instituto Tecnológico y de Estudios Superiores de Monterrey lies on the upper hall at east −1.6, north +22.7. Check 19e 237577 Luis Elizondo, 208066 Puerto Liverpool and 235845 Junco de la Vega.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "INEGI DENUE ID 6366593 Auditorio Luis Elizondo, Junco de la Vega 540, on the same block. Directory point near the corner is about 78 m west and 128 m south of the roof origin.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.28544995, 25.65064811 WGS84. With local x south and y east, isolate the 16 m high contour about 71 × 54 m across. Sample 6, 9, 13, 17 and 24 m sections every two metres. In the center check the 553.84 m roof datum. At y +21 the peak is 28.5 m. The two west entrance returns are at y −39 with a clear recessed entry between them.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Estimate the hollowed entrance, tapered hall, heights and aligned roofs around the east end. Distinguish the low attached wings from detached neighboring buildings and the sports facilities.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.28544995, 25.65064811 WGS84. With local x south and y east, isolate the 16 m high contour about 71 × 54 m across. Sample 6, 9, 13, 17 and 24 m sections every two metres. In the center check the 553.84 m roof datum. At y +21 the peak is 28.5 m. The two west entrance returns are at y −39 with a clear recessed entry between them.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Estimate the hollowed entrance, tapered hall, heights and aligned roofs around the east end. Distinguish the low attached wings from detached neighboring buildings and the sports facilities.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.28544995, 25.65064811. Sample the same 90 m window with x south and y east. The 19 m component spans about 65 × 44 m. The fly-loft return at +24 m east reaches 27.5 m. Confirm the low east and north returns with 6–9 m sections.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.28544995, 25.65064811. Sample the same 90 m window with x south and y east. The 19 m component spans about 65 × 44 m. The fly-loft return at +24 m east reaches 27.5 m. Confirm the low east and north returns with 6–9 m sections.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?disciplina=&table=auditorio&table_id=436",
+      "use": "Secretaría de Cultura, Sistema de Información Cultural. Text record only. Jaime Villarreal and Margarita Lozano, opening on 20 September 1980. The 18 × 9 m proscenium, 25 m stage grid and 2.9 × 4.6 m scenery access are distinct from exterior dimensions. No map use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ecotono.mx/proyectos/nodo-cultural-tec-de-monterrey/",
+      "use": "ECOTONO · Oswaldo Zurita Zaragoza, Paulina Quintero Gaxiola and Rodolfo Galaviz Tovar · photographs uncredited. Completed work. Overhead view shows a flared hall with projecting entrance ends and separate fly tower, opposite Arena Borregos and alongside the courts. Low and elevated views confirm a recessed dark glazed lobby, broad pale portal and warm paving. No artwork copied or imagery measured."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://distritotec.tec.mx/sites/g/files/vgjovo1626/files/Reporte%20Anual%202025%20distritotec.pdf#page=13",
+      "use": "Tecnológico de Monterrey · photograph uncredited. Current western façade and deep entrance in the phase-two plaza opening photo. Blue and green event lighting is temporary. The renewed 2,965 m² plaza also serves the wider cultural corridor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://conecta.tec.mx/es/noticias/monterrey/arte-y-cultura/laberinto-digital-nueva-cara-del-auditorio-luis-elizondo",
+      "use": "Tecnológico de Monterrey · Conecta. Identification of the Sten+Lex public artwork on the walls. Omit it entirely."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://conecta.tec.mx/es/noticias/monterrey/arte-y-cultura/ofrece-auditorio-luis-elizondo-nueva-experiencia-y-cartelera",
+      "use": "Tecnológico de Monterrey · Conecta. The theater remains in service following sound and lighting changes. Use no event graphics, sound or scenic design."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI. The theater was already east of the historic stadium and north of the courts. The open front and lower backstage returns belong to the same group. The surrounding campus and paved plaza have since changed. Qualitative observation only. No tracing or image measurements."
+    }
+  ]
+}
