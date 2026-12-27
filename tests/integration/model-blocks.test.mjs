@@ -51,6 +51,7 @@ test('code-only and reordered releases use exact original and packed bytes on a 
   const {run,city,folder,files}=await fixture(t);
   const cold=await run(),warm=await run(cold.cache);
   assert.deepEqual(warm.manifest,cold.manifest);
+  assert.equal(cold.manifest.managedBlocks,true);
   assert.deepEqual(warm.stats,{encoded:0,partitions:0,built:0,reused:4});
   city.landmarks.reverse();
   const reordered=await run(warm.cache);
@@ -133,6 +134,7 @@ test('a separately published survey uses its own packed copies and immutable fol
   assert.equal(a.files.at(-1)[0],'example/city.json');
   const manifest=JSON.parse(a.files.at(-1)[1]),assets=new Map(a.files);
   assert.equal(manifest.siteBlocks,undefined);
+  assert.equal(manifest.managedBlocks,true);
   for(const [digest] of [...manifest.modelBlocks,...manifest.packedBlocks])
     assert.equal(hash('sha256',assets.get('example/blocks/'+digest+'.bin')),digest);
 });

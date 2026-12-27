@@ -176,5 +176,5 @@ export async function blockManifest(bytes,found,out,{
     await rename(tmp,join(cache,name));
   }catch(error){console.warn('Skipped model bundle cache:',error.message);}
   report('Model bundles '+city.id,stats);
-  return Buffer.from(JSON.stringify({...city,modelBlocks:plain,packedBlocks:packed,siteBlocks:survey?undefined:true}));
+  return Buffer.from(JSON.stringify({...city,managedBlocks:true,modelBlocks:plain,packedBlocks:packed,siteBlocks:survey?undefined:true}));
 }
