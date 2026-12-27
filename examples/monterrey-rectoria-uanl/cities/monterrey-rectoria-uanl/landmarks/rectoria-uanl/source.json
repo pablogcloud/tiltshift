@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "id": "monterrey-rectoria-uanl/rectoria-uanl",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Torre de Rectoría at Ciudad Universitaria, San Nicolás de los Garza. Both buildings and the connecting wing are one administrative structure. The original 36 × 14 m tower and 49 × 19 m offices remain legible under the blue glass and silver cladding introduced in 2000–01. Fit the roofs at about 47 and 12 m. Keep the projecting staircase local to the northeast side. The historical account also describes one span increasing from 19 to 24 m, which does not match the measured full length of either roof. The block axes run just south of east. Use a common raised base to approximate the small grade change between entrances. The connector, rear stair footprint, low office projections, screen and plant layout, lamps and approximately 34 m rooftop antenna are estimates. The mast is visible in multiple photographs but absent from the two elevation surveys. Omit lettering, insignia, courtyard sculptures, flagpoles and plaza outside the structure.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m FID 97635, CVEGEO 1904600010220044. 19sip FID 15577, Rectoría UANL office point in the same block. It falls near the forecourt. Avenida Los Rectores, 19e FID 276854, is the nearest mapped street about 125 m away. INEGI does not show all interior campus drives.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a1",
+      "record": "G14C26A1 MDS · -100.310484, 25.725344 WGS84. Within 75 m of the origin, select the roof above 20 and 34 m centered about 8.5 m east and 15 m north of this point. Compare with the 7–10 m high contour about 21 m west and 16 m south. Fit the south limit of that low block over the central 40 m and compare both spans to the published design. Stereo observations from 2 February 2017.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Locate and orient both blocks and compare the roof elevations. The high slab has strong returns over approximately 36 m east to west and peaks near 49 m. The lower block extends about 50 m and its roof rises to 12 m over local grade. Smearing of the tall roof to the north and south affects the return around the bridge.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174241_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A1, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a1",
+      "record": "G14C26A1 MDT · -100.310484, 25.725344 WGS84. Within 75 m of the origin, select the roof above 20 and 34 m centered about 8.5 m east and 15 m north of this point. Compare with the 7–10 m high contour about 21 m west and 16 m south. Fit the south limit of that low block over the central 40 m and compare both spans to the published design. Stereo observations from 2 February 2017.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Locate and orient both blocks and compare the roof elevations. The high slab has strong returns over approximately 36 m east to west and peaks near 49 m. The lower block extends about 50 m and its roof rises to 12 m over local grade. Smearing of the tall roof to the north and south affects the return around the bridge.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182949_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A1, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a1",
+      "record": "G14C26A1 MDS 5 m · -100.310484, 25.725344. Within 70 m isolate the historical 30 m high contour above the main tower and the 8 m plateau to the southwest. Confirm the roughly east–west axis, 47–49 m tower and 11–13 m office wing. One higher cell projects north near the east end. Do not use the 5 m cells for wall detail.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404826_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A1, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a1",
+      "record": "G14C26A1 MDT 5 m · -100.310484, 25.725344. Within 70 m isolate the historical 30 m high contour above the main tower and the 8 m plateau to the southwest. Confirm the roughly east–west axis, 47–49 m tower and 11–13 m office wing. One higher cell projects north near the east end. Do not use the 5 m cells for wall detail.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404840_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A1, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.uanl.mx/dependencias/oficina-del-rector/",
+      "use": "UANL. Institutional location and function."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://memoria.uanl.mx/index.php/mu/issue/download/101/42#page=1",
+      "use": "UANL. Construction in 1961, architect Luis Rafael Cervantes González and eleven floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Rector%C3%ADaUANL.jpg",
+      "use": "Ferny.rc, 2013-04-23. Blank white end, strong vertical divisions and stack of gold sill lines over deep blue glazing. Rooftop antenna."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305439",
+      "use": "INEGI · Ortofoto Digital G14C26a1 Escala 1:10 000 con Resolución de 1 Metro (Color) · Oct-2007. Rectangular high volume immediately north of a wide low wing above a paved forecourt. Qualitative observation only. No tracing or image measurements."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://memoria.uanl.mx/index.php/mu/article/download/30/30/30#page=4",
+      "use": "Magda Isabel Hernández Garza and Paula Martínez Chapa, Memoria Universitaria, July 2010. The open plan steel frame and the lower three-storey administrative section served different functions. Original penthouse and plant levels explain varying floor counts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ivansanmartin.mx/wp-content/uploads/2019/06/LIBRO-2018-Devenires.pdf#page=428",
+      "use": "Armando V. Flores Salazar, Devenires de la arquitectura mexicana, 2018. Original design of 36 × 14 m and 49 × 19 m rectangles joined on levels two and three. Opened in 1961. The 2000–01 alterations enclosed the porticos, added a stair and three rounded offices and introduced reflective glass, metal facing and round column covers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Rectoria_UANL.jpg",
+      "use": "Gjuarezm, 2018-06-25. Covered lower service windows, silver round uprights and raised plaza approached by stairs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Torre_Rectoria_UANL_(2023).jpg",
+      "use": "Davidmejoradas, 2023-05-29. Current gold bands run uninterrupted across the connector and into the tower. Darker vents in the westernmost upper bay."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.uanl.mx/en/main-campus/",
+      "use": "UANL, Campus-CU, February 2019. The high roof has screened plant and radial braces along one long edge. A lattice tower sits toward the west. A narrow, perpendicular bridge joins the two offset roofs. The three-storey block has clusters of condensers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://neotraba.com/libros-en-medio-del-desierto-la-capilla-alfonsina/",
+      "use": "Óscar Alarcón, Neotraba, 19 July 2023. Tapering lattice mast, small dish and pole at its tip. Six bays span the tower façade. The visible aerial is not resolved by the two height products."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.jornada.com.mx/noticia/2021/03/15/estados/se-coloca-uanl-como-lider-en-el-ambito-industrial-al-norte-del-pais-667",
+      "use": "UANL archive via La Jornada, 15 March 2021. Lower entrance interrupting the glazed face at the joint. Ground-storey glazing and rounded white canopy above the southern service windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.posta.com.mx/nuevo-leon/uanl-logra-primer-lugar-en-ranking-green-metric-2025-de-sustentabilidad/vl2155797",
+      "use": "UANL via POSTA, 26 January 2026. Pale panelled east wall over recessed ground entry, floodlights over the edge, rear upper addition and hall canopy. No university emblem, flame or sculpture reproduced."
+    }
+  ]
+}

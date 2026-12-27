@@ -1,7 +1,7 @@
 // Generated from src/gl by scripts/wgsl.mjs. Edit the GLSL and run it again.
 export interface Shading {uniforms:Record<string,string>;code:string}
 
-export const surface:Shading={uniforms:{"tinted":"bool","transform":"mat4x4f","instanced":"bool","groundOnly":"bool","treeDraw":"bool","viewRight":"vec3f","viewUp":"vec3f","offset":"vec3f","eye":"vec3f","sun":"vec3f","night":"f32","detail":"f32","haze":"vec2f","farEnd":"f32","horizon":"vec3f","pageLevel":"i32","bounds":"vec4f","reflectance":"f32","plane":"vec3f","resolution":"vec2f","hasCover":"bool","mpp":"f32","cssFocal":"f32","shadows":"bool","light":"mat4x4f","span":"f32","soft":"i32","texel":"f32","time":"f32","waterRegion":"vec4f"},code:`
+export const surface:Shading={uniforms:{"tinted":"bool","transform":"mat4x4f","instanced":"bool","groundOnly":"bool","treeDraw":"bool","viewRight":"vec3f","viewUp":"vec3f","offset":"vec3f","eye":"vec3f","sun":"vec3f","night":"f32","detail":"f32","haze":"vec2f","farEnd":"f32","horizon":"vec3f","pageLevel":"i32","bounds":"vec4f","reflectance":"f32","plane":"vec3f","resolution":"vec2f","hasCover":"bool","surveyPaving":"bool","mpp":"f32","cssFocal":"f32","shadows":"bool","light":"mat4x4f","span":"f32","soft":"i32","texel":"f32","time":"f32","waterRegion":"vec4f"},code:`
 var<private> tinted:bool;
 var<private> transform:mat4x4f;
 var<private> instanced:bool;
@@ -23,6 +23,7 @@ var<private> reflectance:f32;
 var<private> plane:vec3f;
 var<private> resolution:vec2f;
 var<private> hasCover:bool;
+var<private> surveyPaving:bool;
 var<private> mpp:f32;
 var<private> cssFocal:f32;
 var<private> shadows:bool;
@@ -414,7 +415,7 @@ fn stone(k:i32,tint:f32)->vec3f{
   }
   return mix(base,vec3f(.96,.943,.925),.365 + .108 * (1. - detail)) * (.941 + .093 * tint);
 }
-fn rooms(grid:vec2f,seed:f32,office:bool,resolution:f32,window:f32,density:f32)->vec3f{
+fn rooms(grid:vec2f,seed:f32,office:bool,resolution:f32,window:f32,density:f32,ordinary:bool)->vec3f{
   var id:vec2f=floor(grid);
   var r:f32=hash(id + vec2f(seed,4.));
   var floorId:f32=hash(vec2f(id.y,seed));
@@ -428,6 +429,10 @@ fn rooms(grid:vec2f,seed:f32,office:bool,resolution:f32,window:f32,density:f32)-
   var strip:f32=1. - smoothstep(.1,.42,abs(fract(grid.y) - .731));
   var close:vec3f=rgb * lit * window * (.565 + .216 * r + .19 * strip);
   var far:vec3f=(select(vec3f(.18,.136,.083),vec3f(.212,.189,.164),office)) * density * (.78 + .44 * fract(seed * .109));
+  if(ordinary){
+    close*=step(.72,hash(room + vec2f(seed + 79.,103.)));
+    far*=.28;
+  }
   return mix(far,close,resolution);
 }
 fn roof(family:i32,tint:f32,n:vec3f)->vec3f{
@@ -486,7 +491,7 @@ fn closeFacade(family:i32,glass:bool,var_:f32,n:vec3f,v:vec3f,widths:vec2f,base:
   var ledge:f32=1. - smoothstep(.015,.035 + aa.y,abs(cell.y - opening.y - .034));
   (*base)+=sill * bay * fine * (select(.074,.022,glass));
   (*base)*=1. - (select(.047,.02,glass)) * ledge * bay * fine;
-  (*emissive)=rooms(grid,M.y,glass,fine,window,density) * bay * (select(.65,.57,glass)) * (1. - frame);
+  (*emissive)=rooms(grid,M.y,glass,fine,window,density,true) * bay * (select(.65,.57,glass)) * (1. - frame);
   if(shop){
     (*emissive)+=honey * .136 * mask;
   }
@@ -527,7 +532,14 @@ fn facade(family:i32,compact:bool,n:vec3f,v:vec3f,metres:f32,widths:vec3f,uvWidt
   (*base)=mix((*base),shell,blend);
   (*ambient)=mix((*ambient),.976,blend);
   if(night > .23){
-    var scatter:vec3f=rooms(block,M.y,office,fine,pane,coverage);
+    var scatter:vec3f=rooms(block,M.y,office,fine,pane,coverage,true);
+    if(office){
+      var groupSize:vec2f=vec2f(7.,4.);
+      var group:vec2f=floor(block / groupSize);
+      var occupancy:f32=hash(group + vec2f(M.y,83.));
+      var visible:f32=1. - smoothstep(.12,.65,max(delta.x / groupSize.x,delta.y / groupSize.y));
+      scatter*=mix(1.,.38 + 1.24 * occupancy,visible);
+    }
     (*emissive)=mix((*emissive),scatter * (select(1.09,.91,office)),blend);
   }
 }
@@ -989,7 +1001,7 @@ fn surfaceColor(v_in:vec3f)->vec4f{
       base=mix(base,vec3f(.81,.941,.98),.07 + .21 * sky + .14 * shine * shine);
       base*=.853 + .11 * sky + .056 * band + near * (.06 * shade + .088 * (1. - panel));
       glaze=.27 + .11 * shine;
-      emissive=rooms(grid,197.,true,near,panel,.89) * (.659 + .23 * shine);
+      emissive=rooms(grid,197.,true,near,panel,.89,false) * (.659 + .23 * shine);
     }
     if(k == 78 && abs(n.z) < .22){
       var u:f32=dot(P,normalize(vec3f(n.y, - n.x,.001)));
@@ -1072,6 +1084,9 @@ fn surfaceColor(v_in:vec3f)->vec4f{
     shadeColor=vec3f(.28,.328,.433);
   }
   var dark:vec3f=(base * shadeColor + vec3f(.012,.022,.064)) * (.772 + lit * .325 + max(0.,n.z) * .109) * ao;
+  if((k >= 96 || (k >= 32 && k < 40)) && abs(n.z) < .5){
+    dark=.92 * (dark + base * lit * vec3f(.014,.020,.031));
+  }
   dark+=glaze * spec * vec3f(.23,.411,.717);
   if(road){
     dark*=1. - .29 * smoothstep(.31,2.93,mpp);
@@ -1098,6 +1113,9 @@ fn surfaceColor(v_in:vec3f)->vec4f{
   }
   var receiver:bool=(k < 32 || deck || k == 93 || k == 95) && n.z > .52;
   var alpha:f32=select(1.,0.,receiver && reflectance >= 0.);
+  if(surveyPaving && k >= 32 && alpha == 0.){
+    alpha=1. / 255.;
+  }
   if(pane){
     alpha=.133 + .355 * pow(max(0.,1. - abs(dot(n,v))),2.7);
   }
@@ -1116,7 +1134,7 @@ fn fragment_main(){
   var edge:vec2f=min(P.xy - bounds.xy,bounds.zw - P.xy);
   var dissolve:f32=1. - smoothstep(0.,min(1200.,max(84.,mpp * 68.)),min(edge.x,edge.y));
   var fog:vec3f=select(horizon,skyColor( - v,horizon,sun,night),farEnd > 0.);
-  color=vec4f(mix(surface.rgb,fog,max(mist,dissolve)),surface.a);
+  color=vec4f(mix(surface.rgb,fog,max(mist * .5,dissolve)),surface.a);
 }`};
 
 export const sky:Shading={uniforms:{"center":"vec3f","east":"vec3f","north":"vec3f","horizon":"vec3f","sun":"vec3f","night":"f32"},code:`
@@ -1559,6 +1577,10 @@ fn fragment_main(){
   var range:f32=origin.z / min(ray.z, - .001);
   var alpha:f32=select(weight(origin.xy + range * ray.xy),0.,lots > 0);
   var scene:vec4f=sample_image(st);
+  var paved:bool=ground < 1. && lots == 0 && abs(scene.a - 1. / 255.) < .00195;
+  if(paved){
+    scene.a=0.;
+  }
   var z:f32=range;
   var paint:bool=drape && scene.a < 1. && abs(scene.a - 254. / 255.) > .00195;
   if(hasDepth && (paint || alpha < 1. || ground < 1. || host.x > 0.)){
@@ -1599,7 +1621,7 @@ fn fragment_main(){
   }else {
     alpha=max(alpha,1. - smoothstep(.105,.204, - ray.z));
     if(ground < 1.){
-      var object:f32=select(0.,scene.a,hasDepth && z < clip.y * .999 && abs(scene.a - 254. / 255.) > .00195);
+      var object:f32=select(0.,(select(scene.a,1.,paved)),hasDepth && z < clip.y * .999 && abs(scene.a - 254. / 255.) > .00195);
       alpha*=mix(object,1.,ground);
     }
   }

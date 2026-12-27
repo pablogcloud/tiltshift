@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "id": "monterrey-torre-albia/torre-albia",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Torre Albia (Edificio Albia) in Santa María, Monterrey, designed by Landa + Martínez Arquitectos and completed in 2018. A 20-level corporate glass slab framed by deep exposed-concrete vertical structural fins (parteluces) resting on a quadruple-height base divided into three glazed pavilions with two open breezeways and level-3 skybridges. The 2017 INEGI 1.5 m DSM (G14C25C3) captures the 60 m by 23.5 m slab at -3.6 deg while topping out at 60 m, and June 2023 Open Buildings Temporal confirms the completed 76.5 m height matching published figures (~76 m). Rooftop plant, fin spacing, and interior office lighting are architectural estimates.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "1903900015142015 · block between Blvd. Antonio L. Rodríguez (33 m S) and Blvd. Gustavo Díaz Ordaz (36 m N).",
+      "use": "Check block containment and keep the plaza lot well inside both boulevards.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 10315538 (NOTARIA PUBLICA NO 13, ANTONIO L RODRIGUEZ 3000, EDIFICIO TORRE ALBIA, ALBIA) and ID 10109209 (ENERGIA SOLARIO, ALBIA).",
+      "use": "Verify building name and street address at the Santa María site.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c3",
+      "record": "G14C25C3 MDS · -100.393486, 25.673564 WGS84. 30 m cut yields 61.3 m by 24.6 m at -3.6 deg; 50 m cut yields 59.8 m by 23.1 m (60.0 m max while topping out in 2017).",
+      "use": "Establish exact slab centroid, width, length, and rotation.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851370_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C3, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c3",
+      "record": "G14C25C3 MDT · -100.393486, 25.673564 WGS84. Median bare earth 608.1 m, range 3.8 m across 35 m radius.",
+      "use": "Bare-earth baseline for 1.5 m DSM subtraction.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852858_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C3, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "tile_in1W4gABjiE.tif (2023-06-30) · -100.393508, 25.673567 WGS84. Max height 76.5 m, 50 m cut 58.2 m by 22.5 m at -3.0 deg.",
+      "use": "Confirm completed 76.5 m tower height after 2018 opening.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.archdaily.com/904258/edificio-albia-landa-plus-martinez-arquitectos",
+      "use": "Landa + Martínez Arquitectos (2018). Architectural documentation of exposed concrete structural vertical fins (parteluces), reflective glass box, and night-lit translucent grid."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.landamartinez.com/",
+      "use": "Landa + Martínez Arquitectos. Program and massing: 20 levels (~76 m) resting on a quadruple-height base split into three glass volumes separated by open breezeways and linked by level-3 bridges."
+    }
+  ]
+}

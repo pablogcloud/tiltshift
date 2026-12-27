@@ -12,7 +12,7 @@ Gzip looks for repeated bytes. City geometry rarely repeats exactly, but it foll
 
 The model was tested on cities it had not seen. Trained on two of the three, it still made the third 37 to 39% smaller, so a new city does not need a new model.
 
-Landmark models, terrain and the overview stay gzip. A similar coder made landmark models 45% smaller, but needs 40 KB more code and saves only 14 to 33 KB on a first visit.
+Landmarks have [a format and a decoder of their own](packed-models.md). Terrain and the overview stay gzip.
 
 ## The file
 
@@ -27,7 +27,7 @@ Landmark models, terrain and the overview stay gzip. A similar coder made landma
 
 ## In the browser
 
-The stream uses the originals until the worker says the module is ready, so the first picture never waits for it. After that it asks for packed tiles. If one can't be fetched or read for any reason, the stream fetches the original instead. After four of these it stops asking. A `tiles` folder without `store.packed` in its `city.json`, such as a local one, works as before. So does one with a `format` that the SDK doesn't know.
+The stream uses the originals until the worker says the module is ready, so the first picture never waits for it. After that it asks for packed tiles. If one can't be fetched or read for any reason, the stream fetches the original instead. After four of these it stops asking. A [dropped connection](../loading/pace.md#many-buildings-at-rest) counts once. A `tiles` folder without `store.packed` in its `city.json`, such as a local one, works as before. So does one with a `format` that the SDK doesn't know.
 
 ## Publishing
 

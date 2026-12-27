@@ -1,0 +1,68 @@
+{
+  "id": "monterrey-hotel-sheraton-ambassador",
+  "name": "Monterrey",
+  "origin": [
+    -100.313805,
+    25.666345
+  ],
+  "scale": [
+    100398.83797197042,
+    110782.90446902029
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C26A3 (2026). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    }
+  ],
+  "place": {
+    "id": "hotel-sheraton-ambassador",
+    "name": "Hotel Sheraton Ambassador",
+    "center": [
+      -100.31378497,
+      25.66628249
+    ],
+    "zoom": 17.8,
+    "pitch": 56,
+    "bearing": 202,
+    "altitude": 24.0
+  },
+  "ground": [
+    [
+      -43.893,
+      -27.473
+    ],
+    [
+      21.159,
+      -44.628
+    ],
+    [
+      36.014,
+      2.485
+    ],
+    [
+      -28.076,
+      22.693
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -43.331,
+        -27.021
+      ],
+      [
+        20.958,
+        -43.936
+      ],
+      [
+        35.512,
+        2.224
+      ],
+      [
+        -27.814,
+        22.191
+      ]
+    ]
+  ]
+}

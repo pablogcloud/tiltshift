@@ -1,0 +1,72 @@
+{
+  "id": "monterrey-museo-vidrio",
+  "name": "Monterrey",
+  "origin": [
+    -100.30623838,
+    25.68919577
+  ],
+  "scale": [
+    100379.6932178181,
+    110783.25142196887
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C26A1 (2026), LiDAR 5 m G14C26A1 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "museo-vidrio",
+    "name": "Museo del Vidrio · antiguas oficinas de Vidriera Monterrey",
+    "center": [
+      -100.30624309,
+      25.68920401
+    ],
+    "zoom": 20.64,
+    "pitch": 61,
+    "bearing": 155.7,
+    "altitude": 5.76
+  },
+  "ground": [
+    [
+      11.156,
+      7.041
+    ],
+    [
+      -9.12,
+      10.507
+    ],
+    [
+      -11.866,
+      -5.56
+    ],
+    [
+      8.409,
+      -9.026
+    ]
+  ],
+  "replace": [
+    [
+      [
+        9.031,
+        4.584
+      ],
+      [
+        -6.996,
+        7.323
+      ],
+      [
+        -9.031,
+        -4.584
+      ],
+      [
+        6.996,
+        -7.323
+      ]
+    ]
+  ]
+}

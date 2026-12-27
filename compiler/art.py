@@ -22,6 +22,14 @@ def glass(color): return Paint(color, 66)
 def clear_glass(color): return Paint(color, 111)
 def silvered(color): return Paint(color, 112)
 def window(color): return Paint(color, 67)
+def room_window(color, x, y, z):
+    """Choose a stable occupied room from its model-local position in metres."""
+    seed = round(x * 10) * 73856093 ^ round(y * 10) * 19349663 ^ round(z * 10) * 83492791
+    # Mix bits before sampling so regularly spaced floors and bays stay irregular.
+    seed = (seed ^ (seed >> 16)) * 0x45d9f3b
+    return window(color) if (seed ^ (seed >> 16)) % 100 < 16 else glass(color)
+
+
 def water(color): return Paint(color, 68)
 def glow(color): return Paint(color, 69)
 def metal(color): return Paint(color, 70)

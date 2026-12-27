@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "city": "monterrey-aceria-hylsa",
+  "checked": "2026-12-26",
+  "scope": "Single standalone lot for Acería de la planta Guerrero, San Nicolás de los Garza, Nuevo León, Mexico. Estimate the shell limits and notch, roof slopes, heights and alignment of the suspended gallery, collector hall, chimney and conveyors. The February 2017 surface is newer than the extraction system.",
+  "datasets": {
+    "inegi-mg-19-2025": {
+      "name": "INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "19_nuevoleon.zip": "e0543ec80cdf6fb9741ffc23c77e88a84e7a3b2ce258b4c717ce0a9666f71ee9"
+      },
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only."
+    },
+    "inegi-denue-19-2026-11": {
+      "name": "INEGI, Directorio Estadístico Nacional de Unidades Económicas (DENUE), Nuevo León, noviembre 2026",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "denue_19_csv.zip": "c74f5cae5baa22ee8223c3a07dc5a761ba3e96f2c38e545b3e38c5e824f57d07"
+      },
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center."
+    },
+    "inegi-mds-g14c26a1": {
+      "name": "INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A1, edición 2026",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174241_t.zip",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A1, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "794551174241_t.zip": "a272f8d2604f98263571974e16676eb8ed754bad4e9e85ce6fef419842fd166c"
+      },
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Estimate the shell limits and notch, roof slopes, heights and alignment of the suspended gallery, collector hall, chimney and conveyors. The February 2017 surface is newer than the extraction system."
+    },
+    "inegi-mdt-g14c26a1": {
+      "name": "INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A1, edición 2026",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182949_t.zip",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A1, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "794551182949_t.zip": "c67014d6b20edf4aa2ff00cf28ea5d5afa993ce145c9760e2ecd0f5bc56d87d2"
+      },
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Estimate the shell limits and notch, roof slopes, heights and alignment of the suspended gallery, collector hall, chimney and conveyors. The February 2017 surface is newer than the extraction system."
+    },
+    "inegi-lidar-mds-g14c26a1": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A1, fuente 2007, edición 2011",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404826_as.zip",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A1, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "702825404826_as.zip": "f8f0840cb37576c08fce5c7017e714283f7d12d0eda98188b86e972190dd49df"
+      },
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only."
+    },
+    "inegi-lidar-mdt-g14c26a1": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A1, fuente 2007, edición 2012",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404840_as.zip",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A1, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "702825404840_as.zip": "a22dc2c206d1bdaec5b9ee1cfdb9cf54b1db4f94e20a8ccb3723d2f028916ead"
+      },
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only."
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "monterrey-condominio-atria",
+  "name": "Monterrey",
+  "origin": [
+    -100.340385,
+    25.65777
+  ],
+  "scale": [
+    100406.01813562283,
+    110782.77432873374
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C25C4 (2021). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "condominio-atria",
+    "name": "Condominio Atria",
+    "center": [
+      -100.34034122,
+      25.6577774
+    ],
+    "zoom": 16.4,
+    "pitch": 58,
+    "bearing": 32,
+    "altitude": 44.0
+  },
+  "ground": [
+    [
+      -42.243,
+      -19.616
+    ],
+    [
+      -6.484,
+      -29.87
+    ],
+    [
+      -7.394,
+      -33.042
+    ],
+    [
+      28.173,
+      -43.241
+    ],
+    [
+      38.04,
+      -8.827
+    ],
+    [
+      15.451,
+      -2.35
+    ],
+    [
+      25.319,
+      32.063
+    ],
+    [
+      -19.861,
+      45.018
+    ],
+    [
+      -29.288,
+      25.563
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -40.196,
+        -18.643
+      ],
+      [
+        -5.59,
+        -28.566
+      ],
+      [
+        -6.472,
+        -31.642
+      ],
+      [
+        27.172,
+        -41.289
+      ],
+      [
+        36.185,
+        -9.856
+      ],
+      [
+        13.595,
+        -3.378
+      ],
+      [
+        23.436,
+        30.939
+      ],
+      [
+        -18.86,
+        43.067
+      ],
+      [
+        -27.792,
+        24.614
+      ]
+    ]
+  ]
+}

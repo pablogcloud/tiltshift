@@ -1,0 +1,106 @@
+{
+  "id": "monterrey-bibliotec",
+  "name": "Monterrey",
+  "origin": [
+    -100.28992056,
+    25.65037461
+  ],
+  "scale": [
+    100412.20876522096,
+    110782.66211629682
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, MDS y MDT 1.5 m G14C26A3 (2026). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "bibliotec",
+    "name": "Biblioteca del Tecnológico de Monterrey",
+    "center": [
+      -100.28991073,
+      25.65036792
+    ],
+    "zoom": 19.18,
+    "pitch": 63,
+    "bearing": -55,
+    "altitude": 9.44
+  },
+  "ground": [
+    [
+      -37.369,
+      -24.357
+    ],
+    [
+      37.788,
+      -23.701
+    ],
+    [
+      37.369,
+      24.357
+    ],
+    [
+      -37.788,
+      23.701
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -18.665,
+        7.337
+      ],
+      [
+        23.334,
+        7.704
+      ],
+      [
+        23.329,
+        8.184
+      ],
+      [
+        36.729,
+        8.301
+      ],
+      [
+        36.595,
+        23.67
+      ],
+      [
+        -18.803,
+        23.187
+      ]
+    ],
+    [
+      [
+        -24.803,
+        -22.667
+      ],
+      [
+        30.495,
+        -22.185
+      ],
+      [
+        30.418,
+        -13.435
+      ],
+      [
+        21.719,
+        -13.511
+      ],
+      [
+        21.665,
+        -7.311
+      ],
+      [
+        -24.934,
+        -7.718
+      ]
+    ]
+  ]
+}

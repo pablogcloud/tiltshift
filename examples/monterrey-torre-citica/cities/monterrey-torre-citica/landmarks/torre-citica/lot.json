@@ -1,0 +1,88 @@
+{
+  "id": "monterrey-torre-citica",
+  "name": "Monterrey",
+  "origin": [
+    -100.334267,
+    25.66984
+  ],
+  "scale": [
+    100395.91083562517,
+    110782.95752063749
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C25C4 (2021). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "torre-citica",
+    "name": "Torre Cítica",
+    "center": [
+      -100.33426103,
+      25.66978317
+    ],
+    "zoom": 17.7,
+    "pitch": 58,
+    "bearing": 222,
+    "altitude": 44.0
+  },
+  "ground": [
+    [
+      -33.288,
+      -14.38
+    ],
+    [
+      -7.76,
+      -20.274
+    ],
+    [
+      -16.33,
+      -57.398
+    ],
+    [
+      13.388,
+      -64.259
+    ],
+    [
+      30.979,
+      11.937
+    ],
+    [
+      -24.268,
+      24.692
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -32.089,
+        -13.631
+      ],
+      [
+        -6.56,
+        -19.525
+      ],
+      [
+        -15.176,
+        -56.843
+      ],
+      [
+        13.373,
+        -63.434
+      ],
+      [
+        30.604,
+        11.203
+      ],
+      [
+        -23.473,
+        23.687
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "monterrey-san-juan-cadereyta",
+  "name": "Cadereyta Jiménez",
+  "origin": [
+    -99.999813486,
+    25.590894078
+  ],
+  "center": [
+    -99.999813486,
+    25.590894078
+  ],
+  "bounds": [
+    -512,
+    -512,
+    512,
+    512
+  ],
+  "sources": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, LiDAR 5 m G14C27D1 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, Cadereyta, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ]
+}

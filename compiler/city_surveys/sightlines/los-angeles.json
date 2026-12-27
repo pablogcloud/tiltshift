@@ -1,0 +1,38 @@
+{
+  "constellation-place": {
+    "bearing": 168,
+    "pitch": 52,
+    "manifest": "d138558834ab122f856d0ab521a4c585695baee9e0d2fdd2a1b0e46a5bb7bfbc",
+    "mesh": "6007a064f1763baa1dc29e4b1f04cb87b7135dedd2a113a3ba6603cb77153dbf"
+  },
+  "crypto-com-arena": {
+    "bearing": -122,
+    "pitch": 52,
+    "manifest": "1851381d088467f8c6a97438213e85e4dc0734268e590328d8dc458f48fa4e0d",
+    "mesh": "bf71c94f16b7f435bcf8cad5400aec3aea80caa0e47405d12570fbfc0539c8a9"
+  },
+  "grammy-museum": {
+    "bearing": -78,
+    "pitch": 57,
+    "manifest": "1851381d088467f8c6a97438213e85e4dc0734268e590328d8dc458f48fa4e0d",
+    "mesh": "66dd1c24c98f6886417b29ec5335c4e011498aa1c963f1dab05d23694618aff1"
+  },
+  "peacock-theater": {
+    "bearing": -13,
+    "pitch": 57,
+    "manifest": "1851381d088467f8c6a97438213e85e4dc0734268e590328d8dc458f48fa4e0d",
+    "mesh": "29fd4f9063c50e38a9db28ff16e07afc396cd454dd2c435dfa474a8c531b44e2"
+  },
+  "south-hall": {
+    "bearing": -112,
+    "pitch": 52,
+    "manifest": "1851381d088467f8c6a97438213e85e4dc0734268e590328d8dc458f48fa4e0d",
+    "mesh": "870629797de2f496ad6fb31152ee2a5ab5d7ec3a70c61ffd5283a6a212f62913"
+  },
+  "the-caledison": {
+    "bearing": 19,
+    "pitch": 58,
+    "manifest": "37d0f6c6fe446e75df1b6331184b4d9f62bdf4a9e4c1c44392a3925140b22644",
+    "mesh": "6c0f743108d4fb6030c19f60378cd252dd3a69bb3b904980d6a4c1d0ece51cdf"
+  }
+}

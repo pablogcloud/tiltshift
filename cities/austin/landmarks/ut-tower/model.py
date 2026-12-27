@@ -1,6 +1,6 @@
 """UT Tower and Main Building · Austin, Texas."""
 from math import cos, radians, sin
-from art import ashlar, brass, ceramic, floodlit, lit, lit_stone, metal, rectangle, washed, window
+from art import glass, room_window, ashlar, brass, ceramic, floodlit, lit, lit_stone, metal, rectangle, washed, window
 from details import hip, roundel, sash
 
 PLACE = {'name': 'UT Tower and Main Building',
@@ -18,7 +18,7 @@ def build(m):
     stone = ashlar("e9d6af")
     ivory = lit_stone("f9e7c9")
     roof = ceramic("b4543b")
-    sash = window("405565")
+    sash = "405565"
     gilt = brass("d7a64c")
     # The library's long tiled roofs flank the tower.
     for sign in (-1,1):
@@ -33,7 +33,7 @@ def build(m):
             count=5 if j%2==0 else 19
             for z in (3.5,8.0,12.2):
                 if m.detail or z!=8:
-                    w.row(count,z,2.85,1.49,sash,1,.075)
+                    w.row(count,z,2.85,1.49,lambda bay: room_window(sash, *w.pt(1+(w.length-2)*(bay+.5)/count, z)),1,.075)
             if m.detail:
                 w.panel(w.length/2,2.8,w.length,.39,ivory,.21)
                 w.panel(w.length/2,15.4,w.length,.5,ivory,.21)
@@ -43,7 +43,7 @@ def build(m):
     face=m.wall((-19.2,-27.12),(19.2,-27.12))
     for j in range(7):
         x=4.75*(j-3)
-        face.arch(19.2+x,5.75,3.5,11.8,sash,.12,7)
+        face.arch(19.2+x,5.75,3.5,11.8,room_window(sash, *face.pt(19.2+x, 5.75)),.12,7)
         if m.detail:
             face.panel(19.2+x,5.75,.15,10.8,gilt,.28)
             face.panel(19.2+x,10,3.46,.2,ivory,.29)
@@ -54,7 +54,7 @@ def build(m):
         m.box(x,-27.86,18.63,1.43,1.91,.62,gilt,bottom=False)
     for z,h in ((4.1,.78),(19.22,.8),(23.45,.84)):
         m.box(0,-27.6,z,39.4,2.5,h,ivory,bottom=False)
-    face.row(9,20.8,1.92,1.26,sash,1,.16)
+    face.row(9,20.8,1.92,1.26,lambda bay: room_window(sash, *face.pt(1+(face.length-2)*(bay+.5)/9, 20.8)),1,.16)
     for i in range(13):
         m.box(0,-38.35+i*.75,-2.8,32,.77,3.16+i*.326,"d4c8b3",bottom=False)
     # Slender library stacks, a projecting observation deck and a four-sided clock.
@@ -64,7 +64,12 @@ def build(m):
         c=w.length/2
         for i in range(-3,4):
             s=c+i*2.19
-            w.panel(s,23.6,1.02,44.7,sash,.08)
+            w.panel(s,23.6,1.02,44.7,glass(sash),.08)
+            for floor in range(16):
+                sill = 23.6 + 2.78 * floor + .91
+                tint = room_window(sash, *w.pt(s, sill))
+                if tint.kind == 67:
+                    w.panel(s,sill,1.02,1.87,tint,.10)
             if m.detail:
                 w.box(s-.88,23,.27,.28,46.3,ivory,.1)
                 for k in range(1,16):

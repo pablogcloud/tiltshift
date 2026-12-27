@@ -1,0 +1,96 @@
+{
+  "id": "monterrey-estacion-san-juan",
+  "name": "Cadereyta Jiménez",
+  "origin": [
+    -99.83854357,
+    25.54539039
+  ],
+  "scale": [
+    100499.91015064865,
+    110781.07168643422
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, Información Topográfica 1:50 000 G14C27 (2021), LiDAR 5 m G14C27E3 (2008). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 86634, San Juan, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "estacion-san-juan",
+    "name": "Estación de San Juan",
+    "center": [
+      -99.83853424,
+      25.54538583
+    ],
+    "zoom": 20.3,
+    "pitch": 69,
+    "bearing": 16,
+    "altitude": 1.42
+  },
+  "ground": [
+    [
+      -16.934,
+      6.516
+    ],
+    [
+      9.626,
+      -18.242
+    ],
+    [
+      18.654,
+      -8.558
+    ],
+    [
+      -7.906,
+      16.201
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -14.922,
+        7.663
+      ],
+      [
+        -8.317,
+        1.505
+      ],
+      [
+        -8.931,
+        0.847
+      ],
+      [
+        -4.783,
+        -3.019
+      ],
+      [
+        -4.169,
+        -2.361
+      ],
+      [
+        -1.909,
+        -4.468
+      ],
+      [
+        -2.489,
+        -5.09
+      ],
+      [
+        10.136,
+        -16.859
+      ],
+      [
+        16.935,
+        -9.566
+      ],
+      [
+        -8.703,
+        14.334
+      ]
+    ]
+  ]
+}

@@ -1,14 +1,16 @@
 // Fetch while the map modules load. Some browsers download a fetch
 // preload again, even for an identical same-origin request.
+import {surveyLinks} from './survey-links.js'
 import {coveredCell} from './coverage.js'
 
 let files,ready
+const directory='/tiles/catalog.json'
 // The deployed site has copies of the opening files at its own address. They
 // share the connection of the page instead of waiting for the tile host's.
 const {files:near={},host,pairs={}}=typeof __NEAR__==='undefined'?{}:__NEAR__
 // A release can send the known city's manifest and catalog together.
 // Menu order need not match model order. Reconstitute the original two
-// responses for the SDK, including every other city's places.
+// responses for the SDK. Other large cities only say where their places are.
 async function unpack(response,id){
   if(!response)return
   const {catalog,city,fields}=await response.json()
@@ -19,11 +21,10 @@ async function unpack(response,id){
 }
 
 // With a preview, the overview can wait until the visible city is complete.
-export function startFiles(city,{view,place,preview,windows,first,world}={}){
+export function startFiles(city,{view,place,preferred,preview,windows,first,world}={}){
   // The page may collect these before the catalog has named a city.
   ready=undefined
   const early=files=new Map(),requests=new Map()
-  const directory='/tiles/catalog.json'
   const pair=city&&Object.hasOwn(pairs,city)?pairs[city]:undefined
   const start=(path,priority='auto',bundle)=>{
     const controller=new AbortController()
@@ -43,11 +44,13 @@ export function startFiles(city,{view,place,preview,windows,first,world}={}){
     }else offer(path,pending)
     return pending
   }
-  const region=id=>{
+  const region=(id,entry)=>{
     const root='/tiles/'+id+'/'
     start(root+'city.json','auto',redirected?undefined:pair)
-    if(!windows?.[id])start(root+'terrain.bkh')
-    if(!preview)start(root+'overview.bka')
+    // A shared camera or place link has the catalog already. Some surveys
+    // have buildings alone. Keep the early hints for known opening cities.
+    if(!windows?.[id]&&(!entry||entry.terrain))start(root+'terrain.bkh')
+    if(!preview&&(!entry||entry.overview))start(root+'overview.bka')
     const home=first?.[id]
     if(home&&!view&&(!place||home.id===place)&&innerWidth>=360&&innerHeight>=600){
       start(windows[id][0].core)
@@ -75,8 +78,10 @@ export function startFiles(city,{view,place,preview,windows,first,world}={}){
       if(!response?.ok)return
       const {cities}=await response.clone().json()
       if(redirected)return
-      const found=view?regionAt(cities,view):cities.find(c=>c.places.some(p=>p.id===place))
-      if(found&&/^[a-z0-9-]+$/.test(found.id))region(found.id)
+      const target=!view&&preferred&&surveyLinks(cities).resolve(preferred,place).city
+      const found=view?regionAt(cities,view):cities.find(c=>c.id===target&&c.places.some(p=>p.id===place))||
+        cities.find(c=>c.places.some(p=>p.id===place))
+      if(found&&/^[a-z0-9-]+$/.test(found.id))region(found.id,found)
       else if(view&&!wide)world?.()
     }).catch(()=>undefined)
   }
@@ -104,6 +109,32 @@ function covers({origin,scale,bounds:[w,s,e,n],coverage},[lng,lat,zoom]){
   if(!(zoom>11&&x>=w&&x<e&&y>=s&&y<n))return false
   const {width,height}=coverage
   return coveredCell(coverage,Math.floor((y-s)/(n-s)*height)*width+Math.floor((x-w)/(e-w)*width))
+}
+
+const arriving=new WeakMap()
+/** Read the places of a city that the opening file left for later. Everybody
+ * who asks shares one request. A failed one can be tried again. */
+export function fillPlaces(region){
+  if(!region?.later)return Promise.resolve(region)
+  let pending=arriving.get(region)
+  if(!pending){
+    const read=async(path,pick)=>{
+      const response=await fetch(path,{priority:'low'})
+      const places=response.ok&&pick(await response.json())
+      if(!Array.isArray(places)||!places.length)throw Error('Missing places of '+region.id)
+      return places
+    }
+    // The complete catalog has them, too.
+    pending=read(region.later,data=>data)
+      .catch(()=>read(directory,data=>data.cities.find(c=>c.id===region.id)?.places))
+      .then(places=>{
+        region.places=region.lent?places.filter(p=>!region.lent.has(p.id)):places
+        delete region.later
+        return region
+      }).finally(()=>arriving.delete(region))
+    arriving.set(region,pending)
+  }
+  return pending
 }
 
 export async function initialCatalog(loadCatalog){

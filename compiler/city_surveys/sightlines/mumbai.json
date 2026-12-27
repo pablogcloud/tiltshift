@@ -1,0 +1,26 @@
+{
+  "all-saints-church": {
+    "bearing": 128,
+    "pitch": 51,
+    "manifest": "486720d0d4c124f361a6d7dde9d741728e09b747b52ad8275bc2eb4a66c9005f",
+    "mesh": "c73cbfc2e8655a555cf33186e10acf1338ad9a76eb4a95732878bf3a041ac628"
+  },
+  "mumbai-bkc-dhirubhai-ambani-international-school": {
+    "bearing": 72,
+    "pitch": 59,
+    "manifest": "85bdbc44aa5cc37b097e5d12a0c1fddfbfdbe842ad23f5061baaec474fefb5af",
+    "mesh": "663ef5cc249bcb25b21b928e0ab24078dd3bde68239b505d8fd593cbd5f6ee8a"
+  },
+  "mumbai-ncpa-jamshed-bhabha-theatre": {
+    "bearing": 113,
+    "pitch": 52,
+    "manifest": "c1f73befffcba3299c6d837086d5fa641d34abc22cf4710a74a4c6292ddb8f77",
+    "mesh": "8cad04e870f578cfd299b328db981df3e1872ebb90a179a23a1e03d7729e06e3"
+  },
+  "mumbai-standard-chartered-bank-fort-heritage-buildi": {
+    "bearing": 153,
+    "pitch": 54,
+    "manifest": "3c2229540381aff925f7984573d5453dffbe2c3345e5f88e024927d4232c0d60",
+    "mesh": "87d0c9c6b47218c861793a8e927b7d3962f1086763d028f7629de80932e794c6"
+  }
+}

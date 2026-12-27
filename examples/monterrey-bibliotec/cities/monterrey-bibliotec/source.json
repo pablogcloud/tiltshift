@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "city": "monterrey-bibliotec",
+  "checked": "2026-12-26",
+  "scope": "Single standalone lot for Biblioteca del Tecnológico de Monterrey, Monterrey, Nuevo León, Mexico. Confirm the alignment and estimate roof and service enclosure heights above nearly level ground. The high side of a 22 m contour spans 75 m along the east–west axis. A small 30 m return projecting south falls outside the completed rectangle and is excluded.",
+  "datasets": {
+    "inegi-mg-19-2025": {
+      "name": "INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "19_nuevoleon.zip": "e0543ec80cdf6fb9741ffc23c77e88a84e7a3b2ce258b4c717ce0a9666f71ee9"
+      },
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only."
+    },
+    "inegi-mds-g14c26a3": {
+      "name": "INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "794551174265_t.zip": "9454677b2e99eb2bb8f1d492b626964231729300fe569786bf42c300e4115c62"
+      },
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Confirm the alignment and estimate roof and service enclosure heights above nearly level ground. The high side of a 22 m contour spans 75 m along the east–west axis. A small 30 m return projecting south falls outside the completed rectangle and is excluded."
+    },
+    "inegi-mdt-g14c26a3": {
+      "name": "INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "794551182963_t.zip": "8b9dba9283199a44b955524de9ac3bbbec6c3124063fda41fe1c617d0a2724b1"
+      },
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Confirm the alignment and estimate roof and service enclosure heights above nearly level ground. The high side of a 22 m contour spans 75 m along the east–west axis. A small 30 m return projecting south falls outside the completed rectangle and is excluded."
+    },
+    "open-buildings-temporal-8662c-2023": {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, Monterrey tile 8662c, 2023",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "sha256": {
+        "tile_in1W4gABjiE.tif": "8bf7411fed3369c6041b42a4383a7abdedeb9b82ae301fbab2f33e76cb0647d0"
+      },
+      "use": "Use the completed outline and center about 2.6 m east of the chosen origin to reconcile the 2017 survey. Discard the estimated median 35.5 m height because it exceeds even the higher 2017 rooftop services."
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "id": "monterrey-marco/marco",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "MARCO, the red museum south of the cathedral. The modeled outline follows the 2007 and 2017 INEGI estimates, clipped inside the statistical block. Includes the north court, entrance colonnade, pair of square corner openings, gallery wings, light wells, stepped roofs, high service tower and east returns. Heights are estimates, including the 26.4 m east tower. West masonry, terrace details, roof lights, private service faces and night lighting are interpreted. The plaza sculpture and artworks, signs, neighboring buildings and public paving are excluded. No traced imagery or drawings.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1903900011756014. 19sip MARCO. 19e Zuazua, Jardón and Doctor José María Coss establish three sides. The block extends beyond the galleries to the south.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 9334790, Museo MARCO, Juan Zuazua. A point at the northwestern crossing, roughly 59 m from the model datum.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.30980957, 25.66473214 WGS84. Within 60 m of the model origin and aligned with Jardón, isolate the western edge and main galleries above 8 m. Check returns at 13 m and the east shaft above 20 m. The 2017 high point is about 27 m. The west edge stays near x −42 m and the zone past y −6 m in the east is much lower.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Place the museum at the corner of Jardón and Zuazua. Estimate the stepped building, eastern tower and recessed gallery wing. The immediate ground at the northwest forecourt is about a metre above the east side.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.30980957, 25.66473214 WGS84. Within 60 m of the model origin and aligned with Jardón, isolate the western edge and main galleries above 8 m. Check returns at 13 m and the east shaft above 20 m. The 2017 high point is about 27 m. The west edge stays near x −42 m and the zone past y −6 m in the east is much lower.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Place the museum at the corner of Jardón and Zuazua. Estimate the stepped building, eastern tower and recessed gallery wing. The immediate ground at the northwest forecourt is about a metre above the east side.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.30980957, 25.66473214. Compare heights 8 to 22 m in the same 120 m square. The upper northeast return around x 31 m, y 35 m and the much lower eastern terrace are visible. Use the finer 2017 data for the parapet and depth of the south wing.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.30980957, 25.66473214. Compare heights 8 to 22 m in the same 120 m square. The upper northeast return around x 31 m, y 35 m and the much lower eastern terrace are visible. Use the finer 2017 data for the parapet and depth of the south wing.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.legorreta.mx/proyecto-marco-museo-de-arte-contemporaneo",
+      "use": "Legorreta Arquitectos. 1991 building by Ricardo Legorreta and team, 19,975 m² construction. Project credits only. No drawing used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cienciauanl.uanl.mx/los-museos-en-el-museo-arquitectonico-de-la-gran-plaza-de-monterrey/",
+      "use": "Armando V. Flores Salazar, Ciencia UANL. Basement and galleries, internal light court, use of color and material. The street orientation comes from INEGI."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.marco.org.mx/wp-content/uploads/2021/07/3.-FFFinalTaller.pdf#page=4",
+      "use": "MARCO, 2021 teaching notes, p. 4. Confirm the 1991 museum and its street corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Fachada_MARCO.jpg",
+      "use": "Limbo@MX C, Wikimedia Commons, 2007. Red finish, high square openings and pale stone base. No logo, sign or sculpture reproduced."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Catedral_Metropolitina_desde_los_aires.jpg",
+      "use": "Al.vergara007, Wikimedia Commons, 2018. Elevated oblique with the cathedral. The museum on the right has a red service tower, light roof and strips of higher glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI. G14C26A3, historical color orthophoto, 2007. Visual check only. Roof terraces, recessed street corner and separation from civic and church buildings. No dimensions, masks or pixels taken."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.legorreta.mx/fotos/proyecto_foto/411250421015859.jpg",
+      "use": "Lourdes Legorreta · Legorreta Arquitectos. Monumental slotted wall and the projecting canopy of the inset entrance. The original signage is different from later years."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.legorreta.mx/fotos/proyecto_foto/538250421015909.jpg",
+      "use": "Lourdes Legorreta · Legorreta Arquitectos. Amber soffit light and shadows in deep square openings. Omit the separate artwork and lettering."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.legorreta.mx/fotos/proyecto_foto/195250421015124.jpg",
+      "use": "Lourdes Legorreta · Legorreta Arquitectos. Top glazing divided into longitudinal strips above the central hall. Interior fixture geometry excluded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:MARCO_-_panoramio.jpg",
+      "use": "JavierDo. Compare the offset entrance hall with the two storeys of square window recesses along Jardón."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:MARCO_-_panoramio_(1).jpg",
+      "use": "JavierDo. Three round violet supports under the eight small openings, with a long separate parapet."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:MARCO,_Cerro_de_la_silla_-_panoramio.jpg",
+      "use": "JavierDo. Upper open court and low solid walls. Artwork omitted."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "monterrey-guadalupe-san-pedro",
+  "name": "San Pedro Garza García",
+  "origin": [
+    -100.402155469,
+    25.664430033
+  ],
+  "scale": [
+    100400.44163914312,
+    110782.87540339568
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C25C3 (2021), LiDAR 5 m G14C25C3 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, West, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "guadalupe-san-pedro",
+    "name": "Parroquia de Nuestra Señora de Guadalupe, San Pedro",
+    "center": [
+      -100.40213628,
+      25.66445161
+    ],
+    "zoom": 19.83,
+    "pitch": 61,
+    "bearing": 171,
+    "altitude": 6.41
+  },
+  "ground": [
+    [
+      17.232,
+      18.465
+    ],
+    [
+      1.136,
+      25.231
+    ],
+    [
+      -10.334,
+      -2.056
+    ],
+    [
+      -13.044,
+      -0.917
+    ],
+    [
+      -18.485,
+      -13.86
+    ],
+    [
+      3.031,
+      -22.904
+    ],
+    [
+      8.472,
+      -9.961
+    ],
+    [
+      5.762,
+      -8.822
+    ]
+  ],
+  "replace": [
+    [
+      [
+        14.141,
+        15.371
+      ],
+      [
+        1.088,
+        20.858
+      ],
+      [
+        -9.216,
+        -3.654
+      ],
+      [
+        -12.507,
+        -2.271
+      ],
+      [
+        -17.185,
+        -13.398
+      ],
+      [
+        2.451,
+        -21.652
+      ],
+      [
+        7.128,
+        -10.525
+      ],
+      [
+        3.837,
+        -9.141
+      ]
+    ]
+  ]
+}

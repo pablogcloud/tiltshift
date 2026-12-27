@@ -1,0 +1,144 @@
+{
+  "id": "monterrey-casino-monterrey",
+  "name": "Monterrey",
+  "origin": [
+    -100.3095623,
+    25.66615905
+  ],
+  "scale": [
+    100398.99369857546,
+    110782.90164657768
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C26A3 (2026), LiDAR 5 m G14C26A3 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "casino-monterrey",
+    "name": "Casino Monterrey",
+    "center": [
+      -100.30957499,
+      25.66614383
+    ],
+    "zoom": 19.38,
+    "pitch": 66.0,
+    "bearing": 73.0,
+    "altitude": 2.08
+  },
+  "ground": [
+    [
+      -15.851,
+      27.135
+    ],
+    [
+      -17.815,
+      12.415
+    ],
+    [
+      -30.998,
+      14.174
+    ],
+    [
+      -30.775,
+      15.839
+    ],
+    [
+      -33.967,
+      16.265
+    ],
+    [
+      -34.189,
+      14.6
+    ],
+    [
+      -35.587,
+      14.787
+    ],
+    [
+      -40.156,
+      -19.46
+    ],
+    [
+      9.632,
+      -26.103
+    ],
+    [
+      29.761,
+      -27.982
+    ],
+    [
+      32.181,
+      -9.843
+    ],
+    [
+      29.306,
+      -9.459
+    ],
+    [
+      30.687,
+      0.889
+    ],
+    [
+      35.445,
+      0.254
+    ],
+    [
+      38.072,
+      19.94
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -13.855,
+        25.91
+      ],
+      [
+        -15.878,
+        10.744
+      ],
+      [
+        -30.737,
+        12.727
+      ],
+      [
+        -34.989,
+        -19.141
+      ],
+      [
+        10.756,
+        -25.244
+      ],
+      [
+        28.71,
+        -26.782
+      ],
+      [
+        30.85,
+        -10.744
+      ],
+      [
+        27.975,
+        -10.361
+      ],
+      [
+        29.629,
+        2.029
+      ],
+      [
+        34.724,
+        1.349
+      ],
+      [
+        37.094,
+        19.112
+      ]
+    ]
+  ]
+}

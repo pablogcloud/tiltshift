@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "id": "monterrey-condominio-atria/condominio-atria",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Condominio Atria (Torres Atria) at Calle San Alberto Ote. 245, Residencial Santa Bárbara, San Pedro Garza García, designed by Landa + Martínez Arquitectos (Agustín Landa Vértiz, Agustín Landa Ruiloba, Rolando Martínez) and completed in 2006. Two 22-story U-shaped exposed-concrete and floor-to-ceiling glass residential towers flanking deep NNW light courts above a shared landscaped parking and amenity podium. Exact footprints, 14 m wide courtyard notches, -16° orientation, 14.5 m shared podium and 86.4–88.4 m roof heights are measured from the 1.5 m INEGI MDS/MDT comparison. Concrete mullion rhythm, balcony railings, pool terrace and selective night lighting are architectural adaptations.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m block 1901900010350029 (20,220 m²). 19e axes Calle San Alberto (ids 02157, 00294, 01686) wrapping the residential parcel.",
+      "use": "Check block 1901900010350029 and the surrounding San Alberto street axes. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 9300489 (Administración Condominio Atria, San Alberto 245, Santa Bárbara, 46.8 m from center).",
+      "use": "Confirm Condominio Atria identity and address at San Alberto 245, Residencial Santa Bárbara.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.340385, 25.657770 WGS84. North U-tower centered (-12, +20) at -16° spans 34 x 32 m to 86.4 m; South U-tower centered (+20, -16) spans 34 x 32 m to 88.4 m; each features a 14 x 9 m NNW courtyard notch; shared podium spans ~72 x 69 m at 14–17 m.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Measure both U-shaped 34 x 32 m towers rotated -16 degrees CCW from east (North Tower 86.4 m peak, South Tower 88.4 m peak, identical absolute roof elevation 727.2 m) and their 14.5 m shared parking/garden podium.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.340385, 25.657770 WGS84. Terrain elevation 643.5 m under North Tower and 641.3 m under South Tower.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Confirm the gentle hillside slope around 641–644 m across the twin-tower podium and set a flat standalone lot datum.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Peak 97.5 m (North) and 95.5 m (South) at presence 0.84.",
+      "use": "Confirm persistence of both twin towers (95.5–97.5 m peak return, presence 0.84) in June 2023.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.landamartinez.com/",
+      "use": "Landa + Martínez Arquitectos portfolio reference. Condominio Atria (2005–2006), twin 22-story exposed concrete and glass residential towers with landscaped pool amenities in San Pedro Garza García."
+    }
+  ]
+}

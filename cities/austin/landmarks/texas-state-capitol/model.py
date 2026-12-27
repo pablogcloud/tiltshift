@@ -1,5 +1,6 @@
 """Texas State Capitol · Austin, Texas."""
 from math import cos, pi, radians, sin, tau
+from art import room_window
 from art import (
     ashlar, brass, circle, floodlit, lit_stone, masonry, metal, rectangle, standing_seam,
     washed, window,
@@ -22,7 +23,6 @@ def build(m):
     trim = lit_stone("f1bc9b")
     base = masonry("ba7764")
     roof = standing_seam("616e76")
-    shade = window("395064")
     drum = floodlit("edc0a2")
 
     def wing(x, y, w, d, h, walls, ridge):
@@ -38,17 +38,17 @@ def build(m):
                 wall.panel(wall.length/2,level,wall.length,.46,trim,.39)
             for i in range(n):
                 u=.5+span*(i+.5)
-                wall.panel(u,4.4,1.96,3.85,shade,.13)
+                wall.panel(u,4.4,1.96,3.85,room_window("395064", *wall.pt(u, 4.4)),.13)
                 if m.detail:
-                    wall.arch(u,10.9,2.14,4.02,shade,.14,5)
-                    wall.panel(u,17.1,1.87,3.3,shade,.13)
-                    wall.panel(u,1,1.64,1.46,shade,.34)
+                    wall.arch(u,10.9,2.14,4.02,room_window("395064", *wall.pt(u, 10.9)),.14,5)
+                    wall.panel(u,17.1,1.87,3.3,room_window("395064", *wall.pt(u, 17.1)),.13)
+                    wall.panel(u,1,1.64,1.46,room_window("395064", *wall.pt(u, 1)),.34)
                     wall.panel(u,8.35,2.54,.39,trim,.23)
                     wall.panel(u,4.4,.1,3.8,trim,.21)
                     if i and i%3==0:
                         wall.box(.5+i*span,3.8,.67,.48,h-4.45,granite,.12)
                 else:
-                    wall.panel(u,10.9,2.14,4,shade,.13)
+                    wall.panel(u,10.9,2.14,4,room_window("395064", *wall.pt(u, 10.9)),.13)
     for side in [-1,1]:
         wing(side*37.6,.8,38.8,32.5,22.2,[0,2],4.2)
         wing(side*68,.8,23.7,53.5,23,[0,2,1 if side<0 else 3],5.8)
@@ -70,7 +70,7 @@ def build(m):
         for i in [-1,1]:
             for x in (10.5,14.7):
                 for z in (4.1,10.9,17.7,24.2) if m.detail else (4.1,17.7):
-                    face.arch(18+i*x,z,2.5,4.3,shade,.15,6 if m.detail else 3)
+                    face.arch(18+i*x,z,2.5,4.3,room_window("395064", *face.pt(18+i*x, z)),.15,6 if m.detail else 3)
         face.arch(18,3.1,12,18.2,window("283b4a"),.15,14)
         face.box(18,3.1,16.9,3.2,.88,trim,1.33)
         for x in (-8.15,-6.75,6.75,8.15):
@@ -87,7 +87,7 @@ def build(m):
         face.box(18,22.5,19.35,3.3,1.67,trim,1.55)
         face.box(18,24.17,19.1,3,5.7,granite,1.5)
         for j in range(-2,3):
-            face.panel(18+j*3.18,24.95,1.9,3.67,shade,3.08)
+            face.panel(18+j*3.18,24.95,1.9,3.67,room_window("395064", *face.pt(18+j*3.18, 24.95)),3.08)
         pediment(face,18,30,20.8,6.7,granite,trim,3.2)
         if m.detail:
             roundel(face,18,32,1.53,washed("d5a381"),trim,3.31)
@@ -114,9 +114,9 @@ def build(m):
             p,q=cos(b)*r,sin(b)*r
             wall=m.wall((p+2*sin(b),q-2*cos(b)),(p-2*sin(b),q+2*cos(b)))
             if m.detail:
-                wall.arch(2,z,w,h,window("514d50"),.085,5)
+                wall.arch(2,z,w,h,room_window("395064", *wall.pt(2, z)),.085,5)
             elif z>39:
-                wall.panel(2,z,w,h,shade,.065)
+                wall.panel(2,z,w,h,room_window("395064", *wall.pt(2, z)),.065)
     profile=[(11.54,61.65),(11.4,64),(10.34,67.4),(8.53,70.3),(5.7,72.8),(3.14,74.35)]
     m.lathe(0,0,profile,washed("daa387"),n)
     for i in range(16):

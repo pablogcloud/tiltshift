@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "city": "monterrey-barrio-w",
+  "checked": "2026-12-26",
+  "scope": "Single standalone lot for Barrio W (Torre W and Torre A), Centro, Monterrey, Nuevo León, Mexico. Covers both completed exposed-brick residential towers and their linking commercial, parking and pool-terrace podium inside block 1903900011544027 between Calle Washington and Calle Modesto Arreola. Local terrain is flat (531.9–533.0 m MDT) and uses a flat datum.",
+  "datasets": {
+    "inegi-mg-19-2025": {
+      "name": "INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "19_nuevoleon.zip": "e0543ec80cdf6fb9741ffc23c77e88a84e7a3b2ce258b4c717ce0a9666f71ee9"
+      },
+      "use": "Check block 1903900011544027, Centro street bearing (−7° from east) and clearance from Calle Washington, Calle Modesto Arreola, Mariano Escobedo and Emilio Carranza. Statistical boundaries only."
+    },
+    "inegi-denue-19-2026-11": {
+      "name": "INEGI, Directorio Estadístico Nacional de Unidades Económicas (DENUE), Nuevo León, noviembre 2026",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "denue_19_csv.zip": "c74f5cae5baa22ee8223c3a07dc5a761ba3e96f2c38e545b3e38c5e824f57d07"
+      },
+      "use": "Check site identity and Washington 423 commercial frontage (9815429 Plaza Comercial Barrio W, 9845679 Administración Barrio W, 10996456 El Barrio Bakery). Establishment points are not surveyed centers."
+    },
+    "inegi-mds-g14c26a3": {
+      "name": "INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "794551174265_t.zip": "9454677b2e99eb2bb8f1d492b626964231729300fe569786bf42c300e4115c62"
+      },
+      "use": "Historical February 2017 surface prior to construction, confirming pre-existing low buildings on adjacent parcels inside block 1903900011544027."
+    },
+    "inegi-mdt-g14c26a3": {
+      "name": "INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "794551182963_t.zip": "8b9dba9283199a44b955524de9ac3bbbec6c3124063fda41fe1c617d0a2724b1"
+      },
+      "use": "Bare-earth grade reference across block 1903900011544027 (531.9–533.0 m elevation)."
+    },
+    "open-buildings-temporal-8662c-2023": {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, Monterrey tile 8662c, 2023",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "sha256": {
+        "tile_in1W4gABjiE.tif": "8bf7411fed3369c6041b42a4383a7abdedeb9b82ae301fbab2f33e76cb0647d0"
+      },
+      "use": "Adapted the CC BY 4.0 numeric estimates to place both perpendicular towers—south Torre W (~37 × 19 m at +80° from east, max 95.0 m in June 2023) and north Torre A (~32 × 21 m at −2° from east, max 94.0 m)—and their linking commercial and parking podium across block 1903900011544027."
+    }
+  }
+}

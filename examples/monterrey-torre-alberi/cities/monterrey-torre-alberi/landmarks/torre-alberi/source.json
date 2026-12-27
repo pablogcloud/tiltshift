@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "id": "monterrey-torre-alberi/torre-alberi",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Torre Alberi is the second residential tower of Club Sonoma Residencial (completed 2014, designed by Rodrigo de la Peña / RDLP Arquitectos, 33 levels, 64 apartments and 1 penthouse, ~128 m). It occupies block 1903900012839004 immediately west-southwest of access gate 158 and 180 m west-southwest of Torre Vento, where it appears rising under construction with a tower crane in RDLP's 2012-2013 Torre Vento completion photographs. The lot covers the 44.5 by 15.6 m residential shaft with its distinctive sandstone-terracotta and crisp white stepped masonry cladding, cantilevered balcony stacks, dark glazing, asymmetrical rooftop crown, western white terrace wing, and eastern landscaped parking podium. Gate 158, Torre Vento, the southern Club Sonoma towers, and the sports club remain outside this lot. Grade slopes across the hillside; the base is leveled locally. Rear elevation details, podium access drives, roof plant, and night occupancy are estimates.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1903900012839004; 19e Florencia north and Sonoma south; 19sip gate 158 (-100.304850, 25.618163) east of the lot.",
+      "use": "Check block 1903900012839004, Florencia and Sonoma street frontages, and separation from gate 158 and Torre Vento in block 1903900012839003. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 3041612, Club Sonoma, Camino al Mirador 5800 (-100.302694, 25.618810), confirms development address context.",
+      "use": "Check Club Sonoma development address context at Camino al Mirador 5800. The establishment point is not a residential tower center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Within 80 m of WGS84 -100.30556684, 25.61769563, the connected component at height >= 65 m and presence >= 0.50 centers at -100.30556684, 25.61769563 (46.0 by 15.8 m at +30.6 degrees; 44.5 by 15.6 m at >= 70 m). Lower passes at >= 15 m trace the western terrace wing to local x -38.8 m and the eastern podium wing to local x +58.8 m, cleanly clear of gate 158 at x > +71 m.",
+      "use": "Extract the tower shaft centroid, 44.5 by 15.6 m upper envelope turning +31 degrees from east, western terrace wing to local x -38 m, and eastern parking/amenity deck to local x +56 m. Numerical heights are detection thresholds only.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://clubsonoma.mx/",
+      "use": "Club Sonoma Residencial. Official specification: Torre Alberi completed 2014, 33 levels, 64 apartments and 1 penthouse, designed by Rodrigo de la Peña."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://clubsonoma.mx/wp-content/themes/sonoma_theme/assets/images/pic-torre-alberi.png",
+      "use": "Club Sonoma Residencial, photographer unspecified. Exterior showing warm sandstone-terracotta and crisp white stepped cladding, dark glazing, stacked cantilevered balconies on the end and central slot, white base wing, and dark rooftop penthouse crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.rdlparquitectos.com/media/1947/3.jpg",
+      "use": "RDLP Arquitectos, photographer unspecified. Context view past Torre Vento confirming Torre Alberi rising directly west-southwest in the adjacent block along the Sonoma entry road."
+    }
+  ]
+}

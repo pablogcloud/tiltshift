@@ -11,7 +11,7 @@ import {CompressedCache} from './tiles/cache';
 import {Pace} from './tiles/pace';
 import {around} from './tiles/around';
 import {groundAt} from './terrain';
-import {packedURL,tileURL} from './tiles/store';
+import {modelURL,packedURL,tileURL} from './tiles/store';
 import { Predictor } from './tiles/predictor';
 import { PageTable, selectResidents } from './tiles/pages';
 import type {Cover} from './cover';
@@ -22,6 +22,10 @@ declare const __WORKER__: string;
  * Undefined in a classic script, and then the worker does without. */
 function decoder() {
   try {return new URL('./mesh.bin',import.meta.url).href;} catch {return;}
+}
+/** The reader of packed landmarks, in the same place. */
+function reader() {
+  try {return new URL('./models.bin',import.meta.url).href;} catch {return;}
 }
 export interface Job {
   key:string;
@@ -43,6 +47,10 @@ const motionPauseMs=260; // milliseconds of stillness, including the gap between
 const foregroundCutoff=.15;
 const earlyMs=1000; // longest wait for a nearby tile that is already on its way
 const quickReach=2; // how much farther to look along a pan on a quick link
+// A packed landmark saves over 1 kB on average in every large city, and its
+// reader is a download of 25 kB. This many of them pay for it twice.
+const manyModels=48;
+const knownLink=6; // downloads that tell how quick the link is
 const restMs=240; // milliseconds at rest before fetching beyond the screen
 
 /** Tiles that were requested before there was a stream to ask for them. */
@@ -77,6 +85,12 @@ export class Stream {
   // loaded every tile comes in the plain format, so nothing waits for it.
   private packs=false;
   private unpackable=0;
+  // Landmarks have a decoder of their own, which most views don't need.
+  private reader=reader();
+  private modelPacks=false;
+  private unpackableModels=0;
+  // Lost connections since a packed file last arrived, and when the latest was noticed.
+  private lost={tiles:{times:0,at:0},models:{times:0,at:0}};
   private version=0;
   private id=0;
   private started=false;
@@ -126,10 +140,12 @@ export class Stream {
   }
   get pending(){return this.queue.length+this.busy.size+this.uploads.length+Number(this.groundOnly&&this.groundTiles>0);}
   get errors(){return this.failed.size;}
+  /** Whether the overview can stand in for any missing tile. */
+  get backed(){return this.resident.has('overview');}
   constructor(readonly renderer:Engine, readonly city:CityManifest, private root:string,
     private invalidate:()=>void,private error:(e:Error)=>void,workerURL?:string|URL,overview?:ArrayBuffer,private preview?:Head) {
     // A preview is gone before a second decoder would pay for itself.
-    if(preview)this.module=undefined;
+    if(preview)this.module=this.reader=undefined;
     for(const [key,{data,controller}] of preview??[])this.ahead.set(key,{controller,patience:8000,done:data.then(bytes=>{
       if(!bytes||this.dead&&!this.lent)return;
       if(key.startsWith('m/'))this.received.models+=bytes.byteLength;
@@ -157,9 +173,13 @@ export class Stream {
       grid:window?{...city.relief,window}:city.grounds?undefined:city.relief,ways:city.landmarks.flatMap(l=>l.replaceWays??[])});
     send(partial?.bounds);
     if (!workerURL) URL.revokeObjectURL(String(url));
-    this.worker.onmessage=({data:{id,mesh,error,expand,ready,plain}}:MessageEvent<Decoded>)=>{
+    this.worker.onmessage=({data:{id,mesh,error,expand,ready,unpacks,plain}}:MessageEvent<Decoded&{unpacks?:boolean}>)=>{
       if(ready){
         this.usePacked(true);
+        return;
+      }
+      if(unpacks){
+        this.usePackedModels(true);
         return;
       }
       if(expand&&partial){
@@ -170,11 +190,11 @@ export class Stream {
       if (!req) return;
       const key=req.job.key;
       this.messages.delete(id);
-      // Whatever is wrong with a packed tile, the original may still be fine.
+      // Whatever is wrong with a packed file, the original may still be fine.
       if((plain||error)&&!req.plain&&this.packable(req.job)){
         this.cache.forget(key);
         this.unpacked(req);
-        this.doubt();
+        this.doubt(req.job);
         req.sent=performance.now();
         req.done=this.fetch(req);
         return;
@@ -267,20 +287,44 @@ export class Stream {
     const file=key+'.bkt';
     return this.packs&&packedURL(this.city,this.root,file)||this.at(file);
   }
-  private packable({key,cell,landmark}:Job) {
-    return !!cell&&!landmark&&!!packedURL(this.city,this.root,key+'.bkt');
+  private landmark(file:string) {
+    return this.modelPacks&&modelURL(this.city,this.root,file)||this.at(file);
   }
+  private packable({key,cell,landmark}:Job) {
+    return landmark?!!modelURL(this.city,this.root,key.slice(2)):!!cell&&!!packedURL(this.city,this.root,key+'.bkt');
+  }
+  /** The address of the original. */
+  private plain({key,landmark}:Job){return this.at(landmark?key.slice(2):key+'.bkt');}
   private usePacked(enabled:boolean){
     this.packs=enabled;
-    // Leave the in-flight requests alone. Landmarks have a single format.
+    // Leave the in-flight requests alone. Landmarks have their own switch.
     for(const job of this.queue)if(job.cell&&!job.landmark)job.url=this.tile(job.key);
   }
-  /** After a few unusable packed tiles, put the queue back on plain ones. */
-  private doubt(){if(++this.unpackable===4)this.usePacked(false);}
+  private usePackedModels(enabled:boolean){
+    this.modelPacks=enabled;
+    for(const job of this.queue)if(job.landmark)job.url=this.landmark(job.key.slice(2));
+  }
+  /** After a few unusable packed files, put the queue back on plain ones. A
+   * packed landmark from a shared cache may arrive before this reader. */
+  private doubt(job?:Job){
+    if(job?.landmark){if(this.modelPacks&&++this.unpackableModels===4)this.usePackedModels(false);}
+    else if(++this.unpackable===4)this.usePacked(false);
+  }
+  /** Only the packed copy got no answer. A connection that drops takes every
+   * request on it along, so those count as one. If no packed file gets through
+   * between four of them, something blocks the packed copies. */
+  private lose(job:Job,sent:number){
+    const lost=this.lost[job.landmark?'models':'tiles'];
+    if(sent<lost.at)return;
+    lost.at=performance.now();
+    if(++lost.times<4)return;
+    if(job.landmark)this.usePackedModels(false);
+    else this.usePacked(false);
+  }
   /** Ask for the plain copy instead. */
   private unpacked(req:Pending) {
     req.plain=true;
-    req.job={...req.job,url:this.at(req.job.key+'.bkt')};
+    req.job={...req.job,url:this.plain(req.job)};
   }
   /** The same file on its way for the other stream. */
   private shared(key:string):Early|undefined {
@@ -312,19 +356,26 @@ export class Stream {
         controller.signal.addEventListener('abort',()=>own.abort(),{once:true});
         let url=job.url;
         const load=async()=>{
+          let refused=false;
           const get=async()=>{
             const response=await fetch(req.job.url,{signal:own.signal});
-            if(!response.ok)throw Error('HTTP '+response.status);
+            if(!response.ok){refused=true;throw Error('HTTP '+response.status);}
             url=response.url;
             return response.arrayBuffer();
           };
-          try {return await get();}
+          const packed=this.packable(job)&&job.url!==this.plain(job);
+          try {
+            const data=await get();
+            if(packed)this.lost[job.landmark?'models':'tiles'].times=0;
+            return data;
+          }
           catch(e) {
-            if(own.signal.aborted||!this.packable(job)||job.url===this.at(job.key+'.bkt'))throw e;
+            if(own.signal.aborted||!packed)throw e;
+            const missing=refused;
             this.unpacked(req);
             const data=await get();
-            // It was the packed copy, not the connection.
-            this.doubt();
+            if(missing)this.doubt(job);
+            else this.lose(job,start);
             return data;
           }
         };
@@ -357,6 +408,7 @@ export class Stream {
    * A full window of waiting survey tiles can pay for it in smaller
    * transfers, so let it start sooner while the camera is still. */
   private accelerate() {
+    this.equip();
     // A quiet wire between two touches is reserved for the next swipe.
     if(!this.module||!this.started||this.transit||this.paused)return;
     if(this.busy.size>this.messages.size){
@@ -370,6 +422,23 @@ export class Stream {
     }
     this.worker.postMessage({code:this.module});
     this.module=undefined;
+  }
+  /** Fetch the reader of packed landmarks if many still wait. A phone takes
+   * a few milliseconds to unpack one. On a quick link the plain file is there
+   * sooner. A preview shares its downloads but has no reader, so wait until
+   * it is gone. */
+  private equip() {
+    if(!this.reader||!this.city.store?.models||!this.started||this.transit||this.paused||
+      this.twin&&!this.twin.dead||this.parallel!==undefined||this.pace.roomy||this.pace.heard<knownLink)return;
+    let waiting=0;
+    for(const job of this.queue){
+      if(!job.landmark||++waiting<manyModels)continue;
+      if(this.packable(job)){
+        this.worker.postMessage({models:this.reader});
+        this.reader=undefined;
+      }
+      return;
+    }
   }
   private masks({x,y,size}:Cell) {
     const r=size*.5+120;
@@ -538,7 +607,7 @@ export class Stream {
     if(!this.needs(key))return pair;
     const distance=Math.hypot(x-c.target[0],y-c.target[1])/Math.max(m.radius,150,c.mpp*420);
     const priority=(distance<1.8&&pp>35?-4:pp>33?.9:4.5)+distance*.24-Math.min(2,pp/220);
-    this.queue.push({key,url:this.at(file),priority:key===this.preview?.focus?-98:priority+penalty,position:m.position,landmark:m.id,
+    this.queue.push({key,url:this.landmark(file),priority:key===this.preview?.focus?-98:priority+penalty,position:m.position,landmark:m.id,
       roofHeight:!m.motion&&m.height>=45&&(m.group==='tower'||m.group==='building')?m.height:undefined,
       site:this.city.grounds&&{level:groundAt(this.city.relief,x,y)}});
     return pair;

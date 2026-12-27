@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "id": "monterrey-centro-roberto-garza-sada/centro-roberto-garza-sada",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Centro Roberto Garza Sada on the Universidad de Monterrey campus. The high rectangular roof lies in Santa Catarina despite the San Pedro Garza García mailing address. The surveyed roof matches the published 99 × 27 m envelope and the six 5.4 m storeys. Adopt about 31 m over the central crossing and reduce the apparent western height by a bank at the elevated end. The measured terrain difference from center to west is 3.7 m. A sloped plinth over the western entrance approximates this transition within a rigid lot. The minor slope at the east end is flattened. Two opposing ribbed concrete sails meet at about 17 m. The longer edge spans 77 m. The survey shows two offset stair courts and a central light well. No post-construction vertical photo was found. The INEGI G14C25c3 orthophotos are from 2004 and 2007, OpenAerialMap misses this campus, and the UDEM, Arquine and Commons views show the facades or interior only. Exact fold spacing, shaped soffits, slit lengths, stair flights, lighting and roof details are estimates. No signs, freestanding walls beyond the site, applied art or logos.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m FID 103128, CVEGEO 1904800010348063. The campus extends into adjacent block 1901900010539008 in San Pedro Garza García.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 6366392, Universidad de Monterrey, Avenida Ignacio Morones Prieto 4500. Use the campus address only. The establishment point is about half a kilometre from the structure.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c3",
+      "record": "G14C25C3 MDS · -100.422254, 25.661973 WGS84. Within 70 m of this center, compare the high rectangular component at the 7, 12, 17, 22 and 26 m thresholds. Look for the three roof depressions at the lower thresholds, and the terrain profile from the narrow uphill door to the far end. Stereo input dated 2 February 2017.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Fit the rectangle and its azimuth. Check against the university dimensions. Compare the roof near 685.5 m above datum with the central path at 654.6 m and the uphill end near 658.3 m. Estimate three openings.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851370_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C3, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c3",
+      "record": "G14C25C3 MDT · -100.422254, 25.661973 WGS84. Within 70 m of this center, compare the high rectangular component at the 7, 12, 17, 22 and 26 m thresholds. Look for the three roof depressions at the lower thresholds, and the terrain profile from the narrow uphill door to the far end. Stereo input dated 2 February 2017.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Fit the rectangle and its azimuth. Check against the university dimensions. Compare the roof near 685.5 m above datum with the central path at 654.6 m and the uphill end near 658.3 m. Estimate three openings.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852858_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C3, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://udem.edu.mx/es/institucional/noticia/fomenta-centro-roberto-garza-sada-creatividad-de-estudiantes-de-diseno",
+      "use": "UDEM. April 2013 opening and Puerta de la Creación name."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://crgs.udem.edu.mx/arte-arquitectura-y-diseno/quienes-somos/noticias-y-eventos/descubre-el-centro-roberto-garza-sada-un-icono-de-arte",
+      "use": "UDEM. Tadao Ando authorship, first public work in Latin America and Gate of Creation name."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://obras.expansion.mx/obra-del-ano/2013/08/20/centro-roberto-garza-sada",
+      "use": "Obras · Expansión. 99 × 27 m, 13,115 m², six nominal 5.4 m levels, 77 m longest sail and common junction at 17 m. Open east and west lobbies."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:CRGS_The_Gate_of_Creation.png",
+      "use": "I.a.alvarez, 2022-02-16. Long slit windows above a bridge with folded concrete ribs converging beneath its lower edge."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:CRGS_In_the_prairie.png",
+      "use": "I.a.alvarez, 2025-11-17. Reversed high and low reveals seen from the grassy slope."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Centro_Roberto_Garza_Sada.jpg",
+      "use": "Nancycavazos1, 2015-05-06. Smooth pale planes, tall rectangular recess and balcony railings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Panoramica_del_CRGS.jpg",
+      "use": "Jorge.Gzz.Udem, 2015-01-20. Lit folded underside, sparse horizontal slots and warm light from the tall inset end."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://360udem.mx/el-reto-de-imaginar-el-centro-roberto-garza-sada/",
+      "use": "Jorge Eduardo Galván Salinas, UDEM. A diagonal position relative to the older campus, formwork for concrete fans, 36 steps per level and independent confirmation of 99 × 27 m."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://crgs.udem.edu.mx/arte-arquitectura-y-diseno/quienes-somos/historia",
+      "use": "UDEM, photographers uncredited. Opening date. Exterior view shows three graduated slits from the rising side, diagonal slab and folded fan. Interior photographs show an open stair court with glass rails and high glazed bridges. No copying stair graphics."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://crgs.udem.edu.mx/art-architecture-and-design/History",
+      "use": "UDEM, photographer uncredited. The deep end opening gives onto a zigzag stair under a solid lintel. Rose-toned corner markers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.udem.edu.mx/es/institucional/fotos-udem",
+      "use": "UDEM, photographer uncredited. Detail showing recessed glass ribbons, exposed board joints and fluted concrete soffit behind the smooth outer edge. Omit all lettering."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://arquine.com/tadao-ando-en-monterrey/",
+      "use": "Arquine, 5 March 2013, photographers uncredited. The construction-period series shows the four slit openings from the campus side, overlapping fan folds, a recessed door at path level below a bank at one end, a glass door directly through the other fan and a detached exterior stair. Use finished details only."
+    }
+  ]
+}

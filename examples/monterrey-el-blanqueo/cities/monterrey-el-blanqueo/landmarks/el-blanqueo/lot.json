@@ -1,0 +1,68 @@
+{
+  "id": "monterrey-el-blanqueo",
+  "name": "Santa Catarina",
+  "origin": [
+    -100.44123038,
+    25.6659383
+  ],
+  "scale": [
+    100399.17856758971,
+    110782.89829594233
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C25C3 (2021), LiDAR 5 m G14C25C3 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    }
+  ],
+  "place": {
+    "id": "el-blanqueo",
+    "name": "Museo Industrial El Blanqueo",
+    "center": [
+      -100.44121465,
+      25.66594
+    ],
+    "zoom": 19.91,
+    "pitch": 65.0,
+    "bearing": -119.0,
+    "altitude": 1.49
+  },
+  "ground": [
+    [
+      25.439,
+      -2.187
+    ],
+    [
+      -16.132,
+      20.856
+    ],
+    [
+      -26.23,
+      2.637
+    ],
+    [
+      15.341,
+      -20.406
+    ]
+  ],
+  "replace": [
+    [
+      [
+        23.091,
+        -3.412
+      ],
+      [
+        -15.944,
+        18.225
+      ],
+      [
+        -24.011,
+        3.671
+      ],
+      [
+        15.023,
+        -17.966
+      ]
+    ]
+  ]
+}

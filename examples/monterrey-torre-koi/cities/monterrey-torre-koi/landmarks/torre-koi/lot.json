@@ -1,0 +1,92 @@
+{
+  "id": "monterrey-torre-koi",
+  "name": "San Pedro Garza García",
+  "origin": [
+    -100.3218909,
+    25.6421374
+  ],
+  "scale": [
+    100419.10211048705,
+    110782.5371582162
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, DENUE nov. 2026, MDS y MDT 1.5 m G14C26A3 (2026). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    }
+  ],
+  "place": {
+    "id": "torre-koi",
+    "name": "Torre KOI",
+    "center": [
+      -100.32202027,
+      25.6422229
+    ],
+    "zoom": 17.11,
+    "pitch": 61,
+    "bearing": -22.5,
+    "altitude": 138.75
+  },
+  "ground": [
+    [
+      -38.762,
+      -39.868
+    ],
+    [
+      -14.716,
+      -49.653
+    ],
+    [
+      3.081,
+      -43.629
+    ],
+    [
+      12.187,
+      -25.544
+    ],
+    [
+      23.682,
+      -21.821
+    ],
+    [
+      30.135,
+      34.812
+    ],
+    [
+      -29.48,
+      41.605
+    ]
+  ],
+  "replace": [
+    [
+      [
+        -37.656,
+        -38.988
+      ],
+      [
+        -14.489,
+        -47.666
+      ],
+      [
+        2.2,
+        -42.522
+      ],
+      [
+        11.306,
+        -24.437
+      ],
+      [
+        22.802,
+        -20.714
+      ],
+      [
+        29.028,
+        33.932
+      ],
+      [
+        -28.599,
+        40.498
+      ]
+    ]
+  ]
+}

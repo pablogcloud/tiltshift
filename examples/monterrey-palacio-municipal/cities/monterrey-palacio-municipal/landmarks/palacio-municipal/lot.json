@@ -1,0 +1,104 @@
+{
+  "id": "monterrey-palacio-municipal",
+  "name": "Monterrey",
+  "origin": [
+    -100.31081336,
+    25.66474128
+  ],
+  "scale": [
+    100400.18099652919,
+    110782.88012743749
+  ],
+  "attribution": [
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, MDS y MDT 1.5 m G14C26A3 (2026), LiDAR 5 m G14C26A3 (2007). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "place": {
+    "id": "palacio-municipal",
+    "name": "Palacio Municipal de Monterrey",
+    "center": [
+      -100.31083088,
+      25.66477381
+    ],
+    "zoom": 19.03,
+    "pitch": 64,
+    "bearing": -143,
+    "altitude": 8.0
+  },
+  "ground": [
+    [
+      24.298,
+      27.448
+    ],
+    [
+      -11.033,
+      34.958
+    ],
+    [
+      -27.448,
+      24.298
+    ],
+    [
+      -34.958,
+      -11.033
+    ],
+    [
+      -24.298,
+      -27.448
+    ],
+    [
+      11.033,
+      -34.958
+    ],
+    [
+      27.448,
+      -24.298
+    ],
+    [
+      34.958,
+      11.033
+    ]
+  ],
+  "replace": [
+    [
+      [
+        23.0,
+        26.681
+      ],
+      [
+        -10.159,
+        33.729
+      ],
+      [
+        -26.681,
+        23.0
+      ],
+      [
+        -33.729,
+        -10.159
+      ],
+      [
+        -23.0,
+        -26.681
+      ],
+      [
+        10.159,
+        -33.729
+      ],
+      [
+        26.681,
+        -23.0
+      ],
+      [
+        33.729,
+        10.159
+      ]
+    ]
+  ]
+}

@@ -33,9 +33,11 @@ The extra models have the same fetch priority as other files. With a low one, Ch
 
 Only models at the front of the queue can use the extra slots. The upload limit, the opening streets and the transfer budget during a gesture stay the same. Resident buildings keep their place in the view and the cache without recalculating a request priority.
 
-A full map with at least six eligible survey tiles waiting can also start its low-priority decoder download after the first ground mesh. It keeps fetching ordinary tiles until the worker is ready. Four failed packed tiles switch the queue back to ordinary files. The preview needs no decoder download.
+A full map with at least six eligible survey tiles waiting can also start its low-priority decoder download after the first ground mesh. It keeps fetching ordinary tiles until the worker is ready. Four missing or damaged packed tiles switch the queue back to ordinary files. A dropped connection counts once for all the downloads it takes along, and four of those only matter if no packed tile arrives in between. The preview needs no decoder download.
 
-Run `CHANNEL=chrome node tests/loading/packed.mjs` after a build to compare plain, packed, damaged and unavailable cases in the same view. The fixture delays model requests to give the worker a chance to start. It checks what was drawn and fetched, without making timing a pass condition.
+[Packed landmarks](../codec/packed-models.md) need another decoder, a download of 25 kB. The stream asks for it only when at least 48 landmarks still wait at rest, on a link that six downloads have not shown to be quick.
+
+Run `CHANNEL=chrome node tests/loading/packed.mjs` after a build to compare plain, packed, damaged and unavailable cases in the same view. The fixture delays model requests to give the worker a chance to start. It checks what was drawn and fetched, without making timing a pass condition. `tests/loading/packed-models.mjs` does the same for packed landmarks.
 
 ## Around the screen
 

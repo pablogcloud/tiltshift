@@ -1,8 +1,9 @@
 """Allens Boots · Austin, Texas."""
 from math import tan
+from art import room_window
 from art import (
     ashlar, brass, brick, convex_parts, edges, lit, lit_stone, metal, rectangle,
-    standing_seam, warm, washed, window,
+    standing_seam, warm, washed,
 )
 from details import planter
 from architecture import mechanical
@@ -45,7 +46,7 @@ def storefront(m, wall, s, z, w, h, count, trim, pane, *, entry=(), out=.075):
     for i in range(count):
         x=s-w/2+bay*(i+.5)
         sill=.08 if i in entry else .39
-        wall.panel(x,z+sill,bay-.16,h-sill,pane,out)
+        wall.panel(x,z+sill,bay-.16,h-sill,room_window(pane, *wall.pt(x, z)) if isinstance(pane, str) else pane,out)
         if i in entry or m.detail:
             wall.panel(x,z+sill,.099,h-sill,trim,out+.067)
             wall.panel(x,z+h*.77,bay-.093,.113,trim,out+.074)
@@ -100,7 +101,7 @@ def build(m):
     tan=ashlar("cfaf88")
     white=lit_stone("f7dec1")
     black=metal("403834")
-    pane=window("4c4842")
+    pane="4c4842"
     crimson=washed("cd3520")
     # One City footprint covers several distinct tenancies.
     for low,high,end,h,color in [(-45.4,-27.23,-11.83,6.37,brick("884032")),
@@ -118,7 +119,7 @@ def build(m):
             storefront(m,wall,s,-.032*low,span-1.4,3.51,max(3,int(span/3.12)),black,pane,entry=[1])
             awning(m,wall,s,4.12-.032*low,span-.24,1.44,.64,("9a4d34" if low<0 else "60716a"))
             if h>6.9:
-                wall.row(5,5.08,1.49,1.31,pane)
+                wall.row(5,5.08,1.49,1.31,lambda bay: room_window(pane, *wall.pt((bay+.5)*span/5, 5.08)))
         if m.detail:
             mechanical(m,9,low+3,h,3.23,2.37,.87,"8a908e",vents=1)
     # Warehouses at the rear remain visible from the reverse view.
@@ -128,7 +129,7 @@ def build(m):
     m.box(-13,13.26,-1.5,17,7.05,7.47,brick("b47c59"))
     m.box(-11.66,21.47,-1.54,10.97,11.43,6.73,tan)
     rear=m.wall((-11.78,-45.4),(21.55,-45.4))
-    rear.row(7,3.57,1.31,1.51,pane,out=.14)
+    rear.row(7,3.57,1.31,1.51,lambda bay: room_window(pane, *rear.pt((bay+.5)*rear.length/7, 3.57)),out=.14)
     rear.box(16.65,5.38,33.27,.23,.17,white,.17)
     rear.panel(22.1,1.18,3.6,2.32,black,.16)
     rear.panel(22.1,1.22,3.14,2.07,metal("776758"),.19)

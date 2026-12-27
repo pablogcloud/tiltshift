@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import {json,source} from '../modules.mjs';
 
-const {coverageAt,coverageBand,groundMix,field,local,sample,solidAt,survey}=await source('src/catalog.ts');
+const {coverageAt,coverageBand,hidesTile,groundMix,field,local,sample,solidAt,survey}=await source('src/catalog.ts');
 const {lotRegion}=await source('src/lot.ts');
 const somerset=()=>lotRegion(json('examples/somerset/cities/somerset/landmarks/colonial/lot.json'));
 const {cities}=json('tiles/catalog.json');
@@ -100,7 +100,7 @@ test('sparse ground outside Eastern Avenue leaves room for the world street grid
 function above(r,[x,y],metres,zoom){
   const at=([px,py])=>({toArray:()=>[r.origin[0]+(x+(px-300)*metres/600)/r.scale[0],
     r.origin[1]+(y-(py-300)*metres/600)/r.scale[1]]});
-  return {getRoll:()=>0,getZoom:()=>zoom,getCenter:()=>at([300,300]),unproject:at,
+  return {getRoll:()=>0,getPitch:()=>0,getBearing:()=>0,getVerticalFieldOfView:()=>35,getZoom:()=>zoom,getCenter:()=>at([300,300]),unproject:at,
     getCanvas:()=>({clientWidth:600,clientHeight:600})};
 }
 
@@ -127,15 +127,51 @@ test('a lot between the viewport probes is still found',()=>{
 });
 
 test('small surveys leave overview ground to the host until street scale',()=>{
-  for(const id of ['chicago-lakefront','seattle-sports']){
-    const r=cities.find(city=>city.id===id);
-    assert.ok(r,id);
+  // Keep testing the original 2 km ground transition even when the
+  // catalog has absorbed both example regions into larger surveys.
+  const checkSmall=r=>{
     assert.equal(groundMix(13,r),0);
     assert.equal(groundMix(15,r),.5);
     assert.ok(solidAt(15,r)>1);
     assert.equal(groundMix(16,r),1);
     assert.ok(solidAt(16,r)<1);
+  };
+  checkSmall({bounds:[-1024,-1024,1024,1024],coverage:{width:8,height:8}});
+  for(const [id,city,landmark] of [
+    ['chicago-lakefront','chicago','soldier-field'],
+    ['seattle-sports','seattle','lumen-field']
+  ]){
+    const original=cities.find(r=>r.id===id);
+    const municipal=cities.find(r=>r.id===city);
+    assert.ok(original||municipal,id);
+    assert.ok(!(original&&municipal),'duplicate survey for '+landmark);
+    assert.ok((original||municipal).places.some(p=>p.id===landmark),landmark);
+    if(original)checkSmall(original);
+    else{
+      // Building-only surveys rely on host streets at all zooms.
+      assert.equal(municipal.surveyContext,true);
+      for(const zoom of [13,15,16]){
+        assert.equal(groundMix(zoom,municipal),0);
+        assert.equal(solidAt(zoom,municipal),Infinity);
+      }
+    }
   }
   assert.equal(groundMix(13,somerset()),1);
   assert.equal(groundMix(13,cities.find(city=>city.id==='boston')),1);
+});
+
+test('a skipped roof tile stays under the opaque survey at every zoom that uses it',()=>{
+  const ny=cities.find(c=>c.id==='new-york'),n=2**13;
+  const lngLat=(x,y)=>[x/n*360-180,Math.atan(Math.sinh(Math.PI*(1-2*y/n)))*180/Math.PI];
+  let hidden=0,shown=0;
+  for(let x=2405;x<2422;x++)for(let y=3070;y<3090;y++){
+    if(!hidesTile(ny,{z:13,x,y},12)){shown++;continue;}
+    hidden++;
+    for(let i=0;i<=24;i++)for(let j=0;j<=24;j++){
+      const depth=coverageAt(ny,...local(ny,lngLat(x+i/24,y+j/24)));
+      for(const zoom of [12,12.25,12.5])assert.ok(depth>=solidAt(zoom,ny),`${x}/${y} at z${zoom}`);
+    }
+  }
+  assert.ok(hidden>=4&&shown>hidden,`${hidden} hidden, ${shown} shown`);
+  assert.ok(!hidesTile(ny,{z:13,x:2411,y:3080},12),'Hoboken and the Hudson keep their roofs');
 });

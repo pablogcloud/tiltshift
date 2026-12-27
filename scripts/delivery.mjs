@@ -1,5 +1,6 @@
 import {hash} from 'node:crypto';
 import {glob,mkdir,readFile,rename,stat,writeFile} from 'node:fs/promises';
+import {availableParallelism} from 'node:os';
 import {join,resolve} from 'node:path';
 import {promisify} from 'node:util';
 import {brotliCompress,brotliDecompress,constants} from 'node:zlib';
@@ -17,7 +18,8 @@ async function processFiles(files,work){
   const paths=[];
   for await(const file of files)paths.push(file);
   const next=paths.values();
-  await Promise.all(Array.from({length:4},async()=>{for(const path of next)await work(path)}));
+  const width=Math.max(4,availableParallelism());
+  await Promise.all(Array.from({length:width},async()=>{for(const path of next)await work(path)}));
 }
 
 // Only text on the way to a map. The binary city packs and decoder already

@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "id": "monterrey-torre-tanarah/torre-tanarah",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Torre Tanaráh at Av. José Vasconcelos 345 Ote., Santa Engracia, San Pedro Garza García, housing Holiday Inn Express & Suites Monterrey Valle and upper corporate offices. Following the 2014–2015 municipal top-floor reduction, the completed 23-level tower measures 84.1 m to the main roof parapet and 88.4 m to the projecting north service core in the 1.5 m INEGI MDS/MDT comparison, with a distinct 60.0 m south setback terrace flanked by full-height piers. The ventilated terracotta cladding (Moeding Alphaton), Low-E curtain wall, window rhythm and night lighting are architectural adaptations.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m block 1901900010100012 (98,145 m²). 19e axis Av. José Vasconcelos (id 00393, 36.1 m south, bearing -1.9° CCW from east).",
+      "use": "Check block 1901900010100012 and the -1.9 degree bearing of Av. José Vasconcelos. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "IDs 6370987 (Starbucks Plaza Tanarah), 9310637 (Hotel Holiday Inn Express and Suites), 9284137 (Grupo Dosax, José Vasconcelos 345, Santa Engracia).",
+      "use": "Confirm Plaza Tanarah / Holiday Inn Express & Suites Monterrey Valle identity and address at José Vasconcelos 345, Santa Engracia.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.348285, 25.653595 WGS84. Main slab spans 33.8 x 18.9 m at 82 m cut (-2 to -3.6° CCW from east), flat main roof 84.1 m, projecting north core 8 x 3 m to 88.4 m, south setback terrace at 60.0 m, west shoulder wing at 28.0 m and east podium link at 12.5 m.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Measure the 33 x 17 m main slab at 84.1 m parapet, 88.4 m north core crown, 60.0 m south stepped terrace, and 28 m west shoulder.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.348285, 25.653595 WGS84. Flat terrain around 605.3 m (range 603.3–608.4 m).",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Confirm nearly flat terrain around 605.3 m elevation across the Vasconcelos frontage.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Peak 86.5 m at presence 0.96 centered near -100.34833, 25.65360.",
+      "use": "Confirm post-reduction 86.5 m peak height and persistence at presence 0.96 in June 2023.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.sistemasdefachadas.com/",
+      "use": "Architectural facade reference. Ventilated ceramic terracotta panel system (Moeding Alphaton) paired with aluminum mullions and solar-control glazing on Torre Tanaráh."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ihg.com/",
+      "use": "Holiday Inn Express & Suites Monterrey Valle hotel listing at Av. José Vasconcelos 345 Ote., Santa Engracia, opened 2017."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 """The Westin St Francis. Local measurements in metres. See source.json."""
 from math import hypot
-from art import ashlar, edges, glass, lit, metal, window
+from art import room_window, ashlar, edges, glass, lit, metal
 
 PLACE = {'name': 'The Westin St Francis',
  'at': [-122.4089547, 37.78775664],
@@ -83,14 +83,17 @@ def build(m):
                     z = lo + level * height / 3
                     for s in (0, 1):
                         m.beam((x + dx * s + nx * 0.4, y + dy * s + ny * 0.4, z), (x + dx * (1 - s) + nx * 0.4, y + dy * (1 - s) + ny * 0.4, z + height / 3), 0.53, edge)
-            if not m.detail:
-                continue
             cols = max(1, round(length / 4.8))
             rows = max(1, round((height - 4) / 3.51))
             for row in range(rows):
                 z = lo + 4.5 + row * (height - 4) / rows
                 for col in range(cols):
-                    pane((col + 0.2) / cols, (col + 0.8) / cols, z, (height - 5) / rows * 0.63, window('536772'))
+                    center = (col + 0.5) / cols
+                    tint = room_window("536772", x + center * dx, y + center * dy, z)
+                    if m.detail or tint.kind == 67:
+                        pane((col + 0.2) / cols, (col + 0.8) / cols, z, (height - 5) / rows * 0.63, tint)
+            if not m.detail:
+                continue
             for col in range(cols):
                 pane(col / cols, (col + 0.12) / cols, lo + 3.9, height - 4.7, edge, 0.34)
             pane(0, 1, hi - 2, 0.55, edge, 0.31)
