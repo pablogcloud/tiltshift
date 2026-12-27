@@ -184,7 +184,7 @@ def territory(city):
     step=256
     width=(east-west)//step
     height=(north-south)//step
-    areas=[land(city)]
+    areas=[sh.box(*city.bounds) if city.id=="monterrey" else land(city)]
     for outline in city.config.get('extraCoverage',[]):
         areas.append(sh.Polygon([city.xy(*p)for p in outline]))
     inside=rasterize(areas,out_shape=(height,width),transform=Affine(step,0,west,0,step,south))
@@ -194,6 +194,9 @@ def territory(city):
     # value also lets the explorer keep its world source asleep downtown.
     field=(np.clip(depth/1536,0,1)*255).round().astype('uint8')
     coverage = dict(width=width,height=height,values=base64.b64encode(field).decode())
+    if city.id == "monterrey":
+        # The two CEM sheets cover the whole inland basin, including peaks.
+        return coverage
     return trim(city, coverage, json.loads((city.out/'city.json').read_bytes())['landmarks'])
 
 
@@ -216,6 +219,8 @@ def catalog():
         doc=json.loads((city.out/'city.json').read_text())
         item={k:doc[k]for k in ('id','name','origin','bounds','scale','home','attribution')}
         item['coverage']=territory(city)
+        if city.config.get('absorbedLots'):
+            item['absorbedLots']=city.config['absorbedLots']
         for k in ['overview','terrain']:
             if k in doc:item[k]=doc[k]
         item['places']=place_links(doc['landmarks'])
