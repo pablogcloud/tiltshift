@@ -61,7 +61,7 @@ async function decode(job:Work) {
     }
     let raw=data;
     if (new Uint8Array(raw)[0]===31)raw=await gunzip(raw);
-    if(position&&magic(raw)==='BL01'){
+    if(position&&/^BL0[123]$/.test(magic(raw))){
       const model=unpacker?.unpack(raw);
       if(!model){self.postMessage({id,plain:true});return;}
       raw=model;

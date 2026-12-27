@@ -1,7 +1,10 @@
-//! The writing half of BK03/BP03 and BL01. It compiles the same models as the
+//! The writing half of BK03/BP03 and BL01 through BL03. It compiles the same models as the
 //! decoders, so the two can't drift apart. scripts/pack.mjs runs this as
 //! pack.wasm. train.rs and train_models.rs learn the priors.
 extern crate alloc;
+
+#[path = "../../src/history.rs"]
+mod history;
 
 #[path = "../../src/lattice.rs"]
 pub mod lattice;
@@ -97,10 +100,23 @@ mod host {
     }
     /// As `pack`, for a landmark.
     #[unsafe(no_mangle)]
-    pub extern "C" fn pack_model() -> usize {
+    pub extern "C" fn pack_model() -> usize { landmark(packed_models::Format::First) }
+
+    /// The publisher opts into the new immutable format explicitly.
+    #[unsafe(no_mangle)]
+    pub extern "C" fn pack_model_v2() -> usize { landmark(packed_models::Format::Compact) }
+
+    #[unsafe(no_mangle)]
+    pub extern "C" fn pack_model_v3() -> usize { landmark(packed_models::Format::History) }
+
+    fn landmark(format: packed_models::Format) -> usize {
         thread_local! { static PRIOR: Prior = packed_models::prior().unwrap(); }
         STATE.with_borrow_mut(|(_, data)| {
-            *data = PRIOR.with(|p| models::encode(data, p, false)).map(|r| r.0).unwrap_or_default();
+            *data = PRIOR.with(|p| match format {
+                packed_models::Format::First => models::encode(data, p, false).map(|r| r.0),
+                packed_models::Format::Compact => models::compact(data, p),
+                packed_models::Format::History => models::history(data, p),
+            }).unwrap_or_default();
             data.len()
         })
     }
