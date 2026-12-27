@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/pier-66",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Public Pier 66 in Hudson River Park at West 26th Street: the boathouse, its platform, the long timber walkway with its square outer end, the catwalk and ramp, and the two floating docks. It replaces the generated building on BIN 1087749 and the flat survey deck of this pier only. The separate structure to the south, with the historic transfer bridge, barge and ships, is left as the map draws it. Measured: the pier, platform and dock outlines and the boathouse footprint come from city survey data. Public lidar gives the boathouse roof as a twisted plane, about 7.1, 4.5, 7.3 and 4.2 m above the deck at its southwest, southeast, northeast and northwest corners (fit error 0.08 m), in line with the city's 25 ft height. It also gives the twisted shade frame at the outer end, 3.8 to 5.2 m above the deck, and the slopes of the catwalk and ramps. Changed for the map: the surveyed deck is about 2.6 m above the water and is drawn at 1.15 m, easing down over the last metres, because the map's shore is almost level with the river. Heights above the deck are kept. Estimated from photos and the overhead view: the split between louvred base, metal band and pale panels, bay counts, doors, lamp height and 12 m spacing, benches, railings, fender blocks, piles, the shade frame's posts and mesh, roof vents, colors and night lighting. The north, east and west elevations were not seen clearly in a permitted photo, so their openings follow the south side. Left out: the Long Time waterwheel, a 2007 artwork whose slot at the outer end stays open, along with all vessels, moorings, flags, signs and lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12280000133",
+      "use": "Plan outline and surveyed deck elevation of the public pier, boathouse platform, gangways and floating docks.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1087749, DOITT ID 996746",
+      "use": "Boathouse outline and recorded roof height of 25 ft.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT returns within 100 m of -74.0088, 40.7524",
+      "use": "Roof plane, deck, catwalk, ramp and shade frame heights, and the frame's plan extent.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, City of New York 2024 orthophoto: the pier and transfer bridge are separate, gray seamed roof with one square vent and two small stacks, shade frame at the outer end, bench groups, lamps along the south edge, fender blocks, and both floating docks present."
+    },
+    {
+      "kind": "reference",
+      "url": "https://hudsonsailing.org/wp-content/uploads/2017/03/IMG_1159.jpg",
+      "terms": "reference-only",
+      "use": "South side of the boathouse, May 2015: deep metal roof edge, pale ribbed panels, gray band, louvres and sliding timber doors."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.amny.com/wp-content/uploads/2013/12/Dec4CN_Time_Wheel.jpg",
+      "terms": "reference-only",
+      "use": "Outer end in 2013: timber boards, horizontal pipe rails, slatted backless benches, dark lamp with a hanging shade, and the artwork that is left out."
+    },
+    {
+      "kind": "reference",
+      "url": "https://nykayakpolo.org/img/pier-66.jpg",
+      "terms": "reference-only",
+      "use": "Timber fender with raised blocks and dark lamp poles along the pier edge."
+    },
+    {
+      "kind": "reference",
+      "url": "https://hudsonsailing.org/chelsea/",
+      "terms": "reference-only",
+      "use": "Pier 66 Boathouse at West 26th Street in current use for community sailing."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.amny.com/news/time-stops-on-pier-66-as-post-sandy-repairs-linger",
+      "terms": "reference-only",
+      "use": "Identifies the waterwheel as a 2007 commissioned artwork by Paul Ramirez Jonas."
+    }
+  ]
+}
