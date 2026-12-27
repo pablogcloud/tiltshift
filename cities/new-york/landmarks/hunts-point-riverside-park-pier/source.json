@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "new-york/hunts-point-riverside-park-pier",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "The small public fishing pier and boat launch at Hunts Point Riverside Park on the Bronx River: a timber deck that widens at its outer end, a hinged metal gangway and a floating dock held by steel guide piles. It replaces only the city map's flat copy of this pier. Measured: the outline of the deck and float, the bank line and the park extent come from city survey data. The survey gives an elevation of 6.33 ft (1.93 m) in the city's vertical datum. The fixed deck is drawn at 1.40 m above the map's water so that it meets the park path. Estimated from photos and overhead views: the notch beside the gangway, gangway length and slope, float height, railings, pile spacing and bracing, guide pile height, benches, the abutment and its wing walls, the two pile clusters and all colors. The reading panel is blank. Shown as last seen in the 2021 to 2024 photos. A contract to reconstruct the dock was awarded in July 2026, and no evidence of finished work was found, so the present condition is unconfirmed. Left out: park signs, the park's boat sculptures, moored boats and the driftwood seen in 2024. No lighting was seen on the pier, so none is added.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 14280000053.0",
+      "use": "Plan outline of the fixed deck and floating dock, and the surveyed elevation of 6.33 ft.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-shore",
+      "record": "source_id 14390000014.0",
+      "use": "Bank line where the deck lands.",
+      "url": "https://data.cityofnewyork.us/d/59xk-wagz",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-park",
+      "record": "gispropnum X336",
+      "use": "Park name and extent, confirming the pier belongs to Hunts Point Riverside Park.",
+      "url": "https://data.cityofnewyork.us/d/enfh-gkve",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, City of New York 2024 orthophoto: fixed deck with a flared outer end, notch beside the gangway, floating dock, three guide piles on the bank side and four on the river side, two benches and the pale abutment."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, City of New York 2022 orthophoto: the same layout, and the two separate pile clusters off the deck corner and the upstream end."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Hunts_Point_Riverside_Park_Pier.jpg",
+      "terms": "reference-only",
+      "use": "View from the beach on 2 August 2021: raked timber posts, flat handrail, mesh and picket panels, braced pile bents, white capped guide piles, backless benches and a roped cluster of dark piles."
+    },
+    {
+      "kind": "reference",
+      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20260721018",
+      "terms": "reference-only",
+      "use": "Award notice for the dock reconstruction, contract X336-119M, published 27 July 2026."
+    }
+  ]
+}
