@@ -1,0 +1,63 @@
+{
+  "id": "monterrey",
+  "name": "Monterrey",
+  "origin": [
+    -100.296,
+    25.693
+  ],
+  "home": {
+    "center": [
+      -100.3095,
+      25.6695
+    ],
+    "zoom": 15.8,
+    "bearing": -25,
+    "pitch": 56,
+    "altitude": 0
+  },
+  "sources": [
+    {
+      "name": "Google Research, Open Buildings v3, 867",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/867_buildings.csv.gz",
+      "credit": "Google Research, Open Buildings v3, tile 867 (CC BY 4.0). Filtered and adapted building outlines for 3D display. https://sites.research.google/gr/open-buildings/",
+      "sha256": "c8d9937b8d0b37f0f15c12fd0f111dbb25eb281138101d6421a60396cade143c"
+    },
+    {
+      "name": "Google Research Open Buildings Temporal 2023",
+      "url": "https://sites.research.google/gr/open-buildings/temporal/",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings Temporal 2023. CC BY 4.0. Adapted height predictions for 3D display. Contains modified Copernicus Sentinel data 2023.",
+      "manifest": "https://storage.googleapis.com/open-buildings-temporal-data/v1/manifests/87_EPSG_32614_2023_06_30.json",
+      "sha256": "aa08431ff8872a5bd889c2ddbad9d55582333c64a929a27e8e13b1c13da47398"
+    }
+  ],
+  "lots": [
+    "Apodaca",
+    "Cadereyta Jiménez",
+    "García",
+    "General Escobedo",
+    "General Zuazua",
+    "Guadalupe",
+    "Hidalgo",
+    "Monterrey",
+    "San Nicolás de los Garza",
+    "San Pedro Garza García",
+    "Santa Catarina",
+    "Santiago"
+  ],
+  "regions": [],
+  "openBuildings": {
+    "bounds": [
+      -100.60205,
+      25.4157,
+      -99.96955,
+      25.98878
+    ],
+    "token": "867",
+    "epsg": 32614,
+    "minimumPresence": 0.37
+  }
+}

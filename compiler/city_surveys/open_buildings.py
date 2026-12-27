@@ -157,8 +157,11 @@ def prepare(args, cfg, forward, audit):
     if spec.get("gridMetres"):
         deduplicate(groups, audit["counts"])
     name = f"{token[:2]}_EPSG_{crs}"
-    url = f"{TEMPORAL}/manifests/{name}_2023_06_30.json"
-    catalog = reference(args.cache / (name + ".json"), url, cfg["sources"][1]["sha256"], audit)
+    default_url = f"{TEMPORAL}/manifests/{name}_2023_06_30.json"
+    source = cfg["sources"][1]
+    url = source.get("manifest", default_url)
+    cache_name = name if url == default_url else source["sha256"]
+    catalog = reference(args.cache / (cache_name + ".json"), url, source["sha256"], audit)
     return groups, partial(raster, crs, list(manifest(catalog)))
 
 

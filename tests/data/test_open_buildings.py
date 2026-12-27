@@ -1,5 +1,9 @@
 from collections import Counter
 from io import BytesIO
+import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 import numpy as np
@@ -19,6 +23,25 @@ class OpenBuildingsTest(unittest.TestCase):
         rows = list(ob.candidates(src, (2, 2, 6, 4), "abc", counts))
         self.assertEqual(rows, [(b"POLYGON((0 0,2 0,2 2,0 0))", "abc:4", 0.8)])
         self.assertEqual(counts["small_or_low_confidence"], 1)
+
+    def test_prepare_selects_pinned_or_default_manifest(self):
+        config = Path(ob.__file__).with_name("monterrey.json")
+        cfg = json.loads(config.read_text())
+        source = cfg["sources"][1]
+        digest = source["sha256"]
+        pinned = f"{ob.TEMPORAL}/manifests/87_EPSG_32614_2023_06_30.json"
+        default = f"{ob.TEMPORAL}/manifests/86_EPSG_32614_2023_06_30.json"
+        forward = SimpleNamespace(transform_bounds=lambda *bounds: bounds)
+        with TemporaryDirectory() as folder, patch.object(ob, "outlines", return_value=[]), \
+                patch.object(ob, "reference") as reference, patch.object(ob, "manifest", return_value=[]):
+            args = SimpleNamespace(cache=Path(folder), bbox=(-101, 25, -100, 26))
+            audit = {"counts": Counter()}
+            ob.prepare(args, cfg, forward, audit)
+            reference.assert_called_once_with(args.cache / (digest + ".json"), pinned, digest, audit)
+            del source["manifest"]
+            reference.reset_mock()
+            ob.prepare(args, cfg, forward, audit)
+            reference.assert_called_once_with(args.cache / "86_EPSG_32614.json", default, digest, audit)
 
     def test_manifest_joins_partial_s2_token(self):
         source = {
