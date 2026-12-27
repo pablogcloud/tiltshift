@@ -1,11 +1,11 @@
 {
-  "footprints": 324619,
-  "municipal": 116979,
-  "infill": 207640,
+  "footprints": 324617,
+  "municipal": 116978,
+  "infill": 207639,
   "survey": 31532,
   "parts": 0,
   "lidar_shapes": 24369,
-  "single_height": 268718,
+  "single_height": 268716,
   "lidar_height_only": 40711,
   "fine_tiles": 2112,
   "tree_sources": {
