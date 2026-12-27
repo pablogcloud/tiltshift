@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/85-broad-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of 85 Broad Street, the former Goldman Sachs headquarters. The city footprint sets the twelve-sided plan. Four points that nearly line up with a front are omitted. The parapet is at the 131.4 m survey roof height, and the sunken south equipment bay follows the city roof face at 127.6 m. Estimated by eye: 9.6 m arcade, 29 window rows at 4.06 m, 1.53 m bays, pier and entrance widths, colors, and all rooftop plant sizes and positions. The shed roofs reach an estimated 133.4 m. Lit rooms are illustrative. The lobby is a lit front only. The arcade light installation, all lettering, the archaeology displays, sidewalk map, plaza seating and planters are left out. The map supplies the paving and trees.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 376162, BIN 1066031",
+      "use": "Twelve-sided plan, placement, replacement center, 430.96 ft roof height and 1983 construction year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000290001, 85 BROAD STREET",
+      "use": "Street address, one building on the lot, 31 floors and 1983 construction date.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 376162, three roof faces in new-york/3/-4_-8/58",
+      "use": "Main roof at 131.4 m and the outline and 127.6 m floor of the sunken equipment bay.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "use": "Overhead photo opened and compared. NYS ITS Geospatial Services natural color orthoimagery, spring 2024, exact day not stated. Shows five pale shed roofs with central grilles, four paired-fan coolers with white pipes in a sunken south bay, dark strip along Pearl Street, dark hatches, small vent rows and a clear gap to every neighbor. No tracing or pixel measurement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://apops.mas.org/pops/m010028/",
+      "use": "Address, completion in 1983, architect Skidmore, Owings & Merrill, public arcade around the whole base, granite piers, Stone Street lobby route from Broad Street to Coenties Alley and plaza on the east."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.goldmansachs.com/our-firm/history/moments/1983-85-broad",
+      "use": "Search summary only, because the page refused direct access. 30 stories, twelve sides, red-brown granite aggregate and use as headquarters from 1983."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/85-broad-street/10476",
+      "use": "Search summary only, because the page refused direct access. Listed as 135 m and 32 floors, which differs from the 131.4 m city roof height used here."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:85_Broad_Street.jpg",
+      "use": "Visual check of narrow single windows between deep paired piers and the row of broad slots below the parapet."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:85_Broad_Street_001.jpg",
+      "use": "Visual check of four window bays on a chamfered corner, brown stone color and plain parapet."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://beaconcapital.com/company/case-study/85-broad-street-enlivening-an-nyc-landmark",
+      "use": "Renovated entrance: projecting stone surround, dark inner frame, lit lobby and tall arcade openings. Lettering and light installation not modeled."
+    }
+  ]
+}
