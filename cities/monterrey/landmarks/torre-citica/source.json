@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "id": "monterrey/torre-citica",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Torre Cítica by Miró Rivera Architects and Ibarra Aragón Arquitectura (IAARQ) at Av. Venustiano Carranza 850 and Av. Miguel Hidalgo y Costilla 1445 in Monterrey. A 25-story (~94 m, published 301 ft / 92 m roof + parapet) mixed-use tower composed of three distinct stacked volumes: a two-level cobalt-blue-trimmed retail base with warm timber soffit, white V-shaped steel tree-columns and a monumental stepped corner concrete staircase; a six-level parking podium extending south along Venustiano Carranza wrapped in an iconic silvery-white interlaced aluminum-tube trellis screen with irregular hanging fringe; an eight-level ribbon-glazed office middle block framed by curved-end white vertical louver screens; and a recessed nine-level pale concrete residential slab above. Location, orientation, podium length and roof height come from June 2023 Open Buildings Temporal cross-checked with INEGI Marco Geoestadístico 2025, DENUE 2026 and 2017 INEGI 1.5 m MDS/MDT. Fine trellis tube spacing, rear balcony details and night lighting are estimates.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m block 1903900014159027; 19e axes Venustiano Carranza (07063, +75° from east) east and Miguel Hidalgo y Costilla (09601, 0°) north.",
+      "use": "Check block 1903900014159027, Av. Venustiano Carranza bearing (+75° from east, perpendicular −13° tower orientation) and clearance from Av. Miguel Hidalgo y Costilla and Av. Venustiano Carranza. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "9405447 OXXO Citica MTY (Venustiano Carranza 850), 7563575 Ciltica Inmobiliaria (Miguel Hidalgo y Costilla 1445) and 6866567 Iron Mountain Suc Citica.",
+      "use": "Confirm building identity and corner frontage (9405447 OXXO Citica MTY at Venustiano Carranza 850, 7563575 Ciltica Inmobiliaria at Miguel Hidalgo y Costilla 1445, 6866567 Iron Mountain Suc Citica). Establishment points are not surveyed centers.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.334267, 25.669840 WGS84 (2017 observation, max 12.2 m during early construction).",
+      "use": "Historical 2017 surface during early construction (max 12.2 m on site), confirming the open corner before tower completion.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.334267, 25.669840 WGS84 (2017 observation).",
+      "use": "Bare-earth grade reference across the corner of block 1903900014159027 (551.5–552.9 m elevation).",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, EPSG:32614. Above 70 m: -100.334267, 25.669840, 55.7 × 35.5 m at −12.1°, p90 93.0 m, max 95.0 m; above 25 m: southern parking bar extending ~40 m south along Venustiano Carranza.",
+      "use": "Adapted the CC BY 4.0 numeric estimates to place the 55.7 × 35.5 m upper tower at −13° from east (-100.334267, 25.669840, p90 93.0 m, max 95.0 m) and the southward-extending six-level parking podium bar along Av. Venustiano Carranza.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.mirorivera.com/citica",
+      "use": "Miró Rivera Architects project monograph for Citica (25 stories, 301 ft / 92 m, mixed-use retail, 6-level parking, 8-level office and 9-level residential tower in Monterrey)."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5ae216c93917ee64bf43a95a/1573766990902-DRHKBOKWH5BW11PHR572/01_Citica.jpg",
+      "use": "Miró Rivera Architects dusk elevation from Venustiano Carranza and Hidalgo showing the full stacked silhouette: long trellis-wrapped parking wing to the south, chamfered NE corner screen, middle ribbon-glazed office block with vertical east louvers, and recessed upper pale-concrete residential slab."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5ae216c93917ee64bf43a95a/1573766921111-FG0JFV7XT7L5V02BXPQV/05_Citica.jpg",
+      "use": "Miró Rivera Architects night photograph of the street frontage showing the signature royal-blue retail fascia, warm wood soffit, monumental stepped concrete staircase, white V-shaped steel columns and irregular hanging aluminum-tube trellis fringe."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5ae216c93917ee64bf43a95a/1573766999551-MJJST8K434MBBD0L3G5N/06_Citica.jpg",
+      "use": "Miró Rivera Architects corner plaza night photograph showing the freestanding white interlaced steel-and-aluminum trellis peeling away from the timber-soffit promenade."
+    }
+  ]
+}
