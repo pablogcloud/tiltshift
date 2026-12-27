@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/116-john-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original white-brick Art Deco tower on the exact four-corner NYC footprint (36.9 m on John Street, 32.0 m on Pearl Street, 25.6 m on Platt Street, 35.5 m west wall). Measured from CityGML roof faces: setbacks at 76.4, 87.0, 97.0, 107.1, 114.1 and 121.2 m, two shoulders simplified from 103.7 and 104.0 to 103.9 m, penthouse 123.9 m and cruciform crown 130.3 m. BUILDING roof height is 424.08 ft (129.3 m). Small roof returns are merged and the east corners of the 26th-floor tier are chamfered by eye. Cooling-tower positions and plan size come from the city planimetric survey. Estimated: 13.7 m limestone base, storey heights within each measured tier, bay spacing, window and storefront sizes, entrance positions and surrounds, balcony and pier depths, pier tops to 131.1 m, cooling-tower height, water-tank position and size (top 133.1 m), slim mast (134.6 m), penthouse finish, colors and occupancy. Bay counts, balcony floors and setback storeys follow the National Register text. A 2013 promotional banner, building numerals and shop signs are omitted. Current exterior condition is based on 2024 orthoimagery and the 2025 tank record.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001126, DOITT 259711",
+      "use": "Site, exact four-frontage outline, replacement center, ground and 424.08 ft roof height check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 259711, tile 3/-3_-7 command 43",
+      "use": "Sixteen roof faces for setback outlines and heights, shoulders, penthouse and cruciform crown",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000690032",
+      "use": "Confirmed 116 John Street, 35 floors, one building and construction year 1931",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-cooling",
+      "record": "BIN 1001126, source_id 1212001705 and 1212001706",
+      "use": "Positions and plan size of two rooftop cooling towers",
+      "url": "https://data.cityofnewyork.us/d/x748-37q7",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-tanks",
+      "record": "BIN 1001126, tank 1, 2025 inspection",
+      "use": "Confirmed one current rooftop water tank",
+      "url": "https://data.cityofnewyork.us/d/gjm4-k24g",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://npgallery.nps.gov/GetAsset/fc5357f1-6961-4919-902e-5ab2e3bedcc4",
+      "use": "National Register nomination 14000331 (2013-14). Identity and aliases 225-35 Pearl Street and 1 Platt Street, three-story limestone base, white glazed brick shaft, bay rhythm on each frontage, balconies at floors 21 and 27, setbacks at floors 23, 26, 29, 32 and 34, sealed west openings, cruciform crown, tank and cooling tower. Its photographs were viewed for proportion and color only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "use": "NYS ITS Geospatial Services orthoimagery, spring 2024. Overhead check of stepped terraces on three streets, flush west wall, crown offset to the west, round tank northwest of two cooling fans, dark-roofed penthouse and low neighbor to the northwest. No tracing or pixel measurement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2018/MapServer",
+      "use": "NYS ITS Geospatial Services orthoimagery, 2018. Second overhead view confirming the same setbacks and rooftop equipment."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.silversteinproperties.com/news/silverstein-properties-acquires-116-john-street",
+      "use": "Building name in current use, 35 stories, 416 apartments and 2013 residential conversion."
+    }
+  ]
+}
