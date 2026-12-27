@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "new-york/99-washington-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "The former Holiday Inn Manhattan Financial District, a 50-story hotel now run as FOUND Study student housing. Measured from city records: plan, bearing, position and the 143.87 m (472 ft) roof. Estimated: 11.2 m podium, 2.79 m room floors, 29.7 m street wings, tower setbacks and small plan jogs, window bays, rooftop equipment and the tank top near 152.2 m. The podium fills the small northwest notch of the survey outline out to the street line, as photos show. The podium keeps the survey edge on the east while the south half of the tower sits about 1 m inside it. The north wall is a mostly blank lot-line wall seen in photos only from a distance. Street-level details follow photos from before the student housing conversion. All lettering, brand banners and branded green lighting are left out. Flags and the sign plate are blank. St. George's Chapel at 103 Washington Street is a separate building and stays in the survey.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1264527, BIN 1088967 (3/-4_-7/36)",
+      "use": "Plan, position, orientation, 472 ft roof, construction year and replacement mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000530002, 99 WASHINGTON STREET",
+      "use": "Confirm the address, one building on the lot, 50 floors and 2012 completion.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://gace.net/projects/holiday-inn-99-washington-street",
+      "terms": "reference-only",
+      "use": "Structural engineer's page: 50 stories, metal panel and window wall. Photos checked by eye for the podium, wings, window columns, arcade, canopy and red frames."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.bdcnetwork.com/home/news/55329761/bdb-construction-has-converted-a-historic-holiday-inn-into-the-worlds-tallest-student-residence-featuring-650-beds-and-modern-amenities-with-phased-occupancy-achieved-ahead-of-schedule",
+      "terms": "reference-only",
+      "use": "Former hotel identity, 50 stories, fall 2025 student housing conversion and separate chapel building."
+    },
+    {
+      "kind": "reference",
+      "url": "https://amny.com/news/holiday-inn-readies-to-open",
+      "terms": "reference-only",
+      "use": "2014 address, story count, 467 ft contractor height and the separate building at 103 Washington Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Holiday_Inn_Manhattan-Financial_District_-_panoramio.jpg",
+      "terms": "reference-only",
+      "use": "2015 view from the southeast: blank east wall, recessed window column and two street wings."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Holiday_Inn_Manhattan_Financial_District_001.jpg",
+      "terms": "reference-only",
+      "use": "2023 view up the Rector Street side: five window columns, plan jogs and paired sashes."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:W_New_York_Downtown_in_June_2015.JPG",
+      "terms": "reference-only",
+      "use": "North lot-line wall with sparse small openings, and the raised rooftop tank."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_June_2026_05.jpg",
+      "terms": "reference-only",
+      "use": "June 2026 condition: gray panels, three west window columns and the tank above the roofline."
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "terms": "reference-only",
+      "use": "New York State 2024 orthophoto, checked by eye: tank in the northwest quarter, stair bulkhead, southeast condensers, raised parapet and two low wings toward Rector Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2020/MapServer",
+      "terms": "reference-only",
+      "use": "New York State 2020 orthophoto, checked by eye: sunlit wing roofs, the gap between them and the tower jogs."
+    }
+  ]
+}
