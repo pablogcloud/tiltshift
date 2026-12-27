@@ -13,6 +13,10 @@ import {Worker,parentPort,workerData} from 'node:worker_threads'
  * new magic word, since a file only decodes with the prior that made it.
  * MODELS is the one for landmarks, which change on their own. */
 export const FORMAT=1,MODELS=3
+// Version 3 readers accept the original lossless frame. Below the
+// encoder's 16 KiB search threshold there is little history to exploit.
+// Keep those inputs on the original path, including later additions.
+export const HISTORY_MIN_BYTES=16*1024
 export const tiled=name=>/^[a-z0-9-]+\/([0-3]|paint)\/-?\d+_-?\d+\.bkt$/.test(name)
 
 export const modeled=name=>/^[a-z0-9-]+\/landmarks\/[a-z0-9-]+\.bkm$/.test(name)
@@ -56,7 +60,8 @@ async function openPacker({encoder,reader,decoder,wire}){
     const plain=gunzipSync(data)
     const raw=model?plain:new Uint8Array(unpackTile(plain.buffer.slice(plain.byteOffset,plain.byteOffset+plain.length)))
     place(enc,raw)
-    const size=model?enc.pack_model_v3():enc.pack()
+    const size=!model?enc.pack():
+      raw.length<HISTORY_MIN_BYTES?enc.pack_model():enc.pack_model_v3()
     if(!size||size>=data.length)return
     // Own exactly these bytes. A worker can transfer them without detaching
     // the encoder memory or sharing a slab with the next result.

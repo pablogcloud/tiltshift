@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import {readFile,glob} from 'node:fs/promises'
 import {gunzipSync} from 'node:zlib'
 import {retainGzip} from '../../scripts/landmark-gzip.mjs'
-import {packer,pack} from '../../scripts/pack.mjs'
+import {packer,pack,HISTORY_MIN_BYTES} from '../../scripts/pack.mjs'
 
 // A gzip-only response stays cheap even when a new writer could save bytes.
 // Content identity matters, including when a model moves to another folder.
@@ -40,7 +40,8 @@ test('the historical selection matches the complete BL01 release',{skip:!process
   const encoder=new WebAssembly.Instance(new WebAssembly.Module(await readFile('wasm/pack.wasm'))).exports
   const reader=new WebAssembly.Instance(new WebAssembly.Module(await readFile('wasm/models.wasm'))).exports
   const packOne=await packer()
-  let models=0,kept=0,smaller=0
+  assert.equal(HISTORY_MIN_BYTES,16*1024)
+  let models=0,kept=0,smaller=0,original=0
   for await(const file of glob('tiles/*/landmarks/*.bkm')){
     const gzip=await readFile(file),raw=gunzipSync(gzip)
     const at=encoder.reserve(raw.length)
@@ -61,9 +62,17 @@ test('the historical selection matches the complete BL01 release',{skip:!process
     if(plain)kept++
     if(selected){
       assert.ok(selected.length<=size,file)
+      if(raw.length<16*1024){
+        assert.equal(selected.toString('ascii',0,4),'BL01',file)
+        // packOne has a separate instance from the reference encoder.
+        assert.ok(selected.equals(legacy),file)
+        original++
+      }else{
+        assert.equal(selected.toString('ascii',0,4),'BL03',file)
+      }
       if(selected.length<size)smaller++
     }
     models++
   }
-  assert.deepEqual({models,kept,smaller},{models:3904,kept:39,smaller:3682})
+  assert.deepEqual({models,kept,smaller,original},{models:3904,kept:39,smaller:3235,original:630})
 })

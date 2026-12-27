@@ -36,4 +36,12 @@ Verify the list before rollout with a full checkout of this pinned release.
 CHECK_LANDMARK_MIGRATION=1 node --test tests/integration/landmark-gzip.test.mjs
 ```
 
-The audit independently runs the BL01 writer and reader on all 3,904 originals. It requires that every former gzip selection stays gzip, every other selection is no larger, and the original bytes are recoverable. The resulting catalog occupies 15,997,338 bytes, down from 16,573,102.
+The audit independently runs the BL01 writer and reader on all 3,904 originals. It requires that every former gzip selection stays gzip, every other selection is no larger, and the original bytes are recoverable. The resulting catalog occupies 16,001,092 bytes, down from 16,573,102.
+
+## Small landmarks
+
+Include this policy before the first version 3 publication. Do not repack an existing immutable URL. Version 3 selects a capable reader. The payload identifies the instructions for each file.
+
+After preserving the 39 gzip choices, the writer uses the original BL01 instructions for models whose decoded length is below 16,384 bytes. Larger inputs use BL03. Both use the same lossless reconstruction checks. The decoder already understands both. This also applies to brand new inputs without consulting the name or the timing of a particular model.
+
+The cutoff matches the existing minimum size for the encoder's alternative coordinate search. At the pinned release it retains 630 original frames, giving back 3,754 bytes across the entire catalog. This avoids the fixed prediction work on short streams, including the small 101 California Street preview. The other 3,235 models use BL03. New or changed inputs that do not benefit from either encoder keep gzip as usual.
