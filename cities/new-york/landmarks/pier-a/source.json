@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/pier-a",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of Pier A (Pier A Harbor House), 22 Battery Place, standing but vacant in 2026. Measured from city data: site, 9 degree rotation, 98.9 by 13.4 m outline, the plan split between porch, clock tower, long shed and shore house, their 4.7, 21.4, 11.8 and 17.1 m survey tiers, and the pier deck outline. The footprint table lists 63.2 ft (19.3 m) for the whole building, so the CityGML tiers were used for each part. The tiers are read as the tops of the roofs. Estimated: deck 1.2 m above the local anchor so it stays level over the sloping survey ground, eave heights, roof pitches, 3.62 m bay spacing, window sizes, ventilator, cupola, shaft and chimney sizes, clock size, spire finial and flagpole tops near 22.6 m, the three water openings beside the south wall, ramps, railings, fender piles, tables, colors and lit rooms. The survey pier deck is replaced only where this model draws a deck. The branching memorial dock keeps its survey surface, and its sculpture is left out. One survey tree that overhung the north deck is cleared because the 2024 aerial shows none there. The name bands on the tower and shore pediment are blank.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1085492, DOITT 1241403",
+      "use": "Site, rotation, 98.9 by 13.4 m outline, 1886 date and 63.2 ft roof height check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1241403, tile 3/-5_-8 command 0",
+      "use": "Four roof tiers (porch 4.7 m, shed 11.8 m, shore house 17.1 m, tower 21.4 m) and their plan boundaries",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "SOURCE_ID 12280000015 and 12280000039",
+      "use": "Pier deck outline, south walkway and east water gap. Only the parts drawn in this model replace the survey deck",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "use": "NYS ITS Geospatial Services natural color orthophoto, 2024, exact day not listed. Overhead check of the hipped river end with cross gables, tower at the southwest corner, four ventilators and a center cupola on the ridge, three shafts on the north slope, crossing hips and round dormers on the shore house, three water openings on the south side and the walkway to the plaza. Visual check only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20250520/Pier-A.pdf",
+      "use": "May 2025 landmarks hearing slides. Facts only: sixteen arches per long side, window groupings, three-bay shore house, recent photos of ivory walls, brown roofs and green tower spire. Drawings were not traced or measured."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/0918.pdf",
+      "use": "1977 designation report LP-0918. Stories in each part, 1900 and 1904 additions, four-story tower, 1919 clock and peaked roof with ventilators."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/City_Pier_A",
+      "use": "Article text. 322 ft building length, 50 ft inland addition, bay arrangement and use history."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bpca.ny.gov/place/pier-a",
+      "use": "Owner page read December 2026. Building vacant and closed while future uses are explored, and exterior renovated in 2014."
+    }
+  ]
+}
