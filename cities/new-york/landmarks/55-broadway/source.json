@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/55-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of 55 Broadway, also called One Exchange Plaza. The city footprint sets the plan, rounded corners and -29.84 degree axis. Lidar above the footprint record's 27 ft (8.23 m) ground gives the 121.9 m main roof, 25.6 m Trinity Place wing, 128.6 m core screen and equipment to about 134.8 m. The footprint's 421.97 ft top matches the core screen. PLUTO lists 31 floors. Other listings say 32. Estimates: 3.7 m floor spacing, 1.46 m window bays, spandrel depths, soffit heights, column positions, recessed lobby and shop outlines, tank, roof unit sizes, flags and occupied rooms. The dark brick pattern on the south core is reduced to a few rectangles. All lettering is omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1000807, DOITT 174297, BBL 1000200016. Neighbors BIN 1000806 and 1000808",
+      "use": "Plan, orientation, 27 ft ground, 421.97 ft top and replacement mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000200016, 55 Broadway",
+      "use": "Address, single building, 31 floors and 1983 date.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 174297",
+      "use": "Roof plan of the tower, stepped service core and low Trinity Place wing.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT, 70 m around -74.01304, 40.70687",
+      "use": "Heights of the main roof, wing, core screen, cooling tower, tank and roof units. Street returns.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City 2024 orthoimagery, exact flight date not shown. Straight-down check of the rounded tower roof, low Trinity Place wing, stepped core screen on the south side, round tank to the west, two fans, three roof units and window-washing carriage."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer",
+      "terms": "reference-only",
+      "use": "City 2018 orthoimagery. Same roof layout and equipment as 2024, with the carriage farther west."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:55_Broadway_NYC.jpg",
+      "terms": "reference-only",
+      "use": "2019 view of Broadway corner: brick bands, round column, pale soffit, blank core and two angled flagpoles."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:55_Broadway_Manhattan_street_level.jpg",
+      "terms": "reference-only",
+      "use": "2019 lobby: tall framed glass with curved corner, two revolving doors and tiled round column."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:45_Broadway_Atrium_and_One_Exchange_Plaza,_Manhattan,_New_York,_US.jpg",
+      "terms": "reference-only",
+      "use": "Broadway front with eight wide bays between curved corners."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Elizabeth_Berger_Plaza_12.jpg",
+      "terms": "reference-only",
+      "use": "2017 Trinity Place base: round columns, recessed dark shops, curved brick band and double-height glass. Name of the building."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Financial_District_Manhattan_December_2025_160.jpg",
+      "terms": "reference-only",
+      "use": "December 2025 condition, regular ribbon windows and two darker bands near the top."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_November_2025_143.jpg",
+      "terms": "reference-only",
+      "use": "November 2025 west face above the wing, window rows and core projecting to the south."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Brooklyn-Battery_Tunnel_td_(2022-01-18)_14_-_45_Broadway_Atrium,_39_Broadway,_29_Broadway.jpg",
+      "terms": "reference-only",
+      "use": "2022 view of the taller blank core, darker brick pattern and rounded southwest corner."
+    },
+    {
+      "kind": "reference",
+      "url": "https://wikimapia.org/21826723/One-Exchange-Plaza",
+      "terms": "reference-only",
+      "use": "Alternate name, architect Fox & Fowle, six-story west base and materials."
+    }
+  ]
+}
