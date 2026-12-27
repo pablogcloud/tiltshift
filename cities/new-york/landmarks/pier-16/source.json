@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/pier-16",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 16, the South Street Seaport's timber deck, with its entrance plaza, ticket booth, preserved tug pilothouse, deck kiosk and surveyed landing float. Ships, Pier 17 and temporary tents are left out. Measured from city survey data: deck and float outlines, booth, pilothouse and kiosk outlines, booth roof 11 ft (3.35 m) and kiosk roof 9 ft (2.74 m) above grade. The survey deck is at 8.62 ft (2.63 m) NAVD88. It is drawn 0.9 m above the map's flat waterfront, with short invented aprons down to the neighboring ground. The pilothouse record gives a roof 16.3 ft above a 1 ft ground, or about 2.65 m over the deck. It is drawn 3.14 m high to suit photos, an estimate. Also estimated by eye: plaza edge and paved panel, two timber seats, plank pattern, railings, piles, 8.9 m floodlight poles and their spacing, booth and kiosk fronts, kiosk enclosure and tables, gangway, colors and lighting. The overhead photo is from spring 2024. The 2025 state services are blank here. Photos from July and October 2026 show the pier open and in use. A water taxi float on the Pier 17 side has no survey record and is omitted. All lettering is omitted and sign boards are blank. City plans to rebuild the pier are not shown.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 21280000031",
+      "use": "Deck and landing float outlines and deck elevation 8.62 ft NAVD88. Basis for the pier cuts.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 21280000017 and 21280000016",
+      "use": "Ticket booth and deck kiosk outlines, with structure elevations 17.39 and 14.70 ft NAVD88 as a cross-check.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://orthos.its.ny.gov/arcgis/rest/services/wms/2024/MapServer",
+      "use": "Overhead check, NYS ITS spring 2024 orthophoto, exact day not stated: rounded booth and pilothouse facing the city, long gray plaza panel, stepped seats beside the Pier 17 drive, dark-roofed kiosk with enclosure, floodlight poles along the center, diagonal planks and landing float."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Lightship_Ambrose_(LV-87)_at_Pier_16,_South_Street_Seaport,_Manhattan.jpg",
+      "use": "October 22, 2026: pier open with an event in progress."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Pride_of_Baltimore_II_Manhattan_Pier_15,_July_2026,_overview.jpg",
+      "use": "July 7, 2026: timber deck on piles, light metal edge railing and current condition."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Wednesday_Night_Skate_WNS_NYC-2022-07-06-IMG_2483_FRD-scaled-2048.jpg",
+      "use": "2022: pale corrugated booth, blue fascia, lit service windows, timber seats and tall paired floodlights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:New_York_Central_No_31_snow_jeh.jpg",
+      "use": "2010: red and brown pilothouse, bowed window band, flat overhanging roof, floodlight pole and crossbar."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://southstreetseaportmuseum.org/visit/",
+      "use": "Pier 16 identity and museum use, checked December 2026."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://edc.nyc/sites/default/files/2025-12/NYCEDC-Moving-FiDi-Seaport-Forward-Report_12-12-2025.pdf",
+      "use": "Search summary of the November 2025 report: raising Pier 16 is a future plan."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1087300, 1087301 and 1077339",
+      "use": "Booth, pilothouse and kiosk outlines, roof heights 11, 16.3 and 9 ft, and replacement masks.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
