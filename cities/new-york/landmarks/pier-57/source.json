@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/pier-57",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 57, 25 Eleventh Avenue, in its reopened form with the 2022 roof park. Identity confirmed by BIN 1012253, BBL 1006620003 and April 2026 photos. Measured from NYC footprint and pier records and 2017 lidar: 202 m shed by 36 m, headhouse 114 m along the avenue, promenade near 2.2 m NAVD88, shed roof 19.2 m, west bow 8.6 m deep with roof at 10.9 m, cargo frames to 25 m, pavilion roof 24.9 m, its two penthouses 29.3 m, north and south wings 15.3 m, office terrace 10.9 m, main headhouse roof 20.4 m and plant to 24 m. Model zero is 0.93 m NAVD88. The lidar was flown during construction, so the finished roof park is an estimate from photos: lawn outlines, beds, narrower planted huts, skylight positions, bleachers and timber. Also estimated: canopy shapes and mast tops near 31.8 m, bay openings, mullions, louvers, window counts on the wings, street ground floor, flagpoles, furniture, roof equipment details and colors. The canopies are seasonal and appear here as in warm-weather photos; the 2024 aerial shows them unrigged. All lettering and painted signs are left out, with the west shelf and blank wall fields kept. Neighboring Little Island and Pier 59 are left to the map.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012253, DOITT 1215112",
+      "use": "Identity, T-shaped plan, orientation and replacement of the generated building.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12280000096.0",
+      "use": "Pier deck outline, rounded west end and extent of the replaced deck.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006620003",
+      "use": "Address 25 11 Avenue, park ownership, 725 ft depth and 2016 alteration year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-lidar",
+      "record": "NOAA Digital Coast 9306, 20170504_980210.copc.laz and 20170504_980207.copc.laz, EPSG:6347 583390-583690 E, 4510670-4510820 N",
+      "use": "Deck, roofs, west curve, cargo frames, pavilion, planted huts, penthouses and headhouse plant. 2017 survey during construction, unsuitable for critical use.",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/index.html",
+      "terms": "NOAA-9306",
+      "termsUrl": "https://www.fisheries.noaa.gov/inport/item/64728"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead photo. NYC Orthos 2024, City of New York, exact day not stated, level 20 columns 308711-308722 rows 394123-394129. Checked curved west terrace, two irregular west lawns, four long planted huts, central pavilion with two white penthouses, skylight lawn, east planted portal, green cargo frames on both long edges, four headhouse cooling fans, north plant deck and south roof terrace. Canopies not rigged in this image. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/Pier_57",
+      "terms": "reference-only",
+      "use": "T-shaped plan, 32 bays on each long side, brick east front in three parts, metal west end, 2022 roof park and current use."
+    },
+    {
+      "kind": "reference",
+      "url": "https://handelarchitects.com/project/pier-57",
+      "terms": "reference-only",
+      "use": "Angled glazing set behind the original door openings, channel glass pavilion, circular skylights, bleacher and tensile canopies. Photos viewed only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Pier_57_(24241).jpg",
+      "terms": "reference-only",
+      "use": "West end in July 2021: green panels, two bright ribbed bands, window ribbon, eleven upper windows and paired masts. Lettering left out."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Chelsea_Manhattan_Apr_2026_105.jpg",
+      "terms": "reference-only",
+      "use": "East front in April 2026: tan brick, six tall windows between stone piers, low wings with ribbon windows, open ground floor and dark roof plant."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Chelsea_Manhattan_Apr_2026_116.jpg",
+      "terms": "reference-only",
+      "use": "South side in April 2026: riveted green frame, tapered piers, cargo frame and the south wing's glazed bays."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Pier_57_Hudson_River_Park.jpg",
+      "terms": "reference-only",
+      "use": "North side in August 2024: two tiers of bays, blank panel bays, louvers, roof canopies and planted huts."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Pier_57_Hudson_River_Park_013.jpg",
+      "terms": "reference-only",
+      "use": "Cargo frame posts, braces, walkway and window divisions in November 2025."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Pier_57_(Manhattan)_rooftop_park_03.jpg",
+      "terms": "reference-only",
+      "use": "West lawns, pale curbs, planted huts, pavilion west front and canopy."
+    }
+  ]
+}
