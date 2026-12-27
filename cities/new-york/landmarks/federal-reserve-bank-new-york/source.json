@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/federal-reserve-bank-new-york",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Federal Reserve Bank of New York, 33 Liberty Street. The tax lot label is 19 Liberty Street. The outline, roof tiers, tower plan and cooling cells come from NYC survey data. Floor lines, bay spacing of about 5.95 m, openings, corbels, the 54.2 m terrace coping, tower railing, entrance, flagstaffs, stone pattern and small roof fixtures are estimated by eye. The dark screen (81.9 m) and pale penthouse (82.4 m) rise above the surveyed 80.7 m deck by estimate. The city terrain is gentler than the real 5 m street fall, so the water table height is a compromise. The Maiden Lane vehicle gate and staff door are omitted because their positions were not confirmed. No lettering, logos, neighbouring sculpture or 33 Maiden Lane.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 537118, BIN 1001108",
+      "use": "Position, exact outline and street-wall bearings, 1924 year, 257.22 ft main roof cross-check and replacement centroid.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 537118",
+      "use": "Matched CityGML roof faces: terrace 53.8 m, pavilion 57.8 m, upper parapet 72.0 m, tile eave 75.2 m and deck 80.7 m, with the plan of each tier and the round tower.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000660001",
+      "use": "Identity check: lot address 19 Liberty Street, 1 building, 14 floors, 1924.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-cooling",
+      "record": "BIN 1001108, source_id 1212001870",
+      "use": "Position, bearing and 21.2 by 6.3 m plan of the rooftop cooling cells.",
+      "url": "https://data.cityofnewyork.us/d/x748-37q7",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto, visual check only. Red tile perimeter roof, brown-red central deck, dark cooling cells on the Liberty side, pale penthouse at the Nassau end, round tower at Maiden and William, and polygonal pavilion at Liberty and William."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/Federal_Reserve_Bank_of_New_York_Building",
+      "terms": "reference-only",
+      "use": "Name and 33 Liberty Street address, 14 stories, 1935 eastern extension, limestone and sandstone, storey grouping, 14 ft terrace setback and tile roof."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:2013_Federal_Reserve_Bank_of_New_York_from_Maiden_Lane.jpg",
+      "terms": "reference-only",
+      "use": "William Street front: bay pattern, exposed basement, tower and pavilion."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:2013_Federal_Reserve_Bank_of_New_York_from_west.jpg",
+      "terms": "reference-only",
+      "use": "Nassau and Liberty fronts: grilled arches, balcony, lanterns and three flagstaffs."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:2013_Federal_Reserve_Bank_of_New_York_from_William_Street_top.jpg",
+      "terms": "reference-only",
+      "use": "Maiden Lane upper storeys: paired windows, corbelled arcade rhythm and glazed arches."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:2015_Federal_Reserve_Bank_of_New_York_from_east.jpg",
+      "terms": "reference-only",
+      "use": "Mixed square and arched openings near William Street, stone colors."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:2015_Federal_Reserve_Bank_of_New_York_from_west.jpg",
+      "terms": "reference-only",
+      "use": "Count of 16 open Liberty Street loggia arches, five arches facing Nassau Street, and dark rooftop screen."
+    }
+  ]
+}
