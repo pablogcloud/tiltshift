@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "id": "monterrey/connexity",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Connexity at Prolongación Alfonso Reyes. A residential blade and rear spine rise above a broad office block. The survey puts the upper terrace at roughly 37 m and the roof near 90 m. The lower forecourt beyond the structural block is excluded. No matching post-construction vertical photograph found in the INEGI orthoimage search. Roof plant, bay spacing, entrance details, unseen elevations and lighting are illustrative. The lot uses a flat local datum.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m block 1903900012472057 (Monterrey), 19e street axis 238773, Alfonso Reyes.",
+      "use": "Check municipal jurisdiction and separation from the street. Block boundaries are not parcel lines.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 8411439, Edificio Conexity, Prolongación Alfonso Reyes 2612. Entrance about 37 m along local negative X.",
+      "use": "Cross-check identity and access side using street-front establishments. Position the tower using the roof instead.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3, 2 February 2017. Roof survey at -100.3035335, 25.6299622. At 25 m the connected base spans 47 × 37 m. At 55 m the 38 × 22 m head is T-shaped at 70° east through north. Main upper bar near y = −2 m and return near x = 3 m. Roof plateau 681.7 m.",
+      "use": "Estimate tower position, plan, stepped profile and orientation from surface heights.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3, 2 February 2017. Local terrain at -100.3035335, 25.6299622. Median 591.5 m, range 589.8–593.7 m on the tower base.",
+      "use": "Subtract bare earth from the matched surface, comparing roof elevations against a common datum across the slope.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "tile_in1W4gABjiE.tif, 2023-06-30, presence and height bands at [-100.3035335, 25.6299622]. 65 m cut centred about 1 m east and 2.5 m north in the rotated frame, 40 × 25 m.",
+      "use": "Check alignment independently of the older INEGI survey and distinguish tower from adjacent lower structures.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.schwarzdesarrollo.com/proyectos/connexity",
+      "use": "Schwarz Desarrollo, Pozas Arquitectos project view at dusk, date unspecified. Pale balcony edges wrap the apartments above a recessed illuminated corner. Tall dark blades project past the roof."
+    }
+  ]
+}
