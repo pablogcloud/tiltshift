@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/gantry-plaza-pier-3",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 3 of Gantry Plaza State Park in Long Island City, the zigzag timber sunning pier between the cafe pier and the fishing pier. Only this pier is modeled. The curved walk bridge, granite landing walls, gantries, float bridges and the other three piers are left to the map. It replaces no building. Measured: the deck outline, about 71 m long with two side bays and a wider river end, comes from the city hydrography survey. The survey gives a deck elevation of 7.22 ft, about 2.2 m. It is drawn at 1.2 m, easing down to about 0.6 m over the last 10 m, because the map's shore is flatter and lower than the real one. Estimated from photos and the overhead view: railing height and post spacing, mesh, plank rhythm, pile bents, three benches, two lounge chairs, colors, and the number, spacing and height of the old free-standing piles on the north side. The small blue lights are described for the park's piers in a 2003 article, and their positions, size and brightness here are estimates. Condition: fire damaged the deck on January 1, 2021. Photos from 2022 and December 2024 and the 2024 overhead show it whole and furnished. No later closure was found, but its condition after December 2024 was not confirmed. Rules signs, bins and life rings are left out.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 10280000027.0",
+      "use": "Plan outline, zigzag bays and deck elevation of Pier 3.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC 2024 orthophoto: intact zigzag deck with cross planks, bench positions, two lounge chairs at the river end, three rows of old piles to the north and no tall lamps."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.amny.com/lifestyle/nyc-piers-a-guide-to-the-city-s-waterfronts-1.11870711",
+      "terms": "reference-only",
+      "use": "Pier 3 is the sunning pier with wooden chaise lounges. Pier 2 is the cafe pier and Pier 4 the fishing pier."
+    },
+    {
+      "kind": "reference",
+      "url": "https://qns.com/lic-pier-catches-fire-from-new-years-fireworks-burns-gaping-hole-through-boardwalk/",
+      "terms": "reference-only",
+      "use": "Identifies the zigzag pier beside the walk bridge as Pier 3. Deck hole and closure after the January 1, 2021 fire."
+    },
+    {
+      "kind": "reference",
+      "url": "https://qns.com/2021/07/shoreline-redevelopment-at-gantry-plaza-state-park-complete-area-reopens-to-public/",
+      "terms": "reference-only",
+      "use": "Repair of Pier 3 and reopening of the area in July 2021."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Gantry_Plaza_td_(2019-05-11)_011_-_Pier_3.jpg",
+      "terms": "reference-only",
+      "use": "Timber deck, mesh railing panels, tapered posts, timber cap rail and granite threshold in May 2019."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Midtown_Manhattan_Skyline_144.jpg",
+      "terms": "reference-only",
+      "use": "Old free-standing piles, tapered posts and lounge chairs in November 2022."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Midtown_Manhattan_Skyline_820.jpg",
+      "terms": "reference-only",
+      "use": "Intact deck, railings and backed bench in December 2024."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Midtown_Manhattan_Skyline_April_2022_004.jpg",
+      "terms": "reference-only",
+      "use": "Slatted bench profile and railing materials in April 2022."
+    },
+    {
+      "kind": "reference",
+      "url": "https://escholarship.org/uc/item/66x458m7",
+      "terms": "reference-only",
+      "use": "Four rebuilt piers over old piles, and blue lights along them that mark the former barge bays."
+    }
+  ]
+}
