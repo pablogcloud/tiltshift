@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/east-34th-street-ferry-landing",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "East 34th Street Ferry Landing (also listed as East 35th Street or Midtown), on the former fuel pier between East 35th and 36th Streets: the pier, sloping south walkway, fabric canopy, passenger shelter, gangways and three floating landings. It replaces the survey's pier deck only and no building. Measured: every deck outline, the open slot between walkway and pier, gangway positions, orientation and placement come from one city hydrography record, about 104 m along the river and 53 m across. Its recorded elevation is 6.45 ft (1.97 m). Decks are drawn at 1.5 m, with the timber floor at 1.92 m, because the map's shore is flatter than the real one. A short sloped apron, about 2 to 3 m deep, closes the gap between the surveyed pier and the map's simplified bulkhead. Estimated by eye against the surveyed deck: the canopy at 36 by 11.2 m with its edge pipe 6.35 m above the walkway and crest at about 9.1 m above the river, six arches, five pairs of raking pipes, skin rise and sag, shelter wall, counter, glass screen, benches, railings, lamps, pile spacing, barge freeboard, ramps, fenders, colors and lighting. Mooring and guide pile positions and heights are also estimates. Condition: the shelter follows January 2024 photos and the 2024 orthophoto. The operator announced replacement of the north piles with taller ones for February 2026. Removal of the seating island and wraparound wall was planned from April 2026 and a terminal expansion was announced in November 2025. No evidence of completion was found, so both shelter parts stay and no expansion is drawn. Left out: vessels, bike docks and esplanade furniture off the pier, all lettering, logos and screens. Sign panels are blank.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12280000137",
+      "use": "Plan outlines and elevation of the pier, walkway, open slot, gangways and three floating landings; position and orientation.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, City of New York 2024 orthophoto, level 20 around 40.7440, -73.9708. White round-ended canopy in panels, zigzag pipes over the open slot on its south side, striped paving, two large floats and one small float, yellow boarding ramps, four free-standing guide piles. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:East_34th_Street_Ferry_Landing_January_2024-2.jpg",
+      "terms": "reference-only",
+      "use": "South elevation in January 2024: six arch crests, five V-shaped pipe pairs, curved metal wall, timber counter, glass screen and timber piles."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:East_34th_Street_Ferry_Landing_January_2024-3.jpg",
+      "terms": "reference-only",
+      "use": "Sloping walkway with pale stripes, curb with small timber seats, open slot, mesh railings and dark underside with a round opening."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:East_34th_Street_Ferry_Landing_January_2024-5.jpg",
+      "terms": "reference-only",
+      "use": "Third slip: small steel float, tall steel mooring piles and railed gangway."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.archdaily.com/873704/east-34th-st-ferry-terminal-kennedy-and-violich-architecture",
+      "terms": "reference-only",
+      "use": "Completion in 2012, canopy end views, timber floor, perforated metal walls and night lighting."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.sbp.de/en/project/east-river-34th-street-ferry-terminal/",
+      "terms": "reference-only",
+      "use": "Two-layer membrane on steel arches and slender pipes, 450 square metres of membrane and integrated lighting."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/East_34th_Street_Ferry_Landing",
+      "terms": "reference-only",
+      "use": "Identity, pier between East 35th and 36th Streets, alternate names, separate south ramp, three slips and changes planned from April 2026."
+    },
+    {
+      "kind": "reference",
+      "url": "https://static.ferry.nyc/blog/upcoming-schedule-changes-beginning-monday-february-2/",
+      "terms": "reference-only",
+      "use": "Notice of work from February 2 to about February 16, 2026 to replace the north marine piles with taller ones, and three available slips."
+    }
+  ]
+}
