@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "id": "monterrey/embarcadero-museos",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Local placement study on the museum side of the western turning basin. The 2017 survey falls from approximately 524 to 519 m on the east side of the water. Adapt the top to the shared museum apron at 525.46 m, with a 519.56 m boarding level over the trial 519 m pool. Two flights, landing, queue rails, wall lights and a single open launch are original estimates. The precise mooring, stair dimensions and present boarding arrangements are unresolved. Requires the adjoining terrace and special terrain.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3S, gradient below the Plaza de los 400 Años on the museum bank.",
+      "use": "Locate the slope and estimate the walk, upper deck edge and turning pool extent from elevation sections.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19sia 10720 at the western channel head.",
+      "use": "Constrain quay and static boat to the western turning pool and adjacent promenade.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://festivalsantalucia.gob.mx/paseo-santa-lucia/",
+      "use": "Festival Internacional de Santa Lucía. Confirms service to the museum. Appearance of the open-sided white launch with a curved green roof."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.parquefundidora.org/wp-content/uploads/2026/08/paseo-santa-lucia-barco-explora-fuente-scaled.jpg",
+      "use": "Parque Fundidora. Evening end profile of the covered launch, low rails and light tubular roof braces. No graphic artwork included."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nl.gob.mx/sites/default/files/repositorio/Dependencias/Comisi%C3%B3n%20Estatal%20de%20Mejora%20Regulatoria/Convocatorias/2023/81_Manual_Procedimientos_Coordinaci%C3%B3n_Paseo_Santa_Luc%C3%ADa/manual_de_procedimiento_coordinacion_paseo_santa_lucia.pdf#page=48",
+      "use": "Gobierno de Nuevo León, Manual de Procedimientos Coordinación Paseo Santa Lucía. Terminal identity and sale of tickets at the museum."
+    }
+  ]
+}
