@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/77-fulton-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "77 Fulton Street, one tower of Southbridge Towers. The lot label 80 Gold Street belongs to the whole block, and the city address file gives that number to the lower building next door. Measured: the stepped plan and bearing follow the city footprint. Public USGS lidar gives the main roof 71.7 m above local ground, the bulkhead at 78.1 m, a 2.76 m floor spacing, the low joins at 14.2 m and 16.7 m, and the balcony bays on the playground side and both ends. The city's manual height of 255 ft agrees with the bulkhead. Estimated: the plaza side balcony bays mirror the measured side and agree with photographs. Balcony recess depth, window widths, brick and band colors, the parapet railing, pipe sizes and the ground floor entrance are judged by eye. The playground side recess is assumed to be blank brick. Permits list 27 stories, while the measured spacing fits 26 levels above grade, so 26 are drawn. Lit rooms are an original deterministic pattern. No lettering is included. The straight-down preview was compared with the 2024 city orthophoto.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1090791, DOITT 1288033, BBL 1000940001",
+      "use": "Site, bearing, stepped outline, end projections, low joins, roof height and replacement position. Neighbors BIN 1083353, 1083354 and 1083347 checked for shared edges.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000940001",
+      "use": "Lot address 80 GOLD STREET, year 1971 and 11 buildings on the lot, to resolve the building identity.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "ept/NY_NewYorkCity, returns within 75 m of the site origin, all octree depths",
+      "use": "Main roof, parapet and bulkhead levels, floor spacing, balcony positions and projection, low join heights, local ground.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://geosearch.planninglabs.nyc/v2/search?text=77%20Fulton%20Street%20Manhattan",
+      "terms": "reference-only",
+      "use": "City address lookup, version 26d: 77 Fulton Street is BIN 1090791, 80 Gold Street is BIN 1083354 and 90 Gold Street is BIN 1083355."
+    },
+    {
+      "kind": "reference",
+      "url": "https://data.cityofnewyork.us/resource/w9ak-ipjd.json?bin=1090791",
+      "terms": "reference-only",
+      "use": "DOB job M00738833-I1, 77 Fulton Street: 27 stories, 238 ft, 336 dwellings, facade work signed off December 2023."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC overhead photograph, 2024 flight year, exact day not stated. Two offset roof blocks, central bulkhead with a smaller enclosure to its southeast, paired roof pipes, small hatches, pale parapet line, low shop building against the south side, plaza to the southwest and playground to the northeast."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Southbridge_Towers_(WTM_by_official-ly_cool_068).jpg",
+      "terms": "reference-only",
+      "use": "Fulton Street side: brown brick, pale floor bands, two balcony stacks per wing, dark panels below windows and the windowed center recess."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Southbridge_Towers_004.jpg",
+      "terms": "reference-only",
+      "use": "Sister tower in the complex: end balcony pairs, blank center recess, roof railing and bulkhead character."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/Southbridge_Towers",
+      "terms": "reference-only",
+      "use": "Complex of four 27-story towers and five six-story buildings, designed by Kelly & Gruzen, completed 1971."
+    }
+  ]
+}
