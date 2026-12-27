@@ -77920,8 +77920,8 @@
    "otherInputs": []
   },
   {
-   "id": "new-york/north-5th-street-pier",
    "audited": "2026-12-26",
+   "id": "new-york/north-5th-street-pier",
    "name": "North 5th Street Pier",
    "description": "North 5th Street Pier and Park on the Williamsburg waterfront: the timber pier and curved boardwalk, the long diagonal pier, the short pier with synthetic lawn panels, the ferry landing and the park between them. It replaces no building and leaves the neighboring towers to their own models. Measured: outlines of the piers, bulkhead, gangway and landing, the park boundary and tree positions come from city survey data. Survey deck heights are about 2.35 m for the boardwalk and 3.2 m for the diagonal pier. They are drawn at 1.5 m and 2.45 m because the map's shore is flatter than the real one, which keeps the decks level with the park and their relative order. Estimated from photos and the overhead view: railings, lamps, benches, tables, pile spacing, plank rhythm, lawn and planting shapes, ramps, the steps of the lawn panels, colors, night lighting and the gangway slope. Tree heights are estimated from recorded trunk size. The docked boat is a plain generic passenger ferry, and the mooring piles are placed by eye. Left out: Crescendo, Mark Gibian's steel shade sculpture on the timber pier, because it is recent artwork. Signs and lettering are also left out. The low tower annex beside the boardwalk comes from the neighboring building, so the striped plaza there is only partly shown.",
    "checked": "2026-12-26",
@@ -88473,6 +88473,89 @@
    "files": {
     "landmarks/westin-times-square.bkm": "69f2b767133a5b3455d270736196eb35153caa97180d241413df301bd38c8946",
     "landmarks/westin-times-square-small.bkm": "8ca5b3ee34a1f2fc40af4f6b668896f40ea21e4943b71b6d17f16c7fe32f8dc6"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/whitney-museum",
+   "audited": "2026-12-26",
+   "name": "Whitney Museum of American Art",
+   "description": "99 Gansevoort Street. NYC footprint and 2017 lidar give an approximately 86 m long gallery front, east decks at 24.8, 32.1 and 38.7 m above local grade, clerestories near 47 m, north service roof around 50 m and plant to 56 m. The footprint record’s low roof does not describe the stepped building. Lobby recess, steel panel spacing, exterior stair runs, glazing, roof equipment details and sloped folds are estimates. Adjacent building and High Line left to the map.",
+   "checked": "2026-12-26",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 1256125, BIN 1089239",
+     "use": "Museum footprint, orientation and replacement of 3/-3_0/75. Low recorded roof excluded.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1006440005",
+     "use": "Owner, museum class and nine-story count including service space.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-lidar",
+     "record": "NOAA Digital Coast 9306, 20170504_980207.copc.laz, EPSG:6347 within 65 m of 583680.85, 4510322.10",
+     "use": "Ground, roof levels, setbacks and plant. 2017 survey, unsuitable for critical use.",
+     "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/index.html",
+     "terms": "NOAA-9306",
+     "termsUrl": "https://www.fisheries.noaa.gov/inport/item/64728"
+    },
+    {
+     "kind": "reference",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "terms": "reference-only",
+     "use": "NYC Orthos 2024, City of New York, level 20 columns 308718–308723 rows 394139–394142. Parallel white roof monitors south of six fans, three descending east decks and separate lower roof northeast. Visual comparison only."
+    },
+    {
+     "kind": "reference",
+     "url": "https://whitney.org/about/our-building",
+     "terms": "reference-only",
+     "use": "Museum photos and account of High Line terraces, upper glazing and exposed flights."
+    },
+    {
+     "kind": "reference",
+     "url": "https://www.guidafinestra.it/media/153113389-8f88974c-542d-4dad-b6f8-e321042eb3a9.jpg",
+     "terms": "reference-only",
+     "use": "Two rows of punched office windows under the projection and vertical panel joints."
+    },
+    {
+     "kind": "reference",
+     "url": "https://www.artandobject.com/sites/default/files/styles/gallery_item/public/whitney-museum-american-art-november-2019.jpg?itok=Zxofqp2M",
+     "terms": "reference-only",
+     "use": "Southwest corner, setback lobby, long projecting river window and sloping gallery shell."
+    },
+    {
+     "kind": "reference",
+     "url": "https://media.architecturaldigest.com/photos/561555266a662058513500bd/master/w_1024%2Cc_limit/the-architects-eye-whitney-museum05.jpg",
+     "terms": "reference-only",
+     "use": "V supports below street canopy and recessed entry."
+    },
+    {
+     "kind": "reference",
+     "url": "https://whitneymedia.org/assets/image/648797/large_schenck_whitney_2014_09_17_dsc_9261.jpg",
+     "terms": "reference-only",
+     "use": "Whitney construction photo, west-facing stacked windows and service tower."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/whitney-museum/model.py",
+   "recipeSha256": "ff3815d7f844a91813a5be662f25843a05accb3e693fd1e3d674cf8a02da84ec",
+   "files": {
+    "landmarks/whitney-museum.bkm": "3fd93d7ff10cbaeb7de3f47f1d3d43430324738c85d2d7857ca2637709e6bc08",
+    "landmarks/whitney-museum-small.bkm": "c432fa8be92611972da80eaeeec7ff0f0f6f35509a7a1062331145cee7551936"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -153086,7 +153169,7 @@
  },
  "live": {
   "date": "2026-12-26",
-  "cited": 681,
+  "cited": 682,
   "buildings": {
    "1000002": {
     "bin": "1000002",
@@ -155364,6 +155447,11 @@
     "bin": "1089237",
     "construction_year": "2017",
     "height_roof": "540"
+   },
+   "1089239": {
+    "bin": "1089239",
+    "construction_year": "2011",
+    "height_roof": "34.45"
    },
    "1089253": {
     "bin": "1089253",
