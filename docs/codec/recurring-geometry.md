@@ -12,7 +12,7 @@ The optional writer export is `pack_model_v3`. The two older writers remain byte
 
 ## Catalog results
 
-For release `d26b77f0c2556bc3` the three writers produced these totals including gzip fallbacks.
+For release `d26b77f0c2556bc3` we tested each writer on every input, including gzip fallbacks. The [release selection](architecture-reuse.md) keeps BL01 below 16 KiB, which brings the served total to 16,001,092 bytes.
 
 | Format | Served bytes | Gzip fallbacks | Files smaller than BL01 | Files larger than BL01 |
 | --- | ---: | ---: | ---: | ---: |

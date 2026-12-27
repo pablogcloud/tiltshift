@@ -1,6 +1,6 @@
 # Faster workers with the existing packed files
 
-The SDK, publisher and Rust training tools still use BL01 for landmarks and BK03 or BP03 for tiles. All three keep their original CRC-32 over the reconstructed bytes. A publisher can reuse the existing immutable folders.
+These measurements isolate the worker changes with BL01 landmarks and BK03 or BP03 tiles. All three keep their original CRC-32 over the reconstructed bytes. For the current mixed landmark selection and versioned folders, see the [catalog results](architecture-reuse.md) and [rollout guide](../integration/landmark-rollout.md).
 
 ## What changes
 
