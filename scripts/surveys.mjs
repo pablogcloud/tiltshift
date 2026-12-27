@@ -11,6 +11,7 @@ import {tmpdir} from 'node:os'
 import {extname,join} from 'node:path'
 import {fileURLToPath} from 'node:url'
 import {composeSurveyPreview} from './preview-surveys.mjs'
+import {blockManifest} from './model-blocks.mjs'
 import {FORMAT,MODELS,modeled,pack,tiled} from './pack.mjs'
 
 export const registry='site/ui/surveys.json'
@@ -36,7 +37,7 @@ async function walk(folder,at=''){
 
 /** Every file of one city under the address that its contents decide. The
  * smaller copies sit beside the originals. city.json comes last. */
-export async function prepare(id,folder,{pack:shrink=pack}={}){
+export async function prepare(id,folder,{pack:shrink=pack,blockCache='.cache/survey-blocks'}={}){
   const names=(await walk(folder)).sort(),files=new Map(),small=new Map()
   if(!names.includes('city.json')||!names.includes('source.json'))throw Error('Incomplete survey '+id)
   for(const name of names)if(!types[extname(name)])throw Error('Unexpected file '+id+'/'+name)
@@ -58,6 +59,10 @@ export async function prepare(id,folder,{pack:shrink=pack}={}){
   if(odd.length)throw Error('Could not pack '+odd[0])
   const store={folders:['./'],packed:{format:FORMAT,folders:['../k/'+id+'/']},models:{format:MODELS,folders:['../l/'+id+'/']}}
   files.set('city.json',Buffer.concat([Buffer.from('{"store":'+JSON.stringify(store)+','),manifest.subarray(1)]))
+  if(landmarks.length>=96&&process.env.TILTSHIFT_MODEL_BLOCKS!=='0'){
+    const bytes=await blockManifest(files.get('city.json'),null,null,{survey:{files,small},cache:blockCache})
+    files.set('city.json',bytes)
+  }
   const out=[...names.map(n=>[id+'/'+n,files.get(n)]),...small].sort((a,b)=>a[0]<b[0]?-1:1)
   const digest=createHash('sha256').update('survey 1\0')
   for(const [name,data] of out)digest.update(name+'\0'+data.length+'\0').update(data)
@@ -82,7 +87,7 @@ export async function upload({base,files},{put,read}){
     await same(last)
     return false
   }
-  await pool(rest,96,([name,data])=>put(base+name,data,types[extname(name)],forever))
+  await pool(rest,96,([name,data])=>put(base+name,data,extname(name)==='.bin'?'application/octet-stream':types[extname(name)],forever))
   await pool(rest,96,same)
   await put(base+last[0],last[1],types['.json'],forever)
   await same(last)

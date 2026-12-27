@@ -196,9 +196,11 @@ jobs:
       - if: needs.plan.outputs.kind == 'code' && needs.plan.outputs.delivery_key
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         continue-on-error: true
-        with:
+        with: &saveDelivery
           name: ${{ needs.plan.outputs.delivery_key }}
-          path: .cache/http/*.br
+          path: |
+            .cache/http/*.br
+            .cache/http/model-blocks-*.mb
           include-hidden-files: true
           overwrite: true
           compression-level: 0
@@ -330,6 +332,13 @@ jobs:
           AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+
+      # A model stage can change a neighborhood without a code build.
+      # Carry its validated delivery files forward to the next fresh runner.
+      - if: needs.plan.outputs.kind == 'model' && needs.plan.outputs.delivery_key && hashFiles('.cache/http/model-blocks-*.mb') != ''
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        continue-on-error: true
+        with: *saveDelivery
 
       # This job runs scripts from main. The proposed source stays in Git.
       - if: needs.plan.outputs.kind == 'code'

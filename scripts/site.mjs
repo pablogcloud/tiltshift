@@ -83,7 +83,7 @@ export async function nearby(out,found,first){
   for(const name of names){
     const bytes=blocks.get(name)??await readFile('tiles/'+name)
     let data=served(found,name,bytes)
-    if(name==='new-york/city.json'&&process.env.TILTSHIFT_MODEL_BLOCKS!=='0'){
+    if(name.endsWith('/city.json')&&process.env.TILTSHIFT_MODEL_BLOCKS!=='0'){
       data=await blockManifest(data,found,out)
     }
     const url=base+(/\.json$/.test(name)?pin.id+'/'+name:placed(found,name))
