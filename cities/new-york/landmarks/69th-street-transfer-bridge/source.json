@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/69th-street-transfer-bridge",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of the 1911 New York Central float bridge at West 69th Street, listed on the National Register as 03000577. Classified USGS lidar returns flown in spring 2014 set the site, 3.9 degree bearing, gantry plan (about 4.6 by 18 m), machinery house roof (eaves near 16.7 m and ridge 17.5 m NAVD88), four roof posts (to 19.3 m), operator's cab, three girder lines (tops 4.1 to 4.4 m, about 32 m long with the river tails) and remaining timber piles. Model heights add 0.5 m because the surveyed river surface was near -0.5 m. The city's pier file has no polygon for the bridge and the building file returned no footprint for it, so no mask is used. Colors, cladding and windows follow reports of the restoration as it stood in September 2026: netting gone, steel repainted, house reclad and new windows fitted. Work was not reported complete, so the final finish may differ. Estimated: lattice panel count, bracing sizes, hoist beams and sheaves, stair, cab height, floor ties and struts, pile spacing, post survival after restoration, and the low tower lighting, which is planned but not confirmed as installed. Work barges, the lost railroad sign and all lettering are omitted. The separate ruined float bridges immediately south are outside this object.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT, points within 110 m of 40.7790 N, 73.9896 W",
+      "use": "Site, bearing, plan extents and heights of the gantry, house, posts, cab, girders and piles; river surface.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead photo inspected. NYC 2024 orthoimagery, exact flight date not given in the service. Narrow gantry roof over the river end, cab at the southwest corner, three parallel girders with open floors, three shore bearings, fender on the north, and two separate ruined bridges to the south. Not traced or measured."
+    },
+    {
+      "kind": "reference",
+      "url": "https://northriver.blog/2026/09/20/north-river-pelican/",
+      "terms": "reference-only",
+      "use": "September 2026 condition. New paint on most exposures, reclad control house, new windows, red-brown finish, work still under way."
+    },
+    {
+      "kind": "reference",
+      "url": "https://northriver.blog/2025/07/07/peeling-back-layers/",
+      "terms": "reference-only",
+      "use": "Netting and non-historic sheet metal removed in July 2025."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.westsiderag.com/2024/10/24/refresh-in-store-for-historic-rail-structure-in-riverside-park-south",
+      "terms": "reference-only",
+      "use": "Two steel towers, machinery house, plate girders, restoration scope and planned tower lighting. View from the south."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.westsiderag.com/2025/08/25/monday-bulletin-updates-on-the-69th-street-transfer-bridge-the-columbus-circle-escalators-and-the-center-at-west-park-plus-zabars-inspires-a-sneaker-update",
+      "terms": "reference-only",
+      "use": "Work began in June 2025. X bracing, riveted flanges and cross struts."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.lisaltzman.com/69th-transfer-bridge",
+      "terms": "reference-only",
+      "use": "General arrangement, window count, hoist beams, rounded girder ends, stair and cab."
+    },
+    {
+      "kind": "reference",
+      "url": "https://riversideparknyc.org/parks/transfer-bridge-gantry/",
+      "terms": "reference-only",
+      "use": "Identity, park location and the view from the northeast."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/New_York_Central_Railroad_69th_Street_Transfer_Bridge",
+      "terms": "reference-only",
+      "use": "Name, 1911 date, designer James B. French, two independent decks and register number."
+    }
+  ]
+}
