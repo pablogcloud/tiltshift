@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "monterrey/cytrus",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Full office tower and the section of the retail base supporting it. The surrounding open-air gallery, adjoining bridges, hotel and lower Mentha block are outside the tower lot. Surveyed heights are approximately 50, 54 and 58 m plus a 61.6 m roof headhouse. Roble frontage faces north. The outline has a bow to the west, a narrow folded section on the east and a recessed south core. Approximate the glazing subdivisions, roof grille, lobby doors, private internal links and night occupancy. No close view of the rear entrance was available.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "DENUE IDs 12316005, 11722232 and 7872929 identify the shared Roble 660 frontage of Torre Cytrus. Distinguish 11775488 at Paseo Olmos, the hotel farther east and the lower Mentha building to the south.",
+      "use": "Identify this property and distinguish access from the measured roof.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 at -100.3569167, 25.6496643. Select the isolated 40 m component immediately north of the shorter office slab. Its east-west envelope measures 48.5 × 40.5 m. At 51 and 56 m the north wall recedes to stepped roof terraces. At 60 m isolate the 11 × 10.5 m machinery cap near the high plate center. Check the gallery edge at 14 and 20 m.",
+      "use": "Surface in the local 1.5 m height difference for massing, angle and placement.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 at -100.3569167, 25.6496643. Select the isolated 40 m component immediately north of the shorter office slab. Its east-west envelope measures 48.5 × 40.5 m. At 51 and 56 m the north wall recedes to stepped roof terraces. At 60 m isolate the 11 × 10.5 m machinery cap near the high plate center. Check the gallery edge at 14 and 20 m.",
+      "use": "Terrain in the local 1.5 m height difference for massing, angle and placement.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.odg.com.mx/contacto",
+      "use": "One Development Group identifies its office on floor 11 of Torre Cytrus at Roble 660."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.ctfassets.net/fef7udrdl2no/3PTIrW79ta5pJbYA5PxvwC/544b71b06b6a21c2400658de6e441b1f/arboleda__1___2_.jpg",
+      "use": "One Development Group, Arboleda district aerial, photographer and date unspecified. At right beyond the hotel is the lighter striped office tower with the curved western corner, a notch in the side glass, two setbacks and a pale roof screen."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://framerusercontent.com/images/8I8s5da9ZEHRcM2B8IslmqrzE.jpg",
+      "use": "CREO, Arboleda portfolio, photographer and date unspecified. Front and east elevations of the striped office building just west of the hotel. Pale apron bands, projecting vertical mullions and darkened horizontal glass."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://transparencia.sanpedro.gob.mx/documentosTransparenciaLinks/5306/600anexo_45150_34149.pdf#page=55",
+      "use": "San Pedro Garza García, Secretaría de Desarrollo Urbano, JAFG-SDU-442/2024 p. 55. Office schedule for Cytrus, including a series of 1,753 m² plates and a smaller penthouse level."
+    }
+  ]
+}
