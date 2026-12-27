@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "new-york/pier-59",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Pier 59 at Chelsea Piers, the golf range pier: deck, turf range, net towers and the tee building, ending at the shared headhouse line. Measured: the deck outline comes from the city pier record. The 2017 lidar gives the deck at about 2 m above sea level, twelve net towers with a truss at 49.2 m and small lamps near 49.7 m, the net lines, four tee levels at 2.2, 5.9, 10 and 13.8 m, a canopy at 17.8 m and a roof ridge at 23.75 m. Heights are drawn above the map's river surface. Estimated from photos and the overhead view: tower width and lattice, net sag, cable spacing, the smaller target greens, side wall bays and windows, roof unit shapes, railings, lamps, tee divisions, colors and night lighting. The side walks slope to 0.3 m beside the tee building to meet the map's lower esplanade. Small curbs seat roof units that the map still draws from the headhouse record. The shared headhouse, floating docks, marina and boats stay with the map. Distance numbers, signs and lettering are left out.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12280000128.0",
+      "use": "Pier deck outline, rounded west end and deck elevation of 5.57 ft.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012256, DOITT 941887",
+      "use": "Outline of the tee building on the pier and the line of the shared headhouse.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-lidar",
+      "record": "NOAA Digital Coast 9306, 20170504_980210.copc.laz, EPSG:6347 within 110 m of the pier centre",
+      "use": "Net towers, top truss, net lines, turf and deck heights and the tee building roof profile. 2017 survey, unsuitable for critical use.",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/index.html",
+      "terms": "NOAA-9306",
+      "termsUrl": "https://www.fisheries.noaa.gov/inport/item/64728"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 12280000128.0",
+      "use": "Pier deck outline, rounded west end and deck elevation of 5.57 ft.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012256, DOITT 941887",
+      "use": "Outline of the tee building on the pier and the line of the shared headhouse.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-lidar",
+      "record": "NOAA Digital Coast 9306, 20170504_980210.copc.laz, EPSG:6347 within 110 m of the pier centre",
+      "use": "Net towers, top truss, net lines, turf and deck heights and tee building roof profile. 2017 survey, unsuitable for critical use.",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/index.html",
+      "terms": "NOAA-9306",
+      "termsUrl": "https://www.fisheries.noaa.gov/inport/item/64728"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, City of New York 2024 orthophoto, level 20 columns 308712-308722 rows 394115-394121: twelve towers, scalloped teal nets, target greens, green perimeter walk, dark gabled tee building roof with lower side roofs and scattered roof units. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Chelsea_Piers_driving_range.JPG",
+      "terms": "reference-only",
+      "use": "August 2010 view from the south: square lattice towers with cranked heads, top truss, hanging cables between towers and pale railings. Red wraps on the lower legs are absent from newer photos."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.chelseapiers.com/golfclub-chelsea",
+      "terms": "reference-only",
+      "use": "Current operation as the golf club, 52 weather-protected stalls on four floors. Page photos show dark lattice towers, sheer green nets, target greens and blue stall dividers."
+    }
+  ]
+}
