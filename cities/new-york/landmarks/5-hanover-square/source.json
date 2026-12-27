@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "new-york/5-hanover-square",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "5 Hanover Square, an office building from 1962 first known as 66 Beaver Street. Measured from NYC data: street outline, setbacks at 29.7, 61.4 and 80.3 m, 92.2 m machine-room roof, shafts and cooling tower position. PLUTO lists 24 floors and the leasing pages 25. The model has 25 (two glazed floors and 23 brick storeys at an estimated 3.135 m pitch), which meets each surveyed setback. South bays were counted in photos. East bays were judged from an angled photo. The north front, service doors, parapet heights, fin depth, small roof equipment and colors are estimates. The west party wall is left plain. Fascia panels are blank and the flags are left out.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1000832, DOITT 795161",
+      "use": "Site, street outline, 300.46 ft roof height, 1962 construction year and replacement position.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 795161",
+      "use": "Roof-plane outlines and heights for the 29.7, 61.4 and 80.3 m setbacks, shafts, plant and machine room, read from the shipped city tile 3/-3_-8, building 26.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1000287502",
+      "use": "Address, 24 floors, one building and 1962 year built.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-cooling",
+      "record": "source_id 1212001722, BIN 1000832",
+      "use": "Cooling tower outline.",
+      "url": "https://data.cityofnewyork.us/d/x748-37q7",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC 2024 orthophoto, exact capture date not stated. Overhead check of the pale ribbed machine-room roof with its slatted vent, twin-fan cooling tower to the west, tan upper roof, red terraces on the south and east, and the abutting building to the west. Visual facts only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer",
+      "use": "NYC orthophoto captured April 14 to May 2, 2018. Clearer check of the red terraces, white parapets, north setback and twin-fan cooling tower. Visual facts only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cimgroup.propertycapsule.com/p/commercial-real-estate-listings/New+York-NY-10004/5hanoversquare",
+      "use": "Owner's leasing page and exterior photos. 66 Beaver Street as the 1962 name, 2012 renovation with a two-storey glass base, white brick spandrels, dark projecting fins, 14 south bays, 17 lower storeys, plain machine-room wall and central lobby. Visual facts only."
+    }
+  ]
+}
