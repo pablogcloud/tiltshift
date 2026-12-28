@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "monterrey/auditorio-san-pedro",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Complete municipal theater with its single sloping slab, panel walls, corner undercroft, glazed vestibule, side access truss, stage entrance and sunken court. Local retaining walls and stairs compress the drop to the flat SDK site. The recess depth, service openings, plaza extents, rail and panel rhythms and understated night lighting are artistic estimates. Only the plain wall plaque is represented. No lettering or crest. The public street and parking rows are outside the model.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m FID 37463 CVEGEO 1901900010488033, 19sip FID 5256 Auditorio San Pedro. Theater point falls at (−16.1,−28.0) on the plaza side. 19sip 5308 is a well. Manuel J. Santos axes 19e 103474 and 104006 clear the site.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "DENUE ID 3020569 Auditorio San Pedro, Manuel J. Santos. Approximately 57 m south of the measured upper roof. Venue identity only.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.38229474, 25.66668158 WGS84. In a 68 m radius search, isolate the square 8–12 m height contours. With local x 26.565 degrees clockwise from east, fit the surface over the central 32 m. Its datum plane is approximately 618.83 − 0.144x + 0.145y metres, over median ground at 599.4 m.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Infer the 43 m envelope, surveyed center, orientation and 11.54° diagonal roof fall. The 24.8 m peak on the smoothed surface extrapolates to roughly 25.5 m at the high corner.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.38229474, 25.66668158 WGS84. In a 68 m radius search, isolate the square 8–12 m height contours. With local x 26.565 degrees clockwise from east, fit the surface over the central 32 m. Its datum plane is approximately 618.83 − 0.144x + 0.145y metres, over median ground at 599.4 m.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Infer the 43 m envelope, surveyed center, orientation and 11.54° diagonal roof fall. The 24.8 m peak on the smoothed surface extrapolates to roughly 25.5 m at the high corner.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c25c4",
+      "record": "G14C25C4 MDS 5 m · -100.38229474, 25.66668158. Independently isolate the 16 m return near the fitted center. Over the central 32 m fit a plane with gradients approximately −0.126 and +0.138. Its 10.6 degree fall confirms the newer survey and the high corner.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404307_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C25C4, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c25c4",
+      "record": "G14C25C4 MDT 5 m · -100.38229474, 25.66668158. Independently isolate the 16 m return near the fitted center. Over the central 32 m fit a plane with gradients approximately −0.126 and +0.138. Its 10.6 degree fall confirms the newer survey and the high corner.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404321_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C25C4, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.gob.mx/ficha.php?disciplina=&table=auditorio&table_id=385",
+      "use": "Secretaría de Cultura, Sistema de Información Cultural. Venue record and text only. Opened 10 October 1982. Italian stage with 20 m to the grid and 7 × 3.5 m scenery opening. Exclude embedded map and icons."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://proyecto2uvm.weebly.com/uploads/8/1/6/2/8162838/auditorio_san_pedro.pdf",
+      "use": "Albuerne Arquitectos, reproduced by Proyecto 2 UVM. Text only. The sunken arrival plaza buffers street noise. Radial seating, concrete frame, rough rendered block, prefabricated concrete over steel trusses and block paving."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://festivalsantalucia.gob.mx/auditorio-san-pedro/",
+      "use": "Festival Internacional de Santa Lucía · photograph uncredited. Variegated warm grey panels, white walls descending to a low dark entrance, slender piers, side truss and small roof-edge lights. Omit civic crest and lettering."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mexicoescultura.com/recinto/51889/auditorio-san-pedro.html",
+      "use": "México es Cultura · photograph uncredited. Light-struck solid wall and high corner above the treeline, with a dark return face."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://fermintellez.blogspot.com/2012/08/auditorio-san-pedro-ayer-y-hoy.html",
+      "use": "Fermín Téllez · oblique photograph uncredited. Exterior photos only. Single pale roof plane above a deep corner undercroft, broad paved stair court, lateral service gantry and retained grass banks. No embedded links, maps, tracing or image measurements."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305170",
+      "use": "INEGI. A square hall stands on a diagonal with open ground separating it from the parking rows on the river side. Qualitative observation only. No tracing or image measurements."
+    }
+  ]
+}

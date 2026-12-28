@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "id": "monterrey/colegio-civil",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "The cultural center faces the square to the east. The INEGI 2017 contours contract consistently from 86 by 59 m at 4 m to 84 by 56 m at 8 m. Their center agrees across the three thresholds. The historical 84.70 m by 55 m phase gives a scale check. The central hall reaches about 16 m above grade, compared with 11 to 12 m for the main roofs. Historic INEGI photography shows parallel light roof sections within a red perimeter. Both surveys show two lower strips to either side of the Aula Magna. Glazed courts occupy the flanking pale roof sections. Their vault profiles, small court openings, service roofs and west openings are estimates. A current permitted vertical view was not found in the INEGI or Commons searches. Excludes lettering, flags and emblems.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m block 1903900011686034. 19e Washington and 5 de Mayo flank the short ends and the Colegio Civil axis approaches the plaza between them.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 2970229 Archivo de Preparatoria 1 on Washington. Only used to check the historic educational block. The marker near the plaza is outside the principal roof.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.31594636, 25.6741636 WGS84. Identify the 85 by 58 m roof on the west side of Plaza Colegio Civil. In a 96 by 68 m rectangle aligned with Washington and 5 de Mayo inspect 4, 6 and 8 m contours. Lower returns within the perimeter mark the inner court zones. A rise above 14 m lies in the central rear hall.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Estimate the recovered main building envelope, east-facing entrance and central hall. Distinguish the plaza and underground parking from above-ground massing.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.31594636, 25.6741636 WGS84. Identify the 85 by 58 m roof on the west side of Plaza Colegio Civil. In a 96 by 68 m rectangle aligned with Washington and 5 de Mayo inspect 4, 6 and 8 m contours. Lower returns within the perimeter mark the inner court zones. A rise above 14 m lies in the central rear hall.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Estimate the recovered main building envelope, east-facing entrance and central hall. Distinguish the plaza and underground parking from above-ground massing.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.31594636, 25.6741636. Use 2007 roof returns in the central part of the block bounded by Washington and 5 de Mayo. The older 14.7 m maximum behind the center of the main front agrees with the raised hall, unlike the lower 10 to 12 m wings.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.31594636, 25.6741636. Use 2007 roof returns in the central part of the block bounded by Washington and 5 de Mayo. The older 14.7 m maximum behind the center of the main front agrees with the raised hall, unlike the lower 10 to 12 m wings.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cultura.uanl.mx/nuestra-sede/",
+      "use": "Universidad Autónoma de Nuevo León. Building expansion, rehabilitation and present role of the cultural center. Names glazed north and south patios and identifies the 1957 stage machinery."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cultura.uanl.mx/centro-cultural/colegio-civil-centro-cultural-universitario/",
+      "use": "Universidad Autónoma de Nuevo León. Address, historic complex and Aula Magna."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://humanitas.uanl.mx/index.php/ah/es/article/download/529/448/1040",
+      "use": "Humanitas, UANL. Historic principal dimensions and changes at the west side. Text only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cultura.uanl.mx/wp-content/uploads/2025/04/colegio_civil1-1.jpg",
+      "use": "Cultura UANL, 2025 publication. Restored east elevation with two circular openings, bracketed balcony and two secondary doors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=centro_cultural&table_id=1682",
+      "use": "Secretaría de Cultura. North and south glazed courts and current facilities. Text only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=monumento_icahe&table_id=1533",
+      "use": "Secretaría de Cultura, SIC. Ceremonial portal, twisted shafts, balcony and stepped pediment in the catalog photograph. No linked map data used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Colegio_Civil_-_Fachada.jpg",
+      "use": "LABNL Lab Cultural Ciudadano, 2008. Restored east façade, three ornamented portals, small upper windows and light walls."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI, historical colour orthophoto G14C26A3, catalogued October 2007 with earlier dates in ancillary metadata. Two long pale roof sections and an east plaza separated from the main block. The flight date is close to the renovation. Visual check only."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "id": "monterrey/bibliotec",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Biblioteca del Tecnológico de Monterrey, Campus Monterrey, opened 2017. The cantilevered glass box raises five levels above a ground floor split by an open plaza. Two masks represent the occupied glazed enclosures under the projecting floors. Estimate the outer envelope at 74 × 47 m, with a 25.5 m deck and rooftop services reaching 31 m. A rectangular opening originally exposed the crossing stairs. The 2019 La Hoja canopy uses the later roof appearance without its printed artwork. Exclude the memorial, signs, paths and separate classrooms. The side walls below the overhangs, stair arrangement, truss depth, service enclosures, evening lighting and exact recesses are approximations.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m FID 86937, CVEGEO 1903900012010005. Locate the building on the campus block. Exclude general campus service point 19sip FID 11879 from the center fit.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.28992056, 25.65037461 WGS84. Within 55 m at the east end of the historic campus spine, select the roof plateau over 24.5 m. Identify its 25.4 m deck, the central return around 19 m and the small northeast summit at 31 m. Stereo input 2 February 2017, before opening.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Confirm the alignment and estimate roof and service enclosure heights above nearly level ground. The high side of a 22 m contour spans 75 m along the east–west axis. A small 30 m return projecting south falls outside the completed rectangle and is excluded.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.28992056, 25.65037461 WGS84. Within 55 m at the east end of the historic campus spine, select the roof plateau over 24.5 m. Identify its 25.4 m deck, the central return around 19 m and the small northeast summit at 31 m. Stereo input 2 February 2017, before opening.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Confirm the alignment and estimate roof and service enclosure heights above nearly level ground. The high side of a 22 m contour spans 75 m along the east–west axis. A small 30 m return projecting south falls outside the completed rectangle and is excluded.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.28992056, 25.65037461. At 0.45 presence within 55 m, identify the 74.5 × 48 m rectangle at 17 and 22 m east of CETEC, between the two narrower bands of classrooms.",
+      "use": "Use the completed outline and center about 2.6 m east of the chosen origin to reconcile the 2017 survey. Discard the estimated median 35.5 m height because it exceeds even the higher 2017 rooftop services.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tec.mx/es/monterrey?page=1",
+      "use": "Tecnológico de Monterrey. Official campus address. Only the text was consulted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://conecta.tec.mx/es/noticias/monterrey/educacion/inauguran-la-nueva-biblioteca-del-tecnologico-de-monterrey",
+      "use": "Lorena Morales, Tecnológico de Monterrey, 22 August 2017, image uncredited. Six levels, 17,300 m², 18 and 9 m cantilevers. The daytime corner view shows cool blue green glass, bright blades, a terrace cut into the eastern end and a wood soffit with inset lights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://conecta.tec.mx/es/noticias/monterrey/institucion/impacta-y-trasciende-en-el-presente-la-bibliotec-del-futuro",
+      "use": "Tecnológico de Monterrey. Operating history after inauguration."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.rdlparquitectos.com/es/proyectos/biblioteca-tec-de-monterrey/",
+      "use": "RDLP Arquitectos, photographs The Raws and Jorge Taboada. The plaza runs beneath the short façade. Vertical fins tighten over double-height glazed bays with diagonal steelwork. The cafe extends to the northeast corner at grade below a single upper wall. Broad dark spandrels, line lights under the cantilevers and a two-level southeast terrace. Ignore signage and sculpture."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.sasaki.com/projects/tecnologico-de-monterrey-new-main-library/",
+      "use": "Sasaki, photography by Jorge Taboada and Paco Alvarez. The east opening overlooks the garden and the Cerro de la Silla. West approach across the memorial plaza. A top-down shot of the courtyard before its cover shows bridges turning back over a lower flight, fins on one gallery and pale railings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.sasaki.com/voices/monterrey-tec-library-and-pavilion-open/",
+      "use": "Sasaki, 2017, image uncredited. Faceted lines of warm light in a white plaza soffit. Clear lobby below, blue-green spandrels and diagonal bracing on the upper floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://divisare.com/projects/451149-fgp-atelier-rafael-gamo-la-hoja",
+      "use": "FGP Atelier, Divisare, 25 November 2021. The architect describes ten steel trusses with varying peaks and a diagonal spine. Exclude the printed surface pattern."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.wernersobek.com/news/membrane-structure-in-mexico/",
+      "use": "Werner Sobek AG, photo uncredited. Roughly 630 m² of translucent membrane on steel trusses. The top-down evening photo shows perimeter light points, dark slender lines converging on the ridge and the offset stair decks below."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://interiordesign.net/projects/fgp-atelier-s-oversize-skylight-for-a-mexico-university-library-sparks-wonder/",
+      "use": "Interior Design, photograph courtesy of FGP Atelier, 2020. Completed daytime overhead view shows a white outer roof with darker service strips, two opposing service housings and a broad skewed canopy above the court. Use only the final photo. Early renderings and the surface artwork are excluded."
+    }
+  ]
+}

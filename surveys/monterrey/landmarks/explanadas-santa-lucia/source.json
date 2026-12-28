@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "id": "monterrey/explanadas-santa-lucia",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Two civic aprons meeting the upper promenade. Subtract the existing building lots and street widths. The middle connection follows the bare strip of the surface survey and is interrupted at the streets. Paving courses, planters, benches and the joint spacing are design estimates. No reproduction of public artworks. Check levels at Dr. Coss before publication. The paired luminaires and seat planters are an original layout on the surveyed pedestrian areas. Confirm the current path furniture and trees before release.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-topo-g14c26-2021",
+      "record": "G14C26 area_publica_a 8544840 and 8545347.",
+      "use": "Limits of the two plazas.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_50_000/889463855613_s.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Conjunto de Datos Vectoriales de Información Topográfica G14C26 (Monterrey) Escala 1:50 000, 2021. Adapted by Tiltshift for regional map context. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19e road lines at Dr. Coss and 19sia 10720.",
+      "use": "Keep the carriageways and basin clear.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3S between Palacio de Gobierno and the museums.",
+      "use": "Check the open east–west approach and mask the masonry.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cienciauanl.uanl.mx/los-museos-en-el-museo-arquitectonico-de-la-gran-plaza-de-monterrey/",
+      "use": "Civic axis, plazas and the museum ensemble."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.3museos.com/renta-de-espacios/",
+      "use": "Institutional account of the forecourt and water setting."
+    }
+  ]
+}

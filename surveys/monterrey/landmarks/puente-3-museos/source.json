@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "monterrey/puente-3-museos",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Working connection between the individually surveyed thresholds of Museo del Noreste and Museo de Historia Mexicana. The 2017 surface does not resolve the span. This oblique fit joins the two existing model doors with a ruled deck on their shared provisional terrace. The canal-facing retaining walls are provisional extensions beneath the two existing buildings. Its absolute alignment, soffit clearance and vertical datum require confirmation. Original estimates of steel bracing, roof, mullions and lighting. Keep local until the water level and entrances are reconciled. The north strip aligns with the modeled landing and leaves a 4.58 to 5.5 m lower terrace. Recessed entrances, parapets, seating and lighting are estimates.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3S, museum roof edges on opposite banks, 2017.",
+      "use": "Use original estimates of the façade positions from the two museum surveys to align the ends.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19sia 10720, western basin.",
+      "use": "Check crossing relative to the water.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.3museos.com/renta-de-espacios/",
+      "use": "Institution confirms the two museums are joined across the canal."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.salinaslasheras.com/project/mune",
+      "use": "Architect’s oblique view of the glazed walkway at dusk. Interpret dark chord trusses and warm interior light."
+    }
+  ]
+}

@@ -4,7 +4,7 @@
 
 ## Bundled maps
 
-The example packs use government data and original geometry. Their build does not need a commercial map subscription or an OpenStreetMap extract. Public-domain inputs, local open data terms and third-party notices remain separate from MIT.
+The pinned example packs use government data and original geometry. The separately hosted Monterrey survey also uses the OpenStreetMap extracts described below. Public-domain inputs, local open data terms and third-party notices remain separate from MIT.
 
 * **Globe imagery** · NASA Earth Observatory. [Blue Marble Next Generation](https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/) by Reto Stöckli, NASA Goddard Space Flight Center, January and July 2004. [Black Marble 2016](https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/) by Joshua Stevens using Suomi NPP VIIRS data from Miguel Román, NASA Goddard Space Flight Center. Tiltshift blended, recolored, shaded and tiled the imagery and added a glow to the lights. Keep the source credit. See [NASA’s use guidelines](https://science.nasa.gov/earth/faq/). No endorsement is implied.
 * **Globe relief** · NOAA National Centers for Environmental Information. 2022. [ETOPO 2022 15 Arc-Second Global Relief Model](https://doi.org/10.25921/fd45-gt74). NOAA National Centers for Environmental Information. Accessed 23 December 2026. Tiltshift used the 60 arc-second surface grid for terrain shading and ocean colors. [CC0 1.0 and citation](https://www.ncei.noaa.gov/metadata/geoportal/rest/metadata/item/gov.noaa.ngdc.mgg.dem%3Aetopo_2022/html).
@@ -23,6 +23,10 @@ The example packs use government data and original geometry. Their build does no
 
 * **Monterrey metropolitan area** · Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León, Directorio Estadístico Nacional de Unidades Económicas, noviembre 2026, and Modelos Digitales de Elevación de superficie y terreno a 1.5 m (2016 and 2017 imagery, 2020, 2021 and 2026 editions) and 5 m LiDAR (2007 and 2008 observations, 2011 and 2012 editions). Station names and facility checks also use the 2021 topographic vector datasets G14C15 and G14C27 at 1:50,000. Under the [INEGI terms of use](https://www.inegi.org.mx/inegi/terminos.html), preserve credits and retain metadata with copies of the inputs. Tiltshift contributors matched sites, projected block records and compared surface and terrain to estimate position, orientation and simplified building measurements. These interpretations are independent of INEGI and imply no official endorsement. See individual source records for the exact products and selections.
 
+* **Monterrey, regional terrain and transport** · Fuente: INEGI, Continuo de Elevaciones Mexicano 3.0, Nuevo León and Coahuila, 15 m. Tiltshift reprojected, mosaicked and resampled the relief for display. The regional survey also registers the [Red Nacional de Caminos 2025](https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=794551163030) and uses the Conjunto de Datos Vectoriales de Información Topográfica at 1:50,000 for parks, water and public spaces. Sheets G14C16, G14C25 and G14C36 are from 2019, G14C15, G14C26 and G14C27 from 2021, and G14C17 from 2022. [INEGI terms](https://www.inegi.org.mx/inegi/terminos.html) apply. The selection, reprojection and simplification of features are Tiltshift’s work.
+
+* **Monterrey, regional buildings** · Google Research, [Open Buildings v3](https://sites.research.google/gr/open-buildings/), S2 tile 867, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Tiltshift filtered, reprojected and simplified predicted footprints, then combined them with separate height estimates for 3D display. See the city source register for the exact input files and credits.
+
 * **Monterrey, recent buildings** · Where credited, height and presence estimates adapted for approximate placement from Google Research, [Open Buildings 2.5D Temporal v1](https://sites.research.google/gr/open-buildings/temporal/), tiles 8662c and 86634, 2023. Used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Uses Copernicus Sentinel data (2016–2023) processed by the European Space Agency. Supplied without warranty. Neither the authors nor the publishers endorse this work.
 
 * **Massachusetts** · [MassGIS building structures](https://www.mass.gov/info-details/massgis-data-building-structures-2-d). Credit to MassGIS (Bureau of Geographic Information), Commonwealth of Massachusetts EOTSS. See [MassGIS terms](https://www.mass.gov/info-details/about-massgis).
@@ -31,7 +35,9 @@ The example packs use government data and original geometry. Their build does no
 
 Some surveys predate redevelopment. Heights, terrain, canopies, colors, lights and facade details are generalized or inferred. This is an illustrated map, unsuitable for surveying or safety decisions.
 
-## US land cover
+## Land cover
+
+Tiltshift uses the classification for US coverage and adapts tile N24W102 as an independent background color layer in metropolitan Monterrey. Tree positions are inferred by Tiltshift from paired INEGI elevations or illustrated within mapped parks and woodlands where the paired survey is missing.
 
 © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium
 
@@ -44,6 +50,8 @@ Tiles outside the US, and along its border, are drawn from the same source witho
 When sharing the layer, keep the attribution, source, license link and change notice, and indicate further changes. A visible map credit can link to the [full notice](https://tiles.tiltshiftmaps.com/cover/us-2021-v200/20261223-2/credits.txt). Keep that notice alongside self-hosted tiles. No endorsement is implied. The data is supplied without warranty.
 
 ## Network layers
+
+The Monterrey landscape database incorporates © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) via [OpenFreeMap](https://openfreemap.org/) and [OpenMapTiles](https://openmaptiles.org/). Tiltshift clipped parks, paths and basins, adapted plazas and generated illustrative vegetation and lights. For the landscape clearance masks we use [Google Research Open Buildings v3](https://sites.research.google/gr/open-buildings/) under its ODbL option. The separate building and ground-color layers retain their source terms. [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) applies to this database. Individual contents retain the source terms above. [Request a free machine-readable copy](https://github.com/tiltshift-maps/tiltshift/issues/new?title=Monterrey%20landscape%20data%20request) with the release address if known. Landmark meshes and code are separate.
 
 The world example can request live [OpenFreeMap](https://openfreemap.org/) tiles, including [OpenMapTiles](https://openmaptiles.org/) and © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Those tiles are outside this repository. The OSM database is licensed under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Retain attribution and check database obligations before distributing extracts or changes. See the [attribution guidance](https://osmfoundation.org/wiki/Licence/Attribution_Guidelines). The OpenMapTiles schema and design have [their own attribution terms](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md). Set `world: false` to disable the default network source or use a provider for which you have rights.
 

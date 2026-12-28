@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "monterrey/cascada-santa-lucia",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Study of the circular drop in the upper civic apron. The 2017 surface has a roughly 22 m circular depression down to 518.8 m surrounded by paving at 524 m. In this local pack the two museum entrances use a common 525.25 m datum. Adapt the upper lip to that datum over the trial 519 m pool. The upper slab bridges the lower channel in the 2025 water polygon. Original interpretations of the weir, lighting, benches and railings. The open south edge matches the modeled boarding stairs. Extend the apron to the survey edge below the museum. Do not distribute independent of the terrain. The retained well now shows an illustrative partial pump pulse and crown. The original 19 m spray profile, nozzle locations, flow colors and timing are graphic estimates. This is not a claim about the current operating schedule or static surveyed heights.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3S, circular return in the forecourt and parallel deck edges.",
+      "use": "Estimate centre, diameter and difference between the high and low levels.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19sia 10720 at the western channel head.",
+      "use": "Check the lower water reach against the upper terrace.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-topo-g14c26-2021",
+      "record": "G14C26 area_publica_a 8544840.",
+      "use": "Check overlap with the public apron.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_50_000/889463855613_s.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Conjunto de Datos Vectoriales de Información Topográfica G14C26 (Monterrey) Escala 1:50 000, 2021. Adapted by Tiltshift for regional map context. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.turimexico.com/estados-de-la-republica-mexicana/nuevo-leon-mexico/sitios-turisticos-en-nuevo-leon/paseo-santa-lucia-nuevo-leon/",
+      "use": "Identity of the circular cascade where the canal begins."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.3museos.com/renta-de-espacios/",
+      "use": "Setting of the museums above the canal."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.3museos.com/?noticias=rehabilitacion-de-la-explanada-del-museo-de-historia-mexicana",
+      "use": "Museo de Historia Mexicana, 2 November 2018. The renewed fountain can run the central column, perimeter crown and programmed lighting together. Depict a partial cycle."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI 2007 overhead, G14C26A3. Check the circular opening and broad apron between the two basins. Visual comparison only, predating pump replacement."
+    }
+  ]
+}

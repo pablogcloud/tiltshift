@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "id": "monterrey/las-fridas",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Las Fridas is one residential building with two towers, a shared lower apartment block, an enclosed high bridge and raised amenities. Both towers and both terraces are included. No purple office tower, public street or neighboring garage is part of this model. The 105 m design figure differs from the published 113.5 m upper crown, consistent with a survey peak near 115 m. Individual balcony angles, entrance details, pool, planting and service walls are estimates. The estimated north terrace support piers are spaced along the tower-core and lobby bays to leave the private covered vehicular entry and west exit clear beneath the 5.64 m north deck, while all public roads remain clear of the lot.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m 1903900011826020. Use the 19e segments of Boulevard Díaz Ordaz 231992 and 230902 and Jagüey 242419 to find the north approach. The block extends well beyond the residential complex.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "11824303 Administración Las Fridas, Díaz Ordaz 120, Santa María, marks the approach on the north of the complex. Exclude offices at Díaz Ordaz 130 and the Oficinas en el Parque towers, including DENUE 12320290 in Torre Morada II.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.376866295, 25.67127048 WGS84. Within 80 m of the address, select the two 100 m components about 30 m apart with a return near 91 m between them. Their centroid midpoint is the origin. Fit the shared 66 m envelope at +14° to east. Compare 40, 85 and 105 m cuts for tower ends and look for continuous roofs near 602 m absolute height on both sides.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. The 2017 grid identifies unequal crowns and high and low connections. The upper envelope spans about 50 × 22 m. A 5–6 m terrace tapers to the south and another fronts the entrance. Keep the low older eastern offices and the distinct garage and purple towers to the west outside. The grade falls south by less than 2 m, represented by a level base.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.376866295, 25.67127048 WGS84. Within 80 m of the address, select the two 100 m components about 30 m apart with a return near 91 m between them. Their centroid midpoint is the origin. Fit the shared 66 m envelope at +14° to east. Compare 40, 85 and 105 m cuts for tower ends and look for continuous roofs near 602 m absolute height on both sides.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. The 2017 grid identifies unequal crowns and high and low connections. The upper envelope spans about 50 × 22 m. A 5–6 m terrace tapers to the south and another fronts the entrance. Keep the low older eastern offices and the distinct garage and purple towers to the west outside. The grade falls south by less than 2 m, represented by a level base.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c25c4",
+      "record": "G14C25C4 MDS 5 m · -100.376866295, 25.67127048. Compare the pre-construction 2007 surface within 75 m. The new tower pair is absent while the eastern offices and the older Morada II to the southwest remain identifiable. The center then had much lower roofs.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404307_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C25C4, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c25c4",
+      "record": "G14C25C4 MDT 5 m · -100.376866295, 25.67127048. Compare the pre-construction 2007 surface within 75 m. The new tower pair is absent while the eastern offices and the older Morada II to the southwest remain identifiable. The center then had much lower roofs.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404321_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C25C4, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://desarrollosdelta.wordpress.com/2016/03/02/las-fridas/",
+      "use": "Desarrollos Delta, 2 March 2016. Describes one project for 151 apartments by Gómez Vázquez Aldana y Asociados, with nine full residential floors and an apartment bridging the two upper wings. Text only, the original illustrations predate completion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://e-management.mx/2017/05/05/altura-regiomontana/",
+      "use": "Irayda Rodríguez, Altura regiomontana, 5 May 2017. Interview about construction and electrical installation for the 32-level project, reported at 105 m."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.edemx.com/site/edificios-de-monterrey/",
+      "use": "Edificios de México, Monterrey table. The Las Fridas row lists a completed structure at 113.5 m with 33 levels, including the highest penthouse level."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://comercial.fibramty.com/wp-content/uploads/2021/10/DJI_0518.jpg",
+      "use": "Fibra MTY, 2021 gallery for Oficinas en el Parque. The white building immediately to the right of the purple pair is Las Fridas. South-facing balconies, higher split western crest, lower shared wing, large void and single upper apartment span."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://portal.fibramty.com/HoldingMediaPath/15/Detalle/DJI_0681.JPG",
+      "use": "Fibra MTY, Torre Morada II gallery. Las Fridas immediately to the left of the violet slab. The north face has open diagonal supports below the common span, smaller repeated windows, pale outer blades, a short glazed link at the top and a recess below it."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://assets.easybroker.com/property_images/1108704/36066675/EB-DF8704.jpg?s=dff7d128f64e1c2d&version=1625675697",
+      "use": "EB-DF8704, Las Fridas, archived May 2022. Completed south façade with projecting thin white balconies, a doubled vertical edge and the dark underside of the spanning apartment."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://assets.easybroker.com/property_images/1108704/36066673/EB-DF8704.jpg?s=a671b14ae0281d1d&version=1625675697",
+      "use": "EB-DF8704, Las Fridas. Completed deck pool facing back toward the concave glazed center, with tree planters on one side."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.monterrey.gob.mx/pdf/Hipervinculos/Sedue/LICENCIASYAUTORIZACIONES/2015/CONTROLURBANO2015/L-311-2015.pdf#page=17",
+      "use": "Municipio de Monterrey, Control Urbano construction file L-311/2015, pp. 10–11 and 17. Identifies Las Fridas separately from the adjoining office lots and specifies an unobstructed vehicular entry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://comercial.fibramty.com/wp-content/uploads/2021/10/DJI_0743.jpg",
+      "use": "Fibra MTY, 2021 gallery for Oficinas en el Parque. The residential side at the right edge of the night view is largely dark with sparse interior light. No continuous crown lighting inferred."
+    }
+  ]
+}

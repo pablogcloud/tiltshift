@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "monterrey/puente-laguna-fundidora",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "The main span follows 19sil 7822 over the terminal basin. Axis 7840 and the Domingo Gayoso path meet its south landing. The MDS indicates a 523.0 to 523.6 m ribbon. Retain the recorded junctions and move both estimated support stems inland under asymmetric capitals. Modeled shaft footprints clear the 2025 shoreline by over 2 m. The two branch landings, stairs, bearings and offsets are interpretations on the 519 m shared pool datum. Confirm field dimensions before release.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19sil 7822 and 7840, 19e 235349 and 235354, 19sia 12660.",
+      "use": "Join the two terminal bridge records at their common junction and carry their approaches to both sides.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3S at the western end of the terminal basin.",
+      "use": "Fit the main span and the descent to the promenade.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.parquefundidora.org/",
+      "use": "Fundidora park operator overview and setting of the navigation basin."
+    }
+  ]
+}

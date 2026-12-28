@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "id": "monterrey/torre-mun",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Torre MUN is the finished building at 11 de Enero 208. Estimate the total height from 28 levels, using 19.2 m of podium, a 3.7 m club, 21 floors at 3 m and a 2 m lift head. This is an architectural estimate. Omit the unfinished white tower across the road. Bay dimensions, entrance position, ramp and terrace equipment are approximate. Two obliques photographed on 3 October 2024 show the split lift head on the flat roof, the repeated bands facing Central and the open pool terrace. The taller side piers meet the street. Only the northern parking wing supports the outdoor pool. The approach is distinct from the works at Torre Poniente.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1904800010348022. Check 19e 1904800010037700002, 11 de Enero and 1904800010033700003, Central.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "DENUE 9239818 NL Six 5 Central at 11 de Enero 199 and 11298397 Bethesda at 201 are across the street on the odd side of this crossing. DENUE 11747644 Torre Amatis identifies the same street west of MUN.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c3",
+      "record": "G14C25C3 MDS · -100.43713311, 25.65942098 WGS84. Check the survey sheets within 97 m of this point. The 2 February 2017 acquisition predates the finished tower. Compare both sides of the street. At the future tower the earlier grade varies roughly four metres over a radius of 22 m.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Identify the corner north of 11 de Enero and west of Central, opposite Torre Poniente. Keep the pool and garage on the northern low wing, with a level model base for this slope. The occupied brick slab sits within the southern half.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851370_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C3, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c3",
+      "record": "G14C25C3 MDT · -100.43713311, 25.65942098 WGS84. Check the survey sheets within 97 m of this point. The 2 February 2017 acquisition predates the finished tower. Compare both sides of the street. At the future tower the earlier grade varies roughly four metres over a radius of 22 m.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Identify the corner north of 11 de Enero and west of Central, opposite Torre Poniente. Keep the pool and garage on the northern low wing, with a level model base for this slope. The occupied brick slab sits within the southern half.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852858_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C3, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023-west",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_2zXsb-BTGbs.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.43713311, 25.65942098. Within a square 604 m across about −100.43857168, 25.65907464 use the return above 68 m with presence at least 0.50 north of 11 de Enero and west of Central. Convert the mean of its pixel centers from EPSG:32614 to WGS84. This point stays within 0.6 m at 42 and 75 m. The effective resolution is 4 m.",
+      "use": "Generalize the 24 by 18 m high return to a slab oriented 9.44 degrees counterclockwise from east, between the 8.8 and 10.1 degree fits at 68 and 42 m. Repeat at 8 m with presence 0.30 to place a 22 by 20 m north garage behind it. The two join at 6 m and presence 0.15. Allow several metres on edges and infer the wing connection from the completed exterior. The white tower 43 m away across the street is separate. Heights are not measured from the image or the numerical roof maximum.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_2zXsb-BTGbs.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, West, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.torremun.com/",
+      "use": "Landwork Capital. Project identity, sold-out status and 11 de Enero 208, Loma Blanca, Santa Catarina."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://landamartinez.com/proyectos/torre-mun/",
+      "use": "Landa + Martínez. Architect and developer. The current archive lists the project in Santa Catarina."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://investo.com.mx/propiedades/torre-mun/",
+      "use": "Investo Bienes Raíces. The early sales text gives 28 levels and four dwellings on the typical residential floor. Use for vertical scale only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.wixstatic.com/media/5f16c9_0250689bc7124c73a5943da08c2824f4~mv2.jpg",
+      "use": "DoveDope for Landwork Capital, EXIF artist credit, 2024-10-03. Recessed balcony stacks between copper-colored piers. The dark grill on the motor court turns into open parking slots at the end. A long shade structure borders the illuminated pool."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.wixstatic.com/media/5f16c9_d28a5db13c4d49f084a3f83b34f530a4~mv2.jpg",
+      "use": "DoveDope for Landwork Capital, EXIF artist credit, 2024-10-03. The slimmer brick slab is MUN, at right. A split concrete lift head straddles its thin vertical slot. The square white tower at left is Torre Poniente."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://soulliving.mx/_astro/torre-aerea.CQWGY4tv_Z1755wU.avif",
+      "use": "Soul Living, individual photographer not credited, undated. The light tower under a crane and the completed reddish building are separated by a road. The latter has tall warm piers with rows of glazed and recessed balconies. LOVFT is visible farther west."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.wixstatic.com/media/5f16c9_d9e5d7fca8e5479abaf979d667114091f000.jpg",
+      "use": "Landwork Capital, individual photographer unspecified, undated. Long rectangular pool, translucent outer guardrail, raised beds and a slatted shelter at the far end."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "id": "monterrey/semillero-purisima",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "El Semillero Purísima by Pladis on Fray Servando Teresa de Mier 653, Centro, Monterrey (completed 2021–2022; Edificios de Monterrey lists 2021, Pladis dates the project 2022). A 110 m, 33-storey exposed-concrete residential tower (37.6 × 26.6 m at +81° from east) featuring sage-green masonry infill panels, slatted timber louver service screens, a solid concrete vertical spine wall, a projecting six-storey white picture frame crowning the southeastern upper corner, a stepped rooftop amenity deck with pitched metal canopy and greenery, and an adjoining western parking and retail podium topped by a landscaped pool terrace. Tower location, orientation and podium bounds come from the June 2023 Open Buildings Temporal survey cross-checked against February 2017 INEGI 1.5 m MDS/MDT (which places the older 67 m El Semillero I tower ~60 m north, left outside this lot). Lower street-front retail openings, eastern rear bay rhythm, parking ramp screen details and night lighting are estimates. Elevated drone roof and oblique views from Pladis were inspected; no licensed vertical orthophoto was available.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m block 1903900011737005; 19e axes 230888 Fray Servando Teresa de Mier (~50 m south) and 227857 Serafín Peña (~67 m west), bearing −9° from east.",
+      "use": "Check block 1903900011737005, Centro street bearing (−9° from east) and clearance from Fray Servando Teresa de Mier and Serafín Peña. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "9432902 7 Eleven Semillero Purísima, Fray Servando Teresa de Mier 653.",
+      "use": "Check site identity and public frontage (9432902 7 Eleven Semillero Purísima at Fray Servando Teresa de Mier 653). Establishment points are not surveyed centers.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.32511865, 25.6706414 WGS84 (February 2017 observation). Predates El Semillero Purísima and confirms the earlier 67 m El Semillero I tower ~60 m north.",
+      "use": "Historical February 2017 surface before tower construction; locates the older 67 m northern El Semillero I tower ~60 m north so both phases remain cleanly separated.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.32511865, 25.6706414 WGS84 (February 2017 observation).",
+      "use": "Bare-earth grade reference across block 1903900011737005 (544–548 m elevation).",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Above 55 m and presence ≥0.50: 39.0 × 27.8 m shaft at +81.1° from east; at 14–20 m, western/southwestern podium wing extends ~20 m west (X=[-33.7,-13], Y=[-30,+16]). Effective resolution ~4 m.",
+      "use": "Adapted the CC BY 4.0 numeric estimates for the 39 × 28 m upper tower footprint at +81° from east (above 55 m, presence ≥0.50) and the adjoining 15–22 m western parking and amenity podium. Height uses the published 110 m record.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pladis.com/project/semillero-purisima/",
+      "use": "Pladis architectural record (dated 2022). Confirms exposed concrete materiality, three basement levels, eight parking levels total, retail to the south and ventilated parking to the north."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.edemx.com/site/edificios-de-monterrey/",
+      "use": "Edificios de Monterrey registry. Lists El Semillero Purísima at 110 m, 33 floors, completed 2021, separate from El Semillero I."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pladis.com/wp-content/uploads/2024/04/Hero-detalle-de-proyecto-9-1-1568x784.png",
+      "use": "Pladis elevated oblique of both towers. Confirms separation from shorter colorful El Semillero I to the north, raw concrete horizontal bands, sage-green infill panels, timber louver strips, solid concrete spine wall and upper white corner frame."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pladis.com/wp-content/uploads/2024/04/semillero-pur1.png",
+      "use": "Pladis elevated roof and crown view. Confirms the stepped recessed rooftop amenity terrace, pitched dark metal canopy, mechanical penthouse, rooftop trees and projecting six-storey white frame on the southern upper corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pladis.com/wp-content/uploads/2024/04/semilleropur4.png",
+      "use": "Pladis podium pool deck photograph. Confirms projecting cantilevered balconies on the exposed concrete wall and landscaped turquoise swimming pool on the elevated podium terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pladis.com/wp-content/uploads/2024/04/semillero-pur3.png",
+      "use": "Pladis dusk terrace photograph. Confirms vertical bollard walkway lights, landscaped planters, red-lit double-height lobby accent, timber louver screens and steel-framed lower podium parapet."
+    }
+  ]
+}

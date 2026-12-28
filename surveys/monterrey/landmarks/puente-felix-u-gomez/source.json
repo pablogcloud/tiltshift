@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "id": "monterrey/puente-felix-u-gomez",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Lower viaduct with two lanes each way. The 430 m reach is fitted to the 2025 bridge axis and the compound roadway median shared with Line 3 above. The older 5 m LiDAR surface predates the rail deck. Scattered returns near 526 m above the canal and 528 to 529 m farther north constrain a visual road profile. Ramps meet the lower regional test terrain at both ends. Widths, details, beams, supports and light spacing are estimates. Clearances and tie-ins need transport survey verification. Local study only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19sil 7966 and 7998, 19e 234841, 234846, 234837, 234840 and 19sia 10720.",
+      "use": "Extent and bearing, median adjustment towards the rail axis, river and adjoining roads.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m at Félix U. Gómez from the approach by R. Ramírez to the north ramp.",
+      "use": "Assess the earlier lower road profile before Metrorrey construction.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3S at the crossing and its shared corridor.",
+      "use": "Check the elevated rail alignment and maintain two distinct decks.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://obrasparanuevoleon.wordpress.com/2014/06/17/libera-vialidad-de-felix-u-gomez-por-obras-del-metro-alinean-carriles/",
+      "use": "Government notice confirms two lanes in each direction and central median reconstruction."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://metrorrey.blogspot.com/2017/10/tipos-de-estructuras-transversales-l23.html",
+      "use": "José Ramírez, images of tramo H. Estimate central pier arrangement, deck and edge treatment."
+    }
+  ]
+}

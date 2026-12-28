@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "id": "monterrey/lovft-valle-poniente",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Torre LOVFT stands on Francisco Villa, facing the western skyline. The residential slab and its attached parking wing form one structure. The open red lounge and its return wrap three levels. The bay spacing and the placement of the entrance, parking openings and pool on the north terrace are interpretations. The 16 October 2023 oblique shows the terrace on top of the dark shaft and the lower parking wing. The thin flat canopy overshoots the highest enclosed level. The residence looks toward the contemporary WEST buildings, with low office construction across the street. No commercial artwork, private plans or photograph measurements.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1904800010333046. Check 19e 1904800010066300001 Fidel Velázquez and 1904800010213000003 Francisco Villa.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "Locate ID 9450904, Farmacias del Ahorro offices on Alfonso Reyes 100. This independently fixes the sector on the other side of the road. Use the Francisco Villa address of the tower for identification.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c3",
+      "record": "G14C25C3 MDS · -100.44145024, 25.65921586 WGS84. Sample both grids in the 169 m neighborhood of this establishment. Select the sole upper slab across Fidel Velázquez at more than 62 m above ground. Recenter 123.5 m east and 25 m north. Within 75 m, refine using the minimum rectangle of the 52 m contour, which gives an adjustment of 0.1 m north. Survey date 2 February 2017.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. The estimated 43.8 by 22.5 m roof envelope stays within 0.4 m of center across 42 to 100 m. The east edge narrows at both ends. Follow the joined low deck north at 4 to 6 m. The estimated peak of 132.3 m fits the published 131.6 m. Ground slopes a few metres, so the parking tiers are approximate. Do not include separate buildings across the road.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851370_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C3, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c3",
+      "record": "G14C25C3 MDT · -100.44145024, 25.65921586 WGS84. Sample both grids in the 169 m neighborhood of this establishment. Select the sole upper slab across Fidel Velázquez at more than 62 m above ground. Recenter 123.5 m east and 25 m north. Within 75 m, refine using the minimum rectangle of the 52 m contour, which gives an adjustment of 0.1 m north. Survey date 2 February 2017.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. The estimated 43.8 by 22.5 m roof envelope stays within 0.4 m of center across 42 to 100 m. The east edge narrows at both ends. Follow the joined low deck north at 4 to 6 m. The estimated peak of 132.3 m fits the published 131.6 m. Ground slopes a few metres, so the parking tiers are approximate. Do not include separate buildings across the road.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852858_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C3, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/lovft/15302",
+      "use": "Council on Vertical Urbanism. Completed by Vidal Arquitectos in 2012. Francisco Villa 123, 131.6 m and 32 floors. The projecting red lounge spans levels 19–21. Deeply shaded west glazing, concrete sun screens toward the south and an upper terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.youtube.com/watch?v=TmNXgzWXs44",
+      "use": "Edificios de México and DroneKetsali, 16 October 2023. Confirms 2012, 32 floors and Francisco Villa 123, 66353. Gives 132 m, rounded from the more precise 131.6 m."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.skyscrapercenter.com/building/lovft_ext-overallview_(c)vidal_arquitectos.jpg",
+      "use": "Vidal Arquitectos through The Skyscraper Center, undated. Dark end blades and continuous pale fins frame balconies. The far face of the sky lounge is solid bright red. Tall free-standing supports carry a thin roof blade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.skyscrapercenter.com/building/lovft_ext-overallviewfromeast_(c)vidal_arquitectos.jpg",
+      "use": "Vidal Arquitectos through The Skyscraper Center, undated. Blank charcoal walls at one narrow end, tall middle recess with a scarlet projecting balcony, light parking courses extending away from the tower."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.skyscrapercenter.com/building/lovft_ext-overallviewnight_(c)vidal_arquitectos.jpg",
+      "use": "Vidal Arquitectos through The Skyscraper Center, undated. The red opening is a lit outdoor room with a glazed rail. Its red stripe turns the corner along the narrow side. Lighting is concentrated at the lobby and the lounge."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.skyscrapercenter.com/building/lovft_intbuildinglobby_(c)vidal_arquitectos.jpg",
+      "use": "Vidal Arquitectos through The Skyscraper Center, undated. Warm soffit and cool glazed approach. Interior pattern and branding excluded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.skyscrapercenter.com/building/lovft_ext-viewfromskylounge_(c)vidal_arquitectos.jpg",
+      "use": "Vidal Arquitectos through The Skyscraper Center, undated. Glazed rail with a slim red top, matching floor and wall return, open to the mountains."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://i.ytimg.com/vi/TmNXgzWXs44/hqdefault.jpg",
+      "use": "EdeMX and DroneKetsali, cover frame, 2023-10-16. The dark slab faces WEST across the drive. Recessed scarlet frame, tall upper terrace, far lower parking and pool behind. Completed setting."
+    }
+  ]
+}

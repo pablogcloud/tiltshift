@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "id": "monterrey/antigua-presidencia-garcia",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "The former municipal offices of García, now Museo del Antiguo Palacio Municipal. The plaza front has one window east of the open portal and two west. A divided pediment sits over paired columns and a crest rises between two shallow roof pediments. Flat wings frame the courtyard behind the entrance. Side openings, interior garden, parapet heights and warm evening illumination are simplified.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m FID 33101, CVEGEO 1901800010156008. Treviño 19e 85159 lies between 5 de Febrero 90135 and Arnulfo García 85160. Bound the rear with Genaro Garza García 85057. Verify the narrow block south of Plaza Principal 19sip 4446, with its north edge at 8.9° from east. The block is a limit, not a footprint.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "DENUE 8731841 on Garza Ayala lies in plaza block 1901800010156005. Exclude that directory point. Contrast 11831635 at Treviño 300 in the plaza, 2920064 across 5 de Febrero and 10598781 across Arnulfo García. Those records delimit the other street fronts.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c15d4",
+      "record": "G14C15D4 MDS · -100.594689584, 25.811163239 WGS84. G14C15D4, 18 November 2016. Rotate a 40 by 48 m sample around the stated origin by −171.1 degrees. The roof minus terrain on the plaza frontage, X −11 to 7 and Y −18 to −12, is roughly 4.0 to 4.6 m. Lower returns bracket this main band near Y −19 and the rear edge near +16. Ground under the main range is near 712.4 m.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. The 1.5 m grid controls the roof level and north and south limits. The other two epochs separate this house from the attached row across 5 de Febrero and identify a long courtyard in the block. Use a slightly tapered envelope inset from the four street faces. The roughly 6.75 m high crest and roof profiles above the wall are architectural estimates. The older high central returns do not define a second storey.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851264_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C15D4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c15d4",
+      "record": "G14C15D4 MDT · -100.594689584, 25.811163239 WGS84. G14C15D4, 18 November 2016. Rotate a 40 by 48 m sample around the stated origin by −171.1 degrees. The roof minus terrain on the plaza frontage, X −11 to 7 and Y −18 to −12, is roughly 4.0 to 4.6 m. Lower returns bracket this main band near Y −19 and the rear edge near +16. Ground under the main range is near 712.4 m.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. The 1.5 m grid controls the roof level and north and south limits. The other two epochs separate this house from the attached row across 5 de Febrero and identify a long courtyard in the block. Use a slightly tapered envelope inset from the four street faces. The roughly 6.75 m high crest and roof profiles above the wall are architectural estimates. The older high central returns do not define a second storey.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852742_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C15D4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c15d4",
+      "record": "G14C15D4 MDS 5 m · -100.594689584, 25.811163239. Compare the 2007 5 m surface minus terrain inside the same window. The front returns at (−14.8, −15.1), (0, −17.3) and (5.7, −13) are 4.3 to 4.5 m. At local Y +20 the row drops below one metre. A small central group above 8 m is excluded from the roof fit because the later observations show an open court.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825397746_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C15D4, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c15d4",
+      "record": "G14C15D4 MDT 5 m · -100.594689584, 25.811163239. Compare the 2007 5 m surface minus terrain inside the same window. The front returns at (−14.8, −15.1), (0, −17.3) and (5.7, −13) are 4.3 to 4.5 m. At local Y +20 the row drops below one metre. A small central group above 8 m is excluded from the roof fit because the later observations show an open court.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825397760_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C15D4, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023-garcia",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_Z-UqzrYVZyU.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.594689584, 25.811163239. 2023 tile_Z-UqzrYVZyU.tif. Sample height and presence, bands 2 and 3, within ±20 m by ±24 m at −171.1 degrees. Above presence 0.5 the outer edges near Y −10 lie at X −15 and +8 m. A low-presence gap near X −4 runs from Y −13 to +10, while the back range persists to Y +16. Change the threshold to 0.25 and 0.70 to check the four-sided outline.",
+      "use": "Identify the single four-sided structure and open courtyard opposite the square. Use the INEGI pair for wall and roof levels. The 2023 numerical estimates have an effective resolution of about four metres and place the front a few metres forward of the block. No imagery used.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_Z-UqzrYVZyU.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, García, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=monumento_icahe&table_id=1443",
+      "use": "Secretaría de Cultura, SIC. The monument record puts the old presidency on Victoriano Treviño between Arnulfo García and 5 de Febrero. Adobe and brick, wrought iron, shallow triangular crowns and an ornamental keystone. No linked map data used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://trans.garcia.gob.mx/admin/uploads/Cultura%20Calendario%20De%20Actividades%20Noviembre%202017.-.pdf#page=1",
+      "use": "Municipio de García, November 2017 calendar. The Casa de la Cultura at Treviño and 5 de Febrero is explicitly identified as the former municipal offices."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=2164",
+      "use": "Secretaría de Cultura, Museo del Antiguo Palacio Municipal. The 1884 building became a museum in 2019. Its 2019 photograph shows the same columned portal with an open door. The Garza Ayala 103 directory address conflicts with the building-specific record and is excluded from the fit."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://garcia.gob.mx/rutas/",
+      "use": "Municipio de García. The museum belongs to the historic plaza ensemble. The exterior shows pale stucco, ochre surrounds, a central crest and conspicuous dark ironwork."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Presidencia_Municipal_Garcia_(Nuevo_Leon)_01.jpg",
+      "use": "Jacobopre, Wikimedia Commons, September 2018 (CC BY-SA 4.0). Northeast end with a raised corner pilaster and a single window east of the portico. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Presidencia_Municipal_Garcia_(Nuevo_Leon)_02.jpg",
+      "use": "Jacobopre, Wikimedia Commons, September 2018 (CC BY-SA 4.0). Two free columns on square plinths, a round arch and a passage into an open planted courtyard. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Presidencia_Municipal_Garcia_(Nuevo_Leon)_03.jpg",
+      "use": "Jacobopre, Wikimedia Commons, September 2018 (CC BY-SA 4.0). Curved raised panel and projecting cornices above the entrance. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Presidencia_Municipal_Garcia_(Nuevo_Leon)_05.jpg",
+      "use": "Jacobopre, Wikimedia Commons, September 2018 (CC BY-SA 4.0). Two iron window cages and a dated triangular parapet on the other side of the portal. Visual comparison only."
+    }
+  ]
+}

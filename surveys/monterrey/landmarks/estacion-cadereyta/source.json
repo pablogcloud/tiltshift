@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "id": "monterrey/estacion-cadereyta",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "The disused Cadereyta passenger and express station, a stone hall with a separate lower covered passage that shares its western wall. The gable date is 1918. Model the complete surviving railway building, its end awning, office projection, open arch, chimneystack and platform. Weathering and boarded openings are interpreted from archival views. No modern restoration is assumed. No signage or railway assets are included.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19lpr 1646, CVEGEO 190090052, Cadereyta [Estación] is only a locality point. The building is about 142 m west and 58 m south of it. 19sil FID 2471 confirms the active railway to the north. The last 19e road segments 38623 and 42866 approach from the south outside the yard.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-topo-g14c27-2021",
+      "record": "G14C27, 2021, EPSG:6369. conjunto_de_datos/est_ferrocarril_p.shp FID 1, identifica 7581644, Cadereyta, Definida, Fuera de uso. Station point -99.98918743, 25.60731542 confirms identity. Distinct from the San Juan area 7581642. Check flanking via_ferrea_l.shp FIDs 17 and 13, identifica 7580407 and 7580403. Neither the point nor the generalized tracks supply the footprint.",
+      "use": "Confirm the name and historic railway facility. Check the specific roof separately against numeric elevation data.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_50_000/889463855620_s.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Conjunto de Datos Vectoriales de Información Topográfica G14C27 (San Juan) Escala 1:50 000, 2021. Adapted by Tiltshift for regional map context. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c27d1",
+      "record": "G14C27D1 MDS 5 m · -99.98920052, 25.60732045. 2007. 5 m surface minus terrain, around -99.98919000, 25.60731500. Fit a softened rectangular roof near 5.7 m high, within 46 × 24 m at -17 degrees. Ground varies about 0.4 m across the area. A 34.8 × 11.5 m footprint at -17.45 degrees is centred on -99.98919848, 25.60733095. Median returns over the outer western quarter are 2.9 m versus 5.1 m centrally and 4.7 m east. This favours a lower west canopy.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825406264_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C27D1, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c27d1",
+      "record": "G14C27D1 MDT 5 m · -99.98920052, 25.60732045. 2007. 5 m surface minus terrain, around -99.98919000, 25.60731500. Fit a softened rectangular roof near 5.7 m high, within 46 × 24 m at -17 degrees. Ground varies about 0.4 m across the area. A 34.8 × 11.5 m footprint at -17.45 degrees is centred on -99.98919848, 25.60733095. Median returns over the outer western quarter are 2.9 m versus 5.1 m centrally and 4.7 m east. This favours a lower west canopy.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825406288_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C27D1, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023-cadereyta",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_QtKGAomnfe0.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -99.98920052, 25.60732045. Use bands 2–3, presence at least 0.29. Fit a softened 5.7 m plateau at -17 degrees within 46 × 24 m of -99.98919000, 25.60731500, with free orientation.",
+      "use": "An independent roof of about 31.2 × 10.8 m at -15.25 degrees, centred on -99.98920564, 25.60731002. Median height 4.5 m in the west quarter, 6 m in the centre and east. The effective 4 m resolution cannot establish individual door or arch details.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_QtKGAomnfe0.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, Cadereyta, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=fnme&table_id=265",
+      "use": "Secretaría de Cultura, national railway station catalogue. The line entered service in 1889. The extant end gable is dated 1918. No embedded map data used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=monumento_icahe&table_id=1420",
+      "use": "Secretaría de Cultura, SIC. Dressed masonry corners and arch, waiting area, express warehouse and baggage room. The descriptive distance from town is superseded by the independent named station point. No linked map data used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/imagenes_cache/fnme_265_i_142943.png",
+      "use": "Secretaría de Cultura, Centro Nacional para la Preservación del Patrimonio Cultural Ferrocarrilero, Cadereyta. Street side. Stepped gable, a circular masonry opening, rust-coloured sheet roof and outboard bay beneath the eaves."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/imagenes_cache/fnme_265_g_1337.png",
+      "use": "Secretaría de Cultura, Centro Nacional para la Preservación del Patrimonio Cultural Ferrocarrilero, Cadereyta. Opposite side with the continuous stone plinth, seven main openings including two freight doors, chimney and arch flanks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/imagenes_cache/fnme_265_g_87029.png",
+      "use": "Secretaría de Cultura, Centro Nacional para la Preservación del Patrimonio Cultural Ferrocarrilero, Cadereyta. Open sheltered bay in side profile, jamb piers flaring at the base, flat connecting girders, low platform and transom door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/imagenes_cache/fnme_265_g_1336.png",
+      "use": "Secretaría de Cultura, Centro Nacional para la Preservación del Patrimonio Cultural Ferrocarrilero, Cadereyta. Other end. Separate sloped end canopy, two windows under one lintel, deep eave and high stepped gable."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463306023",
+      "use": "INEGI G14C27D1, April 2008 colour orthophoto. Visual confirmation of the long rust-red roof and pale gable, between railway lines. No geometry read from the photograph."
+    }
+  ]
+}

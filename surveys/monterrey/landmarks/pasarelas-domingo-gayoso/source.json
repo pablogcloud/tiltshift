@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "monterrey/pasarelas-domingo-gayoso",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "One connected island walk linking the two short side channels. The ends of INEGI line 235353 over water coincide with 7838 and 7839. Draw the continuous alignment once. The surface profile suggests low footbridges on these side channels, distinct from the higher crossings of the main boat channel. Original interpretations of timbers, steel handrails, landings and light fixtures. Verify current deck grades and side stream access.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19sil 7838 and 7839, 19e 235353, 19sia 10720.",
+      "use": "Use both bridge axes and their shared pedestrian continuation. Exclude duplicate map strokes.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3S near the island north of Salón de la Fama.",
+      "use": "Check low profile of the linked crossing against both banks.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.parquefundidora.org/",
+      "use": "Operator overview of the waterway and pedestrian environment."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "id": "monterrey/aceria-hylsa",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Steelmaking hall and dust-extraction works at Ternium Guerrero, formerly Hylsa. The 97 m stack and red-topped filter plant opened in 2016. Includes the stepped high bay, overhead charging gallery, north silos, twin extraction ducts, trestle and eastern transfer tower. Scope ends at the roof joints with the west rolling mills and at the transfer tower before the separate reduction plant. No open material yards, roads or temporary construction crane. The surveyed ground varies by around 3 m locally. A private service drive can run beneath the raised duct trestle. Check the road warning in a complete map. Duct turns, gallery supports, wall panels, upper plant, lights and long-stair details are estimates. The 2007 overhead photograph predates the filter plant, which is visible in both later operator views. Night searches did not find a reliable current view.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m FID 97696, CVEGEO 1904600010292002, and 19mun FID 37 (19046). Verify the industrial block in San Nicolás de los Garza, east of Ciudad Universitaria. No recorded public road axis within 304 m in the 19e and 19sil layers.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "DENUE ID 6793065 Ternium Planos Guerrero, Guerrero 325. Site identity only. The directory point near the west side of this large property is not the steel shop.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a1",
+      "record": "G14C26A1 MDS · -100.29981, 25.72176 WGS84. Sample in a 250 m radius with axes at −3° from east. Sections at 31–48 m above ground resolve the stepped 99 × 203 m hall. Isolate the narrow 70 m contour at (17,17), the filter house at (38,185) above 17 m and the 94.9 m high return at (38.6,218). Follow the southeast gantry to the abutting tower.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Estimate the shell limits and notch, roof slopes, heights and alignment of the suspended gallery, collector hall, chimney and conveyors. The February 2017 surface is newer than the extraction system.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174241_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A1, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a1",
+      "record": "G14C26A1 MDT · -100.29981, 25.72176 WGS84. Sample in a 250 m radius with axes at −3° from east. Sections at 31–48 m above ground resolve the stepped 99 × 203 m hall. Isolate the narrow 70 m contour at (17,17), the filter house at (38,185) above 17 m and the 94.9 m high return at (38.6,218). Follow the southeast gantry to the abutting tower.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Estimate the shell limits and notch, roof slopes, heights and alignment of the suspended gallery, collector hall, chimney and conveyors. The February 2017 surface is newer than the extraction system.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182949_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A1, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a1",
+      "record": "G14C26A1 MDS 5 m · -100.29981, 25.72176. Use the 32 m contour within 155 m of the origin to check the earlier 184 × 107 m steelmaking volume. The 2007 heights include two raised roof heads near (15,58) and (6,−68) and a 62 m transfer tower at (102,−87). The present filter building and stack postdate this survey.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404826_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A1, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a1",
+      "record": "G14C26A1 MDT 5 m · -100.29981, 25.72176. Use the 32 m contour within 155 m of the origin to check the earlier 184 × 107 m steelmaking volume. The 2007 heights include two raised roof heads near (15,58) and (6,−68) and a 62 m transfer tower at (102,−87). The present filter building and stack postdate this survey.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404840_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A1, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mx.ternium.com/es/novedades/noticias/conoce-como-capturamos-co2-con-tecnologia-mexicana--23833507825",
+      "use": "Ternium México · 30 October 2025 · aerial by Enrique Martínez. Guerrero steelmaking hall and the north dust-control system. Two bright curved ducts join a trussed manifold, leading to a red-capped silver filter house and a tall cylindrical stack with exterior spiral stair. Gray transfer gallery, upper twin towers and blue-gray east wall."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mx.ternium.com/es/novedades/noticias/ternium-y-mejora-continua--10790626121",
+      "use": "Ternium México · 15 October 2021 · photographer uncredited. Opposing aerial. The high stepped steelmaking hall has an inset northwest corner and shallow brown roof slopes. Pale wall panels with an ochre stripe, skeletal rooftop bridge, north tank group and silver collector stack."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.somosindustria.com/articulo/invierte-ternium-en-mexico/",
+      "use": "Luis Madrigal · Somos Industria · December 2016. The No. 3 dust extraction system includes the 97 m stack and filter bags. It postdates the 2007 LiDAR."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.elfinanciero.com.mx/monterrey/ternium-invierte-120-millones-de-dolares/",
+      "use": "El Financiero · 29 November 2016. Guerrero production started in 1943. Modern plant structures have different ages."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gob.mx/profepa/prensa/profepa-atiende-incendio-en-ternium-y-clausura-el-area-afectada-como-medida-de-seguridad-en-nuevo-leon",
+      "use": "PROFEPA · 17 November 2026. The November closure order addresses Decapado 2, a pickling line. Do not infer demolition of the steelmaking hall or the status of other buildings from that incident."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mexicoindustry.com/index.php/noticia/ternium-implementa-mejoras-en-planta-guerrero",
+      "use": "Mexico Industry. Identifies the steelmaking line at Guerrero in San Nicolás. Distinguish it from the newer Pesquería operation."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305439",
+      "use": "INEGI. Stepped industrial roof with tall equipment on its east side. The lower transverse mill and open scrap yard are distinct. This archive view predates the present filter plant. Qualitative observation only. No tracing or image measurements."
+    }
+  ]
+}

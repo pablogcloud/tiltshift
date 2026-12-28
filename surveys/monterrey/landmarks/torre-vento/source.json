@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "monterrey/torre-vento",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Torre Vento is the first residential tower of Club Sonoma Residencial (completed 2012, designed by RDLP Arquitectos). It stands inside block 1903900012839003 between residential access gates 158 and 159. RDLP's level-1 plan with north arrow places the circular ramp roundabout at the west-southwest end toward gate 158 and the tower shaft on the east-northeast side, confirmed by RDLP exterior photographs showing the slit-window end beside gate 158 looking east-northeast toward Cerro de la Silla and the three cantilevered white eastern boxes immediately behind gate 159 with Torre Alberi rising under construction 180 m west-southwest. The lot includes the 125 m 36-level U-plan residential tower, its golden split-stone parking podium, the landscaped western terrace with pergola, and the circular ramp with stone cylinder. Both Club Sonoma access gates, the sports club and tennis courts to the south, and Torre Alberi across gate 158 are excluded. Grade drops across the canyon hillside; the podium base is leveled locally. Exact balcony depths, window rhythms, penthouse plant, and night occupancy are estimates.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1903900012839003; 19e Florencia north and Sonoma south; 19sip residential gates CVE_SERV 158 (-100.304850, 25.618163) and 159 (-100.302903, 25.618679).",
+      "use": "Check block 1903900012839003, Florencia and Sonoma street frontages, and gates 158 and 159. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 3041612, Club Sonoma, Camino al Mirador 5800 (-100.302694, 25.618810), confirms development address context east of the tower block.",
+      "use": "Check Club Sonoma development address context at Camino al Mirador 5800. The establishment point is not a residential tower center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Within 80 m of WGS84 -100.30390688, 25.61859988, the connected component at height >= 65 m and presence >= 0.50 centers at -100.30390688, 25.61859988 (42.8 by 17.5 m at +25.4 degrees; 41.4 by 17.2 m at >= 70 m). Lower passes at >= 8 m resolve the eastern podium return to local x +30 m and the circular helix ramp component near local x -65 m, separated from Torre Alberi in block 004 across gate 158.",
+      "use": "Extract the tower shaft centroid, 41.4 by 17.2 m upper envelope turning +26 degrees from east, eastern podium step, western landscaped terrace, and circular ramp return at local x near -65 m. Numerical heights are detection thresholds only.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.rdlparquitectos.com/es/proyectos/sonoma-torre-vento/",
+      "use": "RDLP Arquitectos. Project specification: first Sonoma tower, 36 levels, 50 residences, four parking levels, stone podium and landscaped terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.rdlparquitectos.com/media/1959/planta-n1.png",
+      "use": "RDLP Arquitectos. Level-1 plan with north arrow showing the tower footprint, western terrace deck, and circular ramp roundabout on the west-southwest end."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.rdlparquitectos.com/media/1960/planta-tipo.png",
+      "use": "RDLP Arquitectos. Typical floor plan showing U-shaped two-wing layout, central south-facing courtyard notch, elevator core, and projecting western balconies."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.rdlparquitectos.com/media/1941/_tab6885.jpg",
+      "use": "RDLP Arquitectos, photographer unspecified. West-southwest sheer limestone wall with horizontal slit windows, vertical glazed reveal, stone cylinder, and gate 158 context."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.rdlparquitectos.com/media/1945/1.jpg",
+      "use": "RDLP Arquitectos, photographer unspecified. East-northeast approach past gate 159 showing the three stacked cantilevered white box bays with square windows and Torre Alberi rising beyond."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.rdlparquitectos.com/media/1949/5.jpg",
+      "use": "RDLP Arquitectos, photographer unspecified. South-southwest view of the golden split-stone parking podium with vertical slits, louver frieze, white parapet, pergola, and lower balcony stack."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.rdlparquitectos.com/media/1951/7.jpg",
+      "use": "RDLP Arquitectos, photographer unspecified. South elevation from the tennis courts showing the asymmetrical limestone portal crown, stepped sky-penthouse glazing, central vertical notch, and cylindrical stone ramp core."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://clubsonoma.mx/",
+      "use": "Club Sonoma Residencial. Confirms Torre Vento completion (2012), 36 levels, 49 apartments and 1 penthouse, and design by Rodrigo de la Peña."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.monterrey.gob.mx/pdf/Hipervinculos/Sedue/LICENCIASYAUTORIZACIONES/2016/CONTROLURBANO2016/L-470-16.pdf#page=3",
+      "use": "Municipio de Monterrey SEDUE. Condominium authorization R-020/2012 for 50 apartments at Camino al Mirador 5800-08, parcel key 41-467-002."
+    }
+  ]
+}

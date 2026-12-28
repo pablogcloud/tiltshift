@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "id": "monterrey/la-purisima",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Enrique de la Mora’s church faces the plaza on Serafín Peña. The INEGI 2017 roof surface shows a cruciform intersection with ridges reaching about 19.6 m and a transverse crest about 42 m across. The 52 m interior length and 15 m central span reported by ArchDaily are consistent with the envelope of the vaults. The narrow tower is smoothed in the surface, so its published 43 m height plus a 3 m cross is used. The smaller lateral chapels, apse curvature, rear annex junction, tower cross and glazing are estimates. A historical overhead photo shows the shell west of the plaza. A current permitted vertical view was not found in INEGI or Commons. Sculptures and reliefs are omitted. The 2007 LiDAR independently confirms the tower on the south side of the entrance and a 19 m main ridge.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1903900011722021, 19sip Purísima Concepción and 19e Serafín Peña, Miguel Hidalgo y Costilla and Privada Licenciado Verdad.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 2971443, Basílica y Parroquia La Purísima Concepción, Serafín Peña. Check the secondary listing 2916125 along Hidalgo and separate office 11335248.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.32632382, 25.66974722 WGS84. Select the perpendicular intersecting roof ridges west of Serafín Peña. Use the local nave axis and sections at 8, 14 and 18 m in a 54 by 68 m window, excluding the lower connected properties to the west. The long crest follows the local Y axis. The short crest crosses about 11 m west of the origin.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Estimate the center of the church footprint, isolate the crossing, identify the short return at the left of the entrance and check the ground relative to the plaza.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.32632382, 25.66974722 WGS84. Select the perpendicular intersecting roof ridges west of Serafín Peña. Use the local nave axis and sections at 8, 14 and 18 m in a 54 by 68 m window, excluding the lower connected properties to the west. The long crest follows the local Y axis. The short crest crosses about 11 m west of the origin.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Estimate the center of the church footprint, isolate the crossing, identify the short return at the left of the entrance and check the ground relative to the plaza.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.32632382, 25.66974722. Within the two roof arms compare 2007 heights with the 2017 surface. Nave crest returns around 19.3 m intersect a similarly high transverse ridge. Peaks at x -12.3 and -7.4, y about -26 locate the tower without resolving its cap.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.32632382, 25.66974722. Within the two roof arms compare 2007 heights with the 2017 surface. Nave crest returns around 19.3 m intersect a similarly high transverse ridge. Peaks at x -12.3 and -7.4, y about -26 locate the tower without resolving its cap.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.archdaily.com/992548/architecture-classics-la-purisima-church-in-monterrey-enrique-de-la-mora-y-palomar",
+      "use": "ArchDaily. Published interior axes, side chapel depth, stone tower, cross and intersecting parabolic shells. No plans or imagery used for measurements."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=monumento_icahe&table_id=1519",
+      "use": "Secretaría de Cultura, SIC. Identity, authorship and characteristic shell construction. No linked map data used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Parroquia_de_La_Purisima_Mty.jpg",
+      "use": "Hector Martínez (Fotografía), 2007. Longitudinal shell, intersecting glazed transept and the side chapels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Lapurisima.JPG",
+      "use": "Pacogq, 2010. Stone tower, staggered slit windows, open louvres and deeply recessed entrance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI, historical colour orthophoto G14C26A3, catalogued October 2007 with earlier dates in ancillary metadata. Crossing shell over a long roof extending west behind the entrance, across Serafín Peña from the square. Visual check only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.milenio.com/estados/iglesias-con-historia-y-arte-en-monterrey",
+      "use": "Milenio, Iglesias con historia y arte en Monterrey, 17 April 2014. Entrance deep in the shell, amber glazing and the structural cross. No sculpture used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.minube.com/rincon/iglesia-la-purisima-a3613528",
+      "use": "Minube, Iglesia la Purísima Monterrey, first photo. Bell tower end wall, white cross, stone finish and side louvres. No linked map data used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://i.servimg.com/u/f13/19/23/67/30/purisi12.jpg",
+      "use": "Night photograph shared in the Custom Rodder architecture thread on La Purísima, author and date unknown. A warm wash on the tower and glowing reveal, used as lighting guidance only."
+    }
+  ]
+}

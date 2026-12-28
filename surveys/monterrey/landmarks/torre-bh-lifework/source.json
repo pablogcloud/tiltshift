@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "id": "monterrey/torre-bh-lifework",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Torre BH Lifework is a 35-level, 140 m Class-A corporate office tower developed by PLATE and designed by VFO Arquitectos at Blvd. Antonio L. Rodríguez 3054 in Colonia Santa María, Monterrey (completed and occupied by 2024). It sits immediately east of Plaza Delphi (3058), cleanly separated from both Plaza Delphi to the west and the separate residential/mixed-use development to the east. The 2017 INEGI 1.5 m MDS/MDT records flat terrain near 602.2 m and no high-rise on the site then, while the June 2023 Open Buildings Temporal survey captures the completed 39.2 by 40.2 m office tower (~1,430 m² floor plate matching the published 1,350-1,400 m² office plates) and its contiguous 37.5 by 32.0 m northern structured parking garage. The model captures the offset silver-reflective western glass blade, the curved southeast charcoal-and-Solargray eastern blade with horizontal metal spandrel ribbons, the vertical east service core, the Y-column timber-soffit motor lobby canopy, the planted rooftop crown, and the 12-level north garage with executive amenity deck. The live lot check flags the internal private motor-lobby service driveway passing beneath the south porte-cochère canopy; the entire ground polygon lies well inside official 2025 block 1903900015142015, clear of Blvd. Antonio L. Rodríguez south and Blvd. Díaz Ordaz north. Rear garage ramps, exact mechanical penthouses, and night office occupancy are estimates.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1903900015142015; 19e Blvd. Antonio L. Rodríguez south and Blvd. Díaz Ordaz north.",
+      "use": "Check block 1903900015142015 and street frontages on Blvd. Antonio L. Rodríguez and Blvd. Díaz Ordaz. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 9238935 and ID 2990192 at Antonio L. Rodríguez 3058 (Plaza Delphi, immediately west at -100.386344, 25.671189) and ID 10824325 at Díaz Ordaz 3056 (Torre Vinta) confirm site address context.",
+      "use": "Confirm immediate western neighbor Plaza Delphi at Antonio L. Rodríguez 3058 and Torre Vinta at Díaz Ordaz 3056.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.38584294, 25.67133285 WGS84. Within 60 m in February 2017 the site held only low pre-construction structures (max dH 27.4 m including neighboring Plaza Delphi west at x < -28 m).",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Establish the pre-construction 2017 grade and confirm separation from the existing Plaza Delphi building immediately west.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.38584294, 25.67133285 WGS84. Median bare-earth elevation 602.2 m (5th-95th percentile 600.9-602.7 m).",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Confirm flat local terrain near 602.2 m across the site.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Within 90 m of WGS84 -100.38584294, 25.67133285, the component at height >= 70 m and presence >= 0.50 centers at -100.38584294, 25.67133285 (39.2 by 40.2 m, area 1,432.2 m², turning -18.4 degrees along Antonio L. Rodríguez). Lower passes at >= 15 m resolve the contiguous northern parking structure to local y +52.0 m (73.1 by 40.1 m total), with > 8 m clearance from Plaza Delphi west and > 9 m clearance from the eastern neighbor.",
+      "use": "Extract the completed 39.2 by 40.2 m office tower centroid turning -18.4 degrees along Blvd. Antonio L. Rodríguez, the south motor-lobby canopy return, and the contiguous northern parking garage extending to local y +52 m. Numerical heights are detection thresholds only.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.plate.mx/proyecto/bh-lifework",
+      "use": "PLATE Desarrollos. Developer project page for BH Lifework Monterrey (~82,000 m² corporate complex)."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.plate.mx/system/media/319/original/BH_Lifework_2.jpg",
+      "use": "PLATE Desarrollos, undated. Dusk motor-lobby view showing the double-height warm glazed lobby, vertical wood slats, cantilevered timber-soffit canopy, Y-shaped dark steel piers, and silver-blue western glass blade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.plate.mx/system/media/320/original/BH_Lifework_1.jpg",
+      "use": "PLATE Desarrollos, undated. Dusk oblique showing the curved charcoal-and-silver office tower on the west side with its planted rooftop crown, separate from the wide residential block to the east."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://assets.easybroker.com/property_images/5544422/96331931/EB-UH4422.jpg",
+      "use": "EasyBroker / Ametria, undated. South-southwest elevation along Blvd. Antonio L. Rodríguez directly east of Plaza Delphi showing the recessed silver-blue western blade, curved dark-glass southeastern blade with horizontal spandrels, dark east service core, and street-level canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://izabc.com.mx/sucursales/monterrey/bh-lifework/",
+      "use": "IZA Business Centers. Confirms completed active corporate occupancy at Blvd. Antonio L. Rodríguez 3054, Col. Santa María."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://skyscraperpage.com/buildings/?buildingID=137452",
+      "use": "SkyscraperPage. Confirms VFO Arquitectos design, 34-35 levels, and Santa María corridor location."
+    }
+  ]
+}

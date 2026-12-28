@@ -15,7 +15,7 @@ import {blockManifest} from './model-blocks.mjs'
 import {FORMAT,MODELS,modeled,pack,tiled} from './pack.mjs'
 
 export const registry='site/ui/surveys.json'
-const types={'.json':'application/json','.bkt':'application/octet-stream','.bkm':'application/octet-stream','.bkh':'application/octet-stream'}
+const types={'.json':'application/json','.bkt':'application/octet-stream','.bkm':'application/octet-stream','.bkh':'application/octet-stream','.bka':'application/octet-stream','.bki':'application/octet-stream'}
 const forever='public, max-age=31536000, immutable'
 const sha=data=>createHash('sha256').update(data).digest('hex')
 async function pool(items,n,work){

@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "id": "monterrey/torre-sienna",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "The INEGI block and tenant records place the tower in Monterrey despite the San Pedro locality in the leasing flyer. This lot includes the office tower and its immediate support behind the retail frontage. It stops at the structural transition to the adjoining low wing. Height is about 89 m above the middle of the site. The 24 m deck behind the tower continues into the adjoining commercial wing and is excluded. The lower retail frontage has weak presence in the later data. The galleries are represented only within the tower base. No matching post-construction vertical photograph found in the INEGI orthoimage search. Roof plant, bay spacing, entrance details, unseen elevations and lighting are illustrative. The lot uses a flat local datum.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m block 1903900012468025 (Monterrey), 19e street axis 217691, Fundadores.",
+      "use": "Check municipal jurisdiction and separation from the street. Block boundaries are not parcel lines.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "IDs 6699521 and 6790489, Farmacias del Ahorro and OXXO Torre Sienna, Fundadores 955, Monterrey. Both are about 34 m in front of the roof centre.",
+      "use": "Cross-check identity and access side using street-front establishments. Position the tower using the roof instead.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3, 2 February 2017. Roof survey at -100.3159705, 25.6377013. Near −21.2° from east. 41 × 21 m at the 40 m cut, 39 × 21 m at 55 m. Absolute roof levels near 683 and 689 m, rear deck near 624 m. The eastern edge retreats from x = 21 at y = 8 to x = 14 at y = 12, while the gallery edge is near x = 16 at y = −17.",
+      "use": "Estimate tower position, plan, stepped profile and orientation from surface heights.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3, 2 February 2017. Local terrain at -100.3159705, 25.6377013. Median 600.2 m, range 596.7–605.5 m across the tower base. The Fundadores side is uphill.",
+      "use": "Subtract bare earth from the matched surface, comparing roof elevations against a common datum across the slope.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "tile_in1W4gABjiE.tif, 2023-06-30, presence and height bands at [-100.3159705, 25.6377013]. High area at the office slab, 85 m cut centred at local (1.5, −2) m. Lower cuts join a further mass to the east. Very weak presence on the older rear and street decks.",
+      "use": "Check alignment independently of the older INEGI survey and distinguish tower from adjacent lower structures.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://listingsprod.blob.core.windows.net/ourlistings-mex/f613d6a5-9c14-47f8-99ee-611eb273d364/a5df02fa-f416-4da7-9cb4-a9e49555983c",
+      "use": "Colliers International, Torre Sienna leasing flyer, page 1, undated. Street photograph shows dark reflective glazing, pale full-height side walls, deep projecting roof visor and stacked open-front lower levels. No map used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://spot.siila.com.mx/renta/oficina/nuevo-leon/san-pedro-garza-garcia/torre-sienna/11131",
+      "use": "SiiLA SPOT, Torre Sienna. Reports 15 office levels and 2014 construction."
+    }
+  ]
+}

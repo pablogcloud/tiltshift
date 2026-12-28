@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "id": "monterrey/trebol-park",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Trébol Park is a single mixed-use development on a continuous two-level commercial base. The two hotels share one tower and one atrium. The office tower has 21 office floors. Include both, the connecting block, two circular retail pavilions, central glazed escalator canopy, stairs, walks and gardens. The five separate replacement outlines leave the open court exposed. The two high returns are about 74 m apart. Heights of 97 and 99 m are survey estimates. Grade varies by roughly 10 m over the full grounds. The planted plaza is leveled between the structures with stepped access at the low end. The hotel side is inferred from the side-street approach. The core shapes, skylight, lower pavilion volumes, landscaping, paths and illumination are estimates. No brand marks, signs, sculpture or neighboring buildings. INEGI orthophoto listings and San Pedro’s municipal data did not yield a cleared vertical image of the completed complex. Lorena Darquea’s downward oblique shows two round pavilions, a central glass canopy and diagonal routes through planted beds. The architects describe triangular plates and three cores per shaft. Roof arrangements are estimates.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1901900010365039",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 9421387, Corporativo Monterrey, Trébol Park. ID 6813851, Live Aqua and Grand Fiesta Americana Monterrey Valle. Both on Lázaro Cárdenas 2424. Shared frontage only.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.33278315, 25.65220285 WGS84. Within 115 m of this midpoint identify the triangular pair above 58 m. The west peak is 97 m and the east peak is 99 m above local terrain. Compare the 16 m contours behind the towers and the 9 m contours of the round pavilions beside the avenue.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Set the axis between the two towers, preserve their six concrete corners and identify the lower commercial court and pavilion footprints. The height registration is less regular across the two surface sheets near the courtyard.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.33278315, 25.65220285 WGS84. Within 115 m of this midpoint identify the triangular pair above 58 m. The west peak is 97 m and the east peak is 99 m above local terrain. Compare the 16 m contours behind the towers and the 9 m contours of the round pavilions beside the avenue.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Set the axis between the two towers, preserve their six concrete corners and identify the lower commercial court and pavilion footprints. The height registration is less regular across the two surface sheets near the courtyard.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.33278315, 25.65220285 WGS84. Within 115 m of this midpoint identify the triangular pair above 58 m. The west peak is 97 m and the east peak is 99 m above local terrain. Compare the 16 m contours behind the towers and the 9 m contours of the round pavilions beside the avenue.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Set the axis between the two towers, preserve their six concrete corners and identify the lower commercial court and pavilion footprints. The height registration is less regular across the two surface sheets near the courtyard.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.33278315, 25.65220285 WGS84. Within 115 m of this midpoint identify the triangular pair above 58 m. The west peak is 97 m and the east peak is 99 m above local terrain. Compare the 16 m contours behind the towers and the 9 m contours of the round pavilions beside the avenue.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Set the axis between the two towers, preserve their six concrete corners and identify the lower commercial court and pavilion footprints. The height registration is less regular across the two surface sheets near the courtyard.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://landamartinez.com/proyectos/trebol-park/",
+      "use": "Landa + Martínez. Triangular massing, distinct programs, tall atrium and three concrete cores per tower. Raised entry court, large staircase and shared public base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://landamartinez.com/wp-content/uploads/2018/08/DD-P9-TP-04-2048x1366.jpg",
+      "use": "Dove Dope, The Raws and Lorena Darquea, as credited for the project by Landa + Martínez, undated. Alternating recessed dark planes and white concrete fins."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://landamartinez.com/wp-content/uploads/2018/08/18-TREBOLPARK-LORENADARQUEA-2048x1365.jpg",
+      "use": "Lorena Darquea via Landa + Martínez, undated. High oblique shows diagonal court, circular pavilions and planting pockets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://landamartinez.com/wp-content/uploads/2018/08/10-TREBOLPARK-LORENADARQUEA-scaled.jpg",
+      "use": "Lorena Darquea via Landa + Martínez, undated. The white triangular end meets the main stair and forecourt. Omit hotel lettering."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://trebolpark.com/",
+      "use": "Trébol Park. One mixed-use building with 21 office floors and two hotels with 180 and 74 rooms. The 6,810 m² of shops wrap the community space."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://landamartinez.com/wp-content/uploads/2018/08/24-TREBOLPARK-LORENADARQUEA-2048x1365.jpg",
+      "use": "Lorena Darquea via Landa + Martínez, undated. Triangular multi-storey hotel atrium with a glass lattice skylight. Omit interior art."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://landamartinez.com/wp-content/uploads/2018/08/5-TREBOLPARK-LORENADARQUEA-2048x1365.jpg",
+      "use": "Lorena Darquea via Landa + Martínez, undated. A grid under the round glazed canopy, slender pillars and enclosed stair mechanism."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.adsttc.com/media/images/5df0/fc6e/3312/fdec/ff00/0293/medium_jpg/4_TREBOLPARK-LORENA_DARQUEA.jpg?1576074342",
+      "use": "Lorena Darquea via ArchDaily, undated. One wing immediately beside a side street and commercial pavilion. Upper fins on both towers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.adsttc.com/media/images/5df0/f81a/3312/fdec/ff00/0286/medium_jpg/5_TREBOLPARK_THERAWS.jpg?1576073213",
+      "use": "The Raws via ArchDaily, undated. Cool narrow vertical washes on concrete, isolated occupied windows, red obstruction dots at the roof tips."
+    }
+  ]
+}

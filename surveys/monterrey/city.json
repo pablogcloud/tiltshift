@@ -1,0 +1,506 @@
+{
+  "id": "monterrey",
+  "name": "Monterrey",
+  "origin": [
+    -100.296,
+    25.693
+  ],
+  "bounds": [
+    -32768,
+    -32768,
+    47104,
+    34816
+  ],
+  "survey": "mty",
+  "center": [
+    -100.3095,
+    25.6695
+  ],
+  "credit": {
+    "name": "Fuente: INEGI · Google Research Open Buildings (CC BY 4.0) · ESA WorldCover 2021 (CC BY 4.0)",
+    "href": "https://www.inegi.org.mx/inegi/terminos.html"
+  },
+  "terrainStep": 64,
+  "sources": [
+    {
+      "name": "Fuente: INEGI · CEM 3.0, Marco Geoestadístico, DENUE, MDS, MDT, LiDAR and topography · adapted for Tiltshift",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research · Open Buildings v3 & Temporal v1 2023 (CC BY 4.0)",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+      "href": "https://doi.org/10.5281/zenodo.7254221"
+    },
+    {
+      "name": "CC BY 4.0 · Open Buildings and WorldCover, adapted for Tiltshift",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "Fuente: INEGI, Marco Geoestadístico 2025, Información Topográfica 1:50 000 G14C27 (2021), LiDAR 5 m G14C27E3 (2008). Ubicación estimada por Tiltshift.",
+      "href": "https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 86634, San Juan, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "OpenFreeMap",
+      "href": "https://openfreemap.org/"
+    },
+    {
+      "name": "© OpenMapTiles",
+      "href": "https://openmaptiles.org/"
+    },
+    {
+      "name": "© OpenStreetMap contributors",
+      "href": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "name": "Monterrey landscape database · ODbL 1.0",
+      "href": "https://opendatacommons.org/licenses/odbl/1-0/"
+    },
+    {
+      "name": "Monterrey landscape · Request a free copy",
+      "href": "https://github.com/tiltshift-maps/tiltshift/issues/new?title=Monterrey%20landscape%20data%20request"
+    }
+  ],
+  "overviewCenters": [
+    [
+      -100.3095,
+      25.6695
+    ],
+    [
+      -100.3467,
+      25.6716
+    ],
+    [
+      -100.3802,
+      25.6681
+    ]
+  ],
+  "absorbedLots": {
+    "monterrey-aceria-hylsa": [
+      "aceria-hylsa"
+    ],
+    "monterrey-aeropuerto-mty-terminal-b": [
+      "aeropuerto-mty-terminal-b"
+    ],
+    "monterrey-alterna-obispado": [
+      "alterna-obispado"
+    ],
+    "monterrey-altus-norte": [
+      "altus-norte"
+    ],
+    "monterrey-altus-sur": [
+      "altus-sur"
+    ],
+    "monterrey-angeles-valle-oriente": [
+      "angeles-valle-oriente"
+    ],
+    "monterrey-antigua-presidencia-garcia": [
+      "antigua-presidencia-garcia"
+    ],
+    "monterrey-antiguo-palacio-federal": [
+      "antiguo-palacio-federal"
+    ],
+    "monterrey-antiguo-palacio-municipal": [
+      "antiguo-palacio-municipal"
+    ],
+    "monterrey-arco-de-la-independencia": [
+      "arco-de-la-independencia"
+    ],
+    "monterrey-arena-borregos": [
+      "arena-borregos"
+    ],
+    "monterrey-arena-monterrey": [
+      "arena-monterrey"
+    ],
+    "monterrey-auditorio-banamex": [
+      "auditorio-banamex"
+    ],
+    "monterrey-auditorio-luis-elizondo": [
+      "auditorio-luis-elizondo"
+    ],
+    "monterrey-auditorio-san-pedro": [
+      "auditorio-san-pedro"
+    ],
+    "monterrey-banco-mercantil": [
+      "banco-mercantil"
+    ],
+    "monterrey-barrio-w": [
+      "barrio-w"
+    ],
+    "monterrey-basilica-del-roble": [
+      "basilica-del-roble"
+    ],
+    "monterrey-bibliotec": [
+      "bibliotec"
+    ],
+    "monterrey-biblioteca-raul-rangel-frias": [
+      "biblioteca-raul-rangel-frias"
+    ],
+    "monterrey-casa-del-campesino": [
+      "casa-del-campesino"
+    ],
+    "monterrey-casino-monterrey": [
+      "casino-monterrey"
+    ],
+    "monterrey-catedral-metropolitana": [
+      "catedral-metropolitana"
+    ],
+    "monterrey-centro-artes-nave-dos": [
+      "centro-artes-nave-dos"
+    ],
+    "monterrey-centro-artes-nave-uno": [
+      "centro-artes-nave-uno"
+    ],
+    "monterrey-centro-medico-ave": [
+      "centro-medico-ave"
+    ],
+    "monterrey-centro-roberto-garza-sada": [
+      "centro-roberto-garza-sada"
+    ],
+    "monterrey-cerveceria-cuauhtemoc": [
+      "cerveceria-cuauhtemoc"
+    ],
+    "monterrey-cetec": [
+      "cetec"
+    ],
+    "monterrey-cintermex": [
+      "cintermex"
+    ],
+    "monterrey-colegio-civil": [
+      "colegio-civil"
+    ],
+    "monterrey-condominio-acero": [
+      "condominio-acero"
+    ],
+    "monterrey-condominio-atria": [
+      "condominio-atria"
+    ],
+    "monterrey-condominio-monterrey": [
+      "condominio-monterrey"
+    ],
+    "monterrey-connexity": [
+      "connexity"
+    ],
+    "monterrey-cytrus": [
+      "cytrus"
+    ],
+    "monterrey-dana": [
+      "dana"
+    ],
+    "monterrey-dolores": [
+      "dolores"
+    ],
+    "monterrey-edificio-latino": [
+      "edificio-latino"
+    ],
+    "monterrey-el-arbol": [
+      "el-arbol"
+    ],
+    "monterrey-el-blanqueo": [
+      "el-blanqueo"
+    ],
+    "monterrey-el-capitolio": [
+      "el-capitolio"
+    ],
+    "monterrey-equus-333": [
+      "equus-333"
+    ],
+    "monterrey-estacion-cadereyta": [
+      "estacion-cadereyta"
+    ],
+    "monterrey-estacion-del-golfo": [
+      "estacion-del-golfo"
+    ],
+    "monterrey-estacion-hidalgo": [
+      "estacion-hidalgo"
+    ],
+    "monterrey-estadio-bbva": [
+      "estadio-bbva"
+    ],
+    "monterrey-estadio-mobil-super": [
+      "estadio-mobil-super"
+    ],
+    "monterrey-estadio-universitario": [
+      "estadio-universitario"
+    ],
+    "monterrey-estoa-udem": [
+      "estoa-udem"
+    ],
+    "monterrey-gran-hotel-ancira": [
+      "gran-hotel-ancira"
+    ],
+    "monterrey-guadalupe-carmen": [
+      "guadalupe-carmen"
+    ],
+    "monterrey-guadalupe-san-pedro": [
+      "guadalupe-san-pedro"
+    ],
+    "monterrey-horno-1": [
+      "horno-1"
+    ],
+    "monterrey-horno-3": [
+      "horno-3"
+    ],
+    "monterrey-hospital-zambrano-hellion": [
+      "hospital-zambrano-hellion"
+    ],
+    "monterrey-hotel-crowne-plaza": [
+      "hotel-crowne-plaza"
+    ],
+    "monterrey-hotel-sheraton-ambassador": [
+      "hotel-sheraton-ambassador"
+    ],
+    "monterrey-jw-marriott-valle": [
+      "jw-marriott-valle"
+    ],
+    "monterrey-la-capital": [
+      "la-capital"
+    ],
+    "monterrey-la-nube": [
+      "la-nube"
+    ],
+    "monterrey-la-purisima": [
+      "la-purisima"
+    ],
+    "monterrey-las-fridas": [
+      "las-fridas"
+    ],
+    "monterrey-levana-oriente": [
+      "levana-oriente"
+    ],
+    "monterrey-levana-poniente": [
+      "levana-poniente"
+    ],
+    "monterrey-liu-este": [
+      "liu-este"
+    ],
+    "monterrey-liu-oeste": [
+      "liu-oeste"
+    ],
+    "monterrey-loreto-apodaca": [
+      "loreto-apodaca"
+    ],
+    "monterrey-los-arcangeles-iii": [
+      "los-arcangeles-iii"
+    ],
+    "monterrey-los-arcangeles-iv": [
+      "los-arcangeles-iv"
+    ],
+    "monterrey-lovft-valle-poniente": [
+      "lovft-valle-poniente"
+    ],
+    "monterrey-magma-towers": [
+      "magma-towers"
+    ],
+    "monterrey-marco": [
+      "marco"
+    ],
+    "monterrey-metropolitan-i": [
+      "metropolitan-i"
+    ],
+    "monterrey-metropolitan-ii": [
+      "metropolitan-ii"
+    ],
+    "monterrey-micropolis": [
+      "micropolis"
+    ],
+    "monterrey-museo-de-historia-mexicana": [
+      "museo-de-historia-mexicana"
+    ],
+    "monterrey-museo-del-noreste": [
+      "museo-del-noreste"
+    ],
+    "monterrey-museo-la-milarca": [
+      "museo-la-milarca"
+    ],
+    "monterrey-museo-vidrio": [
+      "museo-vidrio"
+    ],
+    "monterrey-nave-generadores": [
+      "nave-generadores"
+    ],
+    "monterrey-nave-lewis": [
+      "nave-lewis"
+    ],
+    "monterrey-pabellon-m": [
+      "pabellon-m"
+    ],
+    "monterrey-pabellon-sopladores": [
+      "pabellon-sopladores"
+    ],
+    "monterrey-palacio-de-gobierno": [
+      "palacio-de-gobierno"
+    ],
+    "monterrey-palacio-municipal": [
+      "palacio-municipal"
+    ],
+    "monterrey-palacio-municipal-escobedo": [
+      "palacio-municipal-escobedo"
+    ],
+    "monterrey-palacio-municipal-guadalupe": [
+      "palacio-municipal-guadalupe"
+    ],
+    "monterrey-perpetuo-socorro": [
+      "perpetuo-socorro"
+    ],
+    "monterrey-planetario-alfa": [
+      "planetario-alfa"
+    ],
+    "monterrey-puntacero": [
+      "puntacero"
+    ],
+    "monterrey-rectoria-tec": [
+      "rectoria-tec"
+    ],
+    "monterrey-rectoria-uanl": [
+      "rectoria-uanl"
+    ],
+    "monterrey-sagrado-corazon": [
+      "sagrado-corazon"
+    ],
+    "monterrey-salon-fama-beisbol": [
+      "salon-fama-beisbol"
+    ],
+    "monterrey-san-juan-cadereyta": [
+      "san-juan-cadereyta"
+    ],
+    "monterrey-san-juan-garcia": [
+      "san-juan-garcia"
+    ],
+    "monterrey-san-nicolas-de-bari": [
+      "san-nicolas-de-bari"
+    ],
+    "monterrey-santo-cristo-garcia": [
+      "santo-cristo-garcia"
+    ],
+    "monterrey-santuario-de-fatima": [
+      "santuario-de-fatima"
+    ],
+    "monterrey-saqqara-i": [
+      "saqqara-i"
+    ],
+    "monterrey-saqqara-ii": [
+      "saqqara-ii"
+    ],
+    "monterrey-semillero-purisima": [
+      "semillero-purisima"
+    ],
+    "monterrey-senor-de-la-expiracion": [
+      "senor-de-la-expiracion"
+    ],
+    "monterrey-terminal-aeropuerto-del-norte": [
+      "terminal-aeropuerto-del-norte"
+    ],
+    "monterrey-torre-411": [
+      "torre-411"
+    ],
+    "monterrey-torre-alberi": [
+      "torre-alberi"
+    ],
+    "monterrey-torre-albia": [
+      "torre-albia"
+    ],
+    "monterrey-torre-altreca": [
+      "torre-altreca"
+    ],
+    "monterrey-torre-avalanz": [
+      "torre-avalanz"
+    ],
+    "monterrey-torre-banorte-sur": [
+      "torre-banorte-sur"
+    ],
+    "monterrey-torre-bh-lifework": [
+      "torre-bh-lifework"
+    ],
+    "monterrey-torre-chroma": [
+      "torre-chroma"
+    ],
+    "monterrey-torre-citica": [
+      "torre-citica"
+    ],
+    "monterrey-torre-ciudadana": [
+      "torre-ciudadana"
+    ],
+    "monterrey-torre-comercial-america": [
+      "torre-comercial-america"
+    ],
+    "monterrey-torre-helice": [
+      "torre-helice"
+    ],
+    "monterrey-torre-helicon": [
+      "torre-helicon"
+    ],
+    "monterrey-torre-in": [
+      "torre-in"
+    ],
+    "monterrey-torre-kima": [
+      "torre-kima"
+    ],
+    "monterrey-torre-koi": [
+      "torre-koi"
+    ],
+    "monterrey-torre-levant-dinastia": [
+      "torre-levant-dinastia"
+    ],
+    "monterrey-torre-levita": [
+      "torre-levita"
+    ],
+    "monterrey-torre-luzia": [
+      "torre-luzia"
+    ],
+    "monterrey-torre-meridiano": [
+      "torre-meridiano"
+    ],
+    "monterrey-torre-miravalle": [
+      "torre-miravalle"
+    ],
+    "monterrey-torre-morada-i": [
+      "torre-morada-i"
+    ],
+    "monterrey-torre-morada-ii": [
+      "torre-morada-ii"
+    ],
+    "monterrey-torre-mun": [
+      "torre-mun"
+    ],
+    "monterrey-torre-murano": [
+      "torre-murano"
+    ],
+    "monterrey-torre-sienna": [
+      "torre-sienna"
+    ],
+    "monterrey-torre-sofia": [
+      "torre-sofia"
+    ],
+    "monterrey-torre-tanarah": [
+      "torre-tanarah"
+    ],
+    "monterrey-torre-vento": [
+      "torre-vento"
+    ],
+    "monterrey-torre-vertice": [
+      "torre-vertice"
+    ],
+    "monterrey-torres-acacia": [
+      "torres-acacia"
+    ],
+    "monterrey-torres-balzac": [
+      "torres-balzac"
+    ],
+    "monterrey-trebol-park": [
+      "trebol-park"
+    ],
+    "monterrey-west-valle-poniente": [
+      "west-valle-poniente"
+    ],
+    "monterrey-estacion-san-juan": [
+      "estacion-san-juan"
+    ]
+  }
+}

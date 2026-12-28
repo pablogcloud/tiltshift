@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "monterrey/palacio-municipal",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "The 1976 Palacio Municipal at the south end of Plaza Zaragoza. Broad concrete blades flank a dark brise-soleil, a projecting balcony and a raised copper medallion. Behind them a glazed roof lights the municipal concourse. The civic device is a plain disc. No crest, lettering or separate public artworks are copied.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m 1903900011741029, service point 19sip 10479 Palacio Municipal about 5 m from the roof centre. At the south of Plaza Zaragoza, between Ignacio Zaragoza 19e 217506 and Juan Zuazua 19e 242246, beyond the old town hall and its museum.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.31081336, 25.66474128 WGS84. Fit a softened rectangular profile to G14C26A3 surface less terrain in a 84 by 88 m window turned 172 degrees, with a 22.4 m plateau. Broad edges give 66.4 by 69.6 m at 167.9 degrees, centre -100.3108214, 25.6647503. Tallest pier return 26.0 m, upper roof 21–24.5 m. Ground on the building changes by about 0.6 m between the fifth and 95th percentiles.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. The 30 m structural grid and an average of three numerical fits give a 60 m office square at 168 degrees. At grade use the convex hull of the eight outer piers. The service-side corners are open beneath the office floors, which project up to 4 m diagonally beyond the lot ground at 5.16 m high, and 7 m at 9.76 m. Preserve the open approach under the hall. Site area and roof area differ. Secondary roof profiles are estimates.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.31081336, 25.66474128 WGS84. Fit a softened rectangular profile to G14C26A3 surface less terrain in a 84 by 88 m window turned 172 degrees, with a 22.4 m plateau. Broad edges give 66.4 by 69.6 m at 167.9 degrees, centre -100.3108214, 25.6647503. Tallest pier return 26.0 m, upper roof 21–24.5 m. Ground on the building changes by about 0.6 m between the fifth and 95th percentiles.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. The 30 m structural grid and an average of three numerical fits give a 60 m office square at 168 degrees. At grade use the convex hull of the eight outer piers. The service-side corners are open beneath the office floors, which project up to 4 m diagonally beyond the lot ground at 5.16 m high, and 7 m at 9.76 m. Preserve the open approach under the hall. Site area and roof area differ. Secondary roof profiles are estimates.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.31081336, 25.66474128. In an 84 × 88 m window turned 172 degrees near -100.31080985, 25.66474471, compare the 2007 surface and terrain. Robust rectangle on a 22.4 m plateau gives 58.3 by 64.2 m, centre -100.310801, 25.664735, angle 167.8 degrees. Main upper returns 21–24 m.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.31081336, 25.66474128. In an 84 × 88 m window turned 172 degrees near -100.31080985, 25.66474471, compare the 2007 surface and terrain. Robust rectangle on a 22.4 m plateau gives 58.3 by 64.2 m, centre -100.310801, 25.664735, angle 167.8 degrees. Main upper returns 21–24 m.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.31081336, 25.66474128. In the same 84 by 88 m window near -100.31080985, 25.66474471, use presence above 0.31 and height relative to the 83rd percentile on the site. Fit a softened rectangle to both edges.",
+      "use": "Independent recent check. At 4 m effective resolution the high area is about 60.4 by 60.8 m at 168.2 degrees, centred at -100.3108174, 25.6647388. The 30.5 m peak is less reliable than the measured roof heights. No image data used.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.monterrey.gob.mx/pdf/Hipervinculos/AYUNTAMIENTO/2020/Plan_de_Contingencias_Palacio_Municipal_de_Monterrey.pdf#page=7",
+      "use": "Municipio de Monterrey, Plan de contingencias, p. 7. 1976 completion, structural steel, eight perimeter supports and four inside, 30 m spacing, central roof lantern and four levels and an open ground floor. Text facts only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Palacio_municipal_monterrey.JPG",
+      "use": "Albertoj, 2011. Oblique plaza elevation. Deep open undercroft, stair, concrete piers above the louvre crowns, centre balcony, bell and metal mast."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Macroplaza_de_Monterrey_y_alrededores_-_1.jpg",
+      "use": "ProtoplasmaKid, 2023. High oblique showing the uninterrupted outer louvre bays, projection of the central balcony and the forward roof service area."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.posta.com.mx/nuevo-leon/la-historica-plaza-publica-de-monterrey-que-fue-escenario-de-la-invasion-norteamericana/vl2063500",
+      "use": "POSTA, Plaza Zaragoza. Check the end façade and steel screen behind the two main piers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI, historical colour orthophoto G14C26A3, catalogued October 2007 with earlier dates in ancillary metadata. The square skylight and four outer roof bays can be distinguished. The centre is lighter than its dark curb. Visual check only."
+    }
+  ]
+}

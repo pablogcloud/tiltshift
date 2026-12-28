@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "id": "monterrey/liu-oeste",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "LIU West is the shorter residential building of VAO. INEGI’s 2017 elevation pair yields a 104 m peak above terrain and a roughly 29 by 25 m upper return, with a broader terrace at the northwest property edge. CVU also gives 104 m and counts 25 floors. Preserve the narrow sand-colored stripes, projecting corner balconies and slim overhead shade. The architect identifies a common raised garden over the service and parking deck. This model includes only the portion under its own tower and immediate entrance with the attached lower garden. The separate office building to the east, angled western service roof and neighboring towers are excluded. The lower 11 m return continues across the VAO garden. Stop its modeled surface before the nearest approach to each neighboring lot. The break between the two LIU decks, lobby recesses, screens, balconies, roof equipment and lighting are approximate. Grade varies by about two metres under the shaft and the deck is level. Omit all logos. No cleared vertical photo of the completed VAO complex was found in San Pedro municipal data, INEGI orthophoto listings, the design team galleries or the specialist archive. VFO’s oblique view shows the unequal volumes. Check individual contours against the independent 2017 surface difference. Concealed roof fittings are estimates.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 190190001044A046",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 11757364, BESCO, LIU West, Jesús Reyes Ferreyra 103 in the LIU West shopping-center field. The separate building field says Hotel Safy. Rely on the CVU identity and survey order independently of this conflicting field.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.3226165, 25.6426447 WGS84. Within 125 m at this point select the 104 m peak just southwest of the taller LIU East component. Compare the 13, 16, 58 and 92 m contours to isolate the small shaft and tapered access platform. Follow the lower 11 m envelope under the part of the common parking garden next to this tower.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Separate the shorter, residential building from the office base below its eastern companion. Estimate deck extent and tower alignment on the shared VAO axes.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.3226165, 25.6426447 WGS84. Within 125 m at this point select the 104 m peak just southwest of the taller LIU East component. Compare the 13, 16, 58 and 92 m contours to isolate the small shaft and tapered access platform. Follow the lower 11 m envelope under the part of the common parking garden next to this tower.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Separate the shorter, residential building from the office base below its eastern companion. Estimate deck extent and tower alignment on the shared VAO axes.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/liu-west/39629",
+      "use": "Council on Vertical Urbanism. Completed 2011, 104 m, 25 floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/complex/310",
+      "use": "Council on Vertical Urbanism. KOI and the two LIU towers at different heights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://viracon.com/project/torre-liu-residences/",
+      "use": "Viracon. VFO Arquitectos. Fundadores and Jesús Reyes Ferreyra."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://aluvisa.com/wp-content/uploads/2017/08/Liu-Residencial-II-slide-3.jpg",
+      "use": "Aluvisa, photographer unspecified, undated. Lower sand-coloured tower with a corner balcony stack and taller tower with a blue glass office base. Both have pale projecting roof canopies."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.v-fo.com/upload/v-fo/media/imagenes/torre-koi_01.jpg",
+      "use": "VFO Arquitectos, photographer unspecified, undated. Shows the three unequal buildings and their raised common garden."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://viracon.com/wp-content/uploads/2025/09/1325-2.jpg",
+      "use": "Viracon, photographer unspecified, undated. Projecting balconies at two corners, gridded wall panels and overhead shade. The adjacent taller glass block helps verify the identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.v-fo.com/projects/koi-tower/",
+      "use": "VFO Arquitectos. The service and parking platform for the VAO complex raises the common garden fifteen metres. KOI and both LIU buildings are distinct towers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.skyscrapercenter.com/building/torrekoi_ext-night_-28c-29idei.jpg",
+      "use": "IDEI via The Skyscraper Center, undated. The adjoining residential buildings are visible at the left of KOI. Warm shared frontage and sparse blue and white occupied windows. No individual suite assignment inferred."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.skyscrapercenter.com/building/LIU-West-Miguel-Betancourt-R-1572827907993.jpg",
+      "use": "Miguel Betancourt R. via The Skyscraper Center, undated. Silver horizontal louvers below the low glazed lobby. A pale vertical beside the changing gold panels loops above rooftop openings. The shorter LIU is nearest."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://projects.vitroglazings.com/project-assets/images/720/Koi%202.jpg",
+      "use": "Vitro Architectural Glass, photographer unspecified. Looking across LIU West toward the office levels of LIU East. Foreground garden ramps, paths and narrow blue water feature."
+    }
+  ]
+}

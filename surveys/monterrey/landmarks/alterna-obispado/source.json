@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "monterrey/alterna-obispado",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Alterna Business & Health Center by Vidal Arquitectos (completed 2020) spanning between Av. Constitución 1965 Pte. and Av. Miguel Hidalgo y Costilla 1910 Pte. in Obispado, Monterrey. Two sculptural dark-glass towers rise on recessed columned transfer floors above a shared nine-level parking podium wrapped in jet-black perforated metal screens and pale cream stone end walls: the 24-level southern Business Center (~105 m) leans dramatically northward with a slanted pale-limestone inner face punched by randomized vertical slot windows, facing the shorter northern Health Center (~87 m) whose opposing southern limestone facade mirrors the random-slot pattern. Site location, podium footprint and tower spacing come from June 2023 Open Buildings Temporal cross-checked against 2017 INEGI 1.5 m MDS/MDT (which separates the adjacent Ginequito hospital complex to the east), INEGI Marco Geoestadístico 2025 and DENUE 2026. Interior slot placements, rooftop mechanicals and night lighting are estimates.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m block 1903900014159025; 19e axes Miguel Hidalgo y Costilla (09601, −15° from east) north and Constitución (08158, −15°) south.",
+      "use": "Check block 1903900014159025, Obispado corridor bearing (−14° from east) and clearance from Av. Miguel Hidalgo y Costilla (north) and Av. Constitución (south). Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "10137836 Consultorios de Medicina Especializada, 10706082 Mesoslim and 11725163 Farmacia at Constitución 1965 (cc=ALTERNA), plus Hidalgo 1910 medical and office records.",
+      "use": "Confirm building identity and dual-corridor addresses (Constitución 1965 and Miguel Hidalgo y Costilla 1910, cc=ALTERNA, including records 10137836, 10706082 and 11725163). Establishment points are not surveyed centers.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.341410, 25.670025 WGS84 (2017 observation). Confirms pre-existing 28–33 m neighboring medical building east of x=+17 m.",
+      "use": "Historical 2017 surface prior to Alterna's completion; cleanly separates the pre-existing 28–33 m Ginequito medical building immediately east (x > +17 m) from Alterna's lot.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.341410, 25.670025 WGS84 (2017 observation).",
+      "use": "Bare-earth grade reference across block 1903900014159025 (558.9 m south along Constitución rising to 562.8 m north along Hidalgo).",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, EPSG:32614. Above 40 m: 92.7 × 27.2 m spine at +76.0°; above 70 m: south tower (-100.341490, 25.669763, 30.5 × 21.3 m, max 91.5 m) and north tower (-100.341348, 25.670293, 29.0 × 20.6 m, max 87.0 m).",
+      "use": "Adapted the CC BY 4.0 numeric estimates to place the elongated 92 × 25 m podium (+76° from east) and both upper towers—south Business Center (-100.341490, 25.669763, max 91.5 m) and north Health Center (-100.341348, 25.670293, max 87.0 m)—inside block 1903900014159025.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vidalarquitectos.com/alterna",
+      "use": "Vidal Arquitectos project record for Alterna Business & Health Center (41,700 m², Obispado, Monterrey)."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ladesa.com/en/project/torre-alterna/",
+      "use": "Ladesa facade engineering record documenting the randomized rectangular perforated metal panel cladding on Torre Alterna."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vidalarquitectos.com/wp-content/uploads/2024/01/Vidal-Arquitectos-Alterna1.jpg",
+      "use": "Vidal Arquitectos photograph from Av. Constitución showing the pale limestone south podium wall, contrasting jet-black middle podium screen, recessed columned transfer floor, dark reflective south business tower with dramatic slanted inner edge, and north medical tower with randomized vertical slot windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vidalarquitectos.com/wp-content/uploads/2024/01/Vidal-Arquitectos-Alterna2.jpg",
+      "use": "Vidal Arquitectos distant south-east elevation from Río Santa Catarina confirming both floating rooftop canopies, the triangular fin on the north tower, and clear separation from the adjacent Ginequito hospital complex."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vidalarquitectos.com/wp-content/uploads/2024/01/Vidal-Arquitectos-Alterna8.jpg",
+      "use": "Vidal Arquitectos elevated western oblique showing the full length of the jet-black perforated podium screen, the slanted limestone north face of the south tower with random vertical slot windows, and the dark reflective west facade of the north tower."
+    }
+  ]
+}

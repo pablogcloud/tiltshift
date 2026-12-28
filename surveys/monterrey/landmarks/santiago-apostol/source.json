@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "id": "monterrey/santiago-apostol",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "The church above Plaza Ocampo, seen with cream walls and red-brown mouldings. Model the curved masonry stair, portal, dissimilar belfries, covered single nave, rear arms, crossing lantern and integrated churchyard. Historical window and rear details are interpreted at the available resolution. Terrain study only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m FID 105202, CVEGEO 190490001010A013 and 19sip FID 16681 Iglesia Parroquial Santiago Apóstol. Streets 19e Mariano Abasolo 1904900010163500002 on the north, 15 de Mayo 1904900010048900002 and 1904900010048900001 on the south, Cuauhtémoc 1904900010048400002 behind, Juárez 1904900010050200005 across the front. Plaza Principal 19sip FID 16679. The stair and nave belong to this block.",
+      "use": "Check the host block and its relationship to the named street axes. Statistical references only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "DENUE 3027550 Santiago Apóstol, Juárez and Mariano Abasolo. The plaza-side pin at -100.15120233, 25.42438173 is 34 m west and 18 m south of the selected origin.",
+      "use": "Check the establishment name and street. The establishment pin is excluded from the fitted center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c36b4",
+      "record": "G14C36B4 MDS 5 m at [-100.15086436, 25.42454422]. Paired 5 m LiDAR from 2008. Rotate the offsets around this origin by 59.5 degrees to read local axes. Under the church, from x -17 to +13, y -21 to +22, returns reach 19.6 m near the belfries. The central strip remains above 9 m. The crossing behind it reaches 13.1 m at x -1, y 16, with lower arms on both sides. Bare earth rises from about 488.7 m at the plaza to 492.7 m at the apse.",
+      "use": "Surface in the 2008 roof-to-ground comparison. The portal faces down the sloping plaza. The local north tower is the shorter one, despite its stronger return in both grids. Use the reported portal-to-altar distance, clock-tower and dome heights instead of treating partial tower returns as tops. Model the church and its integral stair terrace. Exclude separate roofs to the southeast of the nave.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825421915_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C36B4, fuente 2008, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c36b4",
+      "record": "G14C36B4 MDT 5 m at [-100.15086436, 25.42454422]. Paired 5 m LiDAR from 2008. Rotate the offsets around this origin by 59.5 degrees to read local axes. Under the church, from x -17 to +13, y -21 to +22, returns reach 19.6 m near the belfries. The central strip remains above 9 m. The crossing behind it reaches 13.1 m at x -1, y 16, with lower arms on both sides. Bare earth rises from about 488.7 m at the plaza to 492.7 m at the apse.",
+      "use": "Bare earth in the 2008 roof-to-ground comparison. The portal faces down the sloping plaza. The local north tower is the shorter one, despite its stronger return in both grids. Use the reported portal-to-altar distance, clock-tower and dome heights instead of treating partial tower returns as tops. Model the church and its integral stair terrace. Exclude separate roofs to the southeast of the nave. The 5 m bare earth data are interpolated onto the 4 m terrain grid.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825421939_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C36B4, fuente 2008, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023-santiago",
+      "record": "8662c_2023_06_30/tile_EzHRxWJqwSM.tif, EPSG:32614, bands 2 and 3, sampled around [-100.15086436, 25.42454422]. Rotate the offsets around this origin by 59.5 degrees. Retain nominal 2023 building presence above 0.29 in 2 m bins over the block. The estimates have an effective spatial resolution of about 4 m.",
+      "use": "A 2023 nave roughly x -4 to +6 and y -20 to +20 aligns with the church service point. The front spreads at y -20 to -16 and a broader rear crossing extends to x -16. The separation from the low east range is clearest at y 2 to 8. This confirms the envelope and orientation at coarse resolution. It cannot resolve tower finials.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_EzHRxWJqwSM.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, Santiago, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=monumento_icahe&table_id=1554",
+      "use": "Secretaría de Cultura, Sistema de Información Cultural. Single vaulted nave, unlike belfries, north pilasters, south half-columns, splayed slots and fan stair. Text and exterior photograph only. No map data.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://sistemas.sectur.gob.mx/dgots/---14-guias-turismo/santiago-nuevo-leon.pdf#page=8",
+      "use": "SECTUR, Santiago, Nuevo León visitor guide, p. 8. The reported total is 33.60 m, the dome 16.80 m, the central medallion 8.40 m and the distance from portal to altar 33.60 m. The clock tower was finished in 1892. These are local published proportions, not a certified architectural survey.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://mirror.santiago.gob.mx/wp-content/uploads/2016/05/Recorrido-por-Santiago-NL.pdf#page=42",
+      "use": "Municipio de Santiago, Recorrido por Santiago, pp. 41–43. Confirm the setting next to Abasolo and the lookout.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://nuevoleon.travel/parroquia-de-santiago-apostol/",
+      "use": "Secretaría de Turismo de Nuevo León. High front view with radial stair, rail piers, red-brown mouldings, clock and ribbed dome. Photograph only, no map data.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://nuevoleon.travel/wp-content/uploads/2026/04/Parroquia-de-Santiago-Apostol-1024x575.jpg",
+      "use": "Secretaría de Turismo de Nuevo León. Front of the church, paving and octagonal crossing drum. Photograph only.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.posta.com.mx/nuevo-leon/descubre-todo-lo-que-puedes-hacer-en-la-plaza-principal-de-santiago/vl2009734",
+      "use": "POSTA Nuevo León. Evening oblique from the side, three nave windows, external buttresses, exposed rear wing, lower courtyard and lantern. Visual reference only.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Parroquia_de_Santiago_Ap%C3%B3stol_vista_lateral.jpg",
+      "use": "HomeroChapa via Wikimedia Commons, CC BY-SA 4.0. Stone retaining wall, corner finials, narrow side openings and flat pilasters. Visual reference only.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Parroquia_de_Santiago_Ap%C3%B3stol_vista_frontal.jpg",
+      "use": "HomeroChapa via Wikimedia Commons, CC BY-SA 4.0. Full front and stone terrace in the previous white and ochre finish. Visual reference only.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Iglesia_Parroquia_Santiago_Ap%C3%B3stol.jpg",
+      "use": "Anaramirezz via Wikimedia Commons, CC BY-SA 4.0. Rear belfry close-up with bells, paired columns, red mouldings and louvred lanterns. Visual reference only.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463307419",
+      "use": "INEGI G14C36B4, April 2008 orthophoto. Visual comparison of the pale church, dark long nave, broad steps and old town hall beside it. No dimensions or coordinates taken from the photo.",
+      "terms": "reference-only"
+    }
+  ]
+}

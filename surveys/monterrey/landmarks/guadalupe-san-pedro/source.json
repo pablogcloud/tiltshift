@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "id": "monterrey/guadalupe-san-pedro",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Original procedural model of the modern church facing Plaza Juárez in San Pedro Garza García. A five-bell beam and cross rise over a recessed brick entrance, broad stairs, a narrow nave and a wider altar block. The demolished nineteenth-century chapel is excluded. Low rear detail, bell shapes and the cross height are inferred.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "San Pedro Garza García. 19m CVEGEO 1901900010492014 FID 37660. 19e Libertad FID 104107 1901900010063200002 and José María Morelos y Pavón FID 102085 1901900010064400004. The contemporary church is set back from Libertad, facing Plaza Juárez west of the coral house.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "3020903 Iglesia Nuestra Señora de Guadalupe on Libertad. The listed point at the street identifies the frontage. For separation from the museum also check 3020904, the old Museo Centenario entry on the same block.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c3",
+      "record": "G14C25C3 MDS · -100.402155469, 25.664430033 WGS84. In the 2017 1.5 m surface minus ground on G14C25C3 inspect a 31 × 48 m window. Rotate local X 157.2° from east, approximately 2.5° from the block grid. Look for the high front frame at Y −17 m, the narrower nave at approximately 12 m above grade and a wider raised sanctuary at Y +10…+17 m. The front peaks near 19.5 m in this surface. Exclude adjoining lower rooms with separate masses.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Use the front and altar returns to fix the long axis. The model interprets the cross above the measured high beam and the broad entrance stairs at the front. Keep the adjacent museum and other parish buildings clear.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851370_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C3, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c3",
+      "record": "G14C25C3 MDT · -100.402155469, 25.664430033 WGS84. In the 2017 1.5 m surface minus ground on G14C25C3 inspect a 31 × 48 m window. Rotate local X 157.2° from east, approximately 2.5° from the block grid. Look for the high front frame at Y −17 m, the narrower nave at approximately 12 m above grade and a wider raised sanctuary at Y +10…+17 m. The front peaks near 19.5 m in this surface. Exclude adjoining lower rooms with separate masses.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Use the front and altar returns to fix the long axis. The model interprets the cross above the measured high beam and the broad entrance stairs at the front. Keep the adjacent museum and other parish buildings clear.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852858_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C3, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c25c3",
+      "record": "G14C25C3 MDS 5 m · -100.402155469, 25.664430033. 2007 5 m surface and bare earth. Check the long narrow roof, the 16.5 m return near the white belfry and 14–15 m altar roof near local Y +11…+16 m. The narrow cross is unresolved in this grid.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404260_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C25C3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c25c3",
+      "record": "G14C25C3 MDT 5 m · -100.402155469, 25.664430033. 2007 5 m surface and bare earth. Check the long narrow roof, the 16.5 m return near the white belfry and 14–15 m altar roof near local Y +11…+16 m. The narrow cross is unresolved in this grid.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404284_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C25C3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023-west",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_2zXsb-BTGbs.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.402155469, 25.664430033. 2023 tile_2zXsb-BTGbs.tif. Around the fitted origin inspect local X ±15 and Y ±25 m, rotated 157.2°. Compare bands 2 and 3 where presence exceeds 0.29. At the 8 m height threshold, the long nave is about 14 m wide, broadening to about 21 m at the rear. The prediction misses the open belfry height.",
+      "use": "Independently check the narrow width of the nave, the turn into wider rear wings, the longitudinal axis and the approximate roof height. Do not infer detail or treat the numerical prediction as a measured facade.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_2zXsb-BTGbs.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, West, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.arquidiocesismty.org/parroquia-info.php?id=93",
+      "use": "Archdiocese. Current front elevation, large white arch, five suspended bells and timber entry. No map use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://aplicativos.sanpedro.gob.mx/PatrimonioCultural/Edificios_2.asp",
+      "use": "Municipal archive. The old chapel disappeared in the mid-1960s. Distinguish the current stepped brick front from the lost chapel."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305156",
+      "use": "INEGI historical orthophoto. Qualitative check only of the nave, broad altar and separation from the neighboring coral house. No image measurements."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.sabinashidalgo.net/artlculos/de-solares-y-resolanas/9394-la-parroquia-de-guadalupe-en-san-pedro-garza-garcia",
+      "use": "Antonio Guerrero Aguilar, parish history. The new temple was consecrated in December 1966. Disregard the original chapel for current appearance."
+    }
+  ]
+}

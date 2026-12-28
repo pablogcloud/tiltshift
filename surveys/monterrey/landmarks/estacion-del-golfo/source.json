@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "id": "monterrey/estacion-del-golfo",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "The former passenger building on Cristóbal Colón now houses the state cultural center. Construction began in 1891 and the railway catalogue reports completion five years later. In the INEGI 2017 surface the station envelope narrows from 60 to 55 m between the 6 and 10 m thresholds. Its central roof reaches about 23 m and lies east of the envelope midpoint. The wing ridges are around 13 m. The former platform faces north, parallel to the viaduct. The statistical centerline of Privada del Golfo ends beneath the west eaves. At this end the 2007 grid falls from 11.6 m about 20 m west of the origin to 6.8 m around 25 m west. The later roof reaches 10 m at about 26 m west. Both support a wall near 25 m plus the broad canopy. The lot follows the canopy at the platform. At the rear of the west wing it ends 1.04 m outside the wall. The lower 2007 returns from 3 to 4 m behind that wall are outside the passenger building. Privada del Golfo has different statistical and rendered alignments. No road line was used to derive the geometry. Roof pitches, canopy supports, dormers and rear openings are estimated. Historical overhead and contemporary ground sources show the main shell. No contemporary vertical photo was found in INEGI or Commons. The exhibition caboose in the public forecourt and the separate workshop are outside this passenger building lot. The 2007 LiDAR independently confirms a peak near 23 m on the offset pavilion.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1903900011281002, 19e Cristóbal Colón, Privada del Golfo and Mariano Escobedo. Compare the frontage and verify the block independently of the elevation grid.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 2973106, Casa de la Cultura Museo del Golfo at Cristóbal Colón 400 Oriente, between Emilio Carranza and Mariano Escobedo.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.309715, 25.6850649 WGS84. Select the elongated roof about 20 m south of the establishment point, excluding the long viaduct to the north. In a 68 by 28 m window aligned to Colón compare 6, 8 and 10 m roof returns. Peaks at 14 and 18 m isolate the central pavilion. Separate the detached southern workshop.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Identify the two wings and offset pavilion, check the building scale and ground gradient, and leave the elevated line and museum outbuildings outside the model.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.309715, 25.6850649 WGS84. Select the elongated roof about 20 m south of the establishment point, excluding the long viaduct to the north. In a 68 by 28 m window aligned to Colón compare 6, 8 and 10 m roof returns. Peaks at 14 and 18 m isolate the central pavilion. Separate the detached southern workshop.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Identify the two wings and offset pavilion, check the building scale and ground gradient, and leave the elevated line and museum outbuildings outside the model.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.309715, 25.6850649. Within the 60 m wide passenger building lot compare the 2007 peak at local x -5.5, y 0.5 with the later surface. A 23.2 m high return confirms the offset of the pavilion. Check the roof heights above the western wing. Compare west end samples near x 20, 25 and 30 along y 0 with the later roof.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.309715, 25.6850649. Within the 60 m wide passenger building lot compare the 2007 peak at local x -5.5, y 0.5 with the later surface. A 23.2 m high return confirms the offset of the pavilion. Check the roof heights above the western wing. Compare west end samples near x 20, 25 and 30 along y 0 with the later roof.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=fnme&table_id=266",
+      "use": "Secretaría de Cultura, railway catalogue. Construction phases and the side view of the four upper end windows, end dormer and wraparound awning. No linked map data used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.researchgate.net/publication/377647772_Marquesinas_ferroviarias_Tipologia_arquitectonica_de_las_antiguas_estaciones_de_pasajeros_en_Nuevo_Leon",
+      "use": "Marquesinas ferroviarias, historical study. Five central levels, two-storey wings, stone turrets, hipped roofs, dormers and timber supports. Historical prose only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://conarte.org.mx/2018/07/25/reabren-museo-estacion-del-golfo-en-celebracion-del-45-aniversario-de-la-casa-de-la-cultura-de-nuevo-leon/",
+      "use": "CONARTE, 2018. Passenger building re-use and museum location."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_Ferroviaria_Mty.jpg",
+      "use": "L8stbefore, 2021. Colón frontage with pale masonry, rust hip roofs, dormers and irregular wings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Casa_de_Cultura_de_Nuevo_Le%C3%B3n.jpg",
+      "use": "Teresa Cerda Niño, 2021. Arch and timber braces supporting the canopy around the approach."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Casa_de_Cultura_de_Nuevo_Le%C3%B3n_con_cab%C3%BAs.jpg",
+      "use": "Teresa Cerda Niño, 2021. Dusk view of the station flank, quoins, chimneys and modest canopy lighting."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Ex_Estaci%C3%B3n_Ferroviaria_dise%C3%B1ada_por_el_arquitecto_Taylor,_en_Monterrey.jpg",
+      "use": "Heterotrofo, 2017. Earlier appearance of the east wing and tower gable, used for structure only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI, historical colour orthophoto G14C26A3, catalogued October 2007 with earlier dates in ancillary metadata. Red roofs and the principal ridge are parallel to the line north of the building with a deeper return on the east. Visual check only."
+    }
+  ]
+}

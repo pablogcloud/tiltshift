@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "id": "monterrey/torre-avalanz",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Torre Avalanz, formerly Dataflux and CNCI. The project consists of two pale service cores, three bridge trusses and the dark suspended blocks below them. Keep the separate Comercial América tower and detached service structures outside the lot. The 2017 INEGI roof return is around 44 by 11 m with a peak near 170 m. Its long axis turns about four degrees clockwise from east. Use the CVU above-ground height of 167 m, close to the project manager’s 170 m estimate. The engineering paper gives 182 m total. The broad lower block depth, projecting suspended floor plates, tapered support profiles, truss elevations, entrance and plant are estimates. Grade varies about 3 m within 22 m of the center, represented as a level forecourt. No signs or lettering. No usable vertical view surfaced in San Pedro’s public catalog, INEGI orthophoto listings, the architect’s project materials or specialist galleries. IP Proyectos obliques show the core tops, narrow bridge and surrounding independent roofs. Roof fittings are approximate.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1901900010399041",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 9397472, POSCO México, Avalanz, Batallón San Patricio 109.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.3339309, 25.648706 WGS84. Inspect the 100 m window around the origin and select the thin east-west feature over 73 m. It is west-northwest of the taller-than-120 m Comercial América return. Compare the 11, 35 and 135 m cuts to identify the top connecting bridge.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Measure the upper bridge, support alignment, local ground slope and position between the western forecourt and eastern service block. Estimate wider glass floors below the roof.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.3339309, 25.648706 WGS84. Inspect the 100 m window around the origin and select the thin east-west feature over 73 m. It is west-northwest of the taller-than-120 m Comercial América return. Compare the 11, 35 and 135 m cuts to identify the top connecting bridge.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Measure the upper bridge, support alignment, local ground slope and position between the western forecourt and eastern service block. Estimate wider glass floors below the roof.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/wd/2250",
+      "use": "Council on Vertical Urbanism. Above-ground architectural and highest occupied heights, year and address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ipproyectos.com/proy_ea/dataflux.html",
+      "use": "IP Proyectos. Post-tensioning and suspended slabs. Reported height, parcel size and designer."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ipproyectos.com/imgs/ea/ea_dataflux4.jpg",
+      "use": "IP Proyectos, individual photographer unspecified, undated. Upper recess and taper, three deeply inset cross-braced galleries, wide dark panes and an entrance canopy below."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ipproyectos.com/imgs/ea/ea_dataflux3.jpg",
+      "use": "IP Proyectos, individual photographer unspecified, undated. Paired forecourts, visible side walls, low structures, separate podium and the relative scale of two towers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ipproyectos.com/imgs/ea/ea_comercialamerica1.jpg",
+      "use": "IP Proyectos, individual photographer unspecified, undated. Side view shows dark recessed spine between tapering white walls. Adjacent tower has recessed corner strips."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ipproyectos.com/imgs/ea/ea_dataflux5.jpg",
+      "use": "IP Proyectos, individual photographer unspecified, undated. Saturated blue truss bays and blue-washed lower piers on Avalanz. Warm colonnade and attic illumination on its neighbor. Occupied rooms mostly dark."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:CNCI_y_CA.jpg",
+      "use": "Héctor Martínez (fotografía de) via Wikimedia Commons, 2007-10-27. Differentiate the dark glass tower held between pale concrete walls from the strip-glazed tower capped by arches. Three open X-braced galleries are visible on Avalanz."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.skyscrapercenter.com/building/torreavalanz_ext-night_(c)edson__rivera.jpg",
+      "use": "Edson Rivera via The Skyscraper Center, undated. Three bands of blue-white diagonal bracing cross the face, with softly lit side cores and only isolated occupied floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.hormigonyacero.com/index.php/ache/article/view/372",
+      "use": "Hormigón y Acero, issue 215, 2000. Two concrete cores linked by three suspended structural frames. The published engineering total of 182 m differs from the 167 m above-ground figure."
+    }
+  ]
+}

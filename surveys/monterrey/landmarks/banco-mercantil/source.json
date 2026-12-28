@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "id": "monterrey/banco-mercantil",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Alfred Giles’s 1901 Banco Mercantil, with the curved Morelos and Zaragoza entrance, red-brown joinery, a colonnade two floors high and unusual paired arched windows below the projecting balustrade. Triple window groups distinguish the former rental offices at the north. The crest shapes are plain architectural finials, without text, emblems or figurative sculptures.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "INEGI 19m 1903900011741010, southeast corner between 19e 203306 Ignacio Zaragoza on the east and 228011 José María Morelos y Pavón on the south. Long sides run roughly north-northeast. Statistical edge by Morelos falls 21 m south in lot coordinates.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "BANORTE MONTERREY, ID 2932301, Ignacio Zaragoza 920. The point is at the street entrance, about 25 m from the centre.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.31101188, 25.66732767 WGS84. At -100.31102107, 25.66732625 fit G14C26A3 nDSM into a 42 m by 56 m search area turned -8 degrees. A 15.4 m profile corrected for a 7 m party wall gives 26.5 by 47.1 m at -10.8 degrees and centre -100.3110105, 25.6673270. Above 15 m a 43.5 × 25.3 m envelope remains. The west service strip rises to 18.1 m and a north block reaches 19.6 m. The west limit steps back at the north end. Ground between the 5th and 95th percentiles changes by about 0.6 m.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Reconcile more diffuse 2017 returns with 2007 LiDAR, the recent height core and street edges. Adopt 23.1 by 40.5 m at -10.4 degrees. Retain the raised rear rooms. Separate lower commercial roofs on the west, the sidewalk and the street gateway are excluded. Balustrades, rotunda radius and upper ornaments are interpretations.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.31101188, 25.66732767 WGS84. At -100.31102107, 25.66732625 fit G14C26A3 nDSM into a 42 m by 56 m search area turned -8 degrees. A 15.4 m profile corrected for a 7 m party wall gives 26.5 by 47.1 m at -10.8 degrees and centre -100.3110105, 25.6673270. Above 15 m a 43.5 × 25.3 m envelope remains. The west service strip rises to 18.1 m and a north block reaches 19.6 m. The west limit steps back at the north end. Ground between the 5th and 95th percentiles changes by about 0.6 m.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Reconcile more diffuse 2017 returns with 2007 LiDAR, the recent height core and street edges. Adopt 23.1 by 40.5 m at -10.4 degrees. Retain the raised rear rooms. Separate lower commercial roofs on the west, the sidewalk and the street gateway are excluded. Balustrades, rotunda radius and upper ornaments are interpretations.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.31101188, 25.66732767. 2007. Compare in the same 42 × 56 m window at -8 degrees. A 15.4 m profile against the 7 m western return gives 24.3 by 42.5 m at -9.1 degrees, centre -100.3110010, 25.6673234. Only a few 5 m samples resolve the curved corner.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.31101188, 25.66732767. 2007. Compare in the same 42 × 56 m window at -8 degrees. A 15.4 m profile against the 7 m western return gives 24.3 by 42.5 m at -9.1 degrees, centre -100.3110010, 25.6673234. Only a few 5 m samples resolve the curved corner.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.31101188, 25.66732767. Fit a high core in the same 42 × 56 m window turned -8 degrees around -100.31102107, 25.66732625. Use height with presence above 0.31 and soft edges across about one metre.",
+      "use": "The recent core is narrower, 18.8 × 42.4 m at -12 degrees and -100.3110239, 25.6673213. Compare alignment and length. At 4 m effective resolution the modelled core is insufficient for individual roof edges or the party wall.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=monumento_icahe&table_id=1497",
+      "use": "Secretaría de Cultura, SIC. Building name, street intersection and construction history. No linked map data used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cienciauanl.uanl.mx/dos-edificios-privados-en-el-museo-de-la-gran-plaza/",
+      "use": "Ciencia UANL, Dos edificios privados en el Museo de la Gran Plaza. Durango stone, three floors, former rental offices in the northern section and side access on Zaragoza."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Banco_Mercantil_de_Monterrey_S._A..JPG",
+      "use": "Brendablue77, 2012. Shows the rounded entrance with the Morelos return, west end balcony, secondary side entrance and arched rental-office rhythm."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Banco_Mercantil_de_Monterrey_01.JPG",
+      "use": "Javier Galicia, 2012. Curving upper balcony and exposed brackets below, paired arched windows, wrought-iron entrance, two main door piers and roof balusters."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Banco_Mercantil_Monterrey_02.jpg",
+      "use": "ManuArqui, 2023. Zaragoza elevation. Recessed upper lights alternate between paired and triple groups, with arches below on the northern section."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Fachada_Acceso_Edificio_Banco_Mercantil_de_Monterrey.jpg",
+      "use": "Documentacion LABNL, 2021. Principal doorway. Iron grille and two projecting dark lamps between dressed stone bases and the horizontal frieze."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Aguila_del_Banco_Mercantil_de_Monterrey_S._A..JPG",
+      "use": "Marioli925, 2012. Dark roof accent above a tall central tablet and repeated urn pedestals."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI, historical colour orthophoto G14C26A3, catalogued October 2007 with earlier dates in ancillary metadata. The low western neighbor is distinct from the long street-facing roof and rear services. Visual check only."
+    }
+  ]
+}

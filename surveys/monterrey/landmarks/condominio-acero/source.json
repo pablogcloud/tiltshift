@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "monterrey/condominio-acero",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Ramón Lamadrid’s 1959 red and turquoise office block facing Plaza Zaragoza. The two surveys give about 44 × 18 m and 42 × 19 m for the shaft. The anchor favors the finer estimate two to one over the older fit, 2.5 m away. The eastern establishment point is at the frontage, some 26 m off center. The podium is an estimated 47.5 × 45 m within the statistical block. It stops short of a blurred return over the south sidewalk. Bare ground varies by about a metre. A main roof near 66 m and west mechanical block near 78 m agree across surveys. The modeled service frame reaches 81 m. The often published 87 m total has no identified endpoint. The roof layout, individual windows and lit rooms are illustrative. A historical orthophoto confirms the offset roof plant. No unobstructed current vertical photograph was located.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1903900011741003, east end between Miguel Hidalgo y Costilla and Melchor Ocampo. 19e Ignacio Zaragoza along the plaza.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 6366372, Condominio Acero Monterrey, Ignacio Zaragoza 1000. Same street entrance as tenant ID 6444764.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.31141696, 25.66578027 WGS84. Isolate the plate at 40 m above ground. Fit the core within 28 m east and west, 15 m north and south, against a 14–66 m surface ramp. Check the lower return above 7 m and the separate western rise above 73 m.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Estimate the office slab, east frontage, stepped west plant, commercial podium and slope. Compare the lower returns with the block, the published height and a second, older elevation survey.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.31141696, 25.66578027 WGS84. Isolate the plate at 40 m above ground. Fit the core within 28 m east and west, 15 m north and south, against a 14–66 m surface ramp. Check the lower return above 7 m and the separate western rise above 73 m.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Estimate the office slab, east frontage, stepped west plant, commercial podium and slope. Compare the lower returns with the block, the published height and a second, older elevation survey.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.31141696, 25.66578027. Compare the isolated office mass at 40 m, podium at 7 m and west head above 72 m within 30 m of the site.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.31141696, 25.66578027. Compare the isolated office mass at 40 m, podium at 7 m and west head above 72 m within 30 m of the site.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cienciauanl.uanl.mx/tres-edificios-en-el-altiplano-de-la-gran-plaza/",
+      "use": "Ciencia UANL. Date, architect, three commercial levels, social club, 16 office floors, penthouse, 87 m reported height and pressed aluminum cladding. View past the old city hall shows the stepped western end."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://patrimoniomonterrey.com/propiedades/condominio-acero",
+      "use": "Patrimonio de Monterrey. Construction history, former Banco Popular name and historic oblique of the broad pedestal."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:CONDOMIO_ACERO,_Editat%C3%B3n_Sitios_Ic%C3%B3nicos.jpg",
+      "use": "LABNL Lab Cultural Ciudadano. Plaza view of alternating red spandrels, subdivided glazing, projecting cap, balcony rail, service frame and grouped podium openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.travelbymexico.com/monterrey/atractivos/?nom=emoncondacero",
+      "use": "Travel by México. Views from opposite sides of the plaza confirm the narrow east end and white western roof enclosure."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI, G14C26A3, October 2007. Visual comparison of the slab across the podium and pale stepped west plant. No photo measurements."
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "id": "monterrey/top-corporativo",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Local terrain study for a future city pack. The residential tower and the taller office and hotel tower share one parking structure, on two different street levels. The 2017 excavation in the INEGI 2021 edition fixes the construction footprint approximately. The 2023 numerical survey gives separate centers 61 m apart, moving less than a metre across the main threshold range. The long edges imply axes from about −11° to −18°. The estimate favors the side walls of the excavation. Shell widths, podium limits, openings, floor modules, pool and mechanical equipment are estimates. The municipal approval and published architectural heights are factual checks. The podium uses about 7148 m², close to the approved 7,232 m². A historical terrain survey and the current flanks suggest about 9 m of grade change. Interpolate through the excavation. The two towers reach about 305 m and 156 m above their respective base levels. No trace of a plan, map image, mural or commercial sign. Night lighting is interpretive. RISE lies outside the site.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m block 1903900014144032. North and south limits. 19e Hidalgo 1903900010960100022 and 1903900010960100019, Cerro del Topo 1903900010949600002 and Constitución 1903900010815800033 shown as 1 m lines only.",
+      "use": "Compare the proposed site with statistical street and block limits. Draw selected center lines for this test only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 11791602, Restaurante TOP, Miguel Hidalgo y Costilla 2404. Frontage locator only. Also check office ID 9455323 at Constitución 2050.",
+      "use": "Check the published address. Establishment point used as a search origin only.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS, 1.5 m, WGS84 [-100.34665389, 25.67156652]. Use a 160 m square at the site. Compare the February 2017 surface and terrain. The northern construction cut below 562 m isolates the main excavation. Check extents near the Hidalgo and Constitución ends relative to the block. Compare ground at the four sides.",
+      "use": "Compare the surface of the site and its surroundings. Use the construction scar, road orientation and flanking ground to estimate the podium frame and the two grades. The pre-completion survey does not resolve tower centers.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT, 1.5 m, WGS84 [-100.34665389, 25.67156652]. Use a 160 m square at the site. Compare the February 2017 surface and terrain. The northern construction cut below 562 m isolates the main excavation. Check extents near the Hidalgo and Constitución ends relative to the block. Compare ground at the four sides.",
+      "use": "Compare the bare ground of the site and its surroundings. Use the construction scar, road orientation and flanking ground to estimate the podium frame and the two grades. The pre-completion survey does not resolve tower centers.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c25c4",
+      "record": "G14C25C4 MDS, 5 m, WGS84 [-100.34665389, 25.67156652]. Examine the terrain under the former school. Fit a plane within 48 m of the site center and compare the end grades outside the later construction scar.",
+      "use": "Compare the 2007 surface returns with the later ground levels. Estimate historic grade and the location of the former school.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404307_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C25C4, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c25c4",
+      "record": "G14C25C4 MDT, 5 m, WGS84 [-100.34665389, 25.67156652]. Examine the terrain under the former school. Fit a plane within 48 m of the site center and compare the end grades outside the later construction scar.",
+      "use": "Compare the 2007 bare ground returns with the later ground levels. Estimate historic grade and the location of the former school.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404321_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C25C4, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Open Buildings 2.5D Temporal v1. Tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, EPSG:32614. Pixel window [9708,10736,656,656] at column, row, width, height. Isolate connected cells with band 2 at least 75 and band 3 at least 0.5. Compare the two centers and principal axes with the excavation and the block. Check stability at 60 through 85 in band 2.",
+      "use": "Use the two distinct clusters for approximate tower centers and the scale of their floor plates. Effective resolution is about 4 m. Predicted heights saturate near 100 m and are discarded. No imagery used.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://arquine.com/obra/torre-t-op/",
+      "use": "Arquine, with Grupo Nest photographs. Completed double tower, hotel, retail and 12 parking levels. Visual check of the distinct portal levels, terraces, inclined crown and façade rhythm only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ancore.com.mx/top",
+      "use": "Ancore. Confirms completed status, address, tower uses, 172 residences and the shared parking structure. Early perspectives differ from built work."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://projects.vitroglazings.com/torre-top?lang=es",
+      "use": "Vitro Architectural Glass. As-built façade tone, oblique views of both diagonal bands and the open mechanical floors. Vitro reports a shorter 153 m residential building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/top-torre-1/24089",
+      "use": "CTBUH, now the Council on Vertical Urbanism. Check the published 305.3 m corporate height. No location data taken."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/top-departamentos/28345",
+      "use": "CTBUH. Residential height reference of 156 m. Check against the roughly 153 m reported by Vitro. No coordinates used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.monterrey.gob.mx/pdf/Hipervinculos/Sedue/LICENCIASYAUTORIZACIONES/2018/Control_Urbano/R-27-18.pdf",
+      "use": "Municipio de Monterrey, expediente R-27-18, pp. 3–5. Compare the estimated plate and parking mass against the stated areas, 12 garage levels, apartment count of floors and total site scale. Approval is not a survey of the finished building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.skyscrapercenter.com/building/Torre_T.op210809-020839.jpg",
+      "use": "Alexander HK via CTBUH. As-built west view of both towers. Sunlit side panels, four shadowed terrace cuts, roof screen and staggered parking apertures."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://arquine.com/wp-content/uploads/2021/03/DJI_0603-copia.jpg",
+      "use": "Grupo Nest via Arquine. Two unequal towers, inclined east and west bands and ventilation openings. South elevation facing Constitución."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.arquine.com/wp-content/uploads/2021/03/panoramica-TOP-Mayo-2020-0002-1024x337.jpg",
+      "use": "Grupo Nest via Arquine. Opposite side of both towers, the bright parking volume and the crown slope."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.ctfassets.net/pdlb5p6go5he/12PxTcpjzu4NpdGTz8ojcu/735dabb8461e9ede051a725e2f944c3e/3_TOP-SLIDESHOW_3.jpg?w=2700&fm=webp&q=85",
+      "use": "Grupo Nest. Pool and illuminated deck beside the residential wing at night. The larger skyline lighting pattern remains illustrative."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.ctfassets.net/pdlb5p6go5he/1Yg3Xg3DgBY34AFjBjz9M5/9ac4e793eeb8e8196642f19dc505c07b/3_TOP-SLIDESHOW.jpg?w=2700&fm=webp&q=85",
+      "use": "Grupo Nest. Visual check of the open recreational terrace and screened service blocks. The independent artwork is omitted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nest.com.mx/blog/rise-la-torre-mas-alta-de-latam-or-alcanza-los-101-niveles",
+      "use": "Grupo Nest. Later photographs looking across the river show the completed south face beside ongoing RISE construction. Branding and murals omitted."
+    }
+  ]
+}

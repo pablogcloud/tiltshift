@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "id": "monterrey/cintermex",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "CINTERMEX on Av. Fundidora 501 in Monterrey. One joined exhibition and convention center. Includes A1 to F across the north, G and H on the southeast, the southern meeting block and parking volumes, the two main street entrances and the central barrel vault. The printed table of hall dimensions gives A1 to F a combined interior of 276.57 × 83 m and G and H 88.79 × 68.39 m. Survey-derived dimensions for the full envelope are about 299 × 226 m. The newer west block faces Avenida Fundidora. The ceremonial truss faces southwest. The western foyer includes an elevated glass and metal canopy above a vehicle pickup bay. The ground mask follows the walls at grade. The west canopy is raised 5.2 m above the open pickup area on four pairs of angled steel supports. The V frames and the canopy project outside the wall footprint. Their footings meet grade at z=0. The service road beneath the canopy needs a live clearance check. The hotel, its elevated connecting walkway, street, ramps outside the building and park grounds are excluded. The 2007 overflight and 2017 stereo inputs put the crown in a range of roughly 27 to 34 m above ground. Use an intermediate 31 m. Terrain varies by about 2 m across most of the building and further at the east service edge. Portal proportions, truss rhythm, loading doors, clerestories, internal court, rear access and roof plant are estimated. No signs or corporate marks.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1903900012716001, Parque Fundidora. Avenida Fundidora on the west edge, 19e FIDs 209806, 208707 and 203964.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 3033478, Oficinas Generales CINTERMEX, Avenida Fundidora 501. Use the address only. Its point is southwest of the main site.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.2879, 25.67816 WGS84. Within 182 m of the original barrel ridge, compare the 14 m and 22 m normalized height contours. At the 14 m threshold the joined roof including the southeast addition exceeds 50,000 m². At 22 m the east wing joins the east-west central ridge. Stereo input dated 2 February 2017 predates the new western extension.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Estimate orientation, footprint, ridge location, separate southwest and southeast roofs, high clerestory and the eastern loading edge. The avenue runs just outside the west frontage. The 2019 A1 addition is accounted for separately.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.2879, 25.67816 WGS84. Within 182 m of the original barrel ridge, compare the 14 m and 22 m normalized height contours. At the 14 m threshold the joined roof including the southeast addition exceeds 50,000 m². At 22 m the east wing joins the east-west central ridge. Stereo input dated 2 February 2017 predates the new western extension.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Estimate orientation, footprint, ridge location, separate southwest and southeast roofs, high clerestory and the eastern loading edge. The avenue runs just outside the west frontage. The 2019 A1 addition is accounted for separately.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.2879, 25.67816. Within 174 m of the vault midpoint compare the 5 m roof ridge with the later surface. The former crest is about 32 to 34 m above the surrounding ground and the southwest roof already has a raised square unit. Predates the 2015 and 2019 additions.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.2879, 25.67816. Within 174 m of the vault midpoint compare the 5 m roof ridge with the later surface. The former crest is about 32 to 34 m above the surrounding ground and the southwest roof already has a raised square unit. Predates the 2015 and 2019 additions.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.2879, 25.67816. Within 216 m of this site examine presence ≥ 0.45 and height > 9 m after rotating the local axes by −6.5°. Select the continuous north rectangle ending 174 m west of the vault center, north edge about 104 m north, with a lower entrance volume reaching 30 m south. Check threshold stability at 5 m and 13 m.",
+      "use": "Estimate the west outline including the 2019 A1 expansion and covered lobby where the 2017 surface shows open land. Cross-check the approximately 54 × 91 m extension against the interior measurement of 49.40 × 83 m reported by the operator. Use no modelled heights where historic survey elevations are available.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cintermex.com/congresos-y-expos",
+      "use": "CINTERMEX. Venue’s current count and total exhibition area."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cintermex.com/assets/js/bootstrap-gridmanager/otr/tinymce/plugins/jsplus_file_manager/alphamanager/uploads/imagenes/fotos_generales/ORGANIZADORES/Plano_Centro_de_Exposiciones.pdf#page=2",
+      "use": "CINTERMEX. Tabulated hall dimensions only. No plan tracing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Cintermexmonterrey.jpg",
+      "use": "Mty98, 2013-07-24. Gray cladding, red latticework, dark glazing and side panel. Historical appearance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Fundidora1.jpg",
+      "use": "Mty98, 2013-07-24. Recessed double-height entrance, broad stairs and red truss."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Cintermex1.jpg",
+      "use": "Mty98, 2013-07-24. Glazed clerestory under a continuous vaulted steel truss."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI · Ortofoto Digital G14C26a3 Escala 1:10 000 con Resolución de 1 Metro (Color) · Oct-2007. Earlier arrangement of a high central barrel running between exhibition blocks. Predates extension. Qualitative observation only. No tracing or image measurements."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://factormeetings.com/cintermex-desarrollo-e-inversion-de-impacto-en-mexico/",
+      "use": "Factor Meetings, 2024. 2015 G and H and 2019 A1 expansions. New entrance at the west corner has perforated metal screens, black glass, a floating canopy and a recessed lower level."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cintermex.com/visitantes/estacionamiento/zonas-y-formas-de-pago",
+      "use": "CINTERMEX. E1 on Fundidora opposite Isaac Garza. Distinguish E5, the seven-level parking tower."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://congresoemprendete.com/wp-content/uploads/2023/01/cintermex.webp",
+      "use": "Congreso Empréndete, asset dated January 2023, photographer uncredited. A red openwork lintel straddles double-height glass. Turquoise cylindrical bays flank the corner with recessed yellow grille panels. Omit all promotional graphics and logos."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Cintermex_-_panoramio.jpg",
+      "use": "Hari Seldon, 30 June 2012 (original upload date). Exposed underside of the projecting panelled roof above the recessed entrance. The red truss stands proud of it."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cpnlac.org/inicio/Documentos/Manual_Pediatria_Mty.pdf#page=6",
+      "use": "Colegio de Pediatría de Nuevo León, photographer uncredited. Inspected only the entrance photograph on p. 6. Warm light from the foot of each truss leg and a pair of high lights pick out the open steelwork above the steps. No location graphics used."
+    }
+  ]
+}

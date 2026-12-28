@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "id": "monterrey/torre-vertice",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Torre Vértice in Valle Oriente, San Pedro Garza García, completed circa 2010 by GP Construcción. An 18-level Class A corporate tower (11 office floors above 7 structured parking levels extending southwest along the same 55-degree axis). Main tower footprint, flush southwest parking deck, orientation, 62.4 m main parapet and 65.2 m rooftop mechanical penthouse are measured from the 1.5 m INEGI MDS/MDT comparison. Mullion spacing, spandrel tone, roof equipment and selective corporate night lighting are architectural estimates.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m block 1901900010365048 (13,923 m²). 19e axes Rufino Tamayo (id 00085, bearing 53.6–55.8° CCW from east) and Circuito Frida Kahlo (id 00189, bearing -35.0° CCW from east).",
+      "use": "Check block 1901900010365048 and street bearings for Rufino Tamayo and Frida Kahlo. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "IDs 6368596, 12298926, 9278681, 9429669, 6234716 (Torre Vértice, Frida Kahlo 195 / Rufino Tamayo 195, Valle Oriente).",
+      "use": "Confirm Torre Vértice identity and address at Frida Kahlo 195 / Rufino Tamayo 195, Valle Oriente. Establishment points are not surveyed centers.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.32357934, 25.64658679 WGS84. Tower cuts at 20–60 m span 43.4 x 28.8 m at 55.0° CCW from east, flat roof 62.4 m and central mechanical penthouse 65.2 m. Combined tower plus southwest parking deck at 6–14 m spans 76.5 x 35.7 m along 53–55°, deck top 14.8–15.4 m.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Measure the 43 x 29 m corporate tower at 62.4 m parapet / 65.2 m penthouse and its flush 31 x 31 m southwest parking deck at 15.2 m, rotated 55 degrees CCW from east.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.32357934, 25.64658679 WGS84. Local terrain median 601.7 m, gentle gradient 598.3–602.9 m across the block.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Confirm gently sloping terrain around 601.7 m elevation and set a flat standalone lot datum.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Peak 70.0 m (mean 66.4 m) at presence 0.98 centered at -100.323589, 25.646609.",
+      "use": "Confirm building persistence and 66–70 m roof estimate at presence 0.98 in June 2023.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gpconstruccion.com.mx/",
+      "use": "GP Construcción corporate portfolio reference. Torre Vértice, Valle Oriente, ~32,000 m² construction area."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.siila.com.mx/",
+      "use": "SIILA Mexico Class A office listing. Torre Vértice, Circuito Frida Kahlo 195, delivered 2010, 18 total levels (11 office floors and 7 parking levels, ~12,804 m² GLA)."
+    }
+  ]
+}

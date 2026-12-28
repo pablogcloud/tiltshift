@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "id": "monterrey/museo-de-historia-mexicana",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Museo de Historia Mexicana on the north bank of Santa Lucía. The origin is the fitted center of the 1994 gallery roof. The nearby directory point is on the other bank. The 2017 INEGI elevations indicate a 59–61 × 79–80 m main block, three angled returns and a roughly 32 m square lantern. The open wing rises about 24 m. Doorway recesses, chamfers, plaza steps, stone coursing, roof equipment and lighting are original estimates. Only the attached landing is part of this lot. The public canal, bridge span, plaza and separate Museo del Noreste need a joint city scene. No temporary exhibits, art, flags or text. Two gallery wings are pierced near their tips. The landing meets the public level above the lowered waterway.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19sip museum FID 13363 and 19m 1903900011690040. Check east service street Diego de Montemayor and the canal-side walk. Exclude the plaza, the channel and the museum south of the water.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 8588015, Museo de Historia Mexicana, and ID 11289563, café. Both off-center. The 2026 directory lists the museum by the neighboring institution on the south side of the canal.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.30641357, 25.67158684 WGS84. Fit the main gallery at 9–12 m relative height to the 2017 returns around 19sip 13363. Estimated 59–61 × 79–80 m, axis about four degrees clockwise from east. The 19–21 m contour isolates a 31.5 × 32 m rectangle set north of center. Check the three projections separately.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Estimate the white museum’s north-bank outline from the original roof and its three triangular projections. The dataset cannot resolve the lower entry recess. Keep the replacement inside the building, including the arrival end of the walkway only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.30641357, 25.67158684 WGS84. Fit the main gallery at 9–12 m relative height to the 2017 returns around 19sip 13363. Estimated 59–61 × 79–80 m, axis about four degrees clockwise from east. The 19–21 m contour isolates a 31.5 × 32 m rectangle set north of center. Check the three projections separately.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Estimate the white museum’s north-bank outline from the original roof and its three triangular projections. The dataset cannot resolve the lower entry recess. Keep the replacement inside the building, including the arrival end of the walkway only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.30641357, 25.67158684. Within 95 m of the proposed origin check the 2007 surface over terrain at 6–17 m. A 64 × 78 m return and high northern cap remain identifiable. About 3 m north of the fine fit. Use the later grid for edges.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.30641357, 25.67158684. Within 95 m of the proposed origin check the 2007 surface over terrain at 6–17 m. A 64 × 78 m return and high northern cap remain identifiable. About 3 m north of the fine fit. Use the later grid for edges.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.3museos.com/sobre-3-museos/museo-de-historia-mexicana/",
+      "use": "3 Museos. Museum opened November 1994. Identity and galleries."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cienciauanl.uanl.mx/los-museos-en-el-museo-arquitectonico-de-la-gran-plaza-de-monterrey/",
+      "use": "Ciencia UANL, Armando V. Flores Salazar. Recessed public level, blank white quarry stone, attic and galleries. No placement taken from the narrative."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.3museos.com/renta-de-espacios/",
+      "use": "3 Museos. Venue descriptions for the square and the museum, facing the basin and fountain."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Museo_Historia_Mexicana_Monterrey.jpg",
+      "use": "Wikimedia Commons, Museo Historia Mexicana Monterrey. West entrance is recessed behind a cantilever and an angled wall. Temporary banner and flag omitted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Macroplaza_de_Monterrey_y_alrededores_-_12.jpg",
+      "use": "ProtoplasmaKid, Wikimedia Commons. Roof view, 2023. Pale roof with high square lantern, narrow service bay and triangular fins. No tracing or image-derived measurements."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Macroplaza_de_Monterrey_y_alrededores_-_10.jpg",
+      "use": "ProtoplasmaKid, Wikimedia Commons. High oblique from across Plaza de los 400 Años. The footbridge reaches the south wall, separate from the visitor entrance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Macroplaza_de_Monterrey_y_alrededores_-_9.jpg",
+      "use": "ProtoplasmaKid, Wikimedia Commons. Compare side parapet, flank across the canal and service yard on a lower level."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI G14C26A3 color orthophoto, 2007. Qualitative review of the roof and separate canal banks only. No measurements."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Vista_de_la_fachada_principal_del_Museo_de_Historia_Mexicana_en_Monterrey_01.jpg",
+      "use": "B.jars. B.jars, 2023. Narrow stone joints, open triangular wing and unadorned return in the current white building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Entrada_principal_del_Museo_de_Historia_Mexicana_en_Monterrey.jpg",
+      "use": "B.jars. Panel edges at the entrance and the deep square cuts. No lettering copied."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Museo_de_la_Historia_Mexicana_-_panoramio.jpg",
+      "use": "kdgabbo. The shaded side of the main block has a band of warm light by the water. The upper stone wall remains opaque."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Museo_de_Historia_Mexicana_y_MUNE.jpg",
+      "use": "Albertoj, 2011. Two pierced fins, single stone pier at the plaza corner and the glazed public-level link over the sunken canal. No image-derived dimensions."
+    }
+  ]
+}

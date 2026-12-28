@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "id": "monterrey/basilica-de-guadalupe",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Local city terrain study only. The modern 1982 church is separate from the older sanctuary further south. INEGI sets the center grade near 550.4 m. Both surveys show about 4 m of grade change beneath the square-plan roof. The upper return reaches about 30 m above ground. The two broad roof planes rise about 0.69 m per metre, compared with roughly 1.6 m and 2.4 m for the shorter faces in the 2017 survey. The high diagonal projects above the lower pair. The glazed clerestory, rib spacing, exact edge projections, entrance bays and lights are estimates. The freestanding monumental cross is a separate structure and could not be isolated in both surveyed surfaces. It is reserved for separate placement research. No public plaza, neighboring buildings, lettering, murals or logos.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m block 1903900011898002, 19sip 11330 Basílica Nueva Guadalupe. Check 19e Guanajuato segments 1903900010711200010 and 1903900010711200009 and the Castelar Juan Pablo II intersection at 1903900010815700016. Only these statistical centerlines are shown, as symbolic 1 m lines.",
+      "use": "Check the host block and its relationship to the named street axes. Statistical references only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 3035024, Basílica on Guanajuato 715, Independencia. Exclude ID 2991039 for the old shrine.",
+      "use": "Check the establishment name and street. The establishment pin is excluded from the fitted center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS at [-100.31461903, 25.6576726] WGS84. At the northern of two churches within the block, select the nearly square 48 m high-roof outline at 7 m above terrain. In a 62 m square, test the 6, 7, 8, 9 and 10 m envelopes. The 8 m fit is 44 by 46 m. The apex sits about 11 m to the local right and 5 m toward the front, above a meeting of two pairs of different roof pitches.",
+      "use": "Surface in the 1.5 m roof-to-ground comparison. Fit the folded pyramidal roof, the different eave levels and the asymmetrical upper skylight. Compare each exterior edge with the bare-earth profile before placing the entrances.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m at [-100.31461903, 25.6576726]. Compare the 5 m records in the same site window. A return around local x 11.6 m and y -5.5 m agrees within two metres with the peak in 2017. A rise of about 4.2 m along local Y supports a terrain-based city study.",
+      "use": "Surface for a historical check of the footprint and underlying slope in the 2007 LiDAR grid.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT at [-100.31461903, 25.6576726] WGS84. At the northern of two churches within the block, select the nearly square 48 m high-roof outline at 7 m above terrain. In a 62 m square, test the 6, 7, 8, 9 and 10 m envelopes. The 8 m fit is 44 by 46 m. The apex sits about 11 m to the local right and 5 m toward the front, above a meeting of two pairs of different roof pitches.",
+      "use": "Bare earth in the 1.5 m roof-to-ground comparison. Fit the folded pyramidal roof, the different eave levels and the asymmetrical upper skylight. Compare each exterior edge with the bare-earth profile before placing the entrances. Sample the local terrain at 4 m intervals.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m at [-100.31461903, 25.6576726]. Compare the 5 m records in the same site window. A return around local x 11.6 m and y -5.5 m agrees within two metres with the peak in 2017. A rise of about 4.2 m along local Y supports a terrain-based city study.",
+      "use": "Bare earth for a historical check of the footprint and underlying slope in the 2007 LiDAR grid.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=monumento_icahe&table_id=1517",
+      "use": "Secretaría de Cultura, SIC. History of the basilica. No linked map data used.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://desdelafe.mx/virgen-de-guadalupe/una-basilica-de-guadalupe-pero-en-monterrey/",
+      "use": "Desde la Fe. Church identity, architects and 1982 construction history.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://virgendeguadalupe.org.mx/wp-content/uploads/2023/12/Expediente-Coronacion-de-la-Virgen-de-Guadalupe-MONTERREY-NUEVO-LEON-6-Diciembre-2023.pdf",
+      "use": "Arquidiócesis de Monterrey, 2023. Distinguish the neighboring older sanctuary and demolished chapel.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Santuario_y_Bas%C3%ADlica_de_Guadalupe.JPG",
+      "use": "Ginebrae, 2007. High oblique showing the unequal triangular roof planes, diagonal ridge and separate old church. Appearance only.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Monterrey_-_Basilica_de_Guadalupe_-_2.jpg",
+      "use": "Peter Potrowl, 2013. Street-level detail of inclined truss, continuous dark clerestory, corrugated planes and recessed side entrances.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Monterrey_-_Basilica_de_Guadalupe_-_1.jpg",
+      "use": "Peter Potrowl, 2013. Opposite side with nearly closed ribbed triangular roof and low perimeter.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Basilica_de_Guadalupe_desde_afuera.jpg",
+      "use": "Doggo19292, 2021. Dusk street approach to the lower glazed entrance beneath a raised corner.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Monterrey_-_Basilica_de_Guadalupe_-_3.jpg",
+      "use": "Peter Potrowl, 2013. Projecting fascia and glazing beneath the lifted entrance. Freestanding cross separate from roof.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Basilica_de_Guadalupe_Monterrey_08.JPG",
+      "use": "Valdez Lopez, 2006. Glazed portal, pitched fascia and iron framing. Lettering and artwork excluded.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI, historical colour orthophoto G14C26A3, catalogued October 2007 with earlier dates in ancillary metadata. Rotated pyramidal roof separated from the older church. Visual check only.",
+      "terms": "reference-only"
+    }
+  ]
+}

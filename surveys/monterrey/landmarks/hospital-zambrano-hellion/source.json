@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "id": "monterrey/hospital-zambrano-hellion",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Centro Médico Zambrano Hellion at Batallón de San Patricio 112. Include the consulting tower, paired entrance wings, central gallery and connected hospital around the open court. The architect identifies these volumes as parts of one complex. Leave out later campus proposals, detached structures, gardens and general site parking. Use the Legorreta and TecSalud photographs for the completed architecture, not the wider planned campus. The elevated EEM views show the north roofs and the southern clinical roofline. The original survey supplies the raised circular deck identified as a hospital helipad and roof heights. No cleared complete roof photograph was found. Minor roof equipment, the lower level of the slender connecting gallery and the detail behind the parapets are inferred.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1901900010399035, fronting Batallón San Patricio. Confirm approach along 19e CVEGEO 1901900010173800005 and separate the Diego Rivera intersection and Bustamante service side.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "IDs 11836779 and 12278552 identify Hospital Zambrano Hellion at Batallón San Patricio 112 on the same block. The former is near the main avenue. The latter is a tenant east of the main tower.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.33429084, 25.64733651 WGS84. In a 126 m square radius around DENUE 11836779, subtract the registered terrain from the 2 February 2017 surface. Select the 55 m high plateau 30.9 m west and 66.9 m south. Refit its enclosing rectangle in a 54 m radius at 52 m relative height. Correction 0.1 m east. Within 120 m east, west, north and south of the shaft center, check the 5, 7, 12, 20, 23, 29, 37, 48, 60, 80 and 84 m contours. The angle of the tower varies from 5.6 to 5.9 degrees counterclockwise at 37 to 60 m. The 80.8 m roof and 85.5 m raised cap disagree with the 63.9 m catalog height. Follow the measured surface.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. The high block links the two angular north volumes with the low southern hospital. Separate outlines follow the north V, tower, central hospital, east wing and the narrow raised gallery. At 13 m the 3 m wide return encloses the court. Two entrance roofs register near 5 m. The plaza lot includes this court, with all planting and arrivals outside the removal outlines. At least 99 percent of the replacement area stands over 7 m above the paired terrain. Grade ranges from 619.7 to 625.3 m in the central 90 percent, with a raised base to the south.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.33429084, 25.64733651 WGS84. In a 126 m square radius around DENUE 11836779, subtract the registered terrain from the 2 February 2017 surface. Select the 55 m high plateau 30.9 m west and 66.9 m south. Refit its enclosing rectangle in a 54 m radius at 52 m relative height. Correction 0.1 m east. Within 120 m east, west, north and south of the shaft center, check the 5, 7, 12, 20, 23, 29, 37, 48, 60, 80 and 84 m contours. The angle of the tower varies from 5.6 to 5.9 degrees counterclockwise at 37 to 60 m. The 80.8 m roof and 85.5 m raised cap disagree with the 63.9 m catalog height. Follow the measured surface.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. The high block links the two angular north volumes with the low southern hospital. Separate outlines follow the north V, tower, central hospital, east wing and the narrow raised gallery. At 13 m the 3 m wide return encloses the court. Two entrance roofs register near 5 m. The plaza lot includes this court, with all planting and arrivals outside the removal outlines. At least 99 percent of the replacement area stands over 7 m above the paired terrain. Grade ranges from 619.7 to 625.3 m in the central 90 percent, with a raised base to the south.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.legorreta.mx/es/proyecto-centro-medico-zambrano-hellion",
+      "use": "LEGORRETA. Built scheme dated 2011. Ricardo and Víctor Legorreta. A public circulation spine connects the individual clinical volumes. The larger campus plan has multiple phases."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://conecta.tec.mx/es/noticias/nacional/salud/hospital-san-jose",
+      "use": "Tecnológico de Monterrey. The operator reports fifteen floors, the Legorreta design and inauguration in 2012."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.tecsalud.mx/ubicaciones/hospital-zambrano-hellion",
+      "use": "TecSalud. Official institutional name and street, Batallón San Patricio in San Pedro Garza García. No map used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://conecta.tec.mx/sites/default/files/2025-10/Comunicado%20TecSalud%2017-Oct-2025.pdf",
+      "use": "Guillermo Torre, rector of TecSalud, 2025-10-17. The expansion was in progress by October 2025. No planned school, research building or other future towers are included."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://expansion.mx/empresas/2026/11/26/hospital-empresario-cemex-tec-monterrey-atiende-100-000",
+      "use": "Expansión, 2026-11-26. Reports the January 2012 opening and the hospital in operation in November 2026."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.autodesk.com/latin_am_main/files/1259792862-ttq_final00.pdf",
+      "use": "TTQ via Autodesk. The early engineering description calls for a five-floor hospital volume over two parking levels underground. Use as historical context only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/hospital-zambrano-hellion/23750",
+      "use": "Council on Vertical Urbanism. CVU reports 16 floors, 2011 and a 63.9 m height. This conflicts with the verified height field. Do not apply that height to the model."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.legorreta.mx/fotos/proyecto_foto/287120820040410.jpg",
+      "use": "Lourdes Legorreta, via LEGORRETA, undated. Northern façade with a paired fin rising above a glass slit, bilateral vertical slots, dark recessed crown strips and projecting roof planes over the low wings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.legorreta.mx/fotos/proyecto_foto/254250221061214.jpg",
+      "use": "Lourdes Legorreta, via LEGORRETA, undated. A single framed cerise box projects from the tower. The low hospital wing has several stepped ochre masses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.legorreta.mx/fotos/proyecto_foto/425250221062655.jpg",
+      "use": "Lourdes Legorreta, via LEGORRETA, undated. Primary entrance with stone-clad support, amber fascia, red-pink beam soffit and glass corner of the tall block."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.legorreta.mx/fotos/proyecto_foto/727160421103114.jpg",
+      "use": "Lourdes Legorreta, via LEGORRETA, undated. Seen from the interior court the magenta lookout wraps a corner and the rear tall wall has square punched windows. The gallery uses dark glazing and the patient rooms have individual shade fins."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://conecta.tec.mx/sites/default/files/styles/max_1300x1300/public/2018-09/HZH1.webp?itok=oiXglwnK",
+      "use": "Udell Jiménez, via Tec de Monterrey, 2018-10-04. The front wings have deep square cells, dark roof-level glazing, overhangs and a pale frame."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://conecta.tec.mx/sites/default/files/styles/max_1300x1300/public/2018-09/hzh4.webp?itok=e4zb0pCq",
+      "use": "Udell Jiménez, via Tec de Monterrey, 2018-10-04. The inpatient block looks onto the planted court through warm reveals and side shades."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.eem.com.mx/images/casos/zambrano-hellion.webp",
+      "use": "EEM, photographer not specified, undated. Light leaking from the rooms, a warm wash behind the vertical fins, blue at the feet of the low wings, and flat roofs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.eem.com.mx/images/casos/zambrano-hellion-2.webp",
+      "use": "EEM, photographer not specified, undated. The inset south blocks step back around the gallery, with an ochre roofline, dark ribbon glazing and a short stone entrance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ourairports.com/airports/MX-0784/",
+      "use": "OurAirports contributors. Public-domain airport listing. Identifies the hospital heliport HZE only. No mapped position, plan, aerial image, operating information or dimensions used."
+    }
+  ]
+}
