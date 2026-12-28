@@ -19,7 +19,7 @@ export async function loadSurveys(priority='auto'){
  * the rest, also when its menu arrives later. */
 export function addSurveys(cities,{retired=[],regions=[]}={}){
   const known=new Set(cities.map(c=>c.id)),fresh=regions.filter(r=>!known.has(r.id)),taken=new Map()
-  for(const region of fresh)for(const [city,places] of Object.entries(region.surveyOrigins)){
+  for(const region of fresh)for(const [city,places] of Object.entries(region.surveyOrigins??region.absorbedLots)){
     if(!taken.has(city))taken.set(city,new Set())
     for(const id of places)taken.get(city).add(id)
   }

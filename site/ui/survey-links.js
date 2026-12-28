@@ -4,7 +4,10 @@
 export function surveyLinks(cities){
   const present=new Set(cities.map(c=>c.id)),forward=new Map(),back=new Map()
   for(const region of cities){
-    if(!region.surveyContext||!region.surveyOrigins)continue
+    // Terrain packs can absorb standalone lots while keeping their native
+    // ground and roads. Only facade surveys opt into the host context.
+    const origins=region.surveyContext?region.surveyOrigins:region.absorbedLots
+    if(!origins)continue
     // Compact openings include the origin register but can defer the menu.
     // Resolve the destination now, then validate IDs once its list arrives.
     let ids
@@ -13,7 +16,7 @@ export function surveyLinks(cities){
       canOpen:place=>!!region.later||survey.has(place),
       has:place=>!region.later&&(ids??=new Set(region.places.map(p=>p.id))).has(place)
     }
-    for(const [city,places] of Object.entries(region.surveyOrigins)){
+    for(const [city,places] of Object.entries(origins)){
       for(const place of places){
         if(!forward.has(city))forward.set(city,new Map())
         forward.get(city).set(place,survey)
