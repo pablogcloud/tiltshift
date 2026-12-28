@@ -186,8 +186,8 @@ def emit(output, inverse, groups, raster, jobs, audit, height_step, minimum_pres
         raise ValueError("No eligible features")
 
 
-def extract(args, city, crs, extent, prepare, height_step=None):
-    cfg = json.loads(Path(__file__).with_name(city + ".json").read_bytes())
+def extract(args, city, crs, extent, prepare, height_step=None, *, config=None):
+    cfg = config if config is not None else json.loads(Path(__file__).with_name(city + ".json").read_bytes())
     if cfg["id"] != city:
         raise ValueError("Wrong city config")
     minimum_presence = cfg.get("openBuildings", {}).get("minimumPresence", DEFAULT_PRESENCE)
