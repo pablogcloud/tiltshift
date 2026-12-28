@@ -22,13 +22,14 @@ from common import RAW, City
 from monterrey_sources import SOURCES
 from provenance import digest, register, require
 
-# Local metric frame around central Greater Monterrey (63.488 km square,
-# 31 x 31 = 961 districts of 2,048 m, 1,985 x 1,985 = 3,940,225 coarse
-# terrain knots at 32 m — within BH01's 4,000,000 vertex ceiling).
+# Preserve the live survey extent. The last row and column extend past the
+# northern and eastern edges so that every point has a full sampling cell.
 ORIGIN = (-100.296, 25.693)
-BOUNDS = (-30720, -30720, 32768, 32768)
+BOUNDS = (-32768, -32768, 47104, 34816)
 DISTRICT_SIZE = 2048
-TERRAIN_STEP = 32
+# The renderer tessellates 512 m tiles from a common grid. A fractional cell
+# at a tile edge makes the base terrain intersect the draped land cover.
+TERRAIN_STEP = 64
 FINE_STEP = 2
 SUBDIVISIONS = TERRAIN_STEP // FINE_STEP
 MAX_BH01_VERTICES = 4_000_000
@@ -51,6 +52,22 @@ TERRAIN_LANDMARKS = (
     "top-corporativo",
     "torre-amatis",
 )
+
+
+# Never generate a separate flat pad under the draped walks or viaducts.
+CORRIDOR_LANDMARKS = frozenset({
+    "estacion-santa-lucia", "estacion-colonia-obrera",
+    "boulevard-acero", "cascada-santa-lucia", "embarcadero-museos",
+    "explanadas-santa-lucia", "linea-tres-santa-lucia", "pasarelas-domingo-gayoso",
+    "paseo-santa-lucia", "puente-3-museos", "puente-felix-u-gomez",
+    "puente-laguna-fundidora",
+})
+
+
+def grading_mode(key: str) -> str:
+    if key in CORRIDOR_LANDMARKS:
+        return "br01-corridor"
+    return "br01-study" if key in TERRAIN_LANDMARKS else "flat-pad"
 
 
 def city_scale(lat_deg: float = ORIGIN[1]) -> tuple[float, float]:
@@ -109,9 +126,9 @@ def grid_shape(
 ) -> tuple[int, int]:
     """Return (rows, cols) for the BH01 terrain grid and verify alignment and limits."""
     west, south, east, north = bounds
-    require((east - west) % step == 0 and (north - south) % step == 0, "Bounds must divide cleanly by terrain step")
-    cols = (east - west) // step + 1
-    rows = (north - south) // step + 1
+    require(step > 0 and east > west and north > south, "Invalid terrain bounds")
+    cols = (east - west + step - 1) // step + 1
+    rows = (north - south + step - 1) // step + 1
     require(rows * cols <= MAX_BH01_VERTICES, f"Terrain grid exceeds {MAX_BH01_VERTICES:,} vertices")
     return rows, cols
 
@@ -253,7 +270,7 @@ def decode_bh01(blob: bytes) -> tuple[int, int, int, np.ndarray, int, dict[tuple
         pos += 4
         require(i < w - 1 and j < h - 1 and (i, j) not in cells, "Invalid or duplicate BR01 cell")
         raw = np.frombuffer(data, dtype="<i2", count=size, offset=pos).reshape(n + 1, n + 1)
-        cells[(i, j)] = np.cumsum(raw, axis=1) * (0.25 / n)
+        cells[(i, j)] = np.cumsum(raw, axis=1) / (4 * n)
         pos += size * 2
     require(pos == len(data), "Trailing bytes in terrain payload")
     return step, x, y, grid, n, cells
@@ -582,7 +599,7 @@ def trim_retained_footprint(
 
 
 def build_source_record(checked: str | None = None, keys: list[str] | tuple[str, ...] | None = None) -> dict:
-    """Create the pinned cities/monterrey/source.json register document."""
+    """Create the pinned surveys/monterrey/source.json register document."""
     selected = list(SOURCES) if keys is None else list(keys)
     datasets = {key: SOURCES[key].register_entry() for key in selected}
     return dict(
@@ -602,7 +619,7 @@ def build_source_record(checked: str | None = None, keys: list[str] | tuple[str,
 
 
 def verify_inputs(city: City, raw_dir: Path = RAW, keys: list[str] | tuple[str, ...] | None = None) -> int:
-    """Verify every registered archive on disk against cities/monterrey/source.json."""
+    """Verify every registered archive on disk against surveys/monterrey/source.json."""
     datasets = register(city.path)
     selected = list(datasets) if keys is None else list(keys)
     checked_files = 0
@@ -619,13 +636,12 @@ def verify_inputs(city: City, raw_dir: Path = RAW, keys: list[str] | tuple[str, 
 
 
 def landmark_integration_plan(city: City) -> list[dict]:
-    """Audit cities/monterrey/landmarks/* for coordinate frame fit and grading mode."""
+    """Audit surveys/monterrey/landmarks/* for coordinate frame fit and grading mode."""
     from landmarks import recipe, recipes
     from provenance import provenance
     import runpy
 
     datasets = register(city.path)
-    terrain_set = set(TERRAIN_LANDMARKS)
     plan = []
     for path in recipes(city):
         folder = path.parent
@@ -644,7 +660,7 @@ def landmark_integration_plan(city: City) -> list[dict]:
                 at=[lon, lat],
                 xy=[round(x, 3), round(y, 3)],
                 district=list(district_index(x, y)),
-                grading="br01-study" if folder.name in terrain_set else "flat-pad",
+                grading=grading_mode(folder.name),
                 recipe=recipe(folder).name,
             )
         )
@@ -652,7 +668,7 @@ def landmark_integration_plan(city: City) -> list[dict]:
 
 
 def seal(city: City, checked: str | None = None) -> Path:
-    """Write cities/monterrey/source.json from the reviewed Monterrey source register."""
+    """Write surveys/monterrey/source.json from the reviewed Monterrey source register."""
     record = build_source_record(checked=checked)
     target = city.path / "source.json"
     target.write_text(json.dumps(record, indent=2, ensure_ascii=False) + "\n", encoding="utf8")
@@ -663,7 +679,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("stage", choices=["verify", "register", "plan"])
     args = parser.parse_args()
-    mty = City("monterrey")
+    from monterrey_inputs import CITY as mty
     if args.stage == "verify":
         print(f"Verified {verify_inputs(mty)} Monterrey archives")
     elif args.stage == "register":

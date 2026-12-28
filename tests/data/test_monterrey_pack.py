@@ -17,6 +17,8 @@ sys.path.insert(0, str(ROOT / "compiler"))
 
 import monterrey
 from monterrey_sources import (
+    BASE_SOURCE_KEYS,
+    LOT_SOURCE_KEYS,
     CC_BY_4,
     CC_BY_4_URL,
     ELEVATION_1_5M_SHEETS,
@@ -32,7 +34,14 @@ from records import describe
 
 class MonterreySourcesTests(unittest.TestCase):
     def test_all_pinned_sources_have_valid_urls_grants_credits_and_digests(self):
-        self.assertEqual(len(SOURCES), 48)
+        self.assertEqual(len(BASE_SOURCE_KEYS), 48)
+        self.assertEqual(len(LOT_SOURCE_KEYS), 24)
+        self.assertEqual(set(SOURCES), set(BASE_SOURCE_KEYS) | set(LOT_SOURCE_KEYS))
+        self.assertEqual(set(sources_by_category("landmark-survey")), set(LOT_SOURCE_KEYS))
+        ledger = json.loads((ROOT / "compiler" / "lot_surveys.json").read_text())
+        for key in LOT_SOURCE_KEYS:
+            self.assertEqual(ledger[key][0], "monterrey")
+            SOURCES[key].check(ledger[key][1])
         self.assertEqual(len(sources_by_category("terrain")), 2)
         self.assertEqual(len(sources_by_category("elevation-1_5m")), len(ELEVATION_1_5M_SHEETS) * 2)
         self.assertEqual(len(sources_by_category("lidar-5m")), len(LIDAR_5M_SHEETS) * 2)
@@ -170,8 +179,12 @@ class MonterreyCompilerHelperTests(unittest.TestCase):
         self.assertAlmostEqual(monterrey.SCALE[0], 100376.50442305293, places=6)
         self.assertAlmostEqual(monterrey.SCALE[1], 110783.30920486568, places=6)
         rows, cols = monterrey.grid_shape()
-        self.assertEqual((rows, cols), (1985, 1985))
-        self.assertEqual(rows * cols, 3_940_225)
+        self.assertEqual((rows, cols), (1057, 1249))
+        self.assertLessEqual(rows * cols, 4_000_000)
+        self.assertEqual(512 % monterrey.TERRAIN_STEP, 0)
+        self.assertTrue(all(v % monterrey.TERRAIN_STEP == 0 for v in monterrey.BOUNDS))
+        self.assertEqual(monterrey.TERRAIN_STEP // monterrey.SUBDIVISIONS, 2)
+        self.assertEqual(monterrey.SUBDIVISIONS, 32)
 
         x, y = monterrey.to_xy(*monterrey.ORIGIN)
         self.assertEqual((x, y), (0.0, 0.0))
@@ -181,12 +194,13 @@ class MonterreyCompilerHelperTests(unittest.TestCase):
         self.assertAlmostEqual(ry, -2500.0, places=6)
 
         west, south, east, north = monterrey.geographic_bounds()
-        self.assertAlmostEqual(west, -100.60204772, places=5)
-        self.assertAlmostEqual(south, 25.41570191, places=5)
-        self.assertAlmostEqual(east, -99.96954910, places=5)
-        self.assertAlmostEqual(north, 25.98878463, places=5)
+        self.assertAlmostEqual(west, -100.62245090, places=5)
+        self.assertAlmostEqual(south, 25.39721537, places=5)
+        self.assertAlmostEqual(east, -99.82672683, places=5)
+        self.assertAlmostEqual(north, 26.00727117, places=5)
         self.assertTrue(monterrey.in_bounds(0, 0))
-        self.assertFalse(monterrey.in_bounds(32768, 0))
+        self.assertTrue(monterrey.in_bounds(32768, 0))
+        self.assertFalse(monterrey.in_bounds(47104, 0))
         self.assertEqual(monterrey.district_index(-1.0, 0.0), (-1, 0))
 
     def test_cem_mosaic_alignment_fills_nodata_and_renormalizes_weights(self):

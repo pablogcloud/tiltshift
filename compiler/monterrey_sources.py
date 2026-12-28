@@ -6,6 +6,8 @@ cities/monterrey/source.json against this register without opening a wildcard
 grant on INEGI or cloud storage hosts.
 """
 
+import json
+from pathlib import Path
 from typing import NamedTuple
 
 INEGI_TERMS = "INEGI-Libre-Uso"
@@ -485,6 +487,55 @@ ELEVATION_1_5M_SHEETS = (
     "G14C26C3",
 )
 LIDAR_5M_SHEETS = ("G14C25C4", "G14C26A3", "G14C36B4")
+
+
+# The basemap can be compiled without the auxiliary landmark snapshots.
+BASE_SOURCE_KEYS = tuple(SOURCES)
+
+# Only these extra layers are used by the in-frame standalone models. Their
+# grants, credits and hashes are pinned in the project's reviewed lot register.
+LOT_SOURCE_KEYS = (
+    "inegi-lidar-mds-g14c27e3",
+    "inegi-lidar-mdt-g14c27e3",
+    "open-buildings-temporal-86634-2023-san-juan",
+    "inegi-lidar-mds-g14c15b2",
+    "inegi-lidar-mds-g14c15d4",
+    "inegi-lidar-mds-g14c16d3",
+    "inegi-lidar-mds-g14c25c3",
+    "inegi-lidar-mds-g14c26a1",
+    "inegi-lidar-mds-g14c26a4",
+    "inegi-lidar-mds-g14c27d1",
+    "inegi-lidar-mdt-g14c15b2",
+    "inegi-lidar-mdt-g14c15d4",
+    "inegi-lidar-mdt-g14c16d3",
+    "inegi-lidar-mdt-g14c25c3",
+    "inegi-lidar-mdt-g14c26a1",
+    "inegi-lidar-mdt-g14c26a4",
+    "inegi-lidar-mdt-g14c27d1",
+    "inegi-mds-g14c16d2",
+    "inegi-mdt-g14c16d2",
+    "open-buildings-temporal-8662c-2023-abasolo",
+    "open-buildings-temporal-8662c-2023-cadereyta",
+    "open-buildings-temporal-8662c-2023-garcia",
+    "open-buildings-temporal-8662c-2023-hidalgo",
+    "open-buildings-temporal-8662c-2023-northeast",
+)
+
+
+def _add_lot_sources() -> None:
+    catalog = json.loads(Path(__file__).with_name("lot_surveys.json").read_text())
+    for key in LOT_SOURCE_KEYS:
+        city, entry = catalog[key]
+        if city != "monterrey" or key in SOURCES:
+            raise ValueError(f"Invalid auxiliary Monterrey layer: {key}")
+        SOURCES[key] = Source(
+            entry["name"], entry["url"], entry["terms"], entry["termsUrl"],
+            entry["credit"], entry["sha256"], "landmark-survey",
+            "Verify landmark placement and dimensions from the original lot survey.",
+        )
+
+
+_add_lot_sources()
 
 
 def sources_by_category(category: str) -> dict[str, Source]:
