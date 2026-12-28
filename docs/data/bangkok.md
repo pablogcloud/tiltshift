@@ -22,7 +22,7 @@ python compiler/city_surveys/bangkok.py combine "$work/base.geojsonl.gz" "$work/
 python -m unittest discover -s tests/data -p 'test_bangkok.py'
 ```
 
-Continue with [compile, check and photograph](city-surveys.md#compile-check-and-photograph). Use the same revision of the lot directory. Before publishing, compare the full registry against the live one and retain all other regions and retired IDs.
+Continue with [compile, check and photograph](city-surveys.md#compile-check-and-photograph). Use the same revision of the lot directory. Before publishing, compare the full registry against the live one and retain all other regions and retired IDs. In the site directory preserve ICONSIAM’s original standalone menu group (`building`) and framing width (`frame: 840`) from [lotRegion](../../src/lot.ts). The model manifest gives 499, which places the river tower under the zoom buttons at 390 × 844. Test the original `bangkok-iconsiam` place link and search from another city.
 
 ## Evidence and limits
 
