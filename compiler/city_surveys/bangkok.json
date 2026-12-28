@@ -1,0 +1,86 @@
+{
+  "id": "bangkok",
+  "name": "Bangkok",
+  "origin": [
+    100.52,
+    13.75
+  ],
+  "home": {
+    "center": [
+      100.5105268,
+      13.72684028
+    ],
+    "zoom": 16.1,
+    "bearing": -58,
+    "pitch": 61,
+    "altitude": 92
+  },
+  "sources": [
+    {
+      "name": "Google Research, Open Buildings v3, 30f",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/30f_buildings.csv.gz",
+      "credit": "Google Research, Open Buildings v3, tile 30f (CC BY 4.0). Filtered and adapted building outlines for 3D display. https://sites.research.google/gr/open-buildings/",
+      "sha256": "1d291e29c2c79e39c653a5e6c66a68e3af3945e617951a0924fcea958196a724"
+    },
+    {
+      "name": "Google Research Open Buildings Temporal 2023",
+      "url": "https://sites.research.google/gr/open-buildings/temporal/",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings Temporal 2023 (CC BY 4.0). Adapted height predictions for 3D display. Contains modified Copernicus Sentinel data 2023.",
+      "manifest": "https://storage.googleapis.com/open-buildings-temporal-data/v1/manifests/31_EPSG_32647_2023_06_30.json",
+      "sha256": "2c4e256a21674234d4fd02875b96f3d6e6d2af958b9dfd9284935fcc5f72213e"
+    },
+    {
+      "name": "Google Research Open Buildings Temporal 2022",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://sites.research.google/gr/open-buildings/temporal/",
+      "manifest": "https://storage.googleapis.com/open-buildings-temporal-data/v1/manifests/31_EPSG_32647_2022_06_30.json",
+      "sha256": "0fa4b994e2ca1b32946e2fb83076ac58ce76a6c24cd3e447e6adb74a60a1d8b6",
+      "credit": "Google Research Open Buildings Temporal 2022 (CC BY 4.0). Cross-check of estimated tower positions. Contains modified Copernicus Sentinel data 2022."
+    },
+    {
+      "name": "Wikidata",
+      "terms": "CC0-1.0",
+      "termsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "credit": "Wikidata (CC0). Selected tower positions, floor counts and heights. Approximate outlines adapted from Google Research Open Buildings Temporal predictions."
+    },
+    {
+      "name": "Google Research, Open Buildings v3, 311",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/311_buildings.csv.gz",
+      "credit": "Google Research, Open Buildings v3, tile 311 (CC BY 4.0). Filtered and adapted building outlines for 3D display. https://sites.research.google/gr/open-buildings/",
+      "sha256": "28bc515288c331405a4dbcbe25a290326760fa90d5b5c5dabba087363b88201a"
+    }
+  ],
+  "lots": [
+    "Bangkok"
+  ],
+  "regions": [],
+  "openBuildings": {
+    "bounds": [
+      100.32,
+      13.56,
+      100.73,
+      13.96
+    ],
+    "token": "30f",
+    "epsg": 32647
+  },
+  "sha256": "22451658cfb2dc87f24e0c179a310a397dd4312e46c31d0649d3b2cc5f8115e8",
+  "baseSha256": "9e7020a6c4f9a3938f04082717ad09f5f18f3ba489a00e4361b4d8dba8678f07",
+  "worldReplacements": [
+    "iconsiam"
+  ],
+  "windowsSha256": "610e6096dc31de718a76a524a527858244d61c468f58cd457bad389bfc88a126",
+  "towerReviewSha256": "0df27b9fcd3d7efde526a44cb28216321577772564622ef8c10200763698007e",
+  "east": {
+    "baseSha256": "fb41ceb139f3ec723fcf1a2995609f2d49f9cc63c13641c6a9d6a928391deaa3",
+    "windowsSha256": "055078d986263e74722afcbdb2682f78497629ad158938da15e1c7dcd1b362fa"
+  }
+}
