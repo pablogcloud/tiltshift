@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "id": "monterrey/torre-amatis",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "The linked Amatis residences at Vía Cordillera by GLR Arquitectos, completed 2024. Seven levels face the upper street. Eleven descend to the park beneath one roof datum. The fifth-level bridge, partly screened parking, stone portals and an overhanging pool are part of the same structure. Estimate the north height at roughly 39 m to plant from the levels and site relief. The bridge width, exterior trim, roof equipment and illumination are interpretations. No geometries were taken from photographs or sales plans. No standalone lot.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1904800010333010 opposite 1904800010333009. Compare 19e 1904800010390100001 on 11 de Enero, 1904800010107300001 and 1904800010107200001 on 16 de Septiembre, 1904800010089300002 on 2 de Abril and 1904800010213000004 on Francisco Villa.",
+      "use": "Check the host block and its relationship to the named street axes. Statistical references only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 11747644 Torre Amatis on 11 de Enero in block 1904800010333010. Across the street ID 11809855 Torres Cian belongs to 1904800010333009. These are frontage points west of the measured wings.",
+      "use": "Check the establishment name and street. The establishment pin is excluded from the fitted center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c3",
+      "record": "G14C25C3 MDS 1.5 m at [-100.43790383, 25.65963753]. At the midpoint of the two upper wings sample a 512 m square in local true east and north. The February 2017 pair shows no completed roofs here. Compare the two high envelopes with the earlier bare ground, rising from roughly 664 m at the north end to 678 m at the south end.",
+      "use": "Surface in the 2017 roof-to-ground comparison. The deep frame facing the green space and the lower parking levels require relief. Interpolate the earlier ground onto the SDK terrain grid and seat the stepped retaining walls below it. Later site grading and individual door thresholds are approximate. The exterior approach treads step from the upper street grade to the common terrace. The garage opening descends along the eastern street.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851370_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C3, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c3",
+      "record": "G14C25C3 MDT 1.5 m at [-100.43790383, 25.65963753]. At the midpoint of the two upper wings sample a 512 m square in local true east and north. The February 2017 pair shows no completed roofs here. Compare the two high envelopes with the earlier bare ground, rising from roughly 664 m at the north end to 678 m at the south end.",
+      "use": "Bare earth in the 2017 roof-to-ground comparison. The deep frame facing the green space and the lower parking levels require relief. Interpolate the earlier ground onto the SDK terrain grid and seat the stepped retaining walls below it. Later site grading and individual door thresholds are approximate. The exterior approach treads step from the upper street grade to the common terrace. The garage opening descends along the eastern street. The 1.5 m bare earth data are interpolated onto the 4 m terrain grid.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852858_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C3, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023-west",
+      "record": "8662c_2023_06_30/tile_2zXsb-BTGbs.tif, EPSG:32614, bands 2 and 3, sampled around [-100.43790383, 25.65963753]. In the square 604 m across centered on DENUE 11747644 at −100.43857168, 25.65907464 select the two joined-site components in block 1904800010333010 above 14 m and at least 0.50 estimated presence. Transform mean sample centers from EPSG:32614 to WGS84 and bisect −100.43791361, 25.65937984 and −100.43789405, 25.65989523. Check the rotated high envelopes at 18 and 22 m and the low link at 4 m and 0.12 presence. The latter is a weak signal only.",
+      "use": "Estimate the uphill wing at 43 × 25 m, long axis 9.7° counterclockwise from east, and downhill wing at 51 × 22 m, long axis −83.8°. Simplify the bearings to 9.44° and −83.8° to follow the connected street and staggered frontage. Several metres of uncertainty are plausible at 4 m effective resolution. Model only the part of the low connection confirmed by site photographs and GLR. Compare the other pair south of 11 de Enero as an exclusion.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_2zXsb-BTGbs.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, West, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.glrarquitectos.com/es/proyectos/torre-amatis/",
+      "use": "GLR Arquitectos. Built in 2024. Sloping site explains unequal floor count to a shared roof level, internalized parking and fifth-floor bridge.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://glrarquitectos-website-prod-spaces-volume.sfo3.digitaloceanspaces.com/1973/conversions/TA-16-1-scaled-xlarge.webp",
+      "use": "José Campero via GLR Arquitectos. Pale outward frame, deep central cut and narrow vertical fins.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://glrarquitectos-website-prod-spaces-volume.sfo3.digitaloceanspaces.com/1975/conversions/TA-18-gallery.webp",
+      "use": "José Campero via GLR Arquitectos. Stone portal and view through to second mass.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://glrarquitectos-website-prod-spaces-volume.sfo3.digitaloceanspaces.com/1978/conversions/TA-32-scaled-gallery.webp",
+      "use": "José Campero via GLR Arquitectos. Blue projecting pool, bridge and upper planted platform.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://glrarquitectos-website-prod-spaces-volume.sfo3.digitaloceanspaces.com/1974/conversions/TA-17-scaled-gallery.webp",
+      "use": "José Campero via GLR Arquitectos, architectural photograph published with the 2024 building, undated. East side of the tall wing. Staggered blind strips frame the narrow openings. Masonry follows a ramp going downhill.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://glrarquitectos-website-prod-spaces-volume.sfo3.digitaloceanspaces.com/1976/conversions/TA-21-scaled-gallery.webp",
+      "use": "José Campero via GLR Arquitectos, architectural photograph published with the 2024 building, undated. The west face above the lawn has a deep rectangular frame and lower stone plinth with exposed fenestration.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://glrarquitectos-website-prod-spaces-volume.sfo3.digitaloceanspaces.com/1977/conversions/TA-22-scaled-gallery.webp",
+      "use": "José Campero via GLR Arquitectos, architectural photograph published with the 2024 building, undated. The other face of the portal rises behind the pool with a change of cladding at its upper corner and an open gallery beneath.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://glrarquitectos-website-prod-spaces-volume.sfo3.digitaloceanspaces.com/1980/conversions/TA-24-scaled-gallery.webp",
+      "use": "José Campero via GLR Arquitectos, architectural photograph published with the 2024 building, undated. Mineral pillars, shallow canopy and clear rails at the covered link.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://glrarquitectos-website-prod-spaces-volume.sfo3.digitaloceanspaces.com/1982/conversions/TA-28-scaled-gallery.webp",
+      "use": "José Campero via GLR Arquitectos, architectural photograph published with the 2024 building, undated. Open risers lead uphill to a narrow walk under the short crossbars.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://glrarquitectos-website-prod-spaces-volume.sfo3.digitaloceanspaces.com/1983/conversions/TA-11-scaled-gallery.webp",
+      "use": "José Campero via GLR Arquitectos, architectural photograph published with the 2024 building, undated. Warm indirect lighting at the entrance contrasts with the patterned back wall.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://infoobras.mx/avanzan-obras-de-torre-habitacional-en-valle-poniente/",
+      "use": "Infoobras, 18 June 2020, site report. The separate Cian complex with six and eight levels also faces the 11 de Enero and 16 de Septiembre crossing. Compare its opposite DENUE block.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://viacordillera.com/residencial/",
+      "use": "Vía Cordillera, residential directory. Cián and Amatis are different projects.",
+      "terms": "reference-only"
+    }
+  ]
+}

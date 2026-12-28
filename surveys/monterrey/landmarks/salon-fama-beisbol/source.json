@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "id": "monterrey/salon-fama-beisbol",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Salón de la Fama del Beisbol Mexicano, Paseo Santa Lucía. Model the 2019 hall including the eastern restaurant, transept, western library, raised parking deck and both terraces. The roughly 217 × 47 m base curves through a mean bearing 18° north of east. The newer numeric surface suggests 13–17 m over the two ranges and about 21 m on the high crossing. The slender flue is estimated at 24 m. The lower entrance opens at grade. A covered parking level faces the service approach with rectangular concrete piers. The map flags a service road at the parking edge. The side approach remains open below the slab. On the flat lot the parking clearance and precise extent of openings are estimated. Deck edge, ramp slope, arch heights, planting, skylight spacing, service equipment and individual light positions are approximate. Keep the canal and both footbridges clear. Exclude park paths, cars, lettering and artwork.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m FID 83704, 1903900012720099. Check the eastern tip of the podium and the canal turn, 19sia FID 10720 Paseo Santa Lucía and 19sil FIDs 7785 and 7838, footbridges. 19e FID 230853, R. Ramírez, is about 18 m from the long wall.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 9409400, Profesor Gregorio Torres. Access point lies about 190 m south of the museum. Use for the address only.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.29618533, 25.67270381 WGS84. Within 120 m of center, compare a strip at 6.5 m above terrain on the northeastern part of the site near the canal. Stereo input 2 February 2017 precedes completion.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. The 46 × 22 m partial strip reaches about 7.5 m where the eastern wing and parking deck now stand. Ground in the central excavation is up to 5 m below the ends. Use only for general location and context.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.29618533, 25.67270381 WGS84. Within 120 m of center, compare a strip at 6.5 m above terrain on the northeastern part of the site near the canal. Stereo input 2 February 2017 precedes completion.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. The 46 × 22 m partial strip reaches about 7.5 m where the eastern wing and parking deck now stand. Ground in the central excavation is up to 5 m below the ends. Use only for general location and context.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.29618533, 25.67270381. Within 120 m keep the continuous curved cluster facing the canal, presence ≥0.45. Inspect at 3.8, 7, 10, 13 and 18 m. The west library returns 22 × 17 m and the eastern restaurant 17 × 16 m. The opening between the ranges is real.",
+      "use": "Fit a centerline, end-wall rotations, heights and stepped exterior in local metres. Low isolated returns on both ends coincide with the two paved roof terraces. The visible work of 2017 corroborates the location of the eastern range.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.salondelafamadelbeisbolmexicano.com/copia-de-historia-1",
+      "use": "Salón de la Fama del Beisbol Mexicano. Daniel López Salgado’s design, double brick walls with concrete reinforcement, shallow vaulted and double-curved roofs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://enmonterrey.com.mx/lugares/cerveceria-cuauhtemoc.html",
+      "use": "En Monterrey. Former brewery garden location and move to Fundidora in 2019. Text only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Sal%C3%B3n_de_la_fama_del_B%C3%A9isbol_Mexicano_en_Monterrey,_Nuevo_Le%C3%B3n..jpg",
+      "use": "Levi bernardo, 7 February 2024 (according to Exif data). Curved red brick upper edge, punched ventilation slots, high flue and dark arched glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:FACHADA_DEL_SFBMX.jpg",
+      "use": "SFBMX, 2022-02-20. Deeply recessed glazed arch, parallel solid wing and chimney. Exclude modern sculpture, signs and logos."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.archdaily.com/1163725/mexican-baseball-hall-of-fame-daniel-lopez-salgado-and-asociados",
+      "use": "Daniel López Salgado & Asociados, ArchDaily, 26 February 2020. The architects give 13,192 m². Two long curved ranges on a parking base. Restaurant at the eastern end and children’s library at the west. Taller hall crosses above the commemorative space. Text only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.archdaily.mx/mx/934239/salon-de-la-fama-del-beisbol-mexicano-daniel-lopez-salgado-and-asociados",
+      "use": "Jorge Taboada, published by ArchDaily on 26 February 2020. Overhead shows short double-curved bays east of the transept, longer repeated sawtooth roof behind it, open planted court, solar array, service court and end terraces. Recessed dark glazing inside paired brick portals. Warm ground lights along both sides of the ramp at night. No drawings used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://fahho.mx/salon-de-la-fama-del-beisbol-mexicano-parque-fundidora-monterrey-nuevo-leon/",
+      "use": "Fundación Alfredo Harp Helú Oaxaca. Red brick links the 2019 building to the industrial history of Monterrey."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Monterrey._Nuevo_Le%C3%B3n._Sal%C3%B3n_de_la_fama_b%C3%A9isbol_mexicano_sobre_escoria._Paseo_de_Santa_Lucia._2023.jpg",
+      "use": "Oscar Rolando López Ramirez, 2026-04-30. Low pale pavement and a dark edging strip approaching the deep brick reveals. Freestanding sculpture excluded."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "id": "monterrey/arco-de-la-independencia",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Arco de la Independencia in Monterrey, Nuevo León, designed by Alfred Giles and built by Pedro Cabral for the Centennial of Mexican Independence, inaugurated 16 September 1910 (pre-1931 public domain for both the triumphal arch and its 1910 sheet-copper Allegory of Liberty and four eagles, restored in 2024-2025). The narrow freestanding arch spans Avenida José María Pino Suárez parallel to Calzada Francisco I. Madero and is not isolated in the 2007 5 m LiDAR, 2017/2026 1.5 m INEGI MDS, or 2023 Open Buildings Temporal grids; position (-100.3180326, 25.6844598) is taken at the symmetric midpoint of the four surrounding INEGI Marco Geoestadístico 2025 19m corner blocks (1.79 m west and 0.92 m north of the 19e street-axis vertex) with orientation -7.3 degrees CCW from east from the 19e Madero and Pino Suárez axes, on flat 539.7 m grade verified from G14C26A3 MDT. Dimensions follow published state handover and academic records: 25 m total height, 19 m stone crown/keystone pedestal, 6 m sheet-copper Allegory figure (La Mona), ~16.2 m total plinth width, 7.8 m clear arch span between twin piers (within the published 7.5-9 m vano), ~3 m stepped pedestals with blank white marble commemorative tablets, and Corinthian-pilaster pier bodies rising to a 10.8 m springline below the open semicircular pink quarry stone (cantera rosa) arch ring flanked by four corner bronze eagles. Pier depth (~4.2 m), cornice profiles, column fluting, eagle silhouettes, Allegory sculpting, and warm architectural uplighting are procedural estimates; all inscriptions and dates are omitted. No permitted straight-down overhead photograph was found (INEGI 2007 orthophoto coverage and Wikimedia Commons were checked, yielding street-level and oblique restoration photographs only). Because the monument sits on the central island spanning Pino Suárez at the Madero crossroads, lot.ground tightly hugs both pier islands linked by a narrow 0.5 m strip across the central lane so the live map retains its own streets.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "Symmetric midpoint of 19m corner blocks 1903900011243012, 1903900011243013, 1903900011506021, and 1903900011493034 at -100.3180326, 25.6844598 WGS84 (1.79 m west, 0.92 m north of the 19e intersection of 1903900010636300006 Avenida José María Pino Suárez at +83.1 deg and 1903900011140700042 Calzada Francisco I. Madero at -7.7 deg).",
+      "use": "Establish monument intersection coordinates, -7.3 degree arch alignment along Calzada Madero facing south down Pino Suárez, and corner right-of-way clearance.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.31801477, 25.68445151 WGS84 (+/- 40 m). Surrounding corner blocks stand 11-17 m high while the narrow open arch returns 0 m in the smoothed 1.5 m surface.",
+      "use": "Verify surrounding corner building spacing and open crossroads context.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.31801477, 25.68445151 WGS84 (+/- 40 m). Grade ranges from 539.45 m to 539.95 m across the intersection.",
+      "use": "Confirm flat road-level ground datum at 539.7 m.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Centered at -100.31801477, 25.68445151 (+/- 50 m).",
+      "use": "Confirm surrounding downtown building heights and clear intersection center.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Arco_de_la_Independencia.jpg",
+      "use": "Wikimedia Commons photograph of the Arco de la Independencia. Confirms the freestanding semicircular moulded stone arch silhouette above projecting twin Corinthian pier cornices, outer flanking spread-wing eagles, and central keystone pedestal supporting the standing Allegory figure raising an orb."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cienciauanl.uanl.mx/legado-arquitectonico-del-gobierno-de-bernardo-reyes/",
+      "use": "Armando V. Flores Salazar, Ciencia UANL. Confirms 1910 Centennial date, Alfred Giles architectural design, Pedro Cabral construction, pink quarry stone (cantera rosa), Corinthian pier order, and published dimensions."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nl.gob.mx/es/boletines/entrega-gobernador-obras-de-restauracion-del-arco-de-la-independencia",
+      "use": "Gobierno del Estado de Nuevo León (August 2025). Confirms 25 m total height, restored pink quarry masonry, white marble plaques, four copper eagles, 6 m crowning Allegory sculpture, and architectural night illumination."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nl.gob.mx/es/boletines/regresa-la-alegoria-su-sitio-en-el-arco-de-la-independencia",
+      "use": "Gobierno del Estado de Nuevo León (27 July 2025). Confirms return of the restored 1910 sheet-copper Allegory figure (approx. 5-6 m) designed by John Segesman and fabricated by W.H. Mullins Co. in 1910."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.monterrey.gob.mx/noticias/inicia-adecuaci%C3%B3n-vial-en-pino-suarez-y-madero/",
+      "use": "Gobierno de Monterrey (April 2026) and June 2026 reopening of central Avenida Pino Suárez lanes beneath the arch opening."
+    }
+  ]
+}

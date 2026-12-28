@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "id": "monterrey/estacion-hidalgo",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "The disused timber station at Hidalgo. A grey double-pitched metal roof shelters the board-and-batten walls, barred telegraph bay and baggage room beside a raised platform. The later INAH field account describes a white repaint and continued storage use. Interpret that finish, using older photographs for the structural details. The detached tank, neighbouring shed and railway are separate and excluded.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m FID 100806, CVEGEO 1904700010073037. 19sil FID 9573 at the north edge of the block follows the rail line with a local axis of -63.1 degrees about 7.7 m from the building centre. 19e FIDs 276913 Galeana, 276916 Lerdo de Tejada, 278343 Mariano Escobedo and 276914 Prolongación Escobedo describe the crossing. Of the two aligned roofs on this side of the line, the longer one is the first after Galeana, 15.3 m from its axis. The shorter, separate building is about 30 m farther southeast. The statistical block tapers toward the west. Its edge cuts the southwest corner of the roof estimate, despite the road axis lying well beyond it. Use the tightly fitted roof projection as the southwest lot limit, and extend the platform only on the track side where the archival crossing view shows the ramp.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-topo-g14c15-2021",
+      "record": "G14C15, 2021. conjunto_de_datos/est_ferrocarril_a.shp FID 0, identifica 14129113, Hidalgo, Definida, Fuera de uso. Approximately 4,039 m². Use this polygon solely to identify the yard. It contains two roofs. via_ferrea_l.shp FID 15, identifica 14118236 confirms the approximate rail corridor to the northeast. This generalised reference does not locate an individual wall or platform.",
+      "use": "Confirm the name and historic railway facility. Check the specific roof separately against numeric elevation data.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_50_000/889463855606_s.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Conjunto de Datos Vectoriales de Información Topográfica G14C15 (Hidalgo) Escala 1:50 000, 2021. Adapted by Tiltshift for regional map context. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c15b2",
+      "record": "G14C15B2 MDS 5 m · -100.4530753, 25.97625467. 2007. At -100.45307530, 25.97625467, in a 31 × 17 m window at -61 degrees, fit a softened plateau to LiDAR surface minus terrain. A weak 17.15 × 4.02 m response is centred 1.6 m southeast of that point. The 5 m grid has few samples above 2 m and cannot give a reliable bearing or height here. Terrain varies by about 0.67 m across the station. A second, shorter roof persists about 30 m southeast on the same side of the track.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825397340_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C15B2, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c15b2",
+      "record": "G14C15B2 MDT 5 m · -100.4530753, 25.97625467. 2007. At -100.45307530, 25.97625467, in a 31 × 17 m window at -61 degrees, fit a softened plateau to LiDAR surface minus terrain. A weak 17.15 × 4.02 m response is centred 1.6 m southeast of that point. The 5 m grid has few samples above 2 m and cannot give a reliable bearing or height here. Terrain varies by about 0.67 m across the station. A second, shorter roof persists about 30 m southeast on the same side of the track.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825397364_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C15B2, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023-hidalgo",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_afxFNPWg2PE.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.4530753, 25.97625467. Bands 2 and 3, presence at least 0.29. Fit a softened 4.2 m plateau, within a 31 × 17 m window at -61 degrees around -100.45307530, 25.97625467. Compare a second, smaller 24 × 18 m window at -100.4529426, 25.97601361.",
+      "use": "Main roof 21.2 × 6.6 m at -61.39 degrees near -100.45307802, 25.97625686. The 2023 upper estimates reach 5.5 to 6 m. A separate roof about 13.8 × 5.1 m and mostly 3 to 4 m high survives 30 m southeast, beyond the first one. The historic station is the first building after the crossing. This is a coarse estimate. The telegraph projection, stairs and railings are below the effective resolution.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_afxFNPWg2PE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, Hidalgo, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=fnme&table_id=267",
+      "use": "Secretaría de Cultura, Catálogo de Estaciones Ferroviarias. Station identity and period only. The contradictory rail history is addressed in the later INAH account. No embedded map data."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/imagenes_cache/fnme_267_i_142981.png",
+      "use": "Secretaría de Cultura, national rail heritage archive. Original trackside elevation with projecting bay, doors, window openings, timber base and large freight entrance. Visual reference only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mexlist.com/estaciones/hidalgo01.html",
+      "use": "Salvador García Moreno, Estaciones Mexicanas de Ferrocarril, 2 April 2008. Galeana crossing, low end gable, end window and distant shorter shed beyond the hall. Visual comparison only. No linked map data used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mexlist.com/estaciones/hidalgo02.html",
+      "use": "Salvador García Moreno, Estaciones Mexicanas de Ferrocarril, 2 April 2008. Full platform side, modest pitch, crossing-end vent and gate pickets with dark feet. Visual comparison only. No linked map data used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mexlist.com/estaciones/hidalgo03.html",
+      "use": "Salvador García Moreno, Estaciones Mexicanas de Ferrocarril, 2 April 2008. Close photograph of iron protection over the projecting telegraph window and flanking door. Visual comparison only. No linked map data used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mexlist.com/estaciones/hidalgo04.html",
+      "use": "Salvador García Moreno, Estaciones Mexicanas de Ferrocarril, 2 April 2008. Battens, slatted attic vent and narrow barred window in the end gable. Visual comparison only. No linked map data used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://revistas.inah.gob.mx/index.php/boletinmonumentos/article/download/19588/20985/41912#page=12",
+      "use": "INAH, Boletín de Monumentos Históricos 47, pp. 66–69. Materials, storage use and repainting from the historic dark finish to white. This paper and the earlier catalogue use different street descriptions. No coordinates or map positions used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://doi.org/10.29105/sillares3.6-121",
+      "use": "Óscar Rodríguez and Eugenio Lazo, Sillares 3(6), pp. 111–113. The characteristic telegraph bay, platform and nearby water tank are described. Building composition only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463302650",
+      "use": "INEGI G14C15B2, May 2007 colour orthophoto. Visual confirmation that there are two roof masses along the line on the southwest side of the crossing. No measurements or coordinates from the photograph."
+    }
+  ]
+}

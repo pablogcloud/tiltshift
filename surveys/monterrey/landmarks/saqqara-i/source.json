@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "id": "monterrey/saqqara-i",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Saqqara Residences 1, the 2016 Foster + Partners and IAARQ tower. Its 38 floors form an articulated white fan over a recessed glazed entrance. The 2017 INEGI upper envelope measures about 57 by 36 m with a peak near 151 m. Cutouts in this shape matter more than the bounding box. Use 150 m for the completed building. The nearby ground is almost level. The lot contains only the first shaft, supports and immediate arrival edge. It deliberately stops short of Saqqara 2 and other development phases. The exact radius of each balcony stack, supports, glazed lobby, hidden roof and landscaping are estimated. The San Pedro open-data catalog, INEGI orthophoto records and Foster, IAARQ and Vitro galleries yielded no current vertical photograph. IAARQ’s high oblique reveals the individual roof fins, their open gaps and the curving drive. Heights and openings use the independent survey.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1901900010257015",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 8812694, Saaqqara Residents, José Vasconcelos 154. The street address is north of the building.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.3491568, 25.6517529 WGS84. Within 86 m at the target, select the 150 m fan at a 66 m cut. Compare its outer ends, three northern fingers, two deep slots and central south projection at the 11 m cut. The 2017 elevation source contains the first phase.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Establish the first fan’s footprint, long axis, relation to the northern arrival court, and separation from later construction.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.3491568, 25.6517529 WGS84. Within 86 m at the target, select the 150 m fan at a 66 m cut. Compare its outer ends, three northern fingers, two deep slots and central south projection at the 11 m cut. The 2017 elevation source contains the first phase.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Establish the first fan’s footprint, long axis, relation to the northern arrival court, and separation from later construction.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/saqqara-residences-1/20595",
+      "use": "Council on Vertical Urbanism. Completed 2016. Height 150 m, 38 floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://iaarq.mx/en/portfolio-item/saqqara/",
+      "use": "IAARQ, executive architect with Foster + Partners. Phase one built in 2016. The architect distinguishes two residential towers from planned office and retail elements."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://projects.vitroglazings.com/saqqara-residences",
+      "use": "Vitro Architectural Glass. Façade glass and visual details of the first complete tower."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://i0.wp.com/iaarq.mx/wp-content/uploads/2021/01/02-Saqqara.jpg?fit=1920%2C1439&ssl=1",
+      "use": "IAARQ, photographer unspecified, undated. A fan of separate high wall fins and cross-pieces forms the crown, leaving open ends and green roofs by a rounded arrival court."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://i0.wp.com/iaarq.mx/wp-content/uploads/2021/01/06-Saqqara.jpg?fit=1920%2C1280&ssl=1",
+      "use": "IAARQ, photographer unspecified, undated. Tall slender supports beneath the end walls and a wide garden terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://projects.vitroglazings.com/project-assets/images/723/saqqara.jpg",
+      "use": "Vitro, photographer unspecified, undated. Blue-green horizontal glazing, a central pale spine and curved balconies on the outer ends."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://projects.vitroglazings.com/project-assets/images/723/solarban%2070%20tintex%20solexia-%20saqqara8.jpg",
+      "use": "Vitro, photographer unspecified, undated. Openings under the cantilevered white walls interrupt the tall glazing at the foot of the building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://i0.wp.com/iaarq.mx/wp-content/uploads/2021/01/05-Saqqara-1.jpg?fit=1920%2C1280&ssl=1",
+      "use": "IAARQ, photographer unspecified. Rounded two-storey vestibule and paired reflecting basins in a recessed bay between white support fins."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://i0.wp.com/iaarq.mx/wp-content/uploads/2021/01/04-Saqqara-scaled.jpg?fit=1706%2C2560&ssl=1",
+      "use": "IAARQ, photographer unspecified. Each semicircular terrace stack stops several floors above the piloti. Three transverse beams tie the tops of the white fins."
+    }
+  ]
+}

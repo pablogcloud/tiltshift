@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "monterrey/altus-norte",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Independent norte tower of the Altus pair on the slope above Magma. The lot includes only its own supporting plinth. It excludes the shared garden, ramps and detached offices. Model the taller, 17-storey block at about 62 m above the downhill base. The GIM pool view shows the paired pale wings, green balcony rails, blue-green strips and dark side openings. The flat site exposes the uphill plinth. Estimate the entrance, roof plant, rear fenestration and residential light pattern. No verified vertical roof photo or night shot was found.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "DENUE IDs 8997024 and 8997516 identify the Altus property at Humberto Junco Voigt 2315, as does the IDEI schedule. ID 2991536 shares this access. Do not place the towers on the administration point.",
+      "use": "Identify this property and distinguish access from the measured roof.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 at -100.3237024, 25.6489823. The north roof is about 61 m north of the other, with a 29 × 27 m T plan at 40 m. At 53 m inspect the narrower south end and the broad crossbar. Rotate −26° to align the crossbar. Terrain changes about 10 m.",
+      "use": "Surface in the local 1.5 m height difference for massing, angle and placement.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 at -100.3237024, 25.6489823. The north roof is about 61 m north of the other, with a 29 × 27 m T plan at 40 m. At 53 m inspect the narrower south end and the broad crossbar. Rotate −26° to align the crossbar. Terrain changes about 10 m.",
+      "use": "Terrain in the local 1.5 m height difference for massing, angle and placement.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bmv.com.mx/docs-pub/prospect/IDEI-prosp10-29062023-190015-1.pdf#page=81",
+      "use": "IDEI, vertical housing schedule. Altus Residencial south (2005) and north (2007) are at Humberto Junco Voigt 2315."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.edemx.com/site/edificios-de-san-pedro-garza-garcia/",
+      "use": "Edificios de México distinguishes Altus Condominio Residencial Torre Norte with 17 floors and Torre Sur with 11, both completed."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://framerusercontent.com/images/azTGQ7MjI526aBcvN0f9T5exvc.jpg?width=2000&height=1333",
+      "use": "GIM, Magma Towers pool deck, photographer and date unspecified. The two pale apartment towers above the pavilion are the taller north tower at left and the shorter south tower at right. Compare paired balcony strips, corner brows, grouped horizontal windows and thin turquoise vertical slots."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://framerusercontent.com/images/iyq9Mxn1DWymHL3zaV3aL66an4.jpg?width=1500&height=2000",
+      "use": "GIM, oblique Magma frontage, photographer and date unspecified. The edge of the neighboring apartment building at far left shows a projecting roof slab and glass-fronted balconies against the hillside."
+    }
+  ]
+}

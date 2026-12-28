@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "id": "monterrey/torre-kima",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Torre Kimā in Valle Poniente / La Banda, Santa Catarina, developed by IDEI and designed by IAARQ (Ibarra Aragón Arquitectura) and S*ARC (Salvador Rivas Architects). A distinctive south-pointing truncated triangular luxury residential tower (19–20 apartment levels above a 5-level parking and landscaped garden amenity podium, architectural height ~100 m) oriented toward La Huasteca and the Sierra Madre. Centroid, triangular tapering silhouette, 91.0 m satellite height return and attached north parking deck are measured from the June 2023 Open Buildings 2.5D Temporal dataset. Exposed concrete floor slabs, balcony rhythm, garden pool deck and residential night lighting are architectural adaptations.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m block 1904800010333021 (14,164 m²). 19e axes Av. Francisco Villa (id 08434, 27.7 m south) and Doctor Ignacio Morones Prieto (id 01658, 58.0 m west).",
+      "use": "Check block 1904800010333021 in Santa Catarina and street axes for Av. Francisco Villa and Morones Prieto. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 2958304 (Francisco Villa 126, Col. La Banda, 54 m from the tower centroid).",
+      "use": "Check local La Banda / Francisco Villa neighborhood context near the Valle Poniente residential block.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023-west",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_2zXsb-BTGbs.tif, bands 2 and 3, EPSG:32614. Centered at -100.449096, 25.654797; peak 91.0 m (p90 88.5 m) at presence 0.98, tapered triangular 33 x 28 m shaft at >=75 m and 41 x 22 m north parking podium at 18–26 m.",
+      "use": "Extract the south-pointing truncated triangular tower centroid (-100.449096, 25.654797), 33 x 28 m high footprint (91.0 m peak, presence 0.98) and attached 41 x 22 m north parking podium (18–26 m) in June 2023.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_2zXsb-BTGbs.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, West, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://iaarq.mx/",
+      "use": "IAARQ (Ibarra Aragón Arquitectura) project overview for Torre Kimā, Valle Poniente: triangular floorplate, ~100 m height, 152 luxury apartments, 5 parking levels and 3,500+ m² landscaped gardens."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.srivasarchitects.com/",
+      "use": "S*ARC (Salvador Rivas Architects) architectural reference for Torre Kimā in Valle Poniente, Santa Catarina, developed by IDEI."
+    }
+  ]
+}

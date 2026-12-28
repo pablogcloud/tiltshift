@@ -83,7 +83,16 @@ test('the committed directory matches the pinned regions and their credits',asyn
   assert.equal(new Set(ids).size,ids.length)
   for(const r of list.regions){
     assert.match(r.tiles,/^https:\/\/tiles\.tiltshiftmaps\.com\/surveys\/[a-f0-9]{16}\/$/)
-    assert.ok(r.surveyContext&&r.places.length&&r.attribution.length&&r.attribution.every(a=>a.name&&a.href.startsWith('https://')))
-    assert.deepEqual(new Set(Object.values(r.surveyOrigins).flat()),new Set(r.places.map(p=>p.id)))
+    assert.ok(r.places.length&&r.attribution.length&&r.attribution.every(a=>a.name&&a.href.startsWith('https://')))
+    const ids=new Set(r.places.map(p=>p.id))
+    if(r.absorbedLots){
+      assert.ok(!r.surveyContext&&r.terrain&&r.overview)
+      const aliases=Object.values(r.absorbedLots).flat()
+      assert.equal(new Set(aliases).size,aliases.length)
+      assert.ok(aliases.length&&aliases.every(id=>ids.has(id)))
+    }else{
+      assert.equal(r.surveyContext,true)
+      assert.deepEqual(new Set(Object.values(r.surveyOrigins).flat()),ids)
+    }
   }
 })

@@ -1,0 +1,800 @@
+{
+  "version": 1,
+  "city": "monterrey",
+  "checked": "2026-12-27",
+  "scope": "Geographic inputs for the Monterrey metropolitan city pack: INEGI CEM 3.0 15 m terrain, INEGI 1.5 m MDS/MDT and 5 m LiDAR elevation sheets, INEGI Marco Geoestadístico 2025, DENUE November 2026, Red Nacional de Caminos 2025, INEGI 1:50,000 topographic vectors, Google Research Open Buildings v3 (S2 tile 867) and 2.5D Temporal v1 (June 2023, CC BY 4.0), and ESA WorldCover 10 m 2021 v200 (N24W102, CC BY 4.0). Original recipes and code are MIT; third-party credits and terms remain separate. Neither INEGI nor Google certifies or endorses this work.",
+  "datasets": {
+    "inegi-cem3-19": {
+      "name": "INEGI, Continuo de Elevaciones Mexicano 3.0 (CEM 3.0), Nuevo León, 15 m",
+      "url": "https://www.inegi.org.mx/app/geo2/elevacionesmex/DownloadFile.do?file=CEM_V3_20170619_R15_E19_TIF.zip&res=15&entidad=19",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Continuo de Elevaciones Mexicano 3.0, Nuevo León, 15 m. Reproyección y remuestreo propios. No INEGI endorsement.",
+      "use": "Primary 15 m regional elevation grid across Nuevo León, resampled to 32 m BH01 terrain.",
+      "sha256": {
+        "cem3.zip": "1b8357dadc41dbe9f928181e090623b3f8780f875d5e4d5425b7a9bb0e631afa"
+      }
+    },
+    "inegi-cem3-05": {
+      "name": "INEGI, Continuo de Elevaciones Mexicano 3.0 (CEM 3.0), Coahuila, 15 m",
+      "url": "https://www.inegi.org.mx/app/geo2/elevacionesmex/DownloadFile.do?file=CEM_V3_20170619_R15_E05_TIF.zip&res=15&entidad=05",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Continuo de Elevaciones Mexicano 3.0, Coahuila, 15 m. Reproyección y remuestreo propios. No INEGI endorsement.",
+      "use": "Western mosaic fill along the Nuevo León–Coahuila border where E19 is NoData, aligned onto E19 native centers.",
+      "sha256": {
+        "cem3-05.zip": "7c87474ea29ebacb39fca228f4cb672b65c569a93a357658277b369dd2588255"
+      }
+    },
+    "inegi-mg-19-2025": {
+      "name": "INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "Street axes (19e), service points (19sip), urban blocks (19m), parks/water (19sia) and infrastructure lines (19sil). No block is used as a building.",
+      "sha256": {
+        "19_nuevoleon.zip": "e0543ec80cdf6fb9741ffc23c77e88a84e7a3b2ce258b4c717ce0a9666f71ee9"
+      }
+    },
+    "inegi-denue-19-2026-11": {
+      "name": "INEGI, Directorio Estadístico Nacional de Unidades Económicas (DENUE), Nuevo León, noviembre 2026",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "Establishment name and street address identity checks. Frontage pins are not used as fitted building centers.",
+      "sha256": {
+        "denue_19_csv.zip": "c74f5cae5baa22ee8223c3a07dc5a761ba3e96f2c38e545b3e38c5e824f57d07"
+      }
+    },
+    "inegi-rnc-2025": {
+      "name": "INEGI, Red Nacional de Caminos (RNC) 2025",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/caminos/2025/794551163030_gpk.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Red Nacional de Caminos 2025. Local projections and comparisons by Tiltshift. No INEGI endorsement.",
+      "use": "Regional road axes, bridge approaches, divided carriageways and independent crossing clearance comparisons.",
+      "sha256": {
+        "794551163030_gpk.zip": "f6cb5dcb5d52b29461146830edc6050ac7e0022ba7d81558995629547c96ed6e"
+      }
+    },
+    "open-buildings-867": {
+      "name": "Google Research, Open Buildings v3, S2 tile 867",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/867_buildings.csv.gz",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings v3, tile 867 (CC BY 4.0). Filtered and adapted building outlines for 3D display. https://sites.research.google/gr/open-buildings/",
+      "use": "Contextual background roof footprints across Greater Monterrey, cross-checked against INEGI and Temporal heights. Excluded from authored landmark geometry.",
+      "sha256": {
+        "867_buildings.csv.gz": "c8d9937b8d0b37f0f15c12fd0f111dbb25eb281138101d6421a60396cade143c"
+      }
+    },
+    "open-buildings-temporal-87-2023-manifest": {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, June 2023 manifest 87_EPSG_32614",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/manifests/87_EPSG_32614_2023_06_30.json",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings Temporal 2023. CC BY 4.0. Adapted height predictions for 3D display. Contains modified Copernicus Sentinel data 2023.",
+      "use": "Published EPSG:32614 manifest indexing June 2023 building_height and building_presence GeoTIFF tiles (prefix 86) over Greater Monterrey.",
+      "sha256": {
+        "87_EPSG_32614_2023_06_30.json": "aa08431ff8872a5bd889c2ddbad9d55582333c64a929a27e8e13b1c13da47398"
+      }
+    },
+    "open-buildings-temporal-8662c-2023": {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, Monterrey tile 8662c, 2023",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "use": "Central Monterrey June 2023 numerical height and presence bands (EPSG:32614) for post-2017 structures and regional corroboration.",
+      "sha256": {
+        "tile_in1W4gABjiE.tif": "8bf7411fed3369c6041b42a4383a7abdedeb9b82ae301fbab2f33e76cb0647d0"
+      }
+    },
+    "open-buildings-temporal-8662c-2023-west": {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, Monterrey tile 8662c, 2023, West",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_2zXsb-BTGbs.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, West, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "use": "Western Monterrey / Santa Catarina June 2023 numerical height and presence bands (EPSG:32614).",
+      "sha256": {
+        "tile_2zXsb-BTGbs.tif": "d690fa4fe9fa05e8069ce14417046022a5b5d53202695e8c63e7dcc621c01960"
+      }
+    },
+    "open-buildings-temporal-8662c-2023-santiago": {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, Monterrey tile 8662c, 2023, Santiago",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_EzHRxWJqwSM.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, Santiago, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "use": "Santiago June 2023 numerical height and presence bands (EPSG:32614).",
+      "sha256": {
+        "tile_EzHRxWJqwSM.tif": "38d0fc6f25db9d4702610f78d26f3fd2d9f5329a95343000f42bad87e419432f"
+      }
+    },
+    "esa-worldcover-n24w102": {
+      "name": "ESA WorldCover 10 m 2021 v200, N24W102 (Zanaga et al., 2022)",
+      "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N24W102_Map.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+      "use": "Broad vegetation and wooded mountain cover context at 8 m regional sampling; trees are illustrative.",
+      "sha256": {
+        "ESA_WorldCover_10m_2021_v200_N24W102_Map.tif": "ba85fd3eb6fffed0b2a0d3917098d707bdf8d01fbeedecceae48167df78b55b1"
+      }
+    },
+    "inegi-topo-g14c15-2021": {
+      "name": "INEGI, Conjunto de Datos Vectoriales de Información Topográfica G14C15 (Hidalgo) Escala 1:50 000, 2021",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_50_000/889463855606_s.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Conjunto de Datos Vectoriales de Información Topográfica G14C15 (Hidalgo) Escala 1:50 000, 2021. Adapted by Tiltshift for regional map context. No INEGI endorsement.",
+      "use": "1:50,000 topographic vectors for sheet G14C15 (parks, waterways, airfields and civic areas).",
+      "sha256": {
+        "889463855606_s.zip": "b997fae63324b96a210238d9c1a5fdb760465e02a90d0ec3ab0c5736328f4f85"
+      }
+    },
+    "inegi-topo-g14c16-2019": {
+      "name": "INEGI, Conjunto de Datos Vectoriales de Información Topográfica G14C16 Apodaca escala 1:50 000, 2019",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_50_000/889463833321_s.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Conjunto de Datos Vectoriales de Información Topográfica G14C16 Apodaca escala 1:50 000, 2019. Adapted by Tiltshift for regional map context. No INEGI endorsement.",
+      "use": "1:50,000 topographic vectors for sheet G14C16 (parks, waterways, airfields and civic areas).",
+      "sha256": {
+        "889463833321_s.zip": "a91950a18a3c817245a01a09094173f150f098ce4b957c38256bcb7e8b97d534"
+      }
+    },
+    "inegi-topo-g14c17-2022": {
+      "name": "INEGI, Conjunto de Datos Vectoriales de Información Topográfica G14C17 (Doctor González) a Escala 1:50 000, 2022",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_50_000/889463862185_s.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Conjunto de Datos Vectoriales de Información Topográfica G14C17 (Doctor González) a Escala 1:50 000, 2022. Adapted by Tiltshift for regional map context. No INEGI endorsement.",
+      "use": "1:50,000 topographic vectors for sheet G14C17 (parks, waterways, airfields and civic areas).",
+      "sha256": {
+        "889463862185_s.zip": "3fdc8484fcfd72a73c5d4dfec193da3ed13120b82bf505afc8d78a528c226a4a"
+      }
+    },
+    "inegi-topo-g14c25-2019": {
+      "name": "INEGI, Conjunto de Datos Vectoriales de Información Topográfica G14C25 Garza García escala 1:50 000, 2019",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_50_000/889463831129_s.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Conjunto de Datos Vectoriales de Información Topográfica G14C25 Garza García escala 1:50 000, 2019. Adapted by Tiltshift for regional map context. No INEGI endorsement.",
+      "use": "1:50,000 topographic vectors for sheet G14C25 (parks, waterways, airfields and civic areas).",
+      "sha256": {
+        "889463831129_s.zip": "0c0b2ce0587ea0d782d52ba1cb286ba3da3e0f1d4f7cdcc2e2aec28ba295c230"
+      }
+    },
+    "inegi-topo-g14c26-2021": {
+      "name": "INEGI, Conjunto de Datos Vectoriales de Información Topográfica G14C26 (Monterrey) Escala 1:50 000, 2021",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_50_000/889463855613_s.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Conjunto de Datos Vectoriales de Información Topográfica G14C26 (Monterrey) Escala 1:50 000, 2021. Adapted by Tiltshift for regional map context. No INEGI endorsement.",
+      "use": "1:50,000 topographic vectors for sheet G14C26 (parks, waterways, airfields and civic areas).",
+      "sha256": {
+        "889463855613_s.zip": "c74a58beb600878c1985e87b46ae92fa5de328581922e3358d94064ff2aab733"
+      }
+    },
+    "inegi-topo-g14c27-2021": {
+      "name": "INEGI, Conjunto de Datos Vectoriales de Información Topográfica G14C27 (San Juan) Escala 1:50 000, 2021",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_50_000/889463855620_s.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Conjunto de Datos Vectoriales de Información Topográfica G14C27 (San Juan) Escala 1:50 000, 2021. Adapted by Tiltshift for regional map context. No INEGI endorsement.",
+      "use": "1:50,000 topographic vectors for sheet G14C27 (parks, waterways, airfields and civic areas).",
+      "sha256": {
+        "889463855620_s.zip": "128cf81e5f62a404ea129da767d1515b8fa20a7cd278aac4f7df941a5e1968c8"
+      }
+    },
+    "inegi-topo-g14c36-2019": {
+      "name": "INEGI, Conjunto de Datos Vectoriales de Información Topográfica G14C36 Ciudad de Allende escala 1:50 000, 2019",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_50_000/889463832812_s.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Conjunto de Datos Vectoriales de Información Topográfica G14C36 Ciudad de Allende escala 1:50 000, 2019. Adapted by Tiltshift for regional map context. No INEGI endorsement.",
+      "use": "1:50,000 topographic vectors for sheet G14C36 (parks, waterways, airfields and civic areas).",
+      "sha256": {
+        "889463832812_s.zip": "09352368902c4999b2bd7df094d875d3e7be23d6eb6db0ec949aa0680c9ee81c"
+      }
+    },
+    "inegi-mds-g14c15d4": {
+      "name": "INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C15D4, edición 2021",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851264_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C15D4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "1.5 m digital surface model for sheet G14C15D4 in paired roof-to-ground comparisons.",
+      "sha256": {
+        "889463851264_t.zip": "467bf09756f4b61702a6f084a704ea59cd41433b09191f7aa49626e8dc4b40cd"
+      }
+    },
+    "inegi-mdt-g14c15d4": {
+      "name": "INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C15D4, edición 2021",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852742_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C15D4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "1.5 m bare-earth terrain model for sheet G14C15D4, local grading and paired height checks.",
+      "sha256": {
+        "889463852742_t.zip": "0a5cb95c2699abf6a6b2e89bdd83856a3d541006977e045ec07bdb63bee87204"
+      }
+    },
+    "inegi-mds-g14c16d3": {
+      "name": "INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C16D3, edición 2021",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851295_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C16D3, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "1.5 m digital surface model for sheet G14C16D3 in paired roof-to-ground comparisons.",
+      "sha256": {
+        "889463851295_t.zip": "20eb3c31beb7cdfdecdedf321e2d3a5de453498283c76e916407b41c7d2d3d6d"
+      }
+    },
+    "inegi-mdt-g14c16d3": {
+      "name": "INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C16D3, edición 2021",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852773_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C16D3, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "1.5 m bare-earth terrain model for sheet G14C16D3, local grading and paired height checks.",
+      "sha256": {
+        "889463852773_t.zip": "557003f163e428212522af7d0328b77bb98d7093551cabb3e6c52c05d60ce211"
+      }
+    },
+    "inegi-mds-g14c16e3": {
+      "name": "INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C16E3, edición 2020",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463845843_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C16E3, edición 2020. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "1.5 m digital surface model for sheet G14C16E3 in paired roof-to-ground comparisons.",
+      "sha256": {
+        "889463845843_t.zip": "afcc92cf47f926be02ebd28e8896846553e2ff0d1382d96de226905b2ad49216"
+      }
+    },
+    "inegi-mdt-g14c16e3": {
+      "name": "INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C16E3, edición 2020",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463849223_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C16E3, edición 2020. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "1.5 m bare-earth terrain model for sheet G14C16E3, local grading and paired height checks.",
+      "sha256": {
+        "889463849223_t.zip": "ab0b838d25b2a6d0e428bb30c6135fe9c4faeba7f4a5fe197b6b6c346eea3a26"
+      }
+    },
+    "inegi-mds-g14c16e4": {
+      "name": "INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C16E4, edición 2020",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463845850_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C16E4, edición 2020. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "1.5 m digital surface model for sheet G14C16E4 in paired roof-to-ground comparisons.",
+      "sha256": {
+        "889463845850_t.zip": "f5be1b4fefec299d3f3d054e43d8dec0b2042c672779de6e24e9ad48ea8ddb0f"
+      }
+    },
+    "inegi-mdt-g14c16e4": {
+      "name": "INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C16E4, edición 2020",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463849230_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C16E4, edición 2020. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "1.5 m bare-earth terrain model for sheet G14C16E4, local grading and paired height checks.",
+      "sha256": {
+        "889463849230_t.zip": "745326a2632a12209e4b5a6b020a4a272f3de015a8dc5486b7fde0e74912ca69"
+      }
+    },
+    "inegi-mds-g14c25b4": {
+      "name": "INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25B4, edición 2021",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851349_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25B4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "1.5 m digital surface model for sheet G14C25B4 in paired roof-to-ground comparisons.",
+      "sha256": {
+        "889463851349_t.zip": "fde8c61ceac214179bc9ed1ce4bf954df5ce5407fd587b6a01294d34e3eab59e"
+      }
+    },
+    "inegi-mdt-g14c25b4": {
+      "name": "INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25B4, edición 2021",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852827_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25B4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "1.5 m bare-earth terrain model for sheet G14C25B4, local grading and paired height checks.",
+      "sha256": {
+        "889463852827_t.zip": "e9f5213956d231b9e54f8ef38ab1af5beec9ef4c649b02a74cc25fc2aad11947"
+      }
+    },
+    "inegi-mds-g14c25c2": {
+      "name": "INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C2, edición 2021",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851363_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C2, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "1.5 m digital surface model for sheet G14C25C2 in paired roof-to-ground comparisons.",
+      "sha256": {
+        "889463851363_t.zip": "f0762beeaf4b3d874ac4d3f7c416edb81b9afef5ee635ebeacb17d6c8e09f2f8"
+      }
+    },
+    "inegi-mdt-g14c25c2": {
+      "name": "INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C2, edición 2021",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852841_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C2, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "1.5 m bare-earth terrain model for sheet G14C25C2, local grading and paired height checks.",
+      "sha256": {
+        "889463852841_t.zip": "a9af292c97d4874382d0616936174f9a4ee1998160c16592c5dd8de53964a1f3"
+      }
+    },
+    "inegi-mds-g14c25c3": {
+      "name": "INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C3, edición 2021",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851370_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C3, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "1.5 m digital surface model for sheet G14C25C3 in paired roof-to-ground comparisons.",
+      "sha256": {
+        "889463851370_t.zip": "423662e561805b1f276454de1f9bd9f882baa1b7e5aca7d719993c305fca9a26"
+      }
+    },
+    "inegi-mdt-g14c25c3": {
+      "name": "INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C3, edición 2021",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852858_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C3, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "1.5 m bare-earth terrain model for sheet G14C25C3, local grading and paired height checks.",
+      "sha256": {
+        "889463852858_t.zip": "8f1d8f8d7e6325518a60d918152d7d0e53d9b3b6d876412dd9f92aacfb92e1bd"
+      }
+    },
+    "inegi-mds-g14c25c4": {
+      "name": "INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "1.5 m digital surface model for sheet G14C25C4 in paired roof-to-ground comparisons.",
+      "sha256": {
+        "889463851387_t.zip": "a74dd885d3ac317fc6c9d29abf7aa98229d84e94c44bd84a22e9a2199353b91a"
+      }
+    },
+    "inegi-mdt-g14c25c4": {
+      "name": "INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "1.5 m bare-earth terrain model for sheet G14C25C4, local grading and paired height checks.",
+      "sha256": {
+        "889463852865_t.zip": "1b6891904cbcc60f6ac94e31ac2d14ee2336718db6123fe82edf9e7a68c7e463"
+      }
+    },
+    "inegi-mds-g14c26a1": {
+      "name": "INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A1, edición 2026",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174241_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A1, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "1.5 m digital surface model for sheet G14C26A1 in paired roof-to-ground comparisons.",
+      "sha256": {
+        "794551174241_t.zip": "a272f8d2604f98263571974e16676eb8ed754bad4e9e85ce6fef419842fd166c"
+      }
+    },
+    "inegi-mdt-g14c26a1": {
+      "name": "INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A1, edición 2026",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182949_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A1, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "1.5 m bare-earth terrain model for sheet G14C26A1, local grading and paired height checks.",
+      "sha256": {
+        "794551182949_t.zip": "c67014d6b20edf4aa2ff00cf28ea5d5afa993ce145c9760e2ecd0f5bc56d87d2"
+      }
+    },
+    "inegi-mds-g14c26a3": {
+      "name": "INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "1.5 m digital surface model for sheet G14C26A3 in paired roof-to-ground comparisons.",
+      "sha256": {
+        "794551174265_t.zip": "9454677b2e99eb2bb8f1d492b626964231729300fe569786bf42c300e4115c62"
+      }
+    },
+    "inegi-mdt-g14c26a3": {
+      "name": "INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "1.5 m bare-earth terrain model for sheet G14C26A3, local grading and paired height checks.",
+      "sha256": {
+        "794551182963_t.zip": "8b9dba9283199a44b955524de9ac3bbbec6c3124063fda41fe1c617d0a2724b1"
+      }
+    },
+    "inegi-mds-g14c26a4": {
+      "name": "INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A4, edición 2026",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174272_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A4, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "1.5 m digital surface model for sheet G14C26A4 in paired roof-to-ground comparisons.",
+      "sha256": {
+        "794551174272_t.zip": "bf6fb2401633c021864d4a6ab641e94953c195735e770fc89c4ec987c04ade57"
+      }
+    },
+    "inegi-mdt-g14c26a4": {
+      "name": "INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A4, edición 2026",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182970_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A4, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "1.5 m bare-earth terrain model for sheet G14C26A4, local grading and paired height checks.",
+      "sha256": {
+        "794551182970_t.zip": "1154057040e0d2c659eb8d12bc86f1dc7067112ae5a1384b7bcd6fa52ba971ec"
+      }
+    },
+    "inegi-mds-g14c26c3": {
+      "name": "INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26C3, edición 2025",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551134160_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26C3, edición 2025. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "1.5 m digital surface model for sheet G14C26C3 in paired roof-to-ground comparisons.",
+      "sha256": {
+        "794551134160_t.zip": "02b36c0f8312d9e613967ef9a81f047e3b49e75de280c8c89685a43c9bc9d9c2"
+      }
+    },
+    "inegi-mdt-g14c26c3": {
+      "name": "INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26C3, edición 2025",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Terreno/794551141595_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26C3, edición 2025. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "1.5 m bare-earth terrain model for sheet G14C26C3, local grading and paired height checks.",
+      "sha256": {
+        "794551141595_t.zip": "7456d1a4583d39e0a8511c9cbe7a6b8f8f688fea57c73ad4c4cb1a58f11cc078"
+      }
+    },
+    "inegi-lidar-mds-g14c25c4": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C25C4, fuente 2007, edición 2011",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404307_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C25C4, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "Historical 5 m LiDAR surface model for sheet G14C25C4 (2007 epoch).",
+      "sha256": {
+        "702825404307_as.zip": "1b6cd6dc0c49a4723dc9d79e51f1a082f32d15efc9a61a49b407255a21dcfdf5"
+      }
+    },
+    "inegi-lidar-mdt-g14c25c4": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C25C4, fuente 2007, edición 2012",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404321_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C25C4, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "Historical 5 m LiDAR bare-earth model for sheet G14C25C4 (2007 epoch) and slope checks.",
+      "sha256": {
+        "702825404321_as.zip": "e9ab0584d9aaa811761525195ee042d2c60a3ee51acca260e4da262ba2a2174b"
+      }
+    },
+    "inegi-lidar-mds-g14c26a3": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "Historical 5 m LiDAR surface model for sheet G14C26A3 (2007 epoch).",
+      "sha256": {
+        "702825404901_as.zip": "5c2300a91a26d7d307fe4589209b1e8626e78c760467c02094dedecc05bc71d2"
+      }
+    },
+    "inegi-lidar-mdt-g14c26a3": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "Historical 5 m LiDAR bare-earth model for sheet G14C26A3 (2007 epoch) and slope checks.",
+      "sha256": {
+        "702825404925_as.zip": "d560ab488b5adf3590c28cb094b471637b564e6688d6ac4eb0f4974e4dec6d02"
+      }
+    },
+    "inegi-lidar-mds-g14c36b4": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C36B4, fuente 2008, edición 2011",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825421915_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C36B4, fuente 2008, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "Historical 5 m LiDAR surface model for sheet G14C36B4 (2008 epoch).",
+      "sha256": {
+        "702825421915_as.zip": "af557d0897a90d2d1f7189b3e9ae71f5b3431e88a6f694cdba70b03efe4b607b"
+      }
+    },
+    "inegi-lidar-mdt-g14c36b4": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C36B4, fuente 2008, edición 2012",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825421939_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C36B4, fuente 2008, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "Historical 5 m LiDAR bare-earth model for sheet G14C36B4 (2008 epoch) and slope checks.",
+      "sha256": {
+        "702825421939_as.zip": "2de65e5c690e09e939dea749b001f5121e373011b39f5f47dab85f92615a0c45"
+      }
+    },
+    "inegi-lidar-mds-g14c15b2": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C15B2, fuente 2007, edición 2011",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825397340_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C15B2, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "Verify landmark placement and dimensions from the original lot survey.",
+      "sha256": {
+        "702825397340_as.zip": "3a189792fa3ba3de1e61af296d96b7a76c43ea8413b7264ea5e8724e06a66d34"
+      }
+    },
+    "inegi-lidar-mds-g14c15d4": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C15D4, fuente 2007, edición 2011",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825397746_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C15D4, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "Verify landmark placement and dimensions from the original lot survey.",
+      "sha256": {
+        "702825397746_as.zip": "13016b904a10705b4a7777c8b27aec77f773de36b9782ec620a6f7c87d2c48c7"
+      }
+    },
+    "inegi-lidar-mds-g14c16d3": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C16D3, fuente 2007, edición 2011",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825398668_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C16D3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "Verify landmark placement and dimensions from the original lot survey.",
+      "sha256": {
+        "702825398668_as.zip": "c144e519c1409603063ded4928dc5af978148a7f262b75f2bae929225d069a18"
+      }
+    },
+    "inegi-lidar-mds-g14c25c3": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C25C3, fuente 2007, edición 2011",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404260_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C25C3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "Verify landmark placement and dimensions from the original lot survey.",
+      "sha256": {
+        "702825404260_as.zip": "c74dfddf0042e2d71438492de09aff5a9f2f21c381c0af88d47a3a7e2c7d3922"
+      }
+    },
+    "inegi-lidar-mds-g14c26a1": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A1, fuente 2007, edición 2011",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404826_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A1, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "Verify landmark placement and dimensions from the original lot survey.",
+      "sha256": {
+        "702825404826_as.zip": "f8f0840cb37576c08fce5c7017e714283f7d12d0eda98188b86e972190dd49df"
+      }
+    },
+    "inegi-lidar-mds-g14c26a4": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A4, fuente 2007, edición 2011",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404949_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A4, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "Verify landmark placement and dimensions from the original lot survey.",
+      "sha256": {
+        "702825404949_as.zip": "09930e839114267caa8a28c3643d0fd6dadc41579be70aa5869bd9141d507ab0"
+      }
+    },
+    "inegi-lidar-mds-g14c27d1": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C27D1, fuente 2007, edición 2011",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825406264_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C27D1, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "Verify landmark placement and dimensions from the original lot survey.",
+      "sha256": {
+        "702825406264_as.zip": "19e939bbee23eca5147b99fe00f38f7e4587826077061744d367b826ca548c1d"
+      }
+    },
+    "inegi-lidar-mdt-g14c15b2": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C15B2, fuente 2007, edición 2012",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825397364_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C15B2, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "Verify landmark placement and dimensions from the original lot survey.",
+      "sha256": {
+        "702825397364_as.zip": "b69f2bdf58716bdc7c698d6e1c55dd8d8615a94802196e4a04b2045afc38a1d9"
+      }
+    },
+    "inegi-lidar-mdt-g14c15d4": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C15D4, fuente 2007, edición 2012",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825397760_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C15D4, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "Verify landmark placement and dimensions from the original lot survey.",
+      "sha256": {
+        "702825397760_as.zip": "52528bdceead9cac8c2b146958a0e8f5326d2ca15de2b347fb6f5b88f209d52c"
+      }
+    },
+    "inegi-lidar-mdt-g14c16d3": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C16D3, fuente 2007, edición 2012",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825398682_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C16D3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "Verify landmark placement and dimensions from the original lot survey.",
+      "sha256": {
+        "702825398682_as.zip": "49ebb71d2f4f153aed82213c752d466686b02a4153d5a2320c6cbc07753cc59d"
+      }
+    },
+    "inegi-lidar-mdt-g14c25c3": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C25C3, fuente 2007, edición 2012",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404284_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C25C3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "Verify landmark placement and dimensions from the original lot survey.",
+      "sha256": {
+        "702825404284_as.zip": "7ce9aedcb20324b65eb99cbe222130d5bc707aa7e0f346039cb2c72e30f126a0"
+      }
+    },
+    "inegi-lidar-mdt-g14c26a1": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A1, fuente 2007, edición 2012",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404840_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A1, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "Verify landmark placement and dimensions from the original lot survey.",
+      "sha256": {
+        "702825404840_as.zip": "a22dc2c206d1bdaec5b9ee1cfdb9cf54b1db4f94e20a8ccb3723d2f028916ead"
+      }
+    },
+    "inegi-lidar-mdt-g14c26a4": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A4, fuente 2007, edición 2012",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404963_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A4, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "Verify landmark placement and dimensions from the original lot survey.",
+      "sha256": {
+        "702825404963_as.zip": "c6c7c93207ac8c5ce1d533cf71f706912ec16e9e617528ede0dbc52f6ffcc36b"
+      }
+    },
+    "inegi-lidar-mdt-g14c27d1": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C27D1, fuente 2007, edición 2012",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825406288_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C27D1, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "Verify landmark placement and dimensions from the original lot survey.",
+      "sha256": {
+        "702825406288_as.zip": "41236ab14a262d5486c94a9c98b0e7d22ecd4ba5354859548c6d3736c372f1e5"
+      }
+    },
+    "inegi-mds-g14c16d2": {
+      "name": "INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C16D2, edición 2021",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851288_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C16D2, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "Verify landmark placement and dimensions from the original lot survey.",
+      "sha256": {
+        "889463851288_t.zip": "925a510552cdd366026b80f4cea5c98c017d17665e66d429e629353ab4211452"
+      }
+    },
+    "inegi-mdt-g14c16d2": {
+      "name": "INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C16D2, edición 2021",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852766_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C16D2, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "use": "Verify landmark placement and dimensions from the original lot survey.",
+      "sha256": {
+        "889463852766_t.zip": "8cd65ff250c475615fc2c981177d6220b7ac4e61cc27e86e87fcb57e91afb446"
+      }
+    },
+    "open-buildings-temporal-8662c-2023-abasolo": {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, Abasolo tile 8662c, 2023",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_63LjVIo0wQI.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, Abasolo, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "use": "Verify landmark placement and dimensions from the original lot survey.",
+      "sha256": {
+        "tile_63LjVIo0wQI.tif": "68a9cd7af44b7782a14c176eeb36feebdf73575ce7ab0b5a4e439e193810bd0e"
+      }
+    },
+    "open-buildings-temporal-8662c-2023-cadereyta": {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, Monterrey tile 8662c, 2023, Cadereyta",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_QtKGAomnfe0.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, Cadereyta, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "use": "Verify landmark placement and dimensions from the original lot survey.",
+      "sha256": {
+        "tile_QtKGAomnfe0.tif": "28baeb3168a789ddd890b6ada88fb5ef67f3c6e78d2aaffa5e1e23b0250c5dfc"
+      }
+    },
+    "open-buildings-temporal-8662c-2023-garcia": {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, Monterrey tile 8662c, 2023, García",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_Z-UqzrYVZyU.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, García, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "use": "Verify landmark placement and dimensions from the original lot survey.",
+      "sha256": {
+        "tile_Z-UqzrYVZyU.tif": "b9b2322e19ea90cb21acee9f5f9aa894840099da186e4fc15d075abb6343dbec"
+      }
+    },
+    "open-buildings-temporal-8662c-2023-hidalgo": {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, Monterrey tile 8662c, 2023, Hidalgo",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_afxFNPWg2PE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, Hidalgo, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "use": "Verify landmark placement and dimensions from the original lot survey.",
+      "sha256": {
+        "tile_afxFNPWg2PE.tif": "785abc726dfff5a3e816b07f982cfb6d6135ada35871fb31601ef5dc36fe9e9d"
+      }
+    },
+    "open-buildings-temporal-8662c-2023-northeast": {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, Monterrey tile 8662c, 2023, Northeast",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_6MwCNC1ZmVU.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, Northeast, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "use": "Verify landmark placement and dimensions from the original lot survey.",
+      "sha256": {
+        "tile_6MwCNC1ZmVU.tif": "b76e59645bbf78246df8981d307a66a47cc0c7a947a8522cd505671811fe235a"
+      }
+    },
+    "inegi-lidar-mds-g14c27e3": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C27E3, fuente 2008, edición 2011",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825406509_as.zip",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C27E3, fuente 2008, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "702825406509_as.zip": "dd91e90503730225754a7c0a328feb84c5578056148f2795f34399f6abeee9e5"
+      },
+      "use": "Surface for the independent 2008 LiDAR height comparison. Use as coarse historical context only."
+    },
+    "inegi-lidar-mdt-g14c27e3": {
+      "name": "INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C27E3, fuente 2008, edición 2012",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825406523_as.zip",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C27E3, fuente 2008, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement.",
+      "sha256": {
+        "702825406523_as.zip": "344f4dddf8d9248d51647aa66a7b970f1730aed0b89b3e8e2150006357012a6e"
+      },
+      "use": "Bare earth for the independent 2008 LiDAR height comparison. Use as coarse historical context only."
+    },
+    "open-buildings-temporal-86634-2023-san-juan": {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, San Juan, Cadereyta tile 86634, 2023",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/86634_2023_06_30/tile_U0qSIrXxmhA.tif",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 86634, San Juan, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "sha256": {
+        "tile_U0qSIrXxmhA.tif": "e1ce1ea501234e2141f94c83fdfb1cac32c67963eacfe8ec66bea848b0b4dd93"
+      },
+      "use": "Independent estimate of extant roof, alignment, occupied ends and general height. The approximately 4 m resolution does not determine individual posts or openings. No image or basemap used in the fit."
+    }
+  }
+}

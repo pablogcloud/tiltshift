@@ -34,12 +34,12 @@ def encode(data):
     return data[:3] + b"2" + data[4:9] + pack("<10I",len(data),*ends) + b"".join(columns)
 
 
-def decode(data, *, building_commands=None, point_commands=None):
+def decode(data, *, building_commands=None, point_commands=None, landscape_commands=None):
     if data[:4] not in (b"BK02", b"BP02"):
-        if building_commands is not None or point_commands is not None:
+        if building_commands is not None or point_commands is not None or landscape_commands is not None:
             if data[:4] != b"BK01" or not 9 <= len(data) <= MAX_BYTES:
                 raise ValueError("Expected a city tile")
-            _walk(data, [bytearray() for _ in STRIDES], True, building_commands, point_commands)
+            _walk(data, [bytearray() for _ in STRIDES], True, building_commands, point_commands, landscape_commands)
         return data
     _, _, _, _, size, *ends = HEADER.unpack_from(data)
     if not 9 <= size <= MAX_BYTES or ends[-1] != len(data):
@@ -58,11 +58,11 @@ def decode(data, *, building_commands=None, point_commands=None):
             columns[k][i::STRIDES[k]] = col[i*rows:(i+1)*rows]
     out = bytearray(size)
     out[:9] = data[:3]+b"1"+data[4:9]
-    _walk(out, columns, False, building_commands, point_commands)
+    _walk(out, columns, False, building_commands, point_commands, landscape_commands)
     return bytes(out)
 
 
-def _walk(raw, columns, writing, building_commands=None, point_commands=None):
+def _walk(raw, columns, writing, building_commands=None, point_commands=None, landscape_commands=None):
     """One command traversal in both directions. Only coordinates need history."""
     i = 9
     cursor = [0]*len(columns)
@@ -149,6 +149,7 @@ def _walk(raw, columns, writing, building_commands=None, point_commands=None):
 
     history = [None]*256
     while i < len(raw):
+        command_start = i
         move(OPS,2)
         cmd = raw[i-2]
         anchor = (0,0)
@@ -187,5 +188,7 @@ def _walk(raw, columns, writing, building_commands=None, point_commands=None):
             move(EXTRA,count()*3)
         else:
             raise ValueError(f"Unexpected tile opcode {cmd}")
+        if landscape_commands is not None and cmd in (1, 2, 4, 5, 6, 8, 9):
+            landscape_commands.append(bytes(raw[command_start:i]))
     if i != len(raw) or (not writing and any(n != len(col) for n,col in zip(cursor,columns))):
         raise ValueError("Inconsistent tile dimensions")

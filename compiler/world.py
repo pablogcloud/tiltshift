@@ -175,7 +175,7 @@ def trim(city, coverage, landmarks):
     return dict(coverage, values=base64.b64encode(preserve_roofs(old, field, samples)).decode())
 
 
-def territory(city):
+def territory(city, *, inland=False):
     """A metre-space blend field. It fades into the world at the survey
     boundary rather than cutting the imagery off at an axis-aligned box.
     A row contains a small number of constant runs, so it travels well.
@@ -184,7 +184,7 @@ def territory(city):
     step=256
     width=(east-west)//step
     height=(north-south)//step
-    areas=[land(city)]
+    areas=[sh.box(*city.bounds) if inland else land(city)]
     for outline in city.config.get('extraCoverage',[]):
         areas.append(sh.Polygon([city.xy(*p)for p in outline]))
     inside=rasterize(areas,out_shape=(height,width),transform=Affine(step,0,west,0,step,south))
@@ -194,6 +194,8 @@ def territory(city):
     # value also lets the explorer keep its world source asleep downtown.
     field=(np.clip(depth/1536,0,1)*255).round().astype('uint8')
     coverage = dict(width=width,height=height,values=base64.b64encode(field).decode())
+    if inland:
+        return coverage
     return trim(city, coverage, json.loads((city.out/'city.json').read_bytes())['landmarks'])
 
 

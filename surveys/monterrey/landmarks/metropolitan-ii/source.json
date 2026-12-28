@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "id": "monterrey/metropolitan-ii",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Metropolitan Center Torre II. Dark blue tower with a rising curved white edge, narrower inset windows and a contrasting central balcony band. Include the southeast retail terrace. The 2017 INEGI surface peaks at about 174 m. The 105 m cut is about 30 by 29 m. The builder reports 49 levels. Use the completed CVU height of 181 m and 43 above-ground floors. Use a level terrace on a gentle local slope. The precise joints between independently named towers, balcony recesses, terrace planting and lighting are estimates. The two other towers have their own adjoining lots. Exclude the separate Safi Valle building and the public approach. No logos. The San Pedro open-data catalog and INEGI orthophoto listings did not yield a cleared overhead of the final development. The builder’s high oblique locates the stepped podium, entry crescent and offset apartment towers. It shows Torre III under construction. The completed skyline and evening lighting were checked against Invest Monterrey and the hotel operator. Mechanical roofs and hidden walls are estimates.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1901900010399041",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 8533146, Lázaro y Diego, and ID 9238290, CVT Metropolitan, both registered in Metropolitan Center, Lázaro Cárdenas 2400. Identify the property only.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.3332014, 25.6496816 WGS84. Use the 105 m cut in the local 130 m window at the southeast return, adjacent to the lower apartment tower northwest. Compare 16, 20 and 31 m cuts for the eastern commercial base.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Locate the taller apartment shaft by the south edge of the base, determine its orientation and keep the intervening retail terrace clear of its neighbors.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.3332014, 25.6496816 WGS84. Use the 105 m cut in the local 130 m window at the southeast return, adjacent to the lower apartment tower northwest. Compare 16, 20 and 31 m cuts for the eastern commercial base.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Locate the taller apartment shaft by the south edge of the base, determine its orientation and keep the intervening retail terrace clear of its neighbors.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.3332014, 25.6496816 WGS84. Use the 105 m cut in the local 130 m window at the southeast return, adjacent to the lower apartment tower northwest. Compare 16, 20 and 31 m cuts for the eastern commercial base.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Locate the taller apartment shaft by the south edge of the base, determine its orientation and keep the intervening retail terrace clear of its neighbors.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.3332014, 25.6496816 WGS84. Use the 105 m cut in the local 130 m window at the southeast return, adjacent to the lower apartment tower northwest. Compare 16, 20 and 31 m cuts for the eastern commercial base.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Locate the taller apartment shaft by the south edge of the base, determine its orientation and keep the intervening retail terrace clear of its neighbors.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/metropolitan-center-torre-ii/17624",
+      "use": "Council on Vertical Urbanism. Completion, height, floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/complex/1353",
+      "use": "Council on Vertical Urbanism. Three towers, 126, 181 and 233 m."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://anahuac.com.mx/portfolio-item/metropolitan-center/",
+      "use": "Anáhuac Organización Constructora. Three distinct tower scopes on a base with three underground parking levels and five shopping levels. The contractor records 155,250 m² across its scope."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://metropolitancenter.mx/desarrollo/",
+      "use": "Metropolitan Center. Two residential towers and the operator’s Lázaro Cárdenas 2400 address, corroborated by DENUE. CVU lists 2000."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://metropolitancenter.mx/distribucion/",
+      "use": "Metropolitan Center. Ground floor and four additional publicly accessible commercial levels with vehicular approaches."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://anahuac.com.mx/wp-content/uploads/2021/06/Metropolitan-1030x686.jpg",
+      "use": "Anáhuac Organización Constructora, photographer unspecified, undated. Two complete apartment towers and their stepped parapets, landscaped terrace and rounded cutout in the approach. The hotel is only a concrete frame here."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://anahuac.com.mx/wp-content/uploads/2021/06/HEN_3182-1030x688.jpg",
+      "use": "Anáhuac Organización Constructora, photographer unspecified, undated. Concave street court, alternating planted terraces and glazed shopfronts below the completed apartments. The left hotel is under construction."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://anahuac.com.mx/wp-content/uploads/2021/06/HEN_3555-688x1030.jpg",
+      "use": "Anáhuac Organización Constructora, photographer unspecified, undated. Curved high parapet, single raised corner and a recessed vertical service band."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.skyscrapercenter.com/building/metropolitan-center-torre-ii-miguel-betancourt-r_5063.jpg",
+      "use": "Miguel Betancourt R. via The Skyscraper Center, undated. The white frame outlines stacked dark horizontal bands behind the edge of the planted podium."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.investmonterrey.com/wp-content/uploads/2025/09/INVEST-MONTERREY-MAG-No01.pdf#page=6",
+      "use": "Safi Royal Luxury Hotels in Invest Monterrey Magazine, individual photographer unspecified, undated. The finished tower above a planted terrace. Warm light concentrated at the concave retail base, small upper accent strips and a pale vertical turret. All three towers visible."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.investmonterrey.com/wp-content/uploads/2024/06/Informe-Anual-2022.pdf#page=5",
+      "use": "Invest Monterrey, individual photographer unspecified, undated. Tall silver cylinder on the avenue side. Completed blue glazing, pale upper edge and three lit gallery levels below the crescent terrace."
+    }
+  ]
+}

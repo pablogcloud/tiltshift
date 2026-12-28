@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "id": "monterrey/torre-411",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Torre 411 by Agustín Landa Ruiloba, completed in 2022. An approximately 36 m square shaft, six exposed parking decks on either side and the covered ground-floor passage make one building. Retain the 107.3 m architectural height from CVU. The construction report gives 106 m and one more office level than the completed account. The deck limits within the 71 × 36 m excavation, interior ramps, roof services, blade taper and night lighting are estimates. A completed overhead view shows the open roof frame.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m block 1903900011737009. 19e axes 209215 Arriaga to the north and 230825 Constitución to the south. The local run of Constitución confirms a bearing near −11° from east.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "9329904 SGY Logix, Torre 411 on Constitución. Check the named address in the block. Its directory location is about 32 m from the centre of the high return.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.32310593, 25.66641812 WGS84. Compare the central gap with the older office and fire station within 65 m either side, parallel to Constitución. Check surface minus terrain and the perimeter grade. This 2017 observation predates the tower.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Confirm the low site between the higher western office and the shorter eastern fire station. Allow for a local depression in the former central ground. The street sides differ by about a metre. The current constructed deck uses a flat datum.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.32310593, 25.66641812 WGS84. Compare the central gap with the older office and fire station within 65 m either side, parallel to Constitución. Check surface minus terrain and the perimeter grade. This 2017 observation predates the tower.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Confirm the low site between the higher western office and the shorter eastern fire station. Allow for a local depression in the former central ground. The street sides differ by about a metre. The current constructed deck uses a flat datum.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.32310593, 25.66641812. Select the central four-connected region at height ≥85 m and presence ≥0.50 with centroid within 65 m. Transform cell centres to WGS84, then fit the principal square in a local east/north frame. Compare thresholds 70, 80 and 91 m, and the lower east deck at 18–22 m with presence ≥0.30. Effective resolution about 4 m. Estimated position and edges uncertain by several metres.",
+      "use": "Adapted the CC BY 4.0 numeric estimates for centre, orientation and footprint. The 85 m region spans about 38 × 38 m and the 91 m cut about 35 × 35 m. The centre changes by less than half a metre across 70–91 m. Match the square to the street bearing and compare both wings with the engineer’s 71 × 36 m excavation. The western deck signal is weak. Its outline is inferred from the reported excavation, the adjacent building and the documented twin parking wings. Height uses the completed building record.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/torre-411/42191",
+      "use": "Council on Vertical Urbanism. Completed 2022, 25 storeys, architectural height 107.3 m, Avenida Constitución 411. Building facts only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.heliosmx.org/excavacion-profunda-en-la-zona-urbana-de-monterrey/",
+      "use": "Ubaldo A. Fuentes M., Euro Estudios, 21 September 2022. Geotechnical article, text only. A 71 × 36 m excavation fits between an office to the west and the fire station to the east. The site fronts Arriaga to the north and Constitución to the south. The construction description reports a maximum of 106 m."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bekaab.org/places/torre-411/",
+      "use": "Bekaab, Torre 411 project description. A square central frame with haunched concrete piers, open lateral garage levels, nine hotel floors below nine office floors and a public passage across the base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bnamx.org.mx/participante/torre-411/",
+      "use": "XVII Bienal Nacional de Arquitectura Mexicana. Architect Agustín Landa Ruiloba, Landa + Martínez Arquitectos. Completed views credited to Dove Dope."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bnamx.org.mx/wp-content/uploads/2023/08/XVII-122-9-600x600.jpg",
+      "use": "Dove Dope, XVII Bienal, view 9. The Constitución front has a tall central glass wall, eight narrow concrete blades, paired open decks and a deep canopy with vehicle bays at both outer ends."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bnamx.org.mx/wp-content/uploads/2023/08/XVII-122-7-600x600.jpg",
+      "use": "Dove Dope, XVII Bienal, view 7. The western wing has a screened side wall and a dark open corner. Slab edges read horizontally next to the shaft’s vertical concrete fins."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bnamx.org.mx/wp-content/uploads/2023/08/XVII-122-8-600x600.jpg",
+      "use": "Dove Dope, XVII Bienal, view 8. Rear elevation, small paired service openings high in the central strip and an open beam above the roof."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bnamx.org.mx/wp-content/uploads/2023/08/XVII-122-10-600x600.jpg",
+      "use": "Dove Dope, XVII Bienal, view 10. Overhead of the finished tower, concrete perimeter frame, grouped pale strips on the setback roof and a central service cover."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bnamx.org.mx/wp-content/uploads/2023/08/XVII-122-2-600x600.jpg",
+      "use": "Dove Dope, XVII Bienal, view 2. Corner profile. Horizontal glass spandrels, a recessed transition between uses, layered slab fascias, car park guards and screened side return."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bnamx.org.mx/wp-content/uploads/2023/08/XVII-122-6-600x600.jpg",
+      "use": "Dove Dope, XVII Bienal, view 6. Dusk looking across Constitución. Amber public lobby between darker vehicle bays, warm patches within the garages and shadowed tower glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bnamx.org.mx/wp-content/uploads/2023/08/XVII-122-5-600x600.jpg",
+      "use": "Dove Dope, XVII Bienal, view 5. At dusk the concrete crown glows gold over blue glass. Occupied rooms are sparse. No signs or artwork copied."
+    }
+  ]
+}

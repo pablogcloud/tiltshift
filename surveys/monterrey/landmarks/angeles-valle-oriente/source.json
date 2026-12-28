@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "id": "monterrey/angeles-valle-oriente",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Torre de Especialidades Médicas of Hospital Ángeles Valle Oriente at 401 Lázaro Cárdenas, a distinct high-rise of Distrito Armida. The developer originally announced 31 levels. EdeMX lists 29 floors and 131 m including roof elements. Use the latter height with estimated divisions, including the raised roof platform. The newer contractor views and occupied address support the standing building. The main mirrored block sits above a recessed mechanical break and the three horizontal rows of the turquoise plinth. The numerical outline is about 36 by 30 m at the shaft and 38 by 32 m at the outer threshold. Stop at the junction with the much lower east wing. Leave out the separate hospital campus, hotel, plazas and freestanding signs. Estimate the service return, exposed supports, entry recesses and panel spacing. The EdeMX aerial during completion shows forked columns, braces and an elevated roof platform. The contractor shows the broad front and return views after glazing. No completed vertical photograph or as-built night view was found in the INEGI and municipal listings, architect, contractor or hospital galleries. The rear equipment and deck surface are estimates. No helipad marking is assumed.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1901900010401030",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 12277884, occupant in Hospital Angeles Health System at Lázaro Cárdenas 401. Compare ID 6764771, Hospital Ángeles Valle Oriente at Circuito Frida Kahlo 180, for the existing northern property. The regional access points do not locate the roof.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.32102617, 25.64446212 WGS84. In the 120 m radius around the tower use the frame set by the 2017 oblong slab about 90 m northwest of the later shaft. The old building is about 55 by 24 m above 28 m, aligned 35.5 degrees clockwise from east. Check the lower return to the northeast and the gap at the 401 approach.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Distinguish the level add-on site on Lázaro Cárdenas from the older buildings. The survey predates the tower. Use it to establish the adjacent street alignment and grade, which varies by less than one metre across the tower.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.32102617, 25.64446212 WGS84. In the 120 m radius around the tower use the frame set by the 2017 oblong slab about 90 m northwest of the later shaft. The old building is about 55 by 24 m above 28 m, aligned 35.5 degrees clockwise from east. Check the lower return to the northeast and the gap at the 401 approach.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Distinguish the level add-on site on Lázaro Cárdenas from the older buildings. The survey predates the tower. Use it to establish the adjacent street alignment and grade, which varies by less than one metre across the tower.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.32102617, 25.64446212. Use the 530 m square centered at -100.32102617, 25.64446212. Take the isolated connected component north of the number 401 DENUE point at numerical height at least 68 m and presence at least 0.50. Transform the mean of cell centers from EPSG:32614 to WGS84. The long axis is 36.3 degrees clockwise from east. Check 17 m and 90 m cuts, and compare to presence 0.35 and 0.57. Effective resolution about 4 m.",
+      "use": "Adapt the 2023 numerical height and presence component to estimate the tower center, angle and lower envelope. The center moves by about one metre and the angle by about a degree between presence thresholds. A separate low return abuts the east side, while a wide gap excludes the hotel on the west. The alignment matches the independent 2017 northwest slab to within a degree and the front door record lies on the same block. Use the numerical height only for discrimination. Several metres of placement uncertainty.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.edemx.com/site/edificios-de-san-pedro-garza-garcia/",
+      "use": "Edificios de México. The Torre Hospital Angeles Valle Oriente entry gives 131 m and 29 floors. Its height convention includes rooftop design elements. Its construction status and 2023 date represent an earlier stage."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://distritoarmida.com/salud/",
+      "use": "Distrito Armida / GM Capital. Second phase with medical offices. The developer describes a 31-level program with 196 new consulting rooms and 9,100 m² of medical areas. Treat it as a program figure."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://distritoarmida.com/proyecto/",
+      "use": "Distrito Armida. The developer distinguishes the installed hospital expansion from the first-phase hotel and offices."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.droscarzorola.com.mx/contacto",
+      "use": "Óscar Zorola, medical office. The occupant gives the Torre de Especialidades Médico Quirúrgicas at Lázaro Cárdenas 401. Use the printed address and tower name only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://martre.com.mx/project/armida/",
+      "use": "MARTRE. Construction contractor identifies this phase as structural work carried out from 2019. The project-wide area is separate from the tower footprint."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://martre.com.mx/wp-content/uploads/2024/01/Armida_2024-2.jpg",
+      "use": "MARTRE, photographer unspecified, undated. Fine vertical fins divide the mirrored office skin. Narrow seams, recessed shadow line and open steelwork at the top. The neighboring round building stays outside the tower."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://martre.com.mx/wp-content/uploads/2024/01/Armida_2024-4.jpg",
+      "use": "MARTRE, photographer unspecified, undated. The upper deck flares outward above an exposed braced band. The adjacent bronze hotel is substantially shorter."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://martre.com.mx/wp-content/uploads/2024/01/Armida_2024-3.jpg",
+      "use": "MARTRE, photographer unspecified, undated. The base has wide silvery blue piers, three bands of recessed dark glazing above a warm entry, white cap and an open transition to a narrower shaft. The drive passes a freestanding sign that is excluded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://i.ytimg.com/vi/pDPRFflAiic/hq2.jpg",
+      "use": "EdeMX, aerial photographer unspecified, undated. High side view shows exposed diagonal supports, forked pale columns, a thin platform and a projecting perimeter rail above the mirror glass. Work remained in progress at the time."
+    }
+  ]
+}

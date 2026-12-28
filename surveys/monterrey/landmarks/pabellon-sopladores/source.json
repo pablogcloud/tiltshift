@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "id": "monterrey/pabellon-sopladores",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Pabellón Sopladores, Parque Fundidora, Monterrey. This 1901–02 blowing-engine house was restored in 2001 and now hosts events. It stands apart from the furnace, immediately east of the Horno 1 vessel. The venue lists 39.6 × 15.81 m inside. Estimate 40.5 × 17.14 m at the walls, 41.5 × 18.6 m at the eaves and 23.7 m to the crest. The elevated iron assembly and returning pipes on the southeast corner project beyond the masonry. Exact joints, hangers, north end, lighting and opening spacing are estimates. Photos captioned Planta Eléctrica show the hall next to the east of the furnace rather than the power range on its western side. Preserve the open garden between the structures. Article 5 of the Horno 1 declaration addresses commercial reproduction. Keep local until the monument terms have been reviewed.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m FID 84226, CVEGEO 1903900012716001. Confirm the park superblock only. The common visitor gate is unsuitable as a structural anchor.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.28004449, 25.67662157 WGS84. Inspect a 32 m radius around the detached gabled building on the east side of Alto Horno 1. At 21 m above grade the 39.6 m ridge is centered within about a metre of this anchor. Fit the ridge of the central 30 m to the transverse maxima and check the 22 m band. Stereo data captured 2 February 2017.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. The central ridge peaks range between 23.3 and 23.9 m. The axis runs 84–85° clockwise from east, in broad agreement with the historical returns. Use the event guide to reconcile the inside dimensions with the observed eaves. Ground under the building falls gently to the east.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.28004449, 25.67662157 WGS84. Inspect a 32 m radius around the detached gabled building on the east side of Alto Horno 1. At 21 m above grade the 39.6 m ridge is centered within about a metre of this anchor. Fit the ridge of the central 30 m to the transverse maxima and check the 22 m band. Stereo data captured 2 February 2017.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. The central ridge peaks range between 23.3 and 23.9 m. The axis runs 84–85° clockwise from east, in broad agreement with the historical returns. Use the event guide to reconcile the inside dimensions with the observed eaves. Ground under the building falls gently to the east.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.28004449, 25.67662157. Within 32 m select the isolated 40 m return taller than 12 m. Check the 22.5 m apex and axis near −86°. The coarse center is about four metres south of the later surveys. Do not take the wall line from this grid.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.28004449, 25.67662157. Within 32 m select the isolated 40 m return taller than 12 m. Check the 22.5 m apex and axis near −86°. The coarse center is about four metres south of the later surveys. Do not take the wall line from this grid.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.28004449, 25.67662157. Within 32 m restrict to presence ≥ 0.45 and heights above 10 m. Check the independent 41.5 × 18.5 m roof centered within half a metre of the chosen point.",
+      "use": "Support the footprint, position and peak of about 23.5 m. Use the more detailed stereo survey for ridge height and local grade.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://inba.gob.mx/multimedia/transparencia/inmuebles/33/33-ARCH-33_alto_horno_num_1.pdf#page=1",
+      "use": "Diario Oficial de la Federación / INBAL. The Horno 1 declaration identifies Nave de los Sopladores among the elements of the furnace complex. Review article 5 on commercial reproduction before any distribution."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ocvmty.com.mx/wp-content/uploads/OCV-Monterrey-Guia-Oficial-Organizacion-Eventos.pdf#page=63",
+      "use": "Oficina de Convenciones y Visitantes de Monterrey. Built in 1901–02. The two original blowing engines were installed by William Tod. Interior length 39.6 m and width 15.81 m. The separate 460 m² venue figure is not a wall area."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://es.scribd.com/document/6851045/Rizoma-5-Julio-Septiembre-2007",
+      "use": "Javier Sánchez García and Héctor Domínguez del Peral, July–September 2007. The restoration architects identify the Casa para los ingenios de soplo as supplying Horno 1. Restored for private functions in 2001."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cintermex.com/social/salones-y-jardines/pabellon-sopladores",
+      "use": "CINTERMEX. Event room next to Explanada Sopladores. Gallery photos 10.jpg and 8.jpg show two-part iron sash windows below the pipes, dark trusses, retained machinery and warm lighting during an event."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Hornos_-_panoramio.jpg",
+      "use": "Wiper México, 12 November 2008 (according to Exif data). West wall behind the Horno 1 hot-blast plant. Upper louvres, a repeating brick grid, wide windows and a standing-seam roof."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Hornos_fundidora3.JPG",
+      "use": "Albertoj. Two high rows of brick window arches. The access path between the hall and the isolated blast furnace remains open."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Fundidora_Mty_2.jpg",
+      "use": "Mercedesfromtheeighties, 2008-11-07. South eave and last west-side windows behind the separate chimney and stoves."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Horno_1,_Pabell%C3%B3n_Planta_El%C3%A9ctrica_-_panoramio_(1).jpg",
+      "use": "JavierDo, 27 October 2013 (according to Exif data). Rectangular paired iron windows under segmental arches with the stove row and Horno 1 platform visible to the left. High pipes and a narrow grated maintenance platform. The photo uses the informal Planta Eléctrica title."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Pabell%C3%B3n_Planta_El%C3%A9ctrica_-_panoramio.jpg",
+      "use": "JavierDo, 27 October 2013 (according to Exif data). Three vertical panels and a central arched port on the south gable, pipes turning the corner into the elevated machinery on the east. Matches the same photographer’s Horno 1 view by its window layout and joints. Caption alone is ambiguous."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI · Ortofoto Digital G14C26a3 Escala 1:10 000 con Resolución de 1 Metro (Color) · Oct-2007. Isolated red gable beyond the open gap immediately east of Horno 1, separate from the much broader joined generator range. Historical overhead orientation and identity check only. Qualitative observation only. No tracing or image measurements."
+    }
+  ]
+}

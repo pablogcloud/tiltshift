@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "id": "monterrey/condominio-monterrey",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "The 1961 Condominio Monterrey by Gustavo Struck and Héctor Núñez. One continuous structure carries the Padre Mier and Morelos office wings on the present Interplaza base. Two INEGI surveys resolve the north and south peaks near 67 m and 56 m. The upper slabs are about 54 × 23 m and 51 × 20 m. The history sources differ on which wing has more storeys. Roof levels follow the surveys. The historic courtyard was enclosed. The podium openings, service plant, rooftop details and night treatment are interpretations. No recent overhead or night photograph resolved the whole building.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m 1903900011741021. Frontages on 19e José María Morelos y Pavón, Leona Vicario, Fray Servando Teresa de Mier and Licenciado Benito Juárez. Exclude the high return west of Juárez.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "2917518 Bordados Troya at Fray Servando Teresa de Mier 101, 6420953 Helados Sultana Interplaza 1 at José María Morelos y Pavón 101 and 12283977 Choco Boutique at Benito Juárez 851. All identify Interplaza in block 1903900011741021.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.31514139, 25.66807033 WGS84. Inside the four-street block, take the two returns above 35 m within 61 m of this point. Use the midpoint of their oriented boxes. Compare 30–47 m to estimate the edges and a bearing of −8.35° from true east. Below 20 m check the common base, retaining its lower eastern roof. Check service volumes above 54 m south and 62 m north.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Resolve the two parallel office wings, their shared podium, steps and equipment. The southern roof estimate broadens at the edge of the pedestrian street. Use its common support with the older survey inside the statistical block. This is one building with a continuous base.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.31514139, 25.66807033 WGS84. Inside the four-street block, take the two returns above 35 m within 61 m of this point. Use the midpoint of their oriented boxes. Compare 30–47 m to estimate the edges and a bearing of −8.35° from true east. Below 20 m check the common base, retaining its lower eastern roof. Check service volumes above 54 m south and 62 m north.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Resolve the two parallel office wings, their shared podium, steps and equipment. The southern roof estimate broadens at the edge of the pedestrian street. Use its common support with the older survey inside the statistical block. This is one building with a continuous base.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.31514139, 25.66807033. Within 70 m of the origin compare both upper slabs above 35 m and lower roof above 8 m. The 5 m observations reproduce both wings. Prefer the newer, finer survey for the enlarged central commercial roof.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.31514139, 25.66807033. Within 70 m of the origin compare both upper slabs above 35 m and lower roof above 8 m. The 5 m observations reproduce both wings. Prefer the newer, finer survey for the enlarged central commercial roof.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://patrimoniomonterrey.com/propiedades/condominio-monterrey-interplaza",
+      "use": "Patrimonio de Monterrey, record 057. Architects, four frontages, opening on 27 April 1961, shared base and later enclosure of the former forecourt."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://patrimoniomonterrey.com/files/57/imagen-principal/ce7e3f82bbd86efc2b7c732f.jpg",
+      "use": "Fototeca Nuevo León, 1961, via Patrimonio de Monterrey. The broad façades have dense shading fins, light spandrels and solid end walls. Retain the office character above the later shops."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://contexto.uanl.mx/index.php/contexto/article/download/228/190#page=9",
+      "use": "Vanessa Nagel Vega and Lourdes Cruz González Franco, Contexto UANL, 2020. Two office wings with ten and twelve levels on a single block. Aluminum, glass and marble were prominent."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.soydemonterrey.com.mx/2021/11/el-condominio-monterrey-sitio-comercial-lleno-de-historia/",
+      "use": "Soy de Monterrey, 30 November 2021. This account calls the Padre Mier wing the taller of the pair. Interplaza opened in 2001 inside the common structure."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.soydemonterrey.com.mx/wp-content/uploads/2021/10/condominio-monterrey2-700x432.jpg",
+      "use": "Fotografía El Ojo Callejero, Beto Martínez, undated historical oblique via Soy de Monterrey. Two roof screens on one wing, a projecting glazed club crown on the other and slotted parapet bands. The old open court has changed."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.soydemonterrey.com.mx/wp-content/uploads/2021/10/interplaza-shoptown-2-700x525.jpg",
+      "use": "Street photograph dated 2012, reproduced by Soy de Monterrey. At Juárez and Morelos a setback corner is sheltered by an oversailing retail fascia. Tall recessed glazing and an arched side entrance face the street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.soydemonterrey.com.mx/wp-content/uploads/2021/10/interplaza-shoptown.jpg",
+      "use": "Soy de Monterrey, street photograph published 2021. Light stone and pale metal, glazed shopfronts, cantilevered entrance over the corner, short columns and deep vertical fins above. No commercial lettering reproduced."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://elclubindustrial.wordpress.com/2012/09/28/hoy-nace-50-anos-nace-el-club-industrial/",
+      "use": "Club Industrial, 2012. The original club occupied the upper floors starting in 1962. This is distinct from its current hilltop premises."
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "id": "monterrey/horno-1",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Alto Horno No. 1 in Parque Fundidora, Monterrey. Includes the original furnace body on a raised base, the five stoves, brick chimney, galleries and elevated connections. Separate from the nearby blower and generator buildings. The November 2009 federal decree records 24 m nominal furnace height, a 50 m chimney and five 40 m stoves. The chimney base is the strongest surveyed point. A 10–13 m contour indicates a row about 25 m long at 8 degrees north of east. Stove centers spaced 5.7 m apart, exact diameters, gallery levels, pipe bends, the eastern plinth and the raised vessel position are estimates. Grade varies roughly 0.9 m across the immediate site. The 2017 surface severely filters individual cylindrical elements. Historical overhead confirms the grouping. Article 5 addresses commercial reproduction. Keep local pending separate review of the monument terms.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m FID 84226, CVEGEO 1903900012716001, Parque Fundidora, between two detached halls",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.28052924, 25.67622766 WGS84. In a 50 m radius inspect normalized 2017 returns between 10 and 13 m for the closely spaced stove shells, and between 3 and 7 m for the separate eastern plinth. Fit the stove alignment and cross-check the brick chimney with the 2007 high point. Stereo date 2 February 2017.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. The 2017 surface merges the stove row and misses the upper portions of the ironwork. Use the independently published heights, with this source supporting only the horizontal layout of the group and its separation from the halls.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.28052924, 25.67622766 WGS84. In a 50 m radius inspect normalized 2017 returns between 10 and 13 m for the closely spaced stove shells, and between 3 and 7 m for the separate eastern plinth. Fit the stove alignment and cross-check the brick chimney with the 2007 high point. Stereo date 2 February 2017.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. The 2017 surface merges the stove row and misses the upper portions of the ironwork. Use the independently published heights, with this source supporting only the horizontal layout of the group and its separation from the halls.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.28052924, 25.67622766. Within 50 m identify the isolated roughly 43 m first return northwest of the low row of five stove shells. The 50 m architectural height is published by the federal decree. Use the 2007 survey to position the chimney only.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.28052924, 25.67622766. Within 50 m identify the isolated roughly 43 m first return northwest of the low row of five stove shells. The 50 m architectural height is published by the federal decree. Use the 2007 survey to position the chimney only.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://inba.gob.mx/multimedia/transparencia/inmuebles/33/33-ARCH-33_alto_horno_num_1.pdf",
+      "use": "Diario Oficial de la Federación / INBAL. Dimensions and operating dates. Four original stoves and a fifth added in 1941. Article 5 addresses commercial reproduction."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Hornos_fundidora3.JPG",
+      "use": "Albertoj. Upright raised vessel above a broad grassy plinth with brick return steps. The rear hot-blast pipe bends down beside the last stove."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Hornos_en_Parque_Fundidora_3.jpg",
+      "use": "Pequeño mar, 2023-12-03. A recessed brick arch in the square foot and tapered masonry above a transition to eight sides. Small shore brackets on the steel drums."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Pabell%C3%B3n_Sopladores.jpg",
+      "use": "David Palacios, 2011-07-22. Separate ladders, narrow guard rails, gusset plates, ring seams and fine stays above the belled stove shoulders."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Hornos_en_Parque_Fundidora.jpg",
+      "use": "Pequeño mar, 2023-12-03. Free vessel above brick supports with elevated stair and cross-pipe to compact stove group."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Fundidora_Mty_2.jpg",
+      "use": "Mercedesfromtheeighties, 2008-11-07. Brick chimney sits behind one end of the stove line. Cylinders have narrow axial extensions."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Hornos_en_Parque_Fundidora_2.jpg",
+      "use": "Pequeño mar, 2023-12-03. Five matte dark shells, bands at intervals and linked rooftop catwalks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Torre_de_la_Fundidora.jpg",
+      "use": "Roberto Valencia (bertobox), 2008-10-08. Brick flue vertical ribs, faceted base and articulated cap."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Parque_Fundidora_por_la_noche_-_3.jpg",
+      "use": "ProtoplasmaKid, 2022-11-15. Localized pink and red uplighting. Steel cylinders remain dark."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI · Ortofoto Digital G14C26a3 Escala 1:10 000 con Resolución de 1 Metro (Color) · Oct-2007. The furnace cluster is east of Horno 3, south of the amphitheater, in a clearing between halls. Qualitative observation only. No tracing or image measurements."
+    }
+  ]
+}

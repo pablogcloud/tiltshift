@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "id": "monterrey/torres-balzac",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Balzac is a single retail and parking building with two towers. The municipal area schedule identifies A as the south tower and B as the north tower. Both meet the same level 6 sky garden. The south residential setback starts above office 20, the north above office 14. The revised schedule drops the three highest levels of the older northern proposal. Both exteriors are visible in the completed photographs. The garage encloses about 7,873 m² at street level against 7,866.93 m² recorded. Its eastern edge and concealed service entries are estimates. Allow 4 m positional uncertainty and greater uncertainty in the garage return. Elevated photographs show the planted deck and roof screens. No measured top view was available. Estimate the smaller service penthouses from the function and area of the last numbered levels. Use approximately 133 m on A per the CVU estimate and 133.4 m on B from its shorter office stack and additional apartment levels. Do not reconstruct the larger 152,000 m² proposal. Estimated night occupancies.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1903900015142015, 19e 1903900011139600008 on Antonio L. Rodríguez and 1903900011256600018 on Díaz Ordaz.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 12322414 at Antonio L. Rodríguez 3080 marks the shop frontage, 70.6 m south of the common origin. Confirm hotel 9294520 on Rodríguez 3066. Exclude 11752243 and 12333715 displaced west of the older white apartment pair and 12323095 across the river.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c3",
+      "record": "G14C25C3 MDS · -100.38911553, 25.6730961 WGS84. In a 160 m radius the 2017 surface has two older 41 m towers on a 102 × 44 m podium to the west and a 29 m hotel east. There is no high building between them then. Check stable 605 m terrain against the later site. Use both adjoining headers for this control.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Identify the western neighbor and its eastern edge at local x near −54 m. Its axis is close to 74° from east in the current horizontal frame. Compare the two older returns in the later survey. They agree within 1 m. Do not extend the platform over their driveway.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851370_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C3, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c3",
+      "record": "G14C25C3 MDT · -100.38911553, 25.6730961 WGS84. In a 160 m radius the 2017 surface has two older 41 m towers on a 102 × 44 m podium to the west and a 29 m hotel east. There is no high building between them then. Check stable 605 m terrain against the later site. Use both adjoining headers for this control.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Identify the western neighbor and its eastern edge at local x near −54 m. Its axis is close to 74° from east in the current horizontal frame. Compare the two older returns in the later survey. They agree within 1 m. Do not extend the platform over their driveway.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852858_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C3, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.38911553, 25.6730961 WGS84. In a 160 m radius the 2017 surface has two older 41 m towers on a 102 × 44 m podium to the west and a 29 m hotel east. There is no high building between them then. Check stable 605 m terrain against the later site. Use both adjoining headers for this control.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Identify the western neighbor and its eastern edge at local x near −54 m. Its axis is close to 74° from east in the current horizontal frame. Compare the two older returns in the later survey. They agree within 1 m. Do not extend the platform over their driveway.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.38911553, 25.6730961 WGS84. In a 160 m radius the 2017 surface has two older 41 m towers on a 102 × 44 m podium to the west and a 29 m hotel east. There is no high building between them then. Check stable 605 m terrain against the later site. Use both adjoining headers for this control.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Identify the western neighbor and its eastern edge at local x near −54 m. Its axis is close to 74° from east in the current horizontal frame. Compare the two older returns in the later survey. They agree within 1 m. Do not extend the platform over their driveway.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_in1W4gABjiE.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -100.38911553, 25.6730961. In a square 620 m across centered at −100.38945634, 25.67253875 take the two new components in the block at height at least 35 m and presence at least 0.50. Use mean sample centers in EPSG:32614 transformed to WGS84. South at −100.38935973, 25.67282875, north at −100.38887137, 25.67336341. Take the middle in local east and north. Recheck above 62 m. Centers differ by under a metre. Western apron at height at least 20 m and presence 0.50. Effective detail about 4 m.",
+      "use": "Adapt the two numerical envelopes to a folded south block turning 17° away from the podium and a transverse north block. The western parking edge is near x −43 m in this orientation and the older neighbor is separate. Check the relative positions, the north and south wings and the continuous podium against the named floor areas and the older 2017 neighbors. The low eastern terrace has a weak return. Reconstruct it conservatively within the supported corner limits. The numerical heights are detection thresholds only.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.monterrey.gob.mx/pdf/Hipervinculos/Sedue/CU23/L-USDE-000027-23-02.pdf#page=1",
+      "use": "Monterrey, Secretaría de Desarrollo Urbano Sostenible. Constitución 3080, Santa María, parcel 19-002-014. The 11,909.15 m² site has 296 apartments. Tower B was reduced by three floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.monterrey.gob.mx/pdf/Hipervinculos/Sedue/CU23/L-USDE-000027-23-02.pdf#page=12",
+      "use": "Monterrey, Secretaría de Desarrollo Urbano Sostenible. Inspection of 5 May 2023. The parking levels and south façade were complete. B was at level 11. The ground floor contains shops, loading and a driveway on the Constitución side."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.monterrey.gob.mx/pdf/Hipervinculos/Sedue/CU23/L-USDE-000027-23-02.pdf#page=13",
+      "use": "Monterrey, Secretaría de Desarrollo Urbano Sostenible. Revised project area 131,260.98 m², 1,795 parking positions and 8,479.50 m² of site occupation. 6.28 m is the largest storey height, not the total height."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.monterrey.gob.mx/pdf/Hipervinculos/Sedue/CU23/L-USDE-000027-23-02.pdf#page=14",
+      "use": "Monterrey, Secretaría de Desarrollo Urbano Sostenible. One podium, 7,866.93 m² at street level and around 8,100 m² on E2–E5. A is Torre Sur, B Torre Norte. Level 6 is the sky lobby. Typical offices are 1,235.48 and 1,241.35 m². The numbering skips 13. Residential floors are about 961 and 1,008 m² respectively."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.monterrey.gob.mx/pdf/Hipervinculos/Sedue/CU23/L-USDE-000027-23-02.pdf#page=15",
+      "use": "Monterrey, Secretaría de Desarrollo Urbano Sostenible. The revised schedule ends in small roof service volumes at level 36 on A and 37 on B. The three subsequent storeys on B are zero in the approved column."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.balzac.com.mx/",
+      "use": "Emblem Capital. The sales office is at Boulevard Antonio L. Rodríguez 3080, Santa María. The built development has 296 apartments and commercial space."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.balzac.com.mx/master-plan/",
+      "use": "Emblem Capital. Tower 1 has offices up to 20 and apartments 22–35, Tower 2 up to 14 and 16–36 respectively."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.dudapaine.com/featured-projects/urban-living/balzac-towers/",
+      "use": "Duda|Paine Architects. Both towers rise from a common retail and parking base. Garden, office and residential amenities, folded planes and terracotta weaving. The early programme of 285 apartments changed."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/balzac-torre-1/39667",
+      "use": "Council on Vertical Urbanism. A, also Torre 1, is listed complete in 2023. Its 133 m is a floor-based estimate for 34 above-ground levels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/balzac-torre-2/39668",
+      "use": "Council on Vertical Urbanism. B has 35 above-ground levels. The expected 2024 finish is an older construction entry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sa-ag.com/portfolio-item/balzac/",
+      "use": "SAAG. The earlier version states 163 and 147 m with 152,000 m². It predates the reduced municipal areas. Do not take those heights as as-built values."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.balzac.com.mx/avances-de-obra",
+      "use": "Emblem Capital. An undated progress table still shows finishing work at 14% on the second tower. Later exterior views show glazing on both buildings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincali.com/inmueble/departamento-en-renta-en-balzac-santa-maria-3tc7m",
+      "use": "Pincali and listing contributor. The listing names Tower 2 and offers a new apartment on level 34. An indication of residential availability only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.dudapaine.com/wp-content/uploads/2025/04/BALZAC-January-2025-1-scaled-e1744211612280.jpg",
+      "use": "Duda|Paine Architects, photographer unspecified, undated. A has a tall folded office sleeve above the garage. B has a far longer balcony stack. The multi-level garage wraps around to the east under a planted terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.dudapaine.com/wp-content/uploads/2025/04/BALZAC-January-2025-2-scaled.jpg",
+      "use": "Duda|Paine Architects, photographer unspecified, undated. A dark patterned spine adjoins the balconies at the southwest corner. The shop entrance and grille bays sit behind a broad canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.balzac.com.mx/wp-content/themes/balzac/img/inicio/proyecto-01-25.jpg",
+      "use": "Emblem Capital, photographer unspecified, undated. The pair is framed by the older white buildings on one side and the low hotel and vacant parking on the other. One pale roof band caps the apartments."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.balzac.com.mx/wp-content/themes/balzac/img/inicio/proyecto-03-25.jpg",
+      "use": "Emblem Capital, photographer unspecified, undated. Vertical woven strips alternate with broader light stone panels, with a deep open recess at the storefront."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.balzac.com.mx/wp-content/themes/balzac/img/inicio/sello-edificios-25.jpg",
+      "use": "Emblem Capital, photographer unspecified, undated. The earlier west view identifies the concrete core, the podium and the two separate white apartment towers nearby. Construction state only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.balzac.com.mx/wp-content/themes/balzac/img/locales/slider-locales-03-25.jpg",
+      "use": "Emblem Capital, photographer unspecified, undated. The corner of the south tower comes down all the way to pavement beside a darker projecting bay. The operating rental shop is visible here, despite its misplaced address point."
+    }
+  ]
+}

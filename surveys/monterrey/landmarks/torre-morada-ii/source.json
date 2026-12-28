@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "id": "monterrey/torre-morada-ii",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Oficinas en el Parque II, the northeastern tower. Model only this member of the named pair. The 2017 survey records a high envelope about 49 by 26 m, with a clipped narrow face and projecting ends along the broad side. The inclined roof rises from roughly 85 m above the narrow face to close to 100 m just below the rear header. The unequal measured heights, the two separate DENUE blocks and published heights support the northeastern identification. Wikidata pins appear reversed and play no part in the geometry. The upper return is about 107 m, below the CVU total of 115 m. Local grade varies a few metres and the immediate base is leveled. Exclude the southwestern tower, detached garages and roads. Roundings, panel joints, entries, equipment and night lighting are estimates. No tenant names, signs or logos. MIDE Monterrey, the INEGI orthophoto catalog, the operator and engineering galleries provided no usable current vertical image. The end projections and taper follow the independent elevation cuts. Roof service bays are approximate. Include the low rear entry portal up to the transition to the separate garage roof. Its link and stair lengths are estimated from the low returns.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1903900011826020",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 12320290, Ingenios Santos, Torre Morada 2, Díaz Ordaz 1882. ID 10126404, Oficinas en el Parque Administración, number 140. Same block as the owner’s listed Díaz Ordaz 140 access.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.3771629, 25.6707694 WGS84. Locate the northeastern of the matching purple glass towers in a 130 m window. Check the 57 m cut and 20 m outline. The corresponding peak is approximately 107 m. Both roofs share a 54 degree long axis. Compare heights along the local Y axis at −10 m, 0 m and +4 m for the rake of the glazed upper roof. The 11 m return reaches northwest from the foot of the back wall, while the 13 m cut isolates the tall shaft.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Establish the trapezoidal fan, clipped front, projecting rectangular ends, and separation from the other tower and its garage.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.3771629, 25.6707694 WGS84. Locate the northeastern of the matching purple glass towers in a 130 m window. Check the 57 m cut and 20 m outline. The corresponding peak is approximately 107 m. Both roofs share a 54 degree long axis. Compare heights along the local Y axis at −10 m, 0 m and +4 m for the rake of the glazed upper roof. The 11 m return reaches northwest from the foot of the back wall, while the 13 m cut isolates the tall shaft.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Establish the trapezoidal fan, clipped front, projecting rectangular ends, and separation from the other tower and its garage.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/complex/3205",
+      "use": "Council on Vertical Urbanism. Tower I is 98 m. Tower II is 115 m."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://comercial.fibramty.com/property/torres-moradas-i/",
+      "use": "Fibra MTY. Identity, architect José Ángel Camargo and advertised 23 levels for tower I."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.reliablecontrols.com/projects/profile/oficinas-en-el-parque/",
+      "use": "Reliable Controls. Two separate purple steel-and-glass office towers and the shared name."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://comercial.fibramty.com/wp-content/uploads/2021/10/DJI_0532.jpg",
+      "use": "Fibra MTY, photographer unspecified, undated. The short and tall buildings share a purple outer frame, dark folded glass façades and landscaped approaches."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://comercial.fibramty.com/wp-content/uploads/2021/10/DJI_0548.jpg",
+      "use": "Fibra MTY, photographer unspecified, undated. Dark folded plane rises toward a slotted violet header. Upper façade and vertical fins on the back side."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://comercial.fibramty.com/wp-content/uploads/2021/10/DJI_0743.jpg",
+      "use": "Fibra MTY, photographer unspecified, undated. Only isolated warm bays, small edge lights and a bright header. Omit lettering."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://comercial.fibramty.com/property/torres-moradas-ii/",
+      "use": "Fibra MTY. Official confirmation of the second building within Oficinas en el Parque. The owner’s generic level counts do not distinguish relative heights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://portal.fibramty.com/Commercial/Detail/Detail?idBuilding=15",
+      "use": "Fibra MTY. Owner records 1999 construction and the alternative address Díaz Ordaz 140. Cross-check with administration and tenant addresses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://portal.fibramty.com/HoldingMediaPath/15/Detalle/DJI_0681.JPG",
+      "use": "Fibra MTY, photographer unspecified, undated. Both rear façades are uninterrupted violet except for narrow tower-specific window arrays. I has an upper crossbar and central stack. II has two edge stacks and the low approach behind. The parking buildings have distinct roofs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://portal.fibramty.com/HoldingMediaPath/15/Detalle/DJI_0650.JPG",
+      "use": "Fibra MTY, photographer unspecified, undated. Wide pale stair beneath a deep cream portal with dark glazing and a purple canopy strip. Omit tenant names."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://portal.fibramty.com/HoldingMediaPath/15/Detalle/_ID30161.JPG",
+      "use": "Fibra MTY, photographer unspecified, undated. The low cream entry wing meets the purple wall alongside a vertical slot. Approach behind the tower, not on its lake-facing tip."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://portal.fibramty.com/HoldingMediaPath/15/Detalle/DJI_0739.JPG",
+      "use": "Fibra MTY, photographer unspecified, undated. Glowing horizontal clusters of office suites, bright line under the slotted band and isolated obstruction lights."
+    }
+  ]
+}

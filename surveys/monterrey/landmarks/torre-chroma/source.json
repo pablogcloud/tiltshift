@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "id": "monterrey/torre-chroma",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Torre Chroma, also known as the Invex building, has two folded curtain walls. The screened wing, plain mirror wing and recessed lifts are part of one office structure. The municipal height change identifies 80.8 m. The open central roof platform is higher in the survey. Positions of the folded bands and details of the entrance are estimates. The elevated LOMiX views show a flat top and a strong offset between two shallow, differently screened wings. No complete vertical photograph was located for the finished roof. A raised central platform is suggested by the numerical surface and a helipad is listed by the broker. Do not assume exact dimensions or copy any tenant mark.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1901900010257015. Check 19e 1901900010125800005, Ricardo Margáin Zozaya and 1901900010145400001, Santa Engracia Margáin.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "The DENUE records for ID 12292716 Artigas Arquitectos and 12272555 Iquisa Noreste coincide at Ricardo Margáin 315, Chroma. This is a shared approach well north of the actual office roof. Use it for search only. Municipal file CLC 24648/2013 and Vitro confirm the address.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.35223778, 25.65210424 WGS84. Search 175 m around DENUE 12292716. At 52 m above ground the western office roof is just east of the avenue. Move 45 m east and 95.5 m south to its vicinity. Refit twice within 40 m at 52 m on a 0.35 m sample grid. The two adjustments are 0.5 m east and 0.2 m west. Survey date 2 February 2017.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. The staggered high envelope measures 53 by 31 m. Read the tandem steps where the western half projects on the south and the eastern half projects on the north at both 7 and 58 m. The broad top is near 82 m with an inset central top near 85 m. Treat the three clearly separated high returns south of the approach as distinct structures. At five metres over grade they have separate outlines. Do not cover the plaza, open paths, common basements, low commercial complex or the other towers.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.35223778, 25.65210424 WGS84. Search 175 m around DENUE 12292716. At 52 m above ground the western office roof is just east of the avenue. Move 45 m east and 95.5 m south to its vicinity. Refit twice within 40 m at 52 m on a 0.35 m sample grid. The two adjustments are 0.5 m east and 0.2 m west. Survey date 2 February 2017.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. The staggered high envelope measures 53 by 31 m. Read the tandem steps where the western half projects on the south and the eastern half projects on the north at both 7 and 58 m. The broad top is near 82 m with an inset central top near 85 m. Treat the three clearly separated high returns south of the approach as distinct structures. At five metres over grade they have separate outlines. Do not cover the plaza, open paths, common basements, low commercial complex or the other towers.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.sanpedro.gob.mx/transparencia/actasSesiones/actaCabildo_27012015_OHK7EB8ZZ1.pdf#page=38",
+      "use": "R. Ayuntamiento de San Pedro Garza García. Site 11-014-006. Approved change to the stated limits for the two residential towers, 116.35 m west and 116.60 m east, and Chroma offices, 80.80 m. Distinct from a construction license or as-built survey."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://aplicativos.sanpedro.gob.mx/transparencia/actasSesiones/actaCabildo_08122015_YFFIT2XZJO.pdf#page=36",
+      "use": "R. Ayuntamiento de San Pedro Garza García. Identifies the development at Ricardo Margáin Zozaya 315 and Vasconcelos, Zona Santa Engracia. Use this address ahead of the conflicting 755 in the worldwide tower directory."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://desarrolloslomix.com/chroma/",
+      "use": "LOMiX Desarrollos. Developer identifies the San Pedro office tower with 19 lettable levels, roughly 1,300 m² per level and five basement levels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vitroarquitecto.com/proyectos/",
+      "use": "Vitro Arquitectónico. Supplier record for Chroma at Ricardo Margáin 315 identifies Promotora Martel and 7,000 m² of contracted work."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.behome.mx/propiedad/chroma-torre-invex-santa-engracia-san-pedro-nl/",
+      "use": "Behome. The Chroma and Invex names refer to the same office tower, with access from Ricardo Margáin and a helipad listed among the amenities."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://desarrolloslomix.com/wp-content/uploads/2023/10/chorma3-1.jpg",
+      "use": "LOMiX Desarrollos, individual photographer not named, undated. A tall inset slit stops short of the roof in the bank of narrow vertical blades. The glass shifts plane twice. Parallel blades turn the side corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://desarrolloslomix.com/wp-content/uploads/2023/10/chorma1-1030x1030-2.jpg",
+      "use": "LOMiX Desarrollos, individual photographer not named, undated. The mirror and screened glass wings stand on either side of a deep setback. The narrow vertical mullions follow both folds. Omit corporate identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://desarrolloslomix.com/wp-content/uploads/2023/10/CHROMA2-1030x1030-2.jpg",
+      "use": "LOMiX Desarrollos, individual photographer not named, undated. Vertical slot glows in separate shades of blue behind individual floors. Most office lights are off. The top edge is flat. Ignore the corporate sign."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://desarrolloslomix.com/wp-content/uploads/2023/10/chorma2-1.jpg",
+      "use": "LOMiX Desarrollos, individual photographer not named, undated. Clear, plain glazing forms one wing. The offset second wing has a row of dark blades. Behind it the end wall of the west residence is pale, with a narrow strip of green window openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://desarrolloslomix.com/wp-content/uploads/2023/10/chroma4-1030x1030-2.jpg",
+      "use": "LOMiX Desarrollos, individual photographer not named, undated. Low commercial premises remain physically separate from the glass slab. A white end wall of Levana rises behind it."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://desarrolloslomix.com/wp-content/uploads/2023/10/9levana-1.jpg",
+      "use": "LOMiX Desarrollos, individual photographer not named, undated. Levana faces with pale perimeter frames, deep paired balcony slots, ochre ribs and green outer windows. The folded glass tower beside them is Chroma."
+    }
+  ]
+}

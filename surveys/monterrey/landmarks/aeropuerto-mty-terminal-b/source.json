@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "id": "monterrey/aeropuerto-mty-terminal-b",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Terminal B at Carretera Miguel Alemán km 24, Apodaca. This is the main hall completed in 2010, between the elevated approaches and the boarding arms. The eastern barrel rises to about 18.9 m above adjacent grade. Its long axis runs 14.45 degrees west of north. The landside canopy bows out to the west, reaching a height of 15.2 m at its midpoint and falling to about 12 m near the ends. Envelope about 132 × 89 m with the eave. The narrow joint between the roofs has weak stereo returns. The two roofs meet across an estimated recessed glazed spine. Ground follows the walls. The cantilever above the drive and three raised boarding thresholds extend beyond the wall line. The ground varies by less than a meter near the doors. The later flat-roofed regional lounge, access ramps, independent covered crossings, parking and telescoping bridges are beyond these structural joints and excluded. These require separate geographic checks. Photovoltaic groupings, skylights, vents, trusses, wall setbacks, gate lengths, lights and exterior stairs are estimates. No graphic signs, logos or aircraft. The 8 November 2023 VINCI image is a high oblique. Searches of INEGI, OpenAerialMap and Wikimedia Commons yielded no usable vertical photograph of the completed terminal.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m FID 6632, CVEGEO 1900604110634009. Curb and apron access axes 19e FIDs 28104, 28110 and 28097.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 6320437, Wings Aeropuerto Monterrey Terminal B, Miguel Alemán 24 in Apodaca. Establishment near the western curb. Other scattered business records excluded.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c16e4",
+      "record": "G14C16E4 MDS · -100.11155253, 25.77462462 WGS84. Within 95 m of this origin, select the two parallel roof strips at 9 and 10 m above local ground. The continuous 132 m eastern strip has a high point near 404.22 m absolute. The western one has a curved top reaching 400.62 m. Stereo observations dated 18 November 2016.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Estimate the position, 14.45° rotation, footprint and differing roof profiles. The 53 × 132 m upper roof closely matches the published area of 7,000 m². Check the west curb, south limit and airside against separate street and block records.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463845850_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C16E4, edición 2020. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c16e4",
+      "record": "G14C16E4 MDT · -100.11155253, 25.77462462 WGS84. Within 95 m of this origin, select the two parallel roof strips at 9 and 10 m above local ground. The continuous 132 m eastern strip has a high point near 404.22 m absolute. The western one has a curved top reaching 400.62 m. Stereo observations dated 18 November 2016.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Estimate the position, 14.45° rotation, footprint and differing roof profiles. The 53 × 132 m upper roof closely matches the published area of 7,000 m². Check the west curb, south limit and airside against separate street and block records.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463849230_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C16E4, edición 2020. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.oma.aero/globales/contacto.html",
+      "use": "OMA. Monterrey terminal complex · postal address in Apodaca. No map input."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://noticias.oma.aero/news/oma-abre-la-nueva-terminal-b-en-el-aeropuerto-internacional-de-monterrey-9014-5f19f.html",
+      "use": "OMA. Start of operations, surface area and floor count."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Mexico_monterrey_airport_8.jpg",
+      "use": "Arne Müseler, 2026-01-28. Prominent curved metal eave over diagonal steel bracing. Terminal name visible."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Mexico_monterrey_airport_9.jpg",
+      "use": "Arne Müseler, 2026-01-28. Slender inclined framing and tall transparent frontage."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378239/000110465926051987/omab-20251231x20f.htm",
+      "use": "Grupo Aeroportuario del Centro Norte, filed with US SEC in 2026. At year end B measured 22,536 m² including the expanded regional waiting area. Its 1,200 m² expansion opened 8 September 2018. The C gate building dates to June 2023. Terminal A work continued after 2024."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.oma.aero/assets/001/5508.pdf",
+      "use": "OMA. Design by Víctor Márquez Arquitectos and Aéroports de Paris Ingénierie. A 7,000 m² upper canopy with an articulated structure, continuous glazed wall and six telescoping access points. Project brief only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://arquitecturapanamericana.com/nueva-terminal-b-aeropuerto-internacional-de-monterrey/nggallery/page/1",
+      "use": "Víctor Márquez Cravioto. The architect describes external steelwork, spatial curves, the double roof and translucent interior separation."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.newsroom.vinci-airports.com/photos/monterrey-airport-vinci-airports-solar-jpg-4f1a-46ae7.html",
+      "use": "VINCI Airports, 8 November 2023, photographer uncredited. Daylight aerial from the southwest. Distinct roof curvatures, dark photovoltaic fields, rising strips over the airside hall, paired crown vents, ladder frames over the entrance, closed south wall and stairs. The north lounge and access walks have separate lower roofs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://parking.oma.aero/parking-pass/",
+      "use": "OMA, photographer uncredited. Lights at the ends of the projecting roof, clean white wash and dark diagonal braces above a fine undulating screen. The ground has red-orange portal accents. Older view without the covered crossing at center."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bnamx.org.mx/wp-content/uploads/2023/01/2010-XI-BNAMX.pdf#page=117",
+      "use": "Federación de Colegios de Arquitectos de la República Mexicana, Víctor Márquez project, 2010, photographer uncredited. Warm lights placed on the lower screen and the large angled roof supports. No advertising."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bnamx.org.mx/wp-content/uploads/2023/01/2010-XI-BNAMX.pdf#page=118",
+      "use": "Federación de Colegios de Arquitectos de la República Mexicana, Víctor Márquez project, 2010, photographer uncredited. Paired posts and inclined beams, glowing entrances, arched boarding hall lights and airside gate."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://content.app-sources.com/s/130108482628564111/uploads/Brochures/Feb_2024_Overview-9417564.pdf#page=24",
+      "use": "Koolshade, photographer uncredited. The airside view confirms tall grids of dark glass above a low service arcade, solid silver apron doors and raised boarding connections. The manufacturer describes its 2023 sunlight-control installation."
+    }
+  ]
+}

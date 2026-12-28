@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "id": "monterrey/catedral-metropolitana",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "The Metropolitan Cathedral faces west across the red atrium. The INEGI 2017 surface separates a roughly 61 to 66 m long upper roof, a raised crossing and a front tower zone. The nave ridge is about 14 m high. The surface smooths narrow towers and lanterns. The upper bell stages and cross are estimated at about 42 m overall from the observed tier count and the lower mass. The short clock stage stands north of the sculpted portal and the taller bell tower is south. The footprint excludes the lower pastoral premises south of the church and stops before Dr. Coss. Historical INEGI overhead imagery and a later elevated façade view show the separate annex. A current vertical image was not found in INEGI or Commons. Lanterns, rear chapels, entrance gate and lighting are approximate. No lettering, sacred figures or heraldic images. A 25.7 m return in the 2007 LiDAR confirms the taller bell tower is south of the entrance but does not resolve its upper stages.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1903900011756015, 19sip Catedral Metropolitana de Monterrey and 19e José Mariano Abasolo, Juan Zuazua and Doctor José María Coss.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 2974092, Iglesia Catedral de Monterrey at Juan Zuazua 1100 between José Mariano Abasolo and Padre Raymundo Jardón.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.309532, 25.665688 WGS84. Select the high roof north of the lower parish wing and south of Abasolo, about 50 m east of the DENUE frontage. Compare 8, 10 and 13 m sections in a 38 by 72 m rectangle aligned with the nave, then isolate the crossing and clock stage above 16 m.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Estimate the nave footprint, crossing position, front orientation and local grade. Distinguish the nave from the low south annex and from the Casino across Abasolo.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.309532, 25.665688 WGS84. Select the high roof north of the lower parish wing and south of Abasolo, about 50 m east of the DENUE frontage. Compare 8, 10 and 13 m sections in a 38 by 72 m rectangle aligned with the nave, then isolate the crossing and clock stage above 16 m.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Estimate the nave footprint, crossing position, front orientation and local grade. Distinguish the nave from the low south annex and from the Casino across Abasolo.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.309532, 25.665688. Check samples within the 33 by 75 m nave and atrium area. A 25.7 m return at x 7.9, y -20.8 confirms the position of the taller southern bell tower. The crossing roof reaches 21.2 m.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.309532, 25.665688. Check samples within the 33 by 75 m nave and atrium area. A 25.7 m return at x 7.9, y -20.8 confirms the position of the taller southern bell tower. The crossing roof reaches 21.2 m.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://catedralmty.org/historia/",
+      "use": "Catedral Metropolitana de Monterrey. Latin-cross nave, side chapels, octagonal dome, north doorway and dates of the two tower stages."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=catedral&table_id=53",
+      "use": "Secretaría de Cultura. Juan Zuazua address and cathedral identity only, excluding linked maps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Monterrey_-_Catedral_de_la_Inmaculada_Concepci%C3%B3n_-_4.jpg",
+      "use": "Peter Potrowl, 2013. Main portal, short clock gable with three bells and three taller paired bell stages opposite."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Costado_de_la_Catedral_Metropolitana_de_Monterrey,_Nuevo_Le%C3%B3n,_M%C3%A9xico.jpg",
+      "use": "Pequeño mar, 2022. Ribbed tower cap, paired openings, pinnacles and lantern."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Cupula_de_la_Catedral_Metropolitana_y_Cerro_de_la_Silla.JPG",
+      "use": "Marioli925, 2012. Octagonal crossing drum and shallow domed cap."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Catedral_Metropolitina_desde_los_aires.jpg",
+      "use": "Al.vergara007, 2018. Elevated view from the plaza, red atrium and gate, lower pastoral wing and MARCO across Jardón."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI, historical colour orthophoto G14C26A3, catalogued October 2007 with earlier dates in ancillary metadata. Nave east of the western forecourt and a separate lower roof to its south. Visual check only."
+    }
+  ]
+}

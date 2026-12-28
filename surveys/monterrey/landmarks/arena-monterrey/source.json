@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "id": "monterrey/arena-monterrey",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Arena Monterrey at the northwest end of Parque Fundidora. Includes the barrel-vaulted hall with two glazed entrance projections and low side lobby blocks. Roads, detached signs, the convention center and park grounds are excluded. A 1.5 m normalized survey gives a barrel near 144 × 122 m at eave height and a high point about 26 m over the central ground. The transverse quadratic profiles, sampled at 13 m intervals, flatten and broaden towards the east. Historic LiDAR shows a separate 27.7 m high return within the same envelope. Local negative Y faces the western box office. Ground near the entries varies by roughly one metre. The INEGI historical overhead shows the principal barrel and projecting lobbies. Exact curve, metal rib spacing, rear portals and low roof fixtures are estimated. No clear rear or night closeup was found. Use selective lighting only. No lettering or commercial graphics.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m CVEGEO 1903900012716001, Parque Fundidora superblock",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "ID 6366869, Arena Monterrey on Av. Fundidora 500. Visitor address also given at Madero 2500.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS · -100.288275, 25.680913 WGS84. Inspect the large convex roof over 6, 9, 12 and 17 m inside a 110 m radius and compare the arc profiles every 13 m along the ridge. Identify the pair of projecting entry blocks at the west end. Stereo input dated 2 February 2017.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Fit the barrel ridge, entrance projections and apex separately from CINTERMEX to the south. The long axis runs roughly 7 degrees clockwise from east.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT · -100.288275, 25.680913 WGS84. Inspect the large convex roof over 6, 9, 12 and 17 m inside a 110 m radius and compare the arc profiles every 13 m along the ridge. Identify the pair of projecting entry blocks at the west end. Stereo input dated 2 February 2017.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Fit the barrel ridge, entrance projections and apex separately from CINTERMEX to the south. The long axis runs roughly 7 degrees clockwise from east.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m · -100.288275, 25.680913. Within 100 m compare the 5 m height contour with the 2017 vault envelope. It places the center within 1.2 m of the chosen anchor and the long axis within roughly one degree. Preliminary comparison only for height.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m · -100.288275, 25.680913. Within 100 m compare the 5 m height contour with the 2017 vault envelope. It places the center within 1.2 m of the chosen anchor and the long axis within roughly one degree. Preliminary comparison only for height.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://arenamonterrey.com/",
+      "use": "Arena Monterrey. Current name, events and official visitor address on Madero."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.arenamonterrey.com/recomendaciones",
+      "use": "Arena Monterrey. Access types and surrounding streets from venue text. No embedded maps used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tesiunamdocumentos.dgb.unam.mx/pd2007/0614547/0614547.pdf#page=38",
+      "use": "UNAM, Dirección General de Bibliotecas, thesis 0614547. Comparative analysis identifies the barrel-vault structure, glazed ends and pair of projecting rectangular cores with cylindrical ends. Text only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Arena_Monterrey.jpg",
+      "use": "Hector Martínez, 2006-03-28. Historical central projecting metal canopy in front of the glass hall and slim low glazed entrance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Arena_Mty_1.jpg",
+      "use": "Fer aponte2, 2019-11-25. Low ticket canopy and narrow arch trim over broad reflective glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Arena_Mty_2.jpg",
+      "use": "Fer aponte2, 2019-11-25. Silhouette with curved white ribs descending almost to grade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Arena_Monterrey_Exterior.jpg",
+      "use": "PR.ednasantos, 2020-01-27. Twin half-round corners on projecting entrance blocks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:La_Arena_Mty.jpg",
+      "use": "Langecore, 2020-04-29. Vertical panel rhythm and curved end. Exclude lettered branding."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI · Ortofoto Digital G14C26a3 Escala 1:10 000 con Resolución de 1 Metro (Color) · Oct-2007. Barrel roof and paired west entrance blocks. Eastern projections also visible. Qualitative observation only. No tracing or image measurements."
+    }
+  ]
+}

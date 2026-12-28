@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "id": "monterrey/centro-medico-ave",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Centro Médico AVE, completed in 2009. A rounded shaft about 26 m across rises from a stepped common base about 48 × 40 m. The INEGI peak is about 110 m and the published architectural height is 110.8 m. The east glass slope and the higher concrete ridge follow the roof profile. Window spacing, the rear curve, access bays, outermost western terrace and floodlighting are interpretations. Official obliques show the upper glazing and most of the terrace, without a complete vertical roof view.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19m 1903900011845031. Use the 19e centre lines of Doctor Fernando Guajardo, feature 230483, to the south and Doctor Miguel Vera, feature 231188, to the north. Stay clear of both turning heads.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "8778607 Boston Medical Group and 11769884 Clínica Dental Dr. Alejandro Zamora, both Centro Médico AVE, Doctor Fernando Guajardo 155. The shared address point is at the southern approach. Centro Médico González at 160 is a separate building.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c25c4",
+      "record": "G14C25C4 MDS · -100.35334229, 25.66956821 WGS84. Select the isolated rounded return above 55 m within 42 m. The origin is the centroid above 100 m. Compare 25–75 m cuts for the shaft and 7–12 m for the two stepped podium roofs. The upper ridge falls toward the east. Align the terrace edges with the numerical roof and both streets at −18.2° from east.",
+      "use": "Surface in the 1.5 m surface minus terrain comparison. Locate the shaft and the low roof extending west. Separate the distinct older return northeast of the 2 m drop at the eastern edge. Ground in the principal area varies by about 2.2 m between the 1st and 99th percentiles. Use a level plinth between the streets.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/889463851387_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c25c4",
+      "record": "G14C25C4 MDT · -100.35334229, 25.66956821 WGS84. Select the isolated rounded return above 55 m within 42 m. The origin is the centroid above 100 m. Compare 25–75 m cuts for the shaft and 7–12 m for the two stepped podium roofs. The upper ridge falls toward the east. Align the terrace edges with the numerical roof and both streets at −18.2° from east.",
+      "use": "Bare earth in the 1.5 m surface minus terrain comparison. Locate the shaft and the low roof extending west. Separate the distinct older return northeast of the 2 m drop at the eastern edge. Ground in the principal area varies by about 2.2 m between the 1st and 99th percentiles. Use a level plinth between the streets.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/889463852865_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C25C4, edición 2021. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c25c4",
+      "record": "G14C25C4 MDS 5 m · -100.35334229, 25.66956821. Within 55 m, compare the near-empty central site with the earlier separate returns to the northeast and west. Keep their roofs outside the model, even where the newer grid blends the edges.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404307_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C25C4, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c25c4",
+      "record": "G14C25C4 MDT 5 m · -100.35334229, 25.66956821. Within 55 m, compare the near-empty central site with the earlier separate returns to the northeast and west. Keep their roofs outside the model, even where the newer grid blends the edges.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404321_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C25C4, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/centro-medico-ave/32434",
+      "use": "Council on Vertical Urbanism. Completed in 2009. Architectural height 110.8 m, 22 above-ground floors, address Fernando Guajardo 155. Text only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://centromedicoave.com/quienes-somos/",
+      "use": "Centro Médico AVE, operator. Hospital and outpatient care in one tower, pharmacy and five levels of parking below grade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://opticretos.com/proyectos/",
+      "use": "Opticretos, entry for Centro Médico AVE. Credits the 2009 design to Bulnes 103 Grupo de Diseño. Architectural concrete panel supplier."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://opticretos.com/wp-content/uploads/2026/05/124-1024x1021.jpg",
+      "use": "Opticretos, Centro Médico AVE, undated photograph. Curved concrete surfaces interrupted by short square windows, asymmetrical horizontal ribbons and a red support in a large recessed opening."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://centromedicoave.com/wp-content/uploads/2020/10/torre.jpg",
+      "use": "Centro Médico AVE, operator photograph. Paired rounded walls, a projecting vertical knife edge, steeply sloped glazed cap and raised white head wall. A row of uplights surrounds the base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://centromedicoave.com/wp-content/uploads/2020/10/0.2-scaled.jpg",
+      "use": "Centro Médico AVE, high oblique. The pierced screen and glazed crown sweep down to meet the rounded wall. The light rectangular terrace steps to a lower western strip. Nearby lower roofs are separate."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://centromedicoave.com/wp-content/uploads/2020/10/contacto.jpg",
+      "use": "Centro Médico AVE, opposite oblique at sunset. The blue incline is visible from the other side as well. The upper red recess and the narrow glazed spine break the pale wall."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://centromedicoave.com/wp-content/uploads/2022/04/0.4-scaled-1.jpg",
+      "use": "Centro Médico AVE, dusk view. The lower shaft is lit from the roof edge in amber, the deep recess is luminous, the tilted glass remains blue and the crown has two pin lights. Lettering omitted."
+    }
+  ]
+}

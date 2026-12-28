@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "id": "monterrey/san-juan-cadereyta",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Complete historic church of San Juan Bautista in Cadereyta Jiménez. Includes the bell tower, clock tower, west portal, iron gates, long nave, transept, dome, chancel and two lower sacristy volumes. Retain the enclosed west atrium with openings to the street. The former school range and neighboring shops south of the church stay outside the site. A low south range adjoins the rear rooms. Avoid placing any access on this party wall. Wall widths, exact heights of the crosses, dome covering, rear openings and evening lighting are estimates. The close dated view is from 2016. The 2023 data supports the surviving main volumes but cannot verify the current paint.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "19sip FID 2344 San Juan Bautista in 19m FID 14378, CVEGEO 1900900010439028. 19e FIDs 41221 Mutualismo on the west, 40012 Loreley on the north, 40484 5 de Mayo on the east and 40669 Miguel Hidalgo on the south. Opposite 19sip FID 2464 Miguel Hidalgo. The named point near the atrium is distinct from the centre of the roof.",
+      "use": "Check the block, frontage and immediate context. Statistical boundaries only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "2998852 Iglesia Católica San Juan Bautista, Mutualismo, Cadereyta Jiménez. Directory locator only. 6364988 OXXO is the separate southwestern corner by Hidalgo.",
+      "use": "Check site identity and address against the block. The establishment point is not a surveyed center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c27d1",
+      "record": "G14C27D1 MDS 5 m · -99.999813486, 25.590894078. 2007. Origin for analysis is DENUE 2998852 at −100.00031827, 25.59056835. Measure metres east E and north N in a frame rotated −6.57° to the streets. In E 16–74 and N 22–58, the roof above 10 m spans the western pair of towers, the narrow nave and a broad eastern crossing. LiDAR returns E25.8 N33.9 at 28.6 m, E28.9 N49.4 at 28.2 m and E59.9 N43.2 at 21.7 m. The last is the crossing dome. Lower rooms flank the rear range. The school rooms to the south have their own lower roofs. LiDAR samples E31.35 N29.59 and E36.31 N30.20 fall below 0.7 m. At the south crossing the returns E56.78 N27.68, E61.74 N28.29 and E66.70 N28.90 are 14.16, 15.02 and 9.08 m. At E71.67 N29.51 the return falls to 3.81 m. A model centre at E46.25 N41.65 puts the front toward Mutualismo, at an angle of −96.57°. Follow the LiDAR peaks and the shared plan. The two surface dates differ by about 3–5 m at the front and 2–3 m at the crossing. The northern bell and southern clock stages have different details. Both tower peaks are estimated at about 31 m including crosses.",
+      "use": "Surface for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825406264_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C27D1, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c27d1",
+      "record": "G14C27D1 MDT 5 m · -99.999813486, 25.590894078. 2007. Origin for analysis is DENUE 2998852 at −100.00031827, 25.59056835. Measure metres east E and north N in a frame rotated −6.57° to the streets. In E 16–74 and N 22–58, the roof above 10 m spans the western pair of towers, the narrow nave and a broad eastern crossing. LiDAR returns E25.8 N33.9 at 28.6 m, E28.9 N49.4 at 28.2 m and E59.9 N43.2 at 21.7 m. The last is the crossing dome. Lower rooms flank the rear range. The school rooms to the south have their own lower roofs. LiDAR samples E31.35 N29.59 and E36.31 N30.20 fall below 0.7 m. At the south crossing the returns E56.78 N27.68, E61.74 N28.29 and E66.70 N28.90 are 14.16, 15.02 and 9.08 m. At E71.67 N29.51 the return falls to 3.81 m. A model centre at E46.25 N41.65 puts the front toward Mutualismo, at an angle of −96.57°. Follow the LiDAR peaks and the shared plan. The two surface dates differ by about 3–5 m at the front and 2–3 m at the crossing. The northern bell and southern clock stages have different details. Both tower peaks are estimated at about 31 m including crosses.",
+      "use": "Bare earth for the independent 2007 LiDAR height comparison. Use as coarse historical context only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825406288_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C27D1, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023-cadereyta",
+      "record": "Google Research Open Buildings 2.5D Temporal v1, tile 8662c_2023_06_30, tile_QtKGAomnfe0.tif, bands 2 and 3, EPSG:32614. Search around WGS84 -99.999813486, 25.590894078. 2023 tile_QtKGAomnfe0.tif, bands 2 and 3. Use building presence above 0.31 and heights over 10 m within the stated E,N frame around DENUE 2998852. A western high bay, narrower central nave and flanking eastern rooms occupy E18–71, N31–58. Height estimates reach 30.5 m in the north tower and 22 m at the crossing. South of N30 a different lower roof extends toward Hidalgo.",
+      "use": "Independent numerical check of alignment, volume boundaries and dome. Use the LiDAR distinction between the two towers. The smoothed height estimate misses the top of the narrow south clock tower. The returns at the south edge are lower than the 2007 peaks. E66.7 N28.9 still gives 8 m against 9.08 m in 2007, and E71.67 N29.51 falls below 1 m. The exact rear wall remains uncertain by a few metres. No imagery or basemap used.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_QtKGAomnfe0.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, Cadereyta, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=monumento_icahe&table_id=1419",
+      "use": "Secretaría de Cultura, SIC. The official address is Mutualismo Sur 105. The current foundation dates to 1775. The south clock tower is a later addition of 1887–88. The 1975 restoration predates both numerical surveys. Oblique image shows a high plain north side wall, scalloped atrium fence, pointed upper opening and the single broad bell arch to the left. No linked map data used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Templo_de_San_Juan_Bautista_Cadereyta.jpg",
+      "use": "Aldotron, 24 September 2016, CC BY-SA 4.0. Front in cream and dark taupe. Clock on each visible face below paired bells, smaller pointed opening and balcony, flower-shaped windows on the plain lower north tower, arcaded gate, corner quoins and the high metal crosses. Visual inspection only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dondehaymisa.com/parroquia/124",
+      "use": "Dónde Hay Misa, parish directory. Confirms Mutualismo 105 Sur. The view across the atrium distinguishes a small oculus on the northern dome, a scalloped gable and the peaked south crown with two smaller bells. No embedded maps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pastoralsiglo21.org/parroquias-antiguas-parroquia-de-cadereyta-jimenez-n-l/",
+      "use": "Archdiocese of Monterrey, Pastoral Siglo 21. The northern bell tower and central nave predate the separate southern clock. The nineteenth-century visitation describes a finished crossing dome, a choir and rooms for the parish schools to the south."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pastoralsiglo21.org/parroquias-antiguas-parroquia-de-cadereyta-jimenez-n-l-2/",
+      "use": "Archdiocese of Monterrey, Pastoral Siglo 21, twentieth-century history. The 1920 and 1949 inventories describe two vaulted sacristies, the substantial cupola and several different bells."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463306023",
+      "use": "INEGI, G14C27D1, historical colour orthophoto from April 2008. Broad pale roof toward the back of the church, narrower central nave, enclosed western atrium and distinct lower south ranges around open space. Visual comparison only."
+    }
+  ]
+}

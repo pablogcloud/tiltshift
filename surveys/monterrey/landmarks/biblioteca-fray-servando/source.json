@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "id": "monterrey/biblioteca-fray-servando",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Original study of the administrative tower and lower Biblioteca Central del Estado in one connected building. The 2025 entrance has pale stone and angled glazing. Seven dark slots face the Macroplaza between blade walls. The lower east façade, roof plant and basement entries are interpreted. The west entrance stands above underlying grade and will need a public plaza deck in the regional pack. No standalone lot.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-19-2025",
+      "record": "Monterrey, Nuevo León. 19m 1903900011690032 FID 73294. Western edge of the 66 m wide composite block near Juan Zuazua. 19e 1903900010625800021 FID 217376 Juan Zuazua, and Doctor José María Coss FID 216636 1903900010678700020. Road axes are statistical references only. No levels inferred from the vectors.",
+      "use": "Check the host block and its relationship to the named street axes. Statistical references only.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico, Encuesta Intercensal 2025, Nuevo León. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-19-2026-11",
+      "record": "2974150 Biblioteca Central del Estado Fray Servando Teresa de Mier, Juan Zuazua 655 Sur. The street point is approximately 32 m west of the origin. 2974215 Subsecretaría de Administración identifies the same building in the EDIFICIO field from much farther south. Neither fixes the tower.",
+      "use": "Check the establishment name and street. The establishment pin is excluded from the fitted center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas, Nuevo León, noviembre 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mds-g14c26a3",
+      "record": "G14C26A3 MDS at [-100.308840232, 25.669971883] WGS84. G14C26A3. Subtract the 1.5 m terrain from surface within 60 m of the origin. Examine the 2017 heights in local coordinates rotated −10° from east and the ground profile separately. The 12 m component is about 41 × 41 m. The 32 m upper mass runs northeast. The largest return is about 47 m above local grade. Across local X −44…−36 and Y ±18 m the surface is near 532 m, above the bare earth near 528 m. East of the block it descends to street level. Exclude the unrelated theatre about 108 m south.",
+      "use": "Surface in the 1.5 m roof-to-ground comparison. Use the paired 2007 and 2023 numerical signals for the upper alignment and the origin. The high 2017 crest is displaced several metres west. Do not center on that peak. A low structural entrance deck spans the difference between the western public level and underlying grade, with no terrain raising. Its outer west edge is cut at X −30.78 m, inside the host block, for later joining to city plaza work.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/Superficie/794551174265_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo superficie, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mds-g14c26a3",
+      "record": "G14C26A3 MDS 5 m at [-100.308840232, 25.669971883]. October 2007. Compare MDS against MDT in local X ±34, Y ±26 m. High returns near (−10,−5.6) and (−10.9,−0.7) reach 47.3 m. The opposite end near (+7.9,+7.9) reaches 43.4 m. Inspect the long southwest to northeast mass and lower southeast return. Western deck returns around 531.6 m are distinct from the 526 m bare earth. The 2017 absolute surface locates the later approach.",
+      "use": "Surface for a historical check of the footprint and underlying slope in the 2007 LiDAR grid.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/702825404901_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de superficie, 5 m, G14C26A3, fuente 2007, edición 2011. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mdt-g14c26a3",
+      "record": "G14C26A3 MDT at [-100.308840232, 25.669971883] WGS84. G14C26A3. Subtract the 1.5 m terrain from surface within 60 m of the origin. Examine the 2017 heights in local coordinates rotated −10° from east and the ground profile separately. The 12 m component is about 41 × 41 m. The 32 m upper mass runs northeast. The largest return is about 47 m above local grade. Across local X −44…−36 and Y ±18 m the surface is near 532 m, above the bare earth near 528 m. East of the block it descends to street level. Exclude the unrelated theatre about 108 m south.",
+      "use": "Bare earth in the 1.5 m roof-to-ground comparison. Use the paired 2007 and 2023 numerical signals for the upper alignment and the origin. The high 2017 crest is displaced several metres west. Do not center on that peak. A low structural entrance deck spans the difference between the western public level and underlying grade, with no terrain raising. Its outer west edge is cut at X −30.78 m, inside the host block, for later joining to city plaza work. Sample the local terrain at 4 m intervals.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/1_5m/terreno/794551182963_t.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación de tipo terreno, 1.5 m, G14C26A3, edición 2026. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-lidar-mdt-g14c26a3",
+      "record": "G14C26A3 MDT 5 m at [-100.308840232, 25.669971883]. October 2007. Compare MDS against MDT in local X ±34, Y ±26 m. High returns near (−10,−5.6) and (−10.9,−0.7) reach 47.3 m. The opposite end near (+7.9,+7.9) reaches 43.4 m. Inspect the long southwest to northeast mass and lower southeast return. Western deck returns around 531.6 m are distinct from the 526 m bare earth. The 2017 absolute surface locates the later approach.",
+      "use": "Bare earth for a historical check of the footprint and underlying slope in the 2007 LiDAR grid.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_10_000/lidar/Terreno_ASCII/702825404925_as.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Modelo digital de elevación LiDAR de terreno, 5 m, G14C26A3, fuente 2007, edición 2012. Adapted by Tiltshift for approximate landmark placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-8662c-2023",
+      "record": "8662c_2023_06_30/tile_in1W4gABjiE.tif, EPSG:32614, bands 2 and 3, around [-100.308840232, 25.669971883]. 2023 tile_in1W4gABjiE.tif. Inspect bands 2 and 3 within X ±30, Y ±26 m in the same −10 degree frame. Where presence exceeds .29 compare 7, 17, 32 and 39 m thresholds. At 39 m a roughly 31 × 18 m band runs at about 48° in local coordinates.",
+      "use": "Confirm the library tower axis and extents independently. The 2023 prediction smooths the two fins, places the strongest return at the other end and overstates their height. Use it to check alignment and the low podium edge only.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8662c_2023_06_30/tile_in1W4gABjiE.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 8662c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "url": "https://dgb.cultura.gob.mx/directorio/ficha.php?idbiblio=978",
+      "use": "Directory of public libraries. Institution identity only. No map use.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://dgb.cultura.gob.mx/bibliotecario/pdf/ElBibliotecario102.pdf#page=9",
+      "use": "Carlos Antonio de la Sierra, El Bibliotecario 102. Library history and stated floor area. This is not a boundary or a footprint.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463305477",
+      "use": "INEGI G14C26A3 historical colour orthophoto. Visually distinguish the low podium and angled tower from the theatre to the south. No tracing or measurements.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://sistec.nl.gob.mx/Transparencia_2015/Archivos/AC_0001_0007_00174499_000001.pdf#page=16",
+      "use": "State public directory identifies several floors in this building at Zuazua 655 Sur. No personal information used.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Biblioteca_Central_del_Estado_Fray_Servando_Teresa_de_Mier.jpg",
+      "use": "ProtoplasmaKid, Wikimedia Commons, 12 March 2022, CC BY-SA 4.0. The entry recess and sculpture before renovation. No texture or geographic use.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.publimetro.com.mx/nuevo-leon/2025/09/14/un-ano-despues-la-biblioteca-central-del-estado-reabre-sus-puertas/",
+      "use": "Gobierno de Nuevo León, photo in Publimetro, 14 September 2025. Updated pale entrance finish and glazing. The adjacent dark building is separate.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://msd1483.wordpress.com/2009/05/",
+      "use": "Sala Multimedia de la Biblioteca, May 2009. Only photographs 1, 2, 9 and 20, counting the first frame as 1. Seven window strips, piers of differing height, north and south appearances and floodlight. Exclude the unrelated map rendering. No image measurements.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://subasta.nl.gob.mx/docs/1_981.pdf#page=4",
+      "use": "State public document page 4. Confirms a basement in this building. No measurements or personal information used.",
+      "terms": "reference-only"
+    }
+  ]
+}
