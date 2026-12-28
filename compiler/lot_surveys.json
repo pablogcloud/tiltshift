@@ -804,5 +804,31 @@
         "8f5_buildings.csv.gz": "833f6e5502a6e0824cfe1e8c6e4af171ee8881c3305201e37de7d875d09b712f"
       }
     }
+  ],
+  "open-buildings-30f": [
+    "bangkok",
+    {
+      "name": "Google Research, Open Buildings v3, 30f",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/30f_buildings.csv.gz",
+      "credit": "Google Research, Open Buildings v3, tile 30f (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/",
+      "sha256": {
+        "30f_buildings.csv.gz": "1d291e29c2c79e39c653a5e6c66a68e3af3945e617951a0924fcea958196a724"
+      }
+    }
+  ],
+  "open-buildings-temporal-30e2c-2023-bangkok": [
+    "bangkok",
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, Bangkok tile 30e2c, 2023",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/30e2c_2023_06_30/tile_wHHmRWWfT5c.tif",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 30e2c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "sha256": {
+        "tile_wHHmRWWfT5c.tif": "f3f92b8c477e50162488eb925f8bc16a3c4bc7e4d64bd36c8187816ed6733575"
+      }
+    }
   ]
 }

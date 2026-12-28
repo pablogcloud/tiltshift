@@ -18,9 +18,11 @@ Use the TQ Building layer of [OS OpenMap Local](https://www.ordnancesurvey.co.uk
 
 Contains Ordnance Survey data © Crown copyright and database right 2026. [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 
-## Mumbai, Singapore, Ho Chi Minh City and Mérida
+## Mumbai, Singapore, Ho Chi Minh City, Mérida and Bangkok
 
 [Google Research Open Buildings v3](https://sites.research.google/gr/open-buildings/) provides machine-inferred building polygons. Use the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) option. Google Research provides the data without warranty. Cite the S2 tile, full plus code, centroid and confidence. Specify the changes made to derive a position or approximate dimensions. Avoid low-confidence polygons, uncertain roof displacement and merged or missing footprints. Inspect independent references before accepting any match. Only the dataset is covered here. No imagery is included.
+
+Bangkok also has a June 2023 [Open Buildings 2.5D Temporal v1](https://sites.research.google/gr/open-buildings/temporal/) tile under the same licence. Its height model stops near 100 m and tall roofs lean in the source imagery, so take tower heights from published figures.
 
 ## Monterrey
 
