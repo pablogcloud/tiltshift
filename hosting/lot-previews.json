@@ -4018,5 +4018,9 @@
   "merida-palacio-musica/palacio-musica": {
     "tiles": "https://tiles.tiltshiftmaps.com/examples/5de0501f/",
     "images": "ab873a9be2164bb9"
+  },
+  "bangkok-iconsiam/iconsiam": {
+    "tiles": "https://tiles.tiltshiftmaps.com/examples/6f88b1d3/",
+    "images": "24a8b08a6c6d5997"
   }
 }

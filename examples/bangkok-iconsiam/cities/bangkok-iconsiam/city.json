@@ -1,0 +1,21 @@
+{
+  "id": "bangkok-iconsiam",
+  "name": "Bangkok",
+  "origin": [100.5098096, 13.72676659],
+  "center": [100.5098096, 13.72676659],
+  "bounds": [-512, -512, 512, 512],
+  "sources": [
+    {
+      "name": "Google Research, Open Buildings v3, tile 30f (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/",
+      "href": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/30f_buildings.csv.gz"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal v1, 30e2c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/",
+      "href": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/30e2c_2023_06_30/tile_wHHmRWWfT5c.tif"
+    },
+    {
+      "name": "CC BY 4.0 licence for Open Buildings (adapted)",
+      "href": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ]
+}

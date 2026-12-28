@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "id": "bangkok-iconsiam/iconsiam",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "ICONSIAM mall, river pavilion, River Park and two residential towers, Charoen Nakhon Road, Khlong San, Bangkok. One lot, because the towers share the mall's podium and grounds. The hotel to the north is left out. Published: about 300 m river glass, 24 m high with a 4 m balustrade, towers of 318 m and 272 m with 70 and 52 floors. CTBUH gives 315 m for the taller tower. From Google Open Buildings, machine inferred and rounded: the mall's position, 6 degree bearing and outline, its 75 m and 66 m roofs, and the northern tower's position, bearing and 54 by 31 m plan. The southern tower's height raster is moved about 27 m east for roof lean, and its plan copies the northern tower. Expect an error of roughly 10 to 20 m for both towers. Estimated by eye: the pavilion's curve and river edge, floor levels, wall folds, crest size, slots, horns, podiums, bays, 24 m rear podium, planting, paving, fountain and all colors. The glass has the published count of 333 fins, evenly spaced by estimate. Balcony depth, rails, shop interiors, seating wells, hedge and lamps are illustrative. Lit rooms follow a fixed pattern of about 16% on the towers. The gold slots, crest rim and shopfronts are lit as in night photos. Signs, logos, artwork and piers are left out. No sharp permitted overhead photo was found: OpenAerialMap has none here, so the roof was compared with a 10 m Sentinel-2 image and oblique photos. The live map draws several service roads inside the site, along the mall and between the mall and the towers, so the lot covers them. The compressed near model is about 34.8 KB, over the 17 KB target, because it carries 333 fins, balconies on two towers of 50 and 66 modeled floors, and a mall with shop interiors. The distant version stays under 4,000 triangles.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "open-buildings-30f",
+      "record": "7P52PGG5+PW3Q, centroid 13.72676659, 100.50980960, confidence 0.8669",
+      "use": "Origin at the centroid, 6 degree bearing and rounded outline of the mall and its low rear wing",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/30f_buildings.csv.gz",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings v3, tile 30f (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/"
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-30f",
+      "record": "7P52PGH6+5C39, confidence 0.8245",
+      "use": "Center, bearing and rounded 54 by 31 m plan of the northern tower. The same plan size is assumed for the southern tower",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/30f_buildings.csv.gz",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings v3, tile 30f (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/"
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-temporal-30e2c-2023-bangkok",
+      "record": "building_height and building_presence, 0.5 m cells within 260 m of the mall, June 2023",
+      "use": "Extent and rounded height of the tall block (75 m) and rear wing (66 m), position and bearing of the southern tower",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/30e2c_2023_06_30/tile_wHHmRWWfT5c.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 30e2c, 2023 (CC BY 4.0). Height and presence estimates adapted for illustrative placement. https://sites.research.google/gr/open-buildings/temporal/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/Iconsiam",
+      "use": "Tower heights and floors: Magnolias Waterfront Residences 318 m and 70 floors, The Residences at Mandarin Oriental 272 m and 52 floors. Riverside park and 2018 opening."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/magnolias-waterfront-residences-tower-1/14532",
+      "use": "CTBUH lists the taller tower at 315 m and 70 floors. Read in a search result excerpt, as the page refused a direct request."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.arup.com/projects/iconsiam",
+      "use": "River glass wall of about 300 m, fins up to 24 m high. Read in a search result excerpt, as the page returned HTTP 404."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.trosifol.com/fileadmin/user_upload/projects/iconsiam/Iconsiam_Bangkok.pdf",
+      "use": "Pleated wall of 333 panels and 333 fins over three floors, rising 4 m above the roof garden as a balustrade. Read in a search result excerpt."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pro.harman.com/news/iconsiam-lights-up-the-bangkok-skyline-with-martin-by-harman-lighting-fixtures",
+      "use": "Exterior lighting meant to bring out the gold and white of the buildings. Read in a search result excerpt."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.tripadvisor.com/AttractionProductReview-g293916-d19586409-Night_Market_at_ICONSIAM-Bangkok.html",
+      "use": "Evening photo from the river. Order of terraces, crest and glass triangle, glass hall, two pavilion lobes, perforated gold podium, wave paving and colored fountain."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.rexby.com/worldpitou/ttd/the-most-impressive-mall-in-thailand",
+      "use": "Dusk aerial photo. Folded white south wall, leaf-shaped crest, solar field, tower slots, horns and gold night lighting."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Iconsiam_Skyscrapers.jpg",
+      "use": "East side by day. Tower proportions, slots, horns and podium."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Approaching_Iconsiam_from_Chao_Phraya_River,_Bangkok.jpg",
+      "use": "River front by day. Mall, pavilion and tower order, dark balcony bands."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Iconsiam_shopping_mall.jpg",
+      "use": "River front square on. Width of the crest against the mall and the arched rim."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Iconsiam_ext%C3%A9rieur_1.jpg",
+      "use": "Crest at night. Gold rim, white ribs and glazed triangle."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:ICONSIAM_AT_NIGHT.jpg",
+      "use": "Pavilion at night. Amber shopfronts in broken runs behind glass fins."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Iconsiam_at_Night.jpg",
+      "use": "Towers at night. Amber light in the slots and pale end wall."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/47/P/PR/2025/12/S2A_47PPR_20251203_0_L2A/TCI.tif",
+      "use": "Contains modified Copernicus Sentinel data 2025. Overhead image, 3 December 2025, 10 m pixels. White main roof, grey rear roof, two separate towers and the open plaza beside the river. Identity and layout check only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/47/P/PR/2025/12/S2A_47PPR_20251203_0_L2A/granule_metadata.xml",
+      "use": "Sensor zenith 5.5 and azimuth 100 degrees. A roof 318 m up leans about 30 m west in this image."
+    }
+  ]
+}
